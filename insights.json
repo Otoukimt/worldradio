@@ -1,14 +1,14 @@
 {
- "updated": "2026-11-29 13:58 UTC",
+ "updated": "2026-11-30 16:36 UTC",
  "search": {
   "site": "https://worldliveradio.com/",
   "range": {
-   "startDate": "2026-10-30",
-   "endDate": "2026-11-27"
+   "startDate": "2026-10-31",
+   "endDate": "2026-11-28"
   },
   "totals": {
-   "clicks": 36,
-   "impressions": 728
+   "clicks": 37,
+   "impressions": 752
   },
   "queries": [
    {
@@ -124,6 +124,12 @@
     "c": 0,
     "i": 1,
     "p": 55
+   },
+   {
+    "q": "british radio station",
+    "c": 0,
+    "i": 1,
+    "p": 73
    },
    {
     "q": "british radio stations list",
@@ -272,8 +278,8 @@
    {
     "q": "elizabeth hurley miley cyrus",
     "c": 0,
-    "i": 3,
-    "p": 5
+    "i": 4,
+    "p": 5.8
    },
    {
     "q": "estereo azul 100.9 en vivo",
@@ -286,6 +292,12 @@
     "c": 0,
     "i": 1,
     "p": 58
+   },
+   {
+    "q": "estereo azul en vivo",
+    "c": 0,
+    "i": 1,
+    "p": 72
    },
    {
     "q": "estereo azul en vivo panamá",
@@ -322,6 +334,12 @@
     "c": 0,
     "i": 1,
     "p": 73
+   },
+   {
+    "q": "free radio canada",
+    "c": 0,
+    "i": 1,
+    "p": 41
    },
    {
     "q": "free web radio",
@@ -424,6 +442,12 @@
     "c": 0,
     "i": 1,
     "p": 73
+   },
+   {
+    "q": "is digital radio better than fm",
+    "c": 0,
+    "i": 1,
+    "p": 63
    },
    {
     "q": "is internet radio better than dab",
@@ -698,14 +722,20 @@
    {
     "q": "radio networks",
     "c": 0,
-    "i": 2,
-    "p": 48
+    "i": 3,
+    "p": 49.3
    },
    {
     "q": "radio online trinidad",
     "c": 0,
     "i": 1,
     "p": 25
+   },
+   {
+    "q": "radio singapore",
+    "c": 0,
+    "i": 1,
+    "p": 78
    },
    {
     "q": "radio station channels",
@@ -786,6 +816,12 @@
     "p": 41
    },
    {
+    "q": "singapore local radio",
+    "c": 0,
+    "i": 1,
+    "p": 41
+   },
+   {
     "q": "uk dab radio stations",
     "c": 0,
     "i": 1,
@@ -828,6 +864,12 @@
     "p": 38
    },
    {
+    "q": "what was the first song played on radio 1",
+    "c": 0,
+    "i": 1,
+    "p": 10
+   },
+   {
     "q": "when did radio shows start",
     "c": 0,
     "i": 1,
@@ -868,37 +910,25 @@
     "c": 0,
     "i": 1,
     "p": 7
-   },
-   {
-    "q": "слушать радио беларуси",
-    "c": 0,
-    "i": 1,
-    "p": 55
-   },
-   {
-    "q": "تردد إذاعة محمد السادس للقران الكريم",
-    "c": 0,
-    "i": 1,
-    "p": 10
    }
   ],
   "pages": [
    {
     "u": "/",
     "c": 17,
-    "i": 120,
-    "p": 11
+    "i": 124,
+    "p": 11.3
    },
    {
     "u": "/countries/morocco.html",
     "c": 4,
-    "i": 28,
-    "p": 3.2
+    "i": 31,
+    "p": 3
    },
    {
     "u": "/about.html",
     "c": 2,
-    "i": 62,
+    "i": 65,
     "p": 4.5
    },
    {
@@ -916,20 +946,20 @@
    {
     "u": "/articles.html",
     "c": 1,
-    "i": 58,
-    "p": 7.5
+    "i": 61,
+    "p": 7.4
    },
    {
     "u": "/articles/bbc-radio-1-guide.html",
     "c": 1,
-    "i": 18,
-    "p": 23.6
+    "i": 19,
+    "p": 22.8
    },
    {
     "u": "/articles/best-radio-stations-world.html",
     "c": 1,
-    "i": 59,
-    "p": 17.9
+    "i": 63,
+    "p": 18.5
    },
    {
     "u": "/articles/egyptian-radio-guide.html",
@@ -952,8 +982,8 @@
    {
     "u": "/articles/moroccan-radio-stations-guide.html",
     "c": 1,
-    "i": 28,
-    "p": 6.2
+    "i": 31,
+    "p": 6
    },
    {
     "u": "/articles/portugal-denmark-nations-league-radio.html",
@@ -982,13 +1012,13 @@
    {
     "u": "/contact.html",
     "c": 1,
-    "i": 25,
-    "p": 12.2
+    "i": 26,
+    "p": 12.5
    },
    {
     "u": "/countries/algeria.html",
     "c": 1,
-    "i": 24,
+    "i": 25,
     "p": 8.6
    },
    {
@@ -1006,14 +1036,14 @@
    {
     "u": "/countries/france.html",
     "c": 1,
-    "i": 39,
-    "p": 12.9
+    "i": 41,
+    "p": 12.8
    },
    {
     "u": "/countries/germany.html",
     "c": 1,
-    "i": 22,
-    "p": 8.9
+    "i": 23,
+    "p": 11.5
    },
    {
     "u": "/countries/kenya.html",
@@ -1034,6 +1064,12 @@
     "p": 9.9
    },
    {
+    "u": "/countries/senegal.html",
+    "c": 1,
+    "i": 9,
+    "p": 7
+   },
+   {
     "u": "/countries/state-of-palestine.html",
     "c": 1,
     "i": 5,
@@ -1048,8 +1084,8 @@
    {
     "u": "/countries/the-netherlands.html",
     "c": 1,
-    "i": 15,
-    "p": 13.3
+    "i": 17,
+    "p": 12.9
    },
    {
     "u": "/countries/the-republic-of-korea.html",
@@ -1066,8 +1102,8 @@
    {
     "u": "/countries/ukraine.html",
     "c": 1,
-    "i": 9,
-    "p": 14.1
+    "i": 10,
+    "p": 13
    },
    {
     "u": "/countries/united-states.html",
@@ -1078,8 +1114,8 @@
    {
     "u": "/terms.html",
     "c": 1,
-    "i": 10,
-    "p": 12.6
+    "i": 11,
+    "p": 13.1
    },
    {
     "u": "/articles/albert-rivera-ceuta-melilla-spain-morocco-debate.html",
@@ -1108,14 +1144,14 @@
    {
     "u": "/articles/elizabeth-hurley-miley-cyrus-wedding-fashion-reconciliation.html",
     "c": 0,
-    "i": 9,
-    "p": 27.8
+    "i": 10,
+    "p": 25.8
    },
    {
     "u": "/articles/fm-dab-internet-radio.html",
     "c": 0,
-    "i": 55,
-    "p": 45.2
+    "i": 57,
+    "p": 44.8
    },
    {
     "u": "/articles/fukuoka-prefectural-assembly-scandal-investigation.html",
@@ -1180,8 +1216,8 @@
    {
     "u": "/articles/npr-public-radio-guide.html",
     "c": 0,
-    "i": 6,
-    "p": 16.5
+    "i": 7,
+    "p": 16.4
    },
    {
     "u": "/articles/nrj-radio-france-guide.html",
@@ -1192,8 +1228,8 @@
    {
     "u": "/articles/quran-radio-stations-guide.html",
     "c": 0,
-    "i": 19,
-    "p": 6.4
+    "i": 20,
+    "p": 8.8
    },
    {
     "u": "/articles/radio-for-focus-and-work.html",
@@ -1204,8 +1240,8 @@
    {
     "u": "/articles/radio-mirchi-india-guide.html",
     "c": 0,
-    "i": 37,
-    "p": 15.4
+    "i": 40,
+    "p": 14.9
    },
    {
     "u": "/articles/robert-pattinson-james-bond-casting-news-radio.html",
@@ -1228,20 +1264,14 @@
    {
     "u": "/articles/uk-radio-stations-guide.html",
     "c": 0,
-    "i": 78,
-    "p": 26.1
+    "i": 80,
+    "p": 27.1
    },
    {
     "u": "/articles/van-gogh-sothebys-auction-dispute-paris-radio.html",
     "c": 0,
     "i": 61,
     "p": 8.1
-   },
-   {
-    "u": "/countries/antarctica.html",
-    "c": 0,
-    "i": 10,
-    "p": 13.7
    }
   ]
  },
@@ -1289,18 +1319,18 @@
    "at": "2026-11-27"
   },
   {
-   "u": "/countries/china.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-11-14",
-   "at": "2026-11-29"
-  },
-  {
    "u": "/countries/the-united-kingdom-of-great-britain-and-northern-ireland.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-11",
    "at": "2026-11-26"
+  },
+  {
+   "u": "/countries/china.html",
+   "v": "PASS",
+   "st": "Submitted and indexed",
+   "crawl": "2026-11-14",
+   "at": "2026-11-29"
   },
   {
    "u": "/countries/greece.html",
@@ -1317,18 +1347,18 @@
    "at": "2026-11-27"
   },
   {
-   "u": "/countries/mexico.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-11-11",
-   "at": "2026-11-26"
-  },
-  {
    "u": "/countries/brazil.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-14",
    "at": "2026-11-29"
+  },
+  {
+   "u": "/countries/mexico.html",
+   "v": "PASS",
+   "st": "Submitted and indexed",
+   "crawl": "2026-11-11",
+   "at": "2026-11-26"
   },
   {
    "u": "/countries/canada.html",
@@ -1401,14 +1431,14 @@
    "at": "2026-11-27"
   },
   {
-   "u": "/countries/kuwait.html",
+   "u": "/countries/south-africa.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-13",
    "at": "2026-11-27"
   },
   {
-   "u": "/countries/south-africa.html",
+   "u": "/countries/kuwait.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-13",
@@ -1457,6 +1487,13 @@
    "at": "2026-11-27"
   },
   {
+   "u": "/countries/kenya.html",
+   "v": "PASS",
+   "st": "Submitted and indexed",
+   "crawl": "2026-11-11",
+   "at": "2026-11-26"
+  },
+  {
    "u": "/countries/morocco.html",
    "v": "PASS",
    "st": "Submitted and indexed",
@@ -1465,13 +1502,6 @@
   },
   {
    "u": "/countries/tunisia.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-11-11",
-   "at": "2026-11-26"
-  },
-  {
-   "u": "/countries/kenya.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-11",
@@ -1538,7 +1568,7 @@
    "v": "NEUTRAL",
    "st": "Discovered - currently not indexed",
    "crawl": "",
-   "at": "2026-11-29"
+   "at": "2026-11-30"
   },
   {
    "u": "/articles/nico-de-boinville-plumpton-security-threat-radio.html",
@@ -1578,51 +1608,51 @@
   {
    "u": "/articles/ao3-returns-online-after-security-incident-and-outage.html",
    "v": "NEUTRAL",
-   "st": "Discovered - currently not indexed",
+   "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-11-29"
+   "at": "2026-11-30"
   },
   {
    "u": "/articles/sean-duffy-transportation-secretary-ground-stop.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-15",
-   "at": "2026-11-23"
+   "at": "2026-11-30"
   },
   {
    "u": "/articles/pope-leo-xiv-peru-visit-radio-news.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-15",
-   "at": "2026-11-23"
+   "at": "2026-11-30"
   },
   {
    "u": "/articles/belgium-italy-nations-league-match-analysis.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-15",
-   "at": "2026-11-23"
+   "at": "2026-11-30"
   },
   {
    "u": "/articles/fukuoka-prefectural-assembly-scandal-investigation.html",
    "v": "PASS",
    "st": "Submitted and indexed",
-   "crawl": "2026-11-15",
-   "at": "2026-11-23"
+   "crawl": "2026-11-27",
+   "at": "2026-11-30"
   },
   {
    "u": "/articles/days-of-our-lives-spoilers-radio.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-16",
-   "at": "2026-11-23"
+   "at": "2026-11-30"
   },
   {
    "u": "/articles/russian-refineries-ukraine-attacks-radio.html",
    "v": "PASS",
    "st": "Submitted and indexed",
-   "crawl": "2026-11-15",
-   "at": "2026-11-23"
+   "crawl": "2026-11-30",
+   "at": "2026-11-30"
   },
   {
    "u": "/articles/uk-soldier-news-spying-sas-inquiry-radio.html",
@@ -1713,7 +1743,7 @@
    "v": "NEUTRAL",
    "st": "Discovered - currently not indexed",
    "crawl": "",
-   "at": "2026-11-29"
+   "at": "2026-11-30"
   },
   {
    "u": "/articles/uk-radio-stations-guide.html",
@@ -1996,18 +2026,18 @@
    "at": "2026-11-26"
   },
   {
-   "u": "/countries/nepal.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-11-13",
-   "at": "2026-11-27"
-  },
-  {
    "u": "/countries/bosnia-and-herzegovina.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-11",
    "at": "2026-11-26"
+  },
+  {
+   "u": "/countries/nepal.html",
+   "v": "PASS",
+   "st": "Submitted and indexed",
+   "crawl": "2026-11-13",
+   "at": "2026-11-27"
   },
   {
    "u": "/countries/slovakia.html",
@@ -2024,14 +2054,14 @@
    "at": "2026-11-27"
   },
   {
-   "u": "/countries/israel.html",
+   "u": "/countries/uruguay.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-11",
    "at": "2026-11-26"
   },
   {
-   "u": "/countries/uruguay.html",
+   "u": "/countries/israel.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-11",
@@ -2108,6 +2138,13 @@
    "at": "2026-11-27"
   },
   {
+   "u": "/countries/paraguay.html",
+   "v": "PASS",
+   "st": "Submitted and indexed",
+   "crawl": "2026-11-11",
+   "at": "2026-11-26"
+  },
+  {
    "u": "/countries/malaysia.html",
    "v": "PASS",
    "st": "Submitted and indexed",
@@ -2136,25 +2173,18 @@
    "at": "2026-11-27"
   },
   {
-   "u": "/countries/hong-kong.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-11-12",
-   "at": "2026-11-27"
-  },
-  {
-   "u": "/countries/paraguay.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-11-11",
-   "at": "2026-11-26"
-  },
-  {
    "u": "/countries/sri-lanka.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-11",
    "at": "2026-11-26"
+  },
+  {
+   "u": "/countries/hong-kong.html",
+   "v": "PASS",
+   "st": "Submitted and indexed",
+   "crawl": "2026-11-12",
+   "at": "2026-11-27"
   },
   {
    "u": "/countries/singapore.html",
@@ -2172,6 +2202,13 @@
   },
   {
    "u": "/countries/cyprus.html",
+   "v": "PASS",
+   "st": "Submitted and indexed",
+   "crawl": "2026-11-11",
+   "at": "2026-11-26"
+  },
+  {
+   "u": "/countries/pakistan.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-11",
@@ -2196,13 +2233,6 @@
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-13",
-   "at": "2026-11-26"
-  },
-  {
-   "u": "/countries/pakistan.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-11-11",
    "at": "2026-11-26"
   },
   {
@@ -2234,6 +2264,13 @@
    "at": "2026-11-26"
   },
   {
+   "u": "/countries/honduras.html",
+   "v": "PASS",
+   "st": "Submitted and indexed",
+   "crawl": "2026-11-11",
+   "at": "2026-11-26"
+  },
+  {
    "u": "/countries/republic-of-north-macedonia.html",
    "v": "PASS",
    "st": "Submitted and indexed",
@@ -2248,6 +2285,13 @@
    "at": "2026-11-26"
   },
   {
+   "u": "/countries/azerbaijan.html",
+   "v": "PASS",
+   "st": "Submitted and indexed",
+   "crawl": "2026-11-11",
+   "at": "2026-11-26"
+  },
+  {
    "u": "/countries/jamaica.html",
    "v": "PASS",
    "st": "Submitted and indexed",
@@ -2255,21 +2299,7 @@
    "at": "2026-11-26"
   },
   {
-   "u": "/countries/honduras.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-11-11",
-   "at": "2026-11-26"
-  },
-  {
    "u": "/countries/kazakhstan.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-11-11",
-   "at": "2026-11-26"
-  },
-  {
-   "u": "/countries/azerbaijan.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-11",
@@ -2290,11 +2320,11 @@
    "at": "2026-11-28"
   },
   {
-   "u": "/countries/luxembourg.html",
+   "u": "/countries/vietnam.html",
    "v": "PASS",
    "st": "Submitted and indexed",
-   "crawl": "2026-11-11",
-   "at": "2026-11-26"
+   "crawl": "2026-11-12",
+   "at": "2026-11-27"
   },
   {
    "u": "/countries/haiti.html",
@@ -2304,14 +2334,21 @@
    "at": "2026-11-26"
   },
   {
-   "u": "/countries/vietnam.html",
+   "u": "/countries/luxembourg.html",
    "v": "PASS",
    "st": "Submitted and indexed",
-   "crawl": "2026-11-12",
-   "at": "2026-11-27"
+   "crawl": "2026-11-11",
+   "at": "2026-11-26"
   },
   {
    "u": "/countries/georgia.html",
+   "v": "PASS",
+   "st": "Submitted and indexed",
+   "crawl": "2026-11-11",
+   "at": "2026-11-26"
+  },
+  {
+   "u": "/countries/bangladesh.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-11",
@@ -2322,13 +2359,6 @@
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-13",
-   "at": "2026-11-26"
-  },
-  {
-   "u": "/countries/bangladesh.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-11-11",
    "at": "2026-11-26"
   },
   {
@@ -2353,6 +2383,13 @@
    "at": "2026-11-26"
   },
   {
+   "u": "/countries/ethiopia.html",
+   "v": "PASS",
+   "st": "Submitted and indexed",
+   "crawl": "2026-11-11",
+   "at": "2026-11-26"
+  },
+  {
    "u": "/countries/nicaragua.html",
    "v": "PASS",
    "st": "Submitted and indexed",
@@ -2361,13 +2398,6 @@
   },
   {
    "u": "/countries/cuba.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-11-11",
-   "at": "2026-11-26"
-  },
-  {
-   "u": "/countries/ethiopia.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-11",
@@ -2386,6 +2416,13 @@
    "st": "Submitted and indexed",
    "crawl": "2026-11-11",
    "at": "2026-11-26"
+  },
+  {
+   "u": "/countries/curacao.html",
+   "v": "PASS",
+   "st": "Submitted and indexed",
+   "crawl": "2026-11-13",
+   "at": "2026-11-27"
   },
   {
    "u": "/countries/the-democratic-republic-of-the-congo.html",
@@ -2409,13 +2446,6 @@
    "at": "2026-11-26"
   },
   {
-   "u": "/countries/curacao.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-11-13",
-   "at": "2026-11-27"
-  },
-  {
    "u": "/countries/cabo-verde.html",
    "v": "PASS",
    "st": "Submitted and indexed",
@@ -2430,14 +2460,14 @@
    "at": "2026-11-26"
   },
   {
-   "u": "/countries/madagascar.html",
+   "u": "/countries/kosovo.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-11",
    "at": "2026-11-26"
   },
   {
-   "u": "/countries/kosovo.html",
+   "u": "/countries/madagascar.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-11",
@@ -2465,13 +2495,6 @@
    "at": "2026-11-27"
   },
   {
-   "u": "/countries/the-holy-see.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-11-25",
-   "at": "2026-11-26"
-  },
-  {
    "u": "/countries/mali.html",
    "v": "PASS",
    "st": "Submitted and indexed",
@@ -2484,6 +2507,13 @@
    "st": "Submitted and indexed",
    "crawl": "2026-11-11",
    "at": "2026-11-26"
+  },
+  {
+   "u": "/countries/saint-lucia.html",
+   "v": "PASS",
+   "st": "Submitted and indexed",
+   "crawl": "2026-11-12",
+   "at": "2026-11-27"
   },
   {
    "u": "/countries/guadeloupe.html",
@@ -2507,25 +2537,11 @@
    "at": "2026-11-26"
   },
   {
-   "u": "/countries/bahrain.html",
+   "u": "/countries/the-holy-see.html",
    "v": "PASS",
    "st": "Submitted and indexed",
-   "crawl": "2026-11-11",
+   "crawl": "2026-11-25",
    "at": "2026-11-26"
-  },
-  {
-   "u": "/countries/saint-lucia.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-11-12",
-   "at": "2026-11-27"
-  },
-  {
-   "u": "/countries/yemen.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-11-13",
-   "at": "2026-11-28"
   },
   {
    "u": "/countries/uzbekistan.html",
@@ -2535,14 +2551,14 @@
    "at": "2026-11-26"
   },
   {
-   "u": "/countries/mauritius.html",
+   "u": "/countries/yemen.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-13",
    "at": "2026-11-28"
   },
   {
-   "u": "/countries/cambodia.html",
+   "u": "/countries/bahrain.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-11",
@@ -2563,13 +2579,6 @@
    "at": "2026-11-26"
   },
   {
-   "u": "/countries/benin.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-11-11",
-   "at": "2026-11-26"
-  },
-  {
    "u": "/countries/bonaire.html",
    "v": "PASS",
    "st": "Submitted and indexed",
@@ -2577,7 +2586,63 @@
    "at": "2026-11-27"
   },
   {
+   "u": "/countries/mauritius.html",
+   "v": "PASS",
+   "st": "Submitted and indexed",
+   "crawl": "2026-11-13",
+   "at": "2026-11-28"
+  },
+  {
+   "u": "/countries/cambodia.html",
+   "v": "PASS",
+   "st": "Submitted and indexed",
+   "crawl": "2026-11-11",
+   "at": "2026-11-26"
+  },
+  {
    "u": "/countries/saint-vincent-and-the-grenadines.html",
+   "v": "PASS",
+   "st": "Submitted and indexed",
+   "crawl": "2026-11-11",
+   "at": "2026-11-26"
+  },
+  {
+   "u": "/countries/benin.html",
+   "v": "PASS",
+   "st": "Submitted and indexed",
+   "crawl": "2026-11-11",
+   "at": "2026-11-26"
+  },
+  {
+   "u": "/countries/the-cayman-islands.html",
+   "v": "PASS",
+   "st": "Submitted and indexed",
+   "crawl": "2026-11-11",
+   "at": "2026-11-26"
+  },
+  {
+   "u": "/countries/oman.html",
+   "v": "PASS",
+   "st": "Submitted and indexed",
+   "crawl": "2026-11-11",
+   "at": "2026-11-26"
+  },
+  {
+   "u": "/countries/suriname.html",
+   "v": "PASS",
+   "st": "Submitted and indexed",
+   "crawl": "2026-11-11",
+   "at": "2026-11-26"
+  },
+  {
+   "u": "/countries/antarctica.html",
+   "v": "PASS",
+   "st": "Submitted and indexed",
+   "crawl": "2026-11-11",
+   "at": "2026-11-26"
+  },
+  {
+   "u": "/countries/the-democratic-peoples-republic-of-korea.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-11",
@@ -2605,27 +2670,6 @@
    "at": "2026-11-26"
   },
   {
-   "u": "/countries/oman.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-11-11",
-   "at": "2026-11-26"
-  },
-  {
-   "u": "/countries/antarctica.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-11-11",
-   "at": "2026-11-26"
-  },
-  {
-   "u": "/countries/the-democratic-peoples-republic-of-korea.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-11-11",
-   "at": "2026-11-26"
-  },
-  {
    "u": "/countries/us-virgin-islands.html",
    "v": "PASS",
    "st": "Submitted and indexed",
@@ -2633,17 +2677,17 @@
    "at": "2026-11-26"
   },
   {
-   "u": "/countries/the-cayman-islands.html",
+   "u": "/countries/the-bahamas.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-11",
    "at": "2026-11-26"
   },
   {
-   "u": "/countries/suriname.html",
+   "u": "/countries/new-caledonia.html",
    "v": "PASS",
    "st": "Submitted and indexed",
-   "crawl": "2026-11-11",
+   "crawl": "2026-11-25",
    "at": "2026-11-26"
   },
   {
@@ -2675,14 +2719,21 @@
    "at": "2026-11-26"
   },
   {
-   "u": "/countries/the-bahamas.html",
+   "u": "/countries/guam.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-11",
    "at": "2026-11-26"
   },
   {
-   "u": "/countries/new-caledonia.html",
+   "u": "/countries/monaco.html",
+   "v": "PASS",
+   "st": "Submitted and indexed",
+   "crawl": "2026-11-11",
+   "at": "2026-11-26"
+  },
+  {
+   "u": "/countries/gibraltar.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-25",
@@ -2717,24 +2768,17 @@
    "at": "2026-11-26"
   },
   {
-   "u": "/countries/guam.html",
+   "u": "/countries/botswana.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-11-30"
+  },
+  {
+   "u": "/countries/andorra.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-11",
-   "at": "2026-11-26"
-  },
-  {
-   "u": "/countries/monaco.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-11-11",
-   "at": "2026-11-26"
-  },
-  {
-   "u": "/countries/gibraltar.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-11-25",
    "at": "2026-11-26"
   },
   {
@@ -2774,13 +2818,6 @@
   },
   {
    "u": "/countries/bermuda.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-11-11",
-   "at": "2026-11-26"
-  },
-  {
-   "u": "/countries/andorra.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-11",
@@ -2868,7 +2905,7 @@
    },
    {
     "n": "Radio Mars",
-    "c": 28
+    "c": 31
    },
    {
     "n": "Radio Plus Agadir FM 92.4",
@@ -2880,7 +2917,7 @@
    },
    {
     "n": "MFM RADIO",
-    "c": 14
+    "c": 15
    },
    {
     "n": "radio yan plus",
@@ -2965,7 +3002,7 @@
   ]
  },
  "speed": {
-  "date": "2026-11-23",
+  "date": "2026-11-30",
   "pages": [
    {
     "u": "/",
@@ -2974,25 +3011,25 @@
     "bp": 96,
     "seo": 100,
     "lcp": "1.1 s",
-    "cls": "0.033"
+    "cls": "0.04"
    },
    {
     "u": "/articles.html",
-    "perf": 86,
-    "a11y": 100,
+    "perf": 94,
+    "a11y": 93,
     "bp": 100,
     "seo": 100,
-    "lcp": "3.9 s",
-    "cls": "0.095"
+    "lcp": "2.7 s",
+    "cls": "0.097"
    },
    {
-    "u": "/articles/nations-league-auslosung-deutschland-fussball.html",
-    "perf": 100,
+    "u": "/articles/lamour-est-dans-le-pre-2026-bilan-m6.html",
+    "perf": 99,
     "a11y": 100,
     "bp": 100,
     "seo": 100,
     "lcp": "0.8 s",
-    "cls": "0.02"
+    "cls": "0.019"
    }
   ]
  },
