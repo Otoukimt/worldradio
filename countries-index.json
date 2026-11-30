@@ -5,7 +5,7 @@
     "en": "The United States Of America",
     "ar": "الولايات المتحدة",
     "date": "2026-11-11",
-    "n": 7149,
+    "n": 7290,
     "descEn": "American radio began as a hobby in a garage and became the most commercial broadcasting system on earth. It never had a national public broadcaster fu",
     "descAr": "بدأ الراديو الأمريكي هوايةً في مرآب، وصار أكثر أنظمة البثّ تجارية في العالم. لم تكن له قطّ هيئة عمومية وطنية تموّلها الرسوم؛ كان له سوق، وهذه السوق اخ"
   },
@@ -15,7 +15,7 @@
     "en": "Germany",
     "ar": "ألمانيا",
     "date": "2026-11-11",
-    "n": 5631,
+    "n": 5662,
     "descEn": "German radio is the only major broadcasting system in the world designed, quite deliberately, to be hard to control. To understand why, you have to st",
     "descAr": "الإذاعة الألمانية هي النظام الإذاعي الكبير الوحيد في العالم الذي صُمّم عمداً ليكون صعب السيطرة. ولفهم السبب يجب أن نبدأ من عليّة في برلين ومن جهاز است"
   },
@@ -25,7 +25,7 @@
     "en": "France",
     "ar": "فرنسا",
     "date": "2026-11-11",
-    "n": 2817,
+    "n": 2838,
     "descEn": "French radio is a story of listeners who kept finding ways around the state. For decades the government held a monopoly, and for decades the French tu",
     "descAr": "قصة الإذاعة الفرنسية قصة مستمعين ظلّوا يجدون طرقاً للالتفاف على الدولة. فلعقود احتكرت الحكومة البثّ، ولعقود ضبط الفرنسيون أجهزتهم على محطات تبثّ من خا"
   },
@@ -35,19 +35,9 @@
     "en": "The Russian Federation",
     "ar": "روسيا",
     "date": "2026-11-11",
-    "n": 2477,
+    "n": 2485,
     "descEn": "Few countries have asked as much of radio as Russia. It had to reach villages across eleven time zones, speak to dozens of nations in their own langua",
     "descAr": "قلّما طلب بلد من الراديو ما طلبته روسيا. فقد كان عليه أن يصل إلى قرى موزّعة على إحدى عشرة منطقة زمنية، وأن يخاطب عشرات الشعوب بلغاتها، وأن يحمل صوت ال"
-  },
-  {
-    "cc": "CN",
-    "slug": "china",
-    "en": "China",
-    "ar": "الصين",
-    "date": "2026-11-11",
-    "n": 1973,
-    "descEn": "Chinese radio has two histories that rarely meet in the same article. One is the story of a few foreign-run stations in 1920s Shanghai. The other is t",
-    "descAr": "للإذاعة الصينية تاريخان نادراً ما يلتقيان في مقال واحد. الأول قصة بضع محطات يديرها أجانب في شنغهاي العشرينيات. والثاني قصة مرسل حُمل إلى بلدة كهوف في "
   },
   {
     "cc": "GB",
@@ -55,9 +45,19 @@
     "en": "The United Kingdom Of Great Britain And Northern Ireland",
     "ar": "المملكة المتحدة",
     "date": "2026-11-11",
-    "n": 1960,
+    "n": 1981,
     "descEn": "Britain gave the world a model of public broadcasting, and then watched a group of pirates on ships in the North Sea force that model to change. Both ",
     "descAr": "قدّمت بريطانيا للعالم نموذج البثّ العمومي، ثم شاهدت مجموعة من القراصنة على سفن في بحر الشمال يجبرون هذا النموذج على التغيّر. ونصفا القصة يفسّران التنو"
+  },
+  {
+    "cc": "CN",
+    "slug": "china",
+    "en": "China",
+    "ar": "الصين",
+    "date": "2026-11-11",
+    "n": 1975,
+    "descEn": "Chinese radio has two histories that rarely meet in the same article. One is the story of a few foreign-run stations in 1920s Shanghai. The other is t",
+    "descAr": "للإذاعة الصينية تاريخان نادراً ما يلتقيان في مقال واحد. الأول قصة بضع محطات يديرها أجانب في شنغهاي العشرينيات. والثاني قصة مرسل حُمل إلى بلدة كهوف في "
   },
   {
     "cc": "GR",
@@ -65,7 +65,7 @@
     "en": "Greece",
     "ar": "اليونان",
     "date": "2026-11-11",
-    "n": 1906,
+    "n": 1932,
     "descEn": "Only twice in its history has Greece's national radio gone completely silent. The first time was in 1941, when German troops occupied the station in A",
     "descAr": "لم تصمت الإذاعة الوطنية اليونانية صمتاً تاماً إلا مرتين في تاريخها. الأولى سنة 1941، حين احتلت القوات الألمانية المحطة في أثينا. والثانية مساء 11 يوني"
   },
@@ -75,19 +75,9 @@
     "en": "Italy",
     "ar": "إيطاليا",
     "date": "2026-11-11",
-    "n": 1608,
+    "n": 1624,
     "descEn": "Italy has one of the most crowded radio dials in Europe, and the reason is a court ruling and a generation of young people with transmitters in their ",
     "descAr": "تملك إيطاليا واحداً من أكثر المؤشرات الإذاعية ازدحاماً في أوروبا، والسبب حكم قضائي وجيل من الشباب وضعوا مرسلات في مرائبهم. وما زالت تلك الطاقة تحدّد ش"
-  },
-  {
-    "cc": "MX",
-    "slug": "mexico",
-    "en": "Mexico",
-    "ar": "المكسيك",
-    "date": "2026-11-11",
-    "n": 1587,
-    "descEn": "For decades, one Mexican station opened its broadcasts with a slogan that described a whole continent: \"XEW, the voice of Latin America from Mexico.\" ",
-    "descAr": "لعقود، كانت محطة مكسيكية واحدة تفتتح بثّها بشعار يصف قارة كاملة: «XEW، صوت أمريكا اللاتينية من المكسيك». لم يكتفِ الراديو المكسيكي بتسلية المكسيكيين؛ "
   },
   {
     "cc": "BR",
@@ -95,9 +85,19 @@
     "en": "Brazil",
     "ar": "البرازيل",
     "date": "2026-11-11",
-    "n": 1585,
+    "n": 1616,
     "descEn": "Brazilian radio was born as a national show and grew into the country's great storyteller. Long before television, Brazilians followed radio soap oper",
     "descAr": "وُلد الراديو البرازيلي عرضاً وطنياً، ثم صار الراوي الأكبر في البلاد. فقبل التلفزيون بزمن طويل، تابع البرازيليون المسلسلات الإذاعية حلقة بحلقة، واستمر "
+  },
+  {
+    "cc": "MX",
+    "slug": "mexico",
+    "en": "Mexico",
+    "ar": "المكسيك",
+    "date": "2026-11-11",
+    "n": 1612,
+    "descEn": "For decades, one Mexican station opened its broadcasts with a slogan that described a whole continent: \"XEW, the voice of Latin America from Mexico.\" ",
+    "descAr": "لعقود، كانت محطة مكسيكية واحدة تفتتح بثّها بشعار يصف قارة كاملة: «XEW، صوت أمريكا اللاتينية من المكسيك». لم يكتفِ الراديو المكسيكي بتسلية المكسيكيين؛ "
   },
   {
     "cc": "CA",
@@ -105,7 +105,7 @@
     "en": "Canada",
     "ar": "كندا",
     "date": "2026-11-11",
-    "n": 1374,
+    "n": 1411,
     "descEn": "Canada has a strong claim to one of the very first scheduled radio broadcasts in the world, and it built a radio system shaped by two languages and a ",
     "descAr": "لكندا ادّعاء قوي بأنها قدّمت واحداً من أول البرامج الإذاعية المجدولة في العالم، وقد بنت نظاماً إذاعياً شكّلته لغتان وجار قوي. والأمران معاً يفسّران ما"
   },
@@ -115,7 +115,7 @@
     "en": "Spain",
     "ar": "إسبانيا",
     "date": "2026-11-11",
-    "n": 1225,
+    "n": 1244,
     "descEn": "In Spain, radio is where the country goes when something happens — a goal, an election night, or a crisis that stops everyone in their tracks. Spanish",
     "descAr": "في إسبانيا، الراديو هو المكان الذي تذهب إليه البلاد حين يحدث شيء — هدف، أو ليلة انتخابات، أو أزمة توقف الجميع. الإذاعة الإسبانية كثيرة الكلام، مهووسة "
   },
@@ -125,7 +125,7 @@
     "en": "The Netherlands",
     "ar": "هولندا",
     "date": "2026-11-11",
-    "n": 1198,
+    "n": 1213,
     "descEn": "On 5 November 1919, a Dutch newspaper carried a small advertisement: the next evening, music would be broadcast by wireless from The Hague. It was ann",
     "descAr": "في 5 نوفمبر 1919، نشرت صحيفة هولندية إعلاناً صغيراً: في مساء اليوم التالي ستُبثّ موسيقى لاسلكياً من لاهاي. أُعلن عن البثّ مسبقاً وبموعد محدد، ولهذا يع"
   },
@@ -135,7 +135,7 @@
     "en": "Argentina",
     "ar": "الأرجنتين",
     "date": "2026-11-11",
-    "n": 1040,
+    "n": 1048,
     "descEn": "Argentina celebrates a national Radio Day every 27 August, in honour of four young men who climbed onto a theatre roof in Buenos Aires in 1920 and put",
     "descAr": "تحتفل الأرجنتين بيوم وطني للراديو في 27 غشت من كل عام، تكريماً لأربعة شبان صعدوا إلى سطح مسرح في بوينس آيرس سنة 1920 وأذاعوا أوبرا على الأثير. ومغامرت"
   },
@@ -145,7 +145,7 @@
     "en": "Poland",
     "ar": "بولندا",
     "date": "2026-11-11",
-    "n": 942,
+    "n": 952,
     "descEn": "At five in the afternoon on 18 April 1926, a woman's voice in Warsaw spoke the words that every Pole of that generation would remember: \"Halo, halo, P",
     "descAr": "في الخامسة مساء 18 أبريل 1926، نطق صوت امرأة في وارسو بكلمات سيتذكرها كل بولندي من ذلك الجيل: «ألو، ألو، هنا الإذاعة البولندية وارسو، الموجة 480» . وج"
   },
@@ -155,7 +155,7 @@
     "en": "India",
     "ar": "الهند",
     "date": "2026-11-11",
-    "n": 743,
+    "n": 747,
     "descEn": "In India, the national broadcaster has a poetic name: Akashvani , \"the voice from the sky.\" Few countries have depended on radio as heavily to reach p",
     "descAr": "في الهند، للهيئة الإذاعية الوطنية اسم شاعري: «أكاشفاني»، أي «الصوت الآتي من السماء». وقليلة هي الدول التي اعتمدت على الراديو بهذا القدر للوصول إلى الن"
   },
@@ -165,7 +165,7 @@
     "en": "Türkiye",
     "ar": "تركيا",
     "date": "2026-11-11",
-    "n": 692,
+    "n": 698,
     "descEn": "Turkish radio began with a loudspeaker fixed above the door of a post office in Istanbul, so that people in the street could hear what the new machine",
     "descAr": "بدأ الراديو التركي بمكبّر صوت ثُبّت فوق باب مكتب بريد في إسطنبول، ليسمع المارّة في الشارع ما تستطيع الآلة الجديدة فعله. وبعد سبعة عقود، انتقل البلد نف"
   },
@@ -175,7 +175,7 @@
     "en": "The United Arab Emirates",
     "ar": "الإمارات",
     "date": "2026-11-11",
-    "n": 635,
+    "n": 636,
     "descEn": "Scan the FM band in Dubai and you will hear Arabic, English, Hindi, Urdu, Malayalam, Tamil, Tagalog, Persian and Russian within a few minutes. Few pla",
     "descAr": "أدِر موجة FM في دبي وستسمع العربية والإنجليزية والهندية والأردية والمالايالامية والتاميلية والتاغالوغية والفارسية والروسية في دقائق قليلة. قلّة من الأ"
   },
@@ -185,7 +185,7 @@
     "en": "Indonesia",
     "ar": "إندونيسيا",
     "date": "2026-11-11",
-    "n": 510,
+    "n": 513,
     "descEn": "In most countries radio arrived first and politics followed. In Indonesia the order was reversed: the national radio was founded in the weeks after in",
     "descAr": "في معظم البلدان وصل الراديو أولاً ثم تبعته السياسة. أما في إندونيسيا فانقلب الترتيب: فقد تأسست الإذاعة الوطنية في الأسابيع التي تلت إعلان الاستقلال، ع"
   },
@@ -195,9 +195,19 @@
     "en": "Portugal",
     "ar": "البرتغال",
     "date": "2026-11-11",
-    "n": 330,
+    "n": 334,
     "descEn": "At five to eleven on the night of 24 April 1974, a Lisbon radio station played a love song that had just represented Portugal at Eurovision. Most list",
     "descAr": "في الحادية عشرة إلا خمس دقائق من ليلة 24 أبريل 1974، بثّت محطة إذاعية في لشبونة أغنية حب كانت قد مثّلت البرتغال للتوّ في مسابقة الأغنية الأوروبية. ولم"
+  },
+  {
+    "cc": "ZA",
+    "slug": "south-africa",
+    "en": "South Africa",
+    "ar": "جنوب إفريقيا",
+    "date": "2026-11-11",
+    "n": 203,
+    "descEn": "South African radio has served two opposite causes. For decades it was one of the most powerful tools of apartheid, broadcasting separate stations for",
+    "descAr": "خدم الراديو في جنوب إفريقيا قضيتين متعاكستين. فلعقود كان من أقوى أدوات الفصل العنصري، يبثّ محطات منفصلة لمجموعات منفصلة. وفي الوقت نفسه، كانت حركة تحر"
   },
   {
     "cc": "KW",
@@ -208,16 +218,6 @@
     "n": 202,
     "descEn": "On 2 August 1990, Iraqi forces occupied Kuwait and took over its radio building and Ministry of Information. Within days, the voice of Kuwait was back",
     "descAr": "في الثاني من غشت/أغسطس 1990، احتلت القوات العراقية الكويت، وسيطرت على مبنى الإذاعة ووزارة الإعلام. وخلال أيام قليلة عاد صوت الكويت إلى الهواء، يبثّ من"
-  },
-  {
-    "cc": "ZA",
-    "slug": "south-africa",
-    "en": "South Africa",
-    "ar": "جنوب إفريقيا",
-    "date": "2026-11-11",
-    "n": 200,
-    "descEn": "South African radio has served two opposite causes. For decades it was one of the most powerful tools of apartheid, broadcasting separate stations for",
-    "descAr": "خدم الراديو في جنوب إفريقيا قضيتين متعاكستين. فلعقود كان من أقوى أدوات الفصل العنصري، يبثّ محطات منفصلة لمجموعات منفصلة. وفي الوقت نفسه، كانت حركة تحر"
   },
   {
     "cc": "LB",
@@ -265,7 +265,7 @@
     "en": "Nigeria",
     "ar": "نيجيريا",
     "date": "2026-11-11",
-    "n": 72,
+    "n": 73,
     "descEn": "Nigeria is Africa's most populous country and one of its loudest radio markets. Its broadcasting began as a wired relay of programmes from London, and",
     "descAr": "نيجيريا أكثر بلدان إفريقيا سكاناً، ومن أكثر أسواقها الإذاعية صخباً. بدأ البثّ فيها نقلاً سلكياً لبرامج قادمة من لندن، واليوم تتكلم أكثر محطاتها استماع"
   },
@@ -275,9 +275,19 @@
     "en": "Egypt",
     "ar": "مصر",
     "date": "2026-11-11",
-    "n": 62,
+    "n": 65,
     "descEn": "For much of the twentieth century, three words meant radio across the Arab world: Huna al-Qahira , \"This is Cairo.\" Egyptian radio did not just serve ",
     "descAr": "طوال معظم القرن العشرين، كانت ثلاث كلمات تعني الراديو في العالم العربي كله: «هنا القاهرة». لم تخدم الإذاعة المصرية بلداً واحداً، بل صنعت صوت المنطقة و"
+  },
+  {
+    "cc": "KE",
+    "slug": "kenya",
+    "en": "Kenya",
+    "ar": "كينيا",
+    "date": "2026-11-11",
+    "n": 58,
+    "descEn": "Kenyan radio is a story about who gets to speak, and in which language. It began as a service for colonial settlers, became a single state voice after",
+    "descAr": "قصة الراديو الكيني قصة من يحقّ له الكلام، وبأي لغة. بدأ خدمةً للمستوطنين الاستعماريين، ثم صار صوت الدولة الوحيد بعد الاستقلال، وبعدها، في سنوات قليلة "
   },
   {
     "cc": "MA",
@@ -298,16 +308,6 @@
     "n": 57,
     "descEn": "No North African country shows how closely radio follows politics as clearly as Tunisia. For decades the dial was narrow and controlled; after 2011 it",
     "descAr": "لا يُظهر بلد في شمال إفريقيا قرب الراديو من السياسة كما تُظهره تونس. فلعقود ظلّ المؤشر ضيقاً ومراقباً، وبعد 2011 انفتح بين ليلة وضحاها تقريباً. قصة ال"
-  },
-  {
-    "cc": "KE",
-    "slug": "kenya",
-    "en": "Kenya",
-    "ar": "كينيا",
-    "date": "2026-11-11",
-    "n": 57,
-    "descEn": "Kenyan radio is a story about who gets to speak, and in which language. It began as a service for colonial settlers, became a single state voice after",
-    "descAr": "قصة الراديو الكيني قصة من يحقّ له الكلام، وبأي لغة. بدأ خدمةً للمستوطنين الاستعماريين، ثم صار صوت الدولة الوحيد بعد الاستقلال، وبعدها، في سنوات قليلة "
   },
   {
     "cc": "SA",
@@ -365,7 +365,7 @@
     "en": "Australia",
     "ar": "أستراليا",
     "date": "2026-11-11",
-    "n": 1614,
+    "n": 1625,
     "descEn": "",
     "descAr": ""
   },
@@ -375,7 +375,7 @@
     "en": "Romania",
     "ar": "رومانيا",
     "date": "2026-11-11",
-    "n": 852,
+    "n": 857,
     "descEn": "",
     "descAr": ""
   },
@@ -385,7 +385,7 @@
     "en": "The Philippines",
     "ar": "الفلبين",
     "date": "2026-11-11",
-    "n": 726,
+    "n": 737,
     "descEn": "",
     "descAr": ""
   },
@@ -395,7 +395,7 @@
     "en": "Colombia",
     "ar": "كولومبيا",
     "date": "2026-11-11",
-    "n": 682,
+    "n": 687,
     "descEn": "",
     "descAr": ""
   },
@@ -405,7 +405,7 @@
     "en": "Switzerland",
     "ar": "سويسرا",
     "date": "2026-11-11",
-    "n": 546,
+    "n": 556,
     "descEn": "",
     "descAr": ""
   },
@@ -415,7 +415,7 @@
     "en": "Chile",
     "ar": "تشيلي",
     "date": "2026-11-11",
-    "n": 501,
+    "n": 504,
     "descEn": "",
     "descAr": ""
   },
@@ -425,7 +425,7 @@
     "en": "Belgium",
     "ar": "بلجيكا",
     "date": "2026-11-11",
-    "n": 458,
+    "n": 464,
     "descEn": "",
     "descAr": ""
   },
@@ -435,7 +435,7 @@
     "en": "Serbia",
     "ar": "صربيا",
     "date": "2026-11-11",
-    "n": 361,
+    "n": 370,
     "descEn": "",
     "descAr": ""
   },
@@ -445,7 +445,7 @@
     "en": "Hungary",
     "ar": "المجر",
     "date": "2026-11-11",
-    "n": 335,
+    "n": 336,
     "descEn": "",
     "descAr": ""
   },
@@ -455,7 +455,7 @@
     "en": "Bulgaria",
     "ar": "بلغاريا",
     "date": "2026-11-11",
-    "n": 328,
+    "n": 329,
     "descEn": "",
     "descAr": ""
   },
@@ -465,7 +465,7 @@
     "en": "Austria",
     "ar": "النمسا",
     "date": "2026-11-11",
-    "n": 313,
+    "n": 316,
     "descEn": "",
     "descAr": ""
   },
@@ -475,7 +475,7 @@
     "en": "Ukraine",
     "ar": "أوكرانيا",
     "date": "2026-11-11",
-    "n": 288,
+    "n": 292,
     "descEn": "",
     "descAr": ""
   },
@@ -485,7 +485,7 @@
     "en": "Croatia",
     "ar": "كرواتيا",
     "date": "2026-11-11",
-    "n": 274,
+    "n": 276,
     "descEn": "",
     "descAr": ""
   },
@@ -495,7 +495,7 @@
     "en": "Czechia",
     "ar": "التشيك",
     "date": "2026-11-11",
-    "n": 267,
+    "n": 269,
     "descEn": "",
     "descAr": ""
   },
@@ -505,7 +505,7 @@
     "en": "Peru",
     "ar": "بيرو",
     "date": "2026-11-11",
-    "n": 252,
+    "n": 254,
     "descEn": "",
     "descAr": ""
   },
@@ -515,7 +515,7 @@
     "en": "Denmark",
     "ar": "الدنمارك",
     "date": "2026-11-11",
-    "n": 220,
+    "n": 222,
     "descEn": "",
     "descAr": ""
   },
@@ -525,7 +525,7 @@
     "en": "New Zealand",
     "ar": "نيوزيلندا",
     "date": "2026-11-11",
-    "n": 212,
+    "n": 216,
     "descEn": "",
     "descAr": ""
   },
@@ -535,7 +535,7 @@
     "en": "Sweden",
     "ar": "السويد",
     "date": "2026-11-11",
-    "n": 201,
+    "n": 206,
     "descEn": "",
     "descAr": ""
   },
@@ -545,7 +545,7 @@
     "en": "Ireland",
     "ar": "أيرلندا",
     "date": "2026-11-11",
-    "n": 196,
+    "n": 202,
     "descEn": "",
     "descAr": ""
   },
@@ -565,7 +565,7 @@
     "en": "Bolivarian Republic Of Venezuela",
     "ar": "فنزويلا",
     "date": "2026-11-11",
-    "n": 165,
+    "n": 166,
     "descEn": "",
     "descAr": ""
   },
@@ -575,7 +575,7 @@
     "en": "Latvia",
     "ar": "لاتفيا",
     "date": "2026-11-11",
-    "n": 157,
+    "n": 158,
     "descEn": "",
     "descAr": ""
   },
@@ -585,7 +585,7 @@
     "en": "Ecuador",
     "ar": "الإكوادور",
     "date": "2026-11-11",
-    "n": 155,
+    "n": 157,
     "descEn": "",
     "descAr": ""
   },
@@ -595,7 +595,17 @@
     "en": "Uganda",
     "ar": "أوغندا",
     "date": "2026-11-11",
-    "n": 149,
+    "n": 150,
+    "descEn": "",
+    "descAr": ""
+  },
+  {
+    "cc": "BA",
+    "slug": "bosnia-and-herzegovina",
+    "en": "Bosnia And Herzegovina",
+    "ar": "البوسنة والهرسك",
+    "date": "2026-11-11",
+    "n": 146,
     "descEn": "",
     "descAr": ""
   },
@@ -606,16 +616,6 @@
     "ar": "نيبال",
     "date": "2026-11-11",
     "n": 146,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "BA",
-    "slug": "bosnia-and-herzegovina",
-    "en": "Bosnia And Herzegovina",
-    "ar": "البوسنة والهرسك",
-    "date": "2026-11-11",
-    "n": 142,
     "descEn": "",
     "descAr": ""
   },
@@ -640,20 +640,20 @@
     "descAr": ""
   },
   {
-    "cc": "IL",
-    "slug": "israel",
-    "en": "Israel",
-    "ar": "إسرائيل",
-    "date": "2026-11-11",
-    "n": 130,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
     "cc": "UY",
     "slug": "uruguay",
     "en": "Uruguay",
     "ar": "أوروغواي",
+    "date": "2026-11-11",
+    "n": 131,
+    "descEn": "",
+    "descAr": ""
+  },
+  {
+    "cc": "IL",
+    "slug": "israel",
+    "en": "Israel",
+    "ar": "إسرائيل",
     "date": "2026-11-11",
     "n": 130,
     "descEn": "",
@@ -685,7 +685,7 @@
     "en": "Norway",
     "ar": "النرويج",
     "date": "2026-11-11",
-    "n": 124,
+    "n": 126,
     "descEn": "",
     "descAr": ""
   },
@@ -695,7 +695,7 @@
     "en": "Lithuania",
     "ar": "ليتوانيا",
     "date": "2026-11-11",
-    "n": 113,
+    "n": 114,
     "descEn": "",
     "descAr": ""
   },
@@ -705,7 +705,7 @@
     "en": "The Dominican Republic",
     "ar": "الدومينيكان",
     "date": "2026-11-11",
-    "n": 109,
+    "n": 113,
     "descEn": "",
     "descAr": ""
   },
@@ -735,7 +735,7 @@
     "en": "Afghanistan",
     "ar": "أفغانستان",
     "date": "2026-11-11",
-    "n": 95,
+    "n": 96,
     "descEn": "",
     "descAr": ""
   },
@@ -745,7 +745,7 @@
     "en": "The Republic Of Moldova",
     "ar": "مولدوفا",
     "date": "2026-11-11",
-    "n": 83,
+    "n": 84,
     "descEn": "",
     "descAr": ""
   },
@@ -756,6 +756,16 @@
     "ar": "زامبيا",
     "date": "2026-11-11",
     "n": 80,
+    "descEn": "",
+    "descAr": ""
+  },
+  {
+    "cc": "PY",
+    "slug": "paraguay",
+    "en": "Paraguay",
+    "ar": "باراغواي",
+    "date": "2026-11-11",
+    "n": 79,
     "descEn": "",
     "descAr": ""
   },
@@ -800,30 +810,20 @@
     "descAr": ""
   },
   {
-    "cc": "HK",
-    "slug": "hong-kong",
-    "en": "Hong Kong",
-    "ar": "هونغ كونغ",
-    "date": "2026-11-11",
-    "n": 64,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "PY",
-    "slug": "paraguay",
-    "en": "Paraguay",
-    "ar": "باراغواي",
-    "date": "2026-11-11",
-    "n": 64,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
     "cc": "LK",
     "slug": "sri-lanka",
     "en": "Sri Lanka",
     "ar": "سريلانكا",
+    "date": "2026-11-11",
+    "n": 65,
+    "descEn": "",
+    "descAr": ""
+  },
+  {
+    "cc": "HK",
+    "slug": "hong-kong",
+    "en": "Hong Kong",
+    "ar": "هونغ كونغ",
     "date": "2026-11-11",
     "n": 64,
     "descEn": "",
@@ -835,7 +835,7 @@
     "en": "Singapore",
     "ar": "سنغافورة",
     "date": "2026-11-11",
-    "n": 63,
+    "n": 64,
     "descEn": "",
     "descAr": ""
   },
@@ -855,7 +855,17 @@
     "en": "Cyprus",
     "ar": "قبرص",
     "date": "2026-11-11",
-    "n": 61,
+    "n": 62,
+    "descEn": "",
+    "descAr": ""
+  },
+  {
+    "cc": "PK",
+    "slug": "pakistan",
+    "en": "Pakistan",
+    "ar": "باكستان",
+    "date": "2026-11-11",
+    "n": 60,
     "descEn": "",
     "descAr": ""
   },
@@ -885,17 +895,7 @@
     "en": "El Salvador",
     "ar": "السلفادور",
     "date": "2026-11-11",
-    "n": 58,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "PK",
-    "slug": "pakistan",
-    "en": "Pakistan",
-    "ar": "باكستان",
-    "date": "2026-11-11",
-    "n": 58,
+    "n": 59,
     "descEn": "",
     "descAr": ""
   },
@@ -940,6 +940,16 @@
     "descAr": ""
   },
   {
+    "cc": "HN",
+    "slug": "honduras",
+    "en": "Honduras",
+    "ar": "هندوراس",
+    "date": "2026-11-11",
+    "n": 47,
+    "descEn": "",
+    "descAr": ""
+  },
+  {
     "cc": "MK",
     "slug": "republic-of-north-macedonia",
     "en": "Republic Of North Macedonia",
@@ -960,20 +970,20 @@
     "descAr": ""
   },
   {
-    "cc": "JM",
-    "slug": "jamaica",
-    "en": "Jamaica",
-    "ar": "جامايكا",
+    "cc": "AZ",
+    "slug": "azerbaijan",
+    "en": "Azerbaijan",
+    "ar": "أذربيجان",
     "date": "2026-11-11",
     "n": 40,
     "descEn": "",
     "descAr": ""
   },
   {
-    "cc": "HN",
-    "slug": "honduras",
-    "en": "Honduras",
-    "ar": "هندوراس",
+    "cc": "JM",
+    "slug": "jamaica",
+    "en": "Jamaica",
+    "ar": "جامايكا",
     "date": "2026-11-11",
     "n": 40,
     "descEn": "",
@@ -986,16 +996,6 @@
     "ar": "كازاخستان",
     "date": "2026-11-11",
     "n": 39,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "AZ",
-    "slug": "azerbaijan",
-    "en": "Azerbaijan",
-    "ar": "أذربيجان",
-    "date": "2026-11-11",
-    "n": 37,
     "descEn": "",
     "descAr": ""
   },
@@ -1020,12 +1020,12 @@
     "descAr": ""
   },
   {
-    "cc": "LU",
-    "slug": "luxembourg",
-    "en": "Luxembourg",
-    "ar": "لوكسمبورغ",
+    "cc": "VN",
+    "slug": "vietnam",
+    "en": "Vietnam",
+    "ar": "فيتنام",
     "date": "2026-11-11",
-    "n": 31,
+    "n": 32,
     "descEn": "",
     "descAr": ""
   },
@@ -1040,12 +1040,12 @@
     "descAr": ""
   },
   {
-    "cc": "VN",
-    "slug": "vietnam",
-    "en": "Vietnam",
-    "ar": "فيتنام",
+    "cc": "LU",
+    "slug": "luxembourg",
+    "en": "Luxembourg",
+    "ar": "لوكسمبورغ",
     "date": "2026-11-11",
-    "n": 30,
+    "n": 31,
     "descEn": "",
     "descAr": ""
   },
@@ -1060,20 +1060,20 @@
     "descAr": ""
   },
   {
-    "cc": "IS",
-    "slug": "iceland",
-    "en": "Iceland",
-    "ar": "آيسلندا",
+    "cc": "BD",
+    "slug": "bangladesh",
+    "en": "Bangladesh",
+    "ar": "بنغلاديش",
     "date": "2026-11-11",
     "n": 26,
     "descEn": "",
     "descAr": ""
   },
   {
-    "cc": "BD",
-    "slug": "bangladesh",
-    "en": "Bangladesh",
-    "ar": "بنغلاديش",
+    "cc": "IS",
+    "slug": "iceland",
+    "en": "Iceland",
+    "ar": "آيسلندا",
     "date": "2026-11-11",
     "n": 26,
     "descEn": "",
@@ -1105,7 +1105,17 @@
     "en": "Islamic Republic Of Iran",
     "ar": "إيران",
     "date": "2026-11-11",
-    "n": 23,
+    "n": 24,
+    "descEn": "",
+    "descAr": ""
+  },
+  {
+    "cc": "ET",
+    "slug": "ethiopia",
+    "en": "Ethiopia",
+    "ar": "إثيوبيا",
+    "date": "2026-11-11",
+    "n": 24,
     "descEn": "",
     "descAr": ""
   },
@@ -1130,16 +1140,6 @@
     "descAr": ""
   },
   {
-    "cc": "ET",
-    "slug": "ethiopia",
-    "en": "Ethiopia",
-    "ar": "إثيوبيا",
-    "date": "2026-11-11",
-    "n": 23,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
     "cc": "TT",
     "slug": "trinidad-and-tobago",
     "en": "Trinidad And Tobago",
@@ -1156,6 +1156,16 @@
     "ar": "سوريا",
     "date": "2026-11-11",
     "n": 22,
+    "descEn": "",
+    "descAr": ""
+  },
+  {
+    "cc": "CW",
+    "slug": "curacao",
+    "en": "Curacao",
+    "ar": "Curacao",
+    "date": "2026-11-11",
+    "n": 20,
     "descEn": "",
     "descAr": ""
   },
@@ -1190,16 +1200,6 @@
     "descAr": ""
   },
   {
-    "cc": "CW",
-    "slug": "curacao",
-    "en": "Curacao",
-    "ar": "Curacao",
-    "date": "2026-11-11",
-    "n": 20,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
     "cc": "CV",
     "slug": "cabo-verde",
     "en": "Cabo Verde",
@@ -1220,20 +1220,20 @@
     "descAr": ""
   },
   {
-    "cc": "MG",
-    "slug": "madagascar",
-    "en": "Madagascar",
-    "ar": "مدغشقر",
-    "date": "2026-11-11",
-    "n": 15,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
     "cc": "XK",
     "slug": "kosovo",
     "en": "Kosovo",
     "ar": "Kosovo",
+    "date": "2026-11-11",
+    "n": 16,
+    "descEn": "",
+    "descAr": ""
+  },
+  {
+    "cc": "MG",
+    "slug": "madagascar",
+    "en": "Madagascar",
+    "ar": "مدغشقر",
     "date": "2026-11-11",
     "n": 15,
     "descEn": "",
@@ -1270,22 +1270,12 @@
     "descAr": ""
   },
   {
-    "cc": "VA",
-    "slug": "the-holy-see",
-    "en": "The Holy See",
-    "ar": "The Holy See",
-    "date": "2026-11-11",
-    "n": 13,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
     "cc": "ML",
     "slug": "mali",
     "en": "Mali",
     "ar": "مالي",
     "date": "2026-11-11",
-    "n": 13,
+    "n": 14,
     "descEn": "",
     "descAr": ""
   },
@@ -1294,6 +1284,16 @@
     "slug": "the-faroe-islands",
     "en": "The Faroe Islands",
     "ar": "The Faroe Islands",
+    "date": "2026-11-11",
+    "n": 13,
+    "descEn": "",
+    "descAr": ""
+  },
+  {
+    "cc": "LC",
+    "slug": "saint-lucia",
+    "en": "Saint Lucia",
+    "ar": "Saint Lucia",
     "date": "2026-11-11",
     "n": 13,
     "descEn": "",
@@ -1330,22 +1330,22 @@
     "descAr": ""
   },
   {
-    "cc": "BH",
-    "slug": "bahrain",
-    "en": "Bahrain",
-    "ar": "البحرين",
+    "cc": "VA",
+    "slug": "the-holy-see",
+    "en": "The Holy See",
+    "ar": "The Holy See",
     "date": "2026-11-11",
-    "n": 12,
+    "n": 13,
     "descEn": "",
     "descAr": ""
   },
   {
-    "cc": "LC",
-    "slug": "saint-lucia",
-    "en": "Saint Lucia",
-    "ar": "Saint Lucia",
+    "cc": "UZ",
+    "slug": "uzbekistan",
+    "en": "Uzbekistan",
+    "ar": "أوزبكستان",
     "date": "2026-11-11",
-    "n": 12,
+    "n": 13,
     "descEn": "",
     "descAr": ""
   },
@@ -1360,10 +1360,40 @@
     "descAr": ""
   },
   {
-    "cc": "UZ",
-    "slug": "uzbekistan",
-    "en": "Uzbekistan",
-    "ar": "أوزبكستان",
+    "cc": "BH",
+    "slug": "bahrain",
+    "en": "Bahrain",
+    "ar": "البحرين",
+    "date": "2026-11-11",
+    "n": 12,
+    "descEn": "",
+    "descAr": ""
+  },
+  {
+    "cc": "AS",
+    "slug": "american-samoa",
+    "en": "American Samoa",
+    "ar": "American Samoa",
+    "date": "2026-11-11",
+    "n": 11,
+    "descEn": "",
+    "descAr": ""
+  },
+  {
+    "cc": "AM",
+    "slug": "armenia",
+    "en": "Armenia",
+    "ar": "أرمينيا",
+    "date": "2026-11-11",
+    "n": 11,
+    "descEn": "",
+    "descAr": ""
+  },
+  {
+    "cc": "BQ",
+    "slug": "bonaire",
+    "en": "Bonaire",
+    "ar": "Bonaire",
     "date": "2026-11-11",
     "n": 11,
     "descEn": "",
@@ -1390,22 +1420,12 @@
     "descAr": ""
   },
   {
-    "cc": "AS",
-    "slug": "american-samoa",
-    "en": "American Samoa",
-    "ar": "American Samoa",
+    "cc": "VC",
+    "slug": "saint-vincent-and-the-grenadines",
+    "en": "Saint Vincent And The Grenadines",
+    "ar": "Saint Vincent And The Grenadines",
     "date": "2026-11-11",
-    "n": 11,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "AM",
-    "slug": "armenia",
-    "en": "Armenia",
-    "ar": "أرمينيا",
-    "date": "2026-11-11",
-    "n": 11,
+    "n": 10,
     "descEn": "",
     "descAr": ""
   },
@@ -1420,22 +1440,52 @@
     "descAr": ""
   },
   {
-    "cc": "BQ",
-    "slug": "bonaire",
-    "en": "Bonaire",
-    "ar": "Bonaire",
+    "cc": "KY",
+    "slug": "the-cayman-islands",
+    "en": "The Cayman Islands",
+    "ar": "The Cayman Islands",
     "date": "2026-11-11",
     "n": 10,
     "descEn": "",
     "descAr": ""
   },
   {
-    "cc": "VC",
-    "slug": "saint-vincent-and-the-grenadines",
-    "en": "Saint Vincent And The Grenadines",
-    "ar": "Saint Vincent And The Grenadines",
+    "cc": "OM",
+    "slug": "oman",
+    "en": "Oman",
+    "ar": "عُمان",
     "date": "2026-11-11",
-    "n": 10,
+    "n": 9,
+    "descEn": "",
+    "descAr": ""
+  },
+  {
+    "cc": "SR",
+    "slug": "suriname",
+    "en": "Suriname",
+    "ar": "Suriname",
+    "date": "2026-11-11",
+    "n": 9,
+    "descEn": "",
+    "descAr": ""
+  },
+  {
+    "cc": "AQ",
+    "slug": "antarctica",
+    "en": "Antarctica",
+    "ar": "Antarctica",
+    "date": "2026-11-11",
+    "n": 9,
+    "descEn": "",
+    "descAr": ""
+  },
+  {
+    "cc": "KP",
+    "slug": "the-democratic-peoples-republic-of-korea",
+    "en": "The Democratic Peoples Republic Of Korea",
+    "ar": "كوريا الشمالية",
+    "date": "2026-11-11",
+    "n": 9,
     "descEn": "",
     "descAr": ""
   },
@@ -1470,36 +1520,6 @@
     "descAr": ""
   },
   {
-    "cc": "OM",
-    "slug": "oman",
-    "en": "Oman",
-    "ar": "عُمان",
-    "date": "2026-11-11",
-    "n": 9,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "AQ",
-    "slug": "antarctica",
-    "en": "Antarctica",
-    "ar": "Antarctica",
-    "date": "2026-11-11",
-    "n": 9,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "KP",
-    "slug": "the-democratic-peoples-republic-of-korea",
-    "en": "The Democratic Peoples Republic Of Korea",
-    "ar": "كوريا الشمالية",
-    "date": "2026-11-11",
-    "n": 9,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
     "cc": "VI",
     "slug": "us-virgin-islands",
     "en": "US Virgin Islands",
@@ -1510,22 +1530,22 @@
     "descAr": ""
   },
   {
-    "cc": "KY",
-    "slug": "the-cayman-islands",
-    "en": "The Cayman Islands",
-    "ar": "The Cayman Islands",
+    "cc": "BS",
+    "slug": "the-bahamas",
+    "en": "The Bahamas",
+    "ar": "The Bahamas",
     "date": "2026-11-11",
-    "n": 8,
+    "n": 7,
     "descEn": "",
     "descAr": ""
   },
   {
-    "cc": "SR",
-    "slug": "suriname",
-    "en": "Suriname",
-    "ar": "Suriname",
+    "cc": "NC",
+    "slug": "new-caledonia",
+    "en": "New Caledonia",
+    "ar": "New Caledonia",
     "date": "2026-11-11",
-    "n": 8,
+    "n": 7,
     "descEn": "",
     "descAr": ""
   },
@@ -1570,22 +1590,32 @@
     "descAr": ""
   },
   {
-    "cc": "BS",
-    "slug": "the-bahamas",
-    "en": "The Bahamas",
-    "ar": "The Bahamas",
+    "cc": "GU",
+    "slug": "guam",
+    "en": "Guam",
+    "ar": "Guam",
     "date": "2026-11-11",
-    "n": 7,
+    "n": 6,
     "descEn": "",
     "descAr": ""
   },
   {
-    "cc": "NC",
-    "slug": "new-caledonia",
-    "en": "New Caledonia",
-    "ar": "New Caledonia",
+    "cc": "MC",
+    "slug": "monaco",
+    "en": "Monaco",
+    "ar": "Monaco",
     "date": "2026-11-11",
-    "n": 7,
+    "n": 6,
+    "descEn": "",
+    "descAr": ""
+  },
+  {
+    "cc": "GI",
+    "slug": "gibraltar",
+    "en": "Gibraltar",
+    "ar": "Gibraltar",
+    "date": "2026-11-11",
+    "n": 6,
     "descEn": "",
     "descAr": ""
   },
@@ -1630,32 +1660,22 @@
     "descAr": ""
   },
   {
-    "cc": "GU",
-    "slug": "guam",
-    "en": "Guam",
-    "ar": "Guam",
-    "date": "2026-11-11",
-    "n": 6,
+    "cc": "BW",
+    "slug": "botswana",
+    "en": "Botswana",
+    "ar": "بوتسوانا",
+    "date": "2026-11-30",
+    "n": 5,
     "descEn": "",
     "descAr": ""
   },
   {
-    "cc": "MC",
-    "slug": "monaco",
-    "en": "Monaco",
-    "ar": "Monaco",
+    "cc": "AD",
+    "slug": "andorra",
+    "en": "Andorra",
+    "ar": "أندورا",
     "date": "2026-11-11",
-    "n": 6,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "GI",
-    "slug": "gibraltar",
-    "en": "Gibraltar",
-    "ar": "Gibraltar",
-    "date": "2026-11-11",
-    "n": 6,
+    "n": 5,
     "descEn": "",
     "descAr": ""
   },
@@ -1714,16 +1734,6 @@
     "slug": "bermuda",
     "en": "Bermuda",
     "ar": "Bermuda",
-    "date": "2026-11-11",
-    "n": 5,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "AD",
-    "slug": "andorra",
-    "en": "Andorra",
-    "ar": "أندورا",
     "date": "2026-11-11",
     "n": 5,
     "descEn": "",

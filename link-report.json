@@ -1,10 +1,10 @@
 {
- "built": "2026-11-23 23:08 UTC",
+ "built": "2026-11-30 12:37 UTC",
  "pages": 253,
  "internal": [],
  "external": {
-  "checked": "2026-11-23 11:28 UTC",
-  "total": 273,
+  "checked": "2026-11-30 12:37 UTC",
+  "total": 296,
   "broken": [
    {
     "url": "https://news.yahoo.co.jp/articles/68e1e8c242390ab6368802263c0f7983971b99ea",
@@ -23,6 +23,13 @@
     ]
    },
    {
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVHczZHdId3NTdVVzeDM2TVQzelI0YUl3eHBmOTZneVBKV28zQ2ZyNXZXelpuSW51Z3VBOUE0d1NLc1AtT3Z5cU5fM2xFTW4tcm1yWEtoMEx2SjRWRUNRcUpDaEozTWhJRTgxQWxMWDVzSEE0dXVaYmk3OVdnTUVSZVg2RTZrU0ZDMGVB?oc=5",
+    "why": "429",
+    "pages": [
+     "articles/belgium-italy-nations-league-match-analysis.html"
+    ]
+   },
+   {
     "url": "https://www.tvfanatic.com/days-of-our-lives-spoilers-for-the-week-of-11-16-26-hide-the-soaps-best-new-story-under-arrests-accusations-and-high-drama/",
     "why": "403",
     "pages": [
@@ -30,10 +37,24 @@
     ]
    },
    {
+    "url": "https://www.theguardian.com/music/2026/nov/22/miley-cyrus-maxx-morando-wedding",
+    "why": "403",
+    "pages": [
+     "articles/elizabeth-hurley-miley-cyrus-wedding-fashion-reconciliation.html"
+    ]
+   },
+   {
     "url": "https://www.independent.ie/irish-news/revealed-the-m50s-most-dangerous-stretch-and-the-worst-times-to-be-on-it/a/163838149.html",
     "why": "403",
     "pages": [
      "articles/irish-independent-news-m50-tech-funding-lukaku.html"
+    ]
+   },
+   {
+    "url": "https://programmetv.ouest-france.fr/divers/divertissement/l-amour-vu-du-pre-m157604874/s08-l-amour-vu-du-pre-c452025541/",
+    "why": "403",
+    "pages": [
+     "articles/lamour-est-dans-le-pre-2026-bilan-m6.html"
     ]
    },
    {
@@ -65,6 +86,20 @@
     ]
    },
    {
+    "url": "https://www.theguardian.com/artanddesign/2026/nov/14/legendary-collection-sothebys-van-gogh-cezanne-blaquier-arrieta",
+    "why": "403",
+    "pages": [
+     "articles/van-gogh-sothebys-auction-dispute-paris-radio.html"
+    ]
+   },
+   {
+    "url": "https://www.al.sp.gov.br/noticia/?id=270030",
+    "why": "UND_ERR_CONNECT_TIMEOUT",
+    "pages": [
+     "countries/brazil.html"
+    ]
+   },
+   {
     "url": "https://www.goethe.de/ins/ca/en/kul/met/raw/24929619.html",
     "why": "403",
     "pages": [
@@ -80,16 +115,23 @@
    },
    {
     "url": "https://iasj.rdd.edu.iq/journals/uploads/2026/06/05/75725237ea34674e0561bae6860707a4.pdf",
-    "why": "UND_ERR_CONNECT_TIMEOUT",
+    "why": "ECONNRESET",
     "pages": [
      "countries/iraq.html"
     ]
    },
    {
-    "url": "https://www.eurovision.com/stories/the-song-that-started-a-revolution-50-years-of-portugals-e-depois-do-adeus/",
-    "why": "403",
+    "url": "https://www.confindustriaradiotv.it/wp-content/uploads/2024/09/un-secolo-di-storie.pdf",
+    "why": "UND_ERR_CONNECT_TIMEOUT",
     "pages": [
-     "countries/portugal.html"
+     "countries/italy.html"
+    ]
+   },
+   {
+    "url": "https://www.zoomjapan.info/?p=9776",
+    "why": "UND_ERR_CONNECT_TIMEOUT",
+    "pages": [
+     "countries/japan.html"
     ]
    },
    {
@@ -97,6 +139,14 @@
     "why": "403",
     "pages": [
      "countries/portugal.html"
+    ]
+   },
+   {
+    "url": "https://www.prlib.ru/en/events/666685",
+    "why": "429",
+    "pages": [
+     "countries/the-russian-federation.html",
+     "countries/russia.html"
     ]
    },
    {
