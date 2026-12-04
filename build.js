@@ -912,7 +912,7 @@ async function writeLandingPages(root, pool) {
       const file = g.tag + '.html';
       const cross = '<div class="sec"><h2 data-en="More genres" data-ar="أنواع أخرى">More genres</h2><div class="simgrid">' +
         GENRES.filter(x => x.tag !== g.tag).slice(0, 8).map(x =>
-          '<a class="sim" href="' + x.tag + '.html"><span>' + esc(x.en) + '<span class="sm">' + esc(x.ar) + '</span></span></a>').join('') + '</div></div>';
+          '<a class="sim" href="' + x.tag + '.html" data-en="' + esc(x.en) + '" data-ar="' + esc(x.ar) + '">' + esc(x.en) + '</a>').join('') + '</div></div>';
       let html = tpl
         .replace(/\{\{jsonld\}\}/g, '')
         .replace(/\{\{titleEn\}\}/g, esc(g.en + ' Radio Stations — Listen Live Online'))
@@ -948,7 +948,7 @@ async function writeLandingPages(root, pool) {
       const cross = '<div class="sec"><h2 data-en="More cities" data-ar="مدن أخرى">More cities</h2><div class="simgrid">' +
         CITIES.filter(x => x.state !== c.state).slice(0, 8).map(x => {
           const f2 = stationFile({ name: x.en, stationuuid: 'city0000' }).replace(/-city0000\.html$/, '.html');
-          return '<a class="sim" href="' + f2 + '"><span>' + esc(x.en) + '<span class="sm">' + esc(x.ar) + '</span></span></a>';
+          return '<a class="sim" href="' + f2 + '" data-en="' + esc(x.en) + '" data-ar="' + esc(x.ar) + '">' + esc(x.en) + '</a>';
         }).join('') + '</div></div>';
       let html = tpl
         .replace(/\{\{jsonld\}\}/g, '')
