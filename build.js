@@ -380,6 +380,9 @@ async function generatePages() {
 
   const outDir = path.join(root, 'countries');
   if (!fs.existsSync(outDir)) fs.mkdirSync(outDir);
+  const arDir = path.join(root, 'ar', 'countries');
+  if (!fs.existsSync(arDir)) fs.mkdirSync(arDir, { recursive: true });
+  const arUrls = [];
 
   const today = new Date().toISOString().split('T')[0];
   const OLD = readOldSitemap(root);
@@ -435,6 +438,20 @@ async function generatePages() {
     const pageHtml = putTicker(html, tk.countries[cc.toUpperCase()] || tk.global);
 
     fs.writeFileSync(path.join(outDir, slug + '.html'), pageHtml);
+    /* النسخة العربية المستقلة /ar/countries/<slug>.html: عربي أولاً، روابط أعمق بمستوى، وcanonical لنفسها */
+    const arHtml = pageHtml
+      .replace('<html lang="en" dir="ltr">', '<html lang="ar" dir="rtl">')
+      .replace(/<title>[\s\S]*?<\/title>/, '<title>راديو ' + esc(ar) + ' مباشر — استمع إلى محطات ' + esc(ar) + ' أونلاين مجاناً | LiveRadio</title>')
+      .replace(/(<meta name="description" content=")[^"]*(")/, '$1استمع إلى إذاعات ' + esc(ar) + ' مباشرة أونلاين، مجاناً وبلا تطبيق. بث FM وAM من ' + esc(ar) + ': أخبار وموسيقى ورياضة وحوار وبرامج دينية — روابط تعمل وتُحدَّث يومياً.$2')
+      .replace(/(<meta name="keywords" content=")[^"]*(")/, '$1راديو ' + esc(ar) + ' مباشر, إذاعات ' + esc(ar) + ', استمع إلى راديو ' + esc(ar) + ', محطات ' + esc(ar) + ' FM$2')
+      .replace('https://worldliveradio.com/countries/' + slug + '.html', 'https://worldliveradio.com/ar/countries/' + slug + '.html')
+      .replace(/(<meta property="og:url" content=")https:\/\/worldliveradio\.com\/countries\//, '$1https://worldliveradio.com/ar/countries/')
+      .replace(/(<meta property="og:title" content=")[^"]*(")/, '$1راديو ' + esc(ar) + ' مباشر — محطات مجانية أونلاين$2')
+      .replace(/(<meta property="og:description" content=")[^"]*(")/, '$1استمع إلى إذاعات ' + esc(ar) + ' مباشرة ومجاناً: أخبار وموسيقى ورياضة وحوار.$2')
+      .replace('</head>', '<script>window.__AR=1;</script></head>')
+      .replace(/(["'])\.\.\//g, '$1../../');
+    fs.writeFileSync(path.join(arDir, slug + '.html'), arHtml);
+    arUrls.push({ loc: 'https://worldliveradio.com/ar/countries/' + slug + '.html', mod: date, pr: '0.7' });
     pages.push({ cc, slug, en, ar, n: (cc in playableCounts ? playableCounts[cc] : c.stationcount), hasArticle: !!(artEn || artAr), hasIntro: !!intro, date });
     const legacy = oldSlugify(en);
     if (legacy && legacy !== slug) fs.writeFileSync(path.join(outDir, legacy + '.html'), redirectPage(slug, en));
@@ -455,10 +472,11 @@ async function generatePages() {
   /* خريطة الموقع: الصفحات التي فيها مقال أعلى أولوية */
   const nArt = injectArticles(root);
   console.log('البيانات المنظمة: حُدّث ' + nArt + ' مقالاً.');
+  const arArtUrls = writeArabicArticles(root);
   const before = OLD;
   const stRes = await writeStationPages(root);
   const ldUrls = await writeLandingPages(root, stRes.pool);
-  const after = buildSitemap(root, pages, OLD, stRes.urls.concat(ldUrls));
+  const after = buildSitemap(root, pages, OLD, stRes.urls.concat(ldUrls, arUrls, arArtUrls));
   writeNewsSitemap(root);
   await writeTopWeek(root);
   preloadArticlesPage();
@@ -1011,6 +1029,48 @@ function countryFaqLd(en) {
   const ld = { '@context': 'https://schema.org', '@type': 'FAQPage',
     mainEntity: items.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) };
   return '<script type="application/ld+json">' + JSON.stringify(ld).replace(/</g, '\\u003c') + '</script>';
+}
+
+/* النسخ العربية المستقلة للمقالات /ar/articles/: تحويل آلي من ملف المقال الإنجليزي —
+   عنوان ووصف عربيان من articles.json، canonical وبيانات منظمة للرابط العربي، hreflang
+   متبادل (نضيفه أيضاً لملف الإنجليزية)، علم __AR ليبدأ بالعربية، ومسارات أعمق بمستوى. */
+function writeArabicArticles(root) {
+  const urls = [];
+  try {
+    const arts = JSON.parse(fs.readFileSync(path.join(root, 'articles.json'), 'utf8'));
+    const dir = path.join(root, 'ar', 'articles');
+    if (!fs.existsSync(dir)) fs.mkdirSync(dir, { recursive: true });
+    const keep = new Set();
+    for (const a of arts) {
+      const srcPath = path.join(root, 'articles', a.slug + '.html');
+      if (!fs.existsSync(srcPath)) continue;
+      const enUrl = 'https://worldliveradio.com/articles/' + a.slug + '.html';
+      const arUrl = 'https://worldliveradio.com/ar/articles/' + a.slug + '.html';
+      const trio = '\n<link rel="alternate" hreflang="en" href="' + enUrl + '">\n<link rel="alternate" hreflang="ar" href="' + arUrl + '">\n<link rel="alternate" hreflang="x-default" href="' + enUrl + '">';
+      let en = fs.readFileSync(srcPath, 'utf8');
+      if (!en.includes('hreflang="ar"')) {
+        const en2 = en.replace(/(<link rel="canonical" href="[^"]*">)/, '$1' + trio);
+        if (en2 !== en) { fs.writeFileSync(srcPath, en2); en = en2; }
+      }
+      const tAr = (a.title && a.title.ar) || '', dAr = (a.desc && a.desc.ar) || '';
+      const h = en
+        .replace('<html lang="en" dir="ltr">', '<html lang="ar" dir="rtl">')
+        .replace(/<title>[\s\S]*?<\/title>/, '<title>' + esc(tAr) + ' | LiveRadio</title>')
+        .replace(/(<meta name="description" content=")[^"]*(")/, (m, p1, p2) => p1 + esc(dAr) + p2)
+        .replace(/(<meta property="og:title" content=")[^"]*(")/, (m, p1, p2) => p1 + esc(tAr) + p2)
+        .replace(/(<meta property="og:description" content=")[^"]*(")/, (m, p1, p2) => p1 + esc(dAr) + p2)
+        .split(enUrl).join(arUrl)
+        .replace('</head>', '<script>window.__AR=1;</script></head>')
+        .replace("if(s==='ar'||s==='en')return s;", "if(s==='ar'||s==='en')return s;\n  if(window.__AR)return 'ar';")
+        .replace(/(["'])\.\.\//g, '$1../../');
+      fs.writeFileSync(path.join(dir, a.slug + '.html'), h);
+      keep.add(a.slug + '.html');
+      urls.push({ loc: arUrl, mod: a.date || undefined, pr: '0.6' });
+    }
+    for (const f of fs.readdirSync(dir)) if (f.endsWith('.html') && !keep.has(f)) fs.unlinkSync(path.join(dir, f));
+    console.log('ar/articles: ' + urls.length + ' مقالاً عربياً');
+  } catch (e) { console.log('ar/articles: تعذّر — ' + e.message); }
+  return urls;
 }
 
 /* الرئيسية وصفحة المقالات: الشريط العام */
