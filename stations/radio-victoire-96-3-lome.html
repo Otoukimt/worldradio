@@ -201,6 +201,16 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
   document.documentElement.setAttribute('data-theme',t);
 })();
 </script>
+<script>
+/* منع وميض لغة غير لغة الزائر: نخفي الجسم حتى يطبّق سكربت الصفحة لغة الزائر المحفوظة */
+(function(){try{
+var pd=location.pathname.indexOf('/ar/')===0?'ar':'en';
+var l=null;try{l=JSON.parse(localStorage.getItem('lr_lang')||'null');}catch(e){}
+if((l||pd)!==pd){var d=document.documentElement;d.classList.add('preAr');
+var st=document.createElement('style');st.textContent='html.preAr body{visibility:hidden}';document.head.appendChild(st);
+setTimeout(function(){d.classList.remove('preAr');},1500);}
+}catch(e){}})();
+</script>
 </head>
 <body>
 
@@ -254,7 +264,7 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
 
   <div class="sec" id="simSec">
     <h2 data-en="Similar stations" data-ar="محطات مشابهة">Similar stations</h2>
-    <div class="simgrid"><a class="sim" href="radio-maria-togo.html" title="RADIO MARIA TOGO"><span class="sic"><span class="fb" style="background:#b45309;color:#fff">R</span></span><span class="snm">RADIO MARIA TOGO<span class="sm">🇹🇬 Togo</span></span></a><a class="sim" href="hit-radio-2.html" title="Hit Radio"><span class="sic"><span class="fb" style="background:#0e7490;color:#fff">H</span><img loading="lazy" src="https://ui-avatars.com/api/?name=Hit+Radio&amp;background=1d4f91&amp;color=fff&amp;size=128&amp;format=png&amp;rounded=true&amp;bold=true" alt="" onerror="this.remove()"></span><span class="snm">Hit Radio<span class="sm">🇹🇬 Togo</span></span></a><a class="sim" href="light-radio-togo-93-9fm.html" title="Light Radio Togo 93.9fm"><span class="sic"><span class="fb" style="background:#b45309;color:#fff">L</span><img loading="lazy" src="https://lightradiotogo.com/favicon.png" alt="" onerror="this.remove()"></span><span class="snm">Light Radio Togo 93.9fm<span class="sm">🇹🇬 Togo</span></span></a><a class="sim" href="radio-lome.html" title="Radio Lomé"><span class="sic"><span class="fb" style="background:#6d28d9;color:#fff">R</span><img loading="lazy" src="https://ui-avatars.com/api/?name=Radio+Lom%C3%A9&amp;background=1d4f91&amp;color=fff&amp;size=128&amp;format=png&amp;rounded=true&amp;bold=true" alt="" onerror="this.remove()"></span><span class="snm">Radio Lomé<span class="sm">🇹🇬 Togo</span></span></a><a class="sim" href="nana-fm-togo.html" title="Nana FM Togo"><span class="sic"><span class="fb" style="background:#b45309;color:#fff">N</span><img loading="lazy" src="https://nanafm.tg/wp-content/uploads/2023/06/th.jpeg" alt="" onerror="this.remove()"></span><span class="snm">Nana FM Togo<span class="sm">🇹🇬 Togo</span></span></a><a class="sim" href="radio-maria-5.html" title="Radio Maria"><span class="sic"><span class="fb" style="background:#1d4ed8;color:#fff">R</span><img loading="lazy" src="https://ui-avatars.com/api/?name=Radio+Maria&amp;background=1d4f91&amp;color=fff&amp;size=128&amp;format=png&amp;rounded=true&amp;bold=true" alt="" onerror="this.remove()"></span><span class="snm">Radio Maria<span class="sm">🇹🇬 Togo</span></span></a></div>
+    <div class="simgrid"><a class="sim" href="radio-maria-togo.html" title="RADIO MARIA TOGO"><span class="sic"><span class="fb" style="background:#b45309;color:#fff">R</span></span><span class="snm">RADIO MARIA TOGO<span class="sm">🇹🇬 Togo</span></span></a><a class="sim" href="hit-radio-2.html" title="Hit Radio"><span class="sic"><span class="fb" style="background:#0e7490;color:#fff">H</span><img loading="lazy" src="https://ui-avatars.com/api/?name=Hit+Radio&amp;background=1d4f91&amp;color=fff&amp;size=128&amp;format=png&amp;rounded=true&amp;bold=true" alt="" onerror="this.remove()"></span><span class="snm">Hit Radio<span class="sm">🇹🇬 Togo</span></span></a><a class="sim" href="light-radio-togo-93-9fm.html" title="Light Radio Togo 93.9fm"><span class="sic"><span class="fb" style="background:#b45309;color:#fff">L</span><img loading="lazy" src="https://lightradiotogo.com/favicon.png" alt="" onerror="this.remove()"></span><span class="snm">Light Radio Togo 93.9fm<span class="sm">🇹🇬 Togo</span></span></a><a class="sim" href="radio-lome.html" title="Radio Lomé"><span class="sic"><span class="fb" style="background:#6d28d9;color:#fff">R</span><img loading="lazy" src="https://ui-avatars.com/api/?name=Radio+Lom%C3%A9&amp;background=1d4f91&amp;color=fff&amp;size=128&amp;format=png&amp;rounded=true&amp;bold=true" alt="" onerror="this.remove()"></span><span class="snm">Radio Lomé<span class="sm">🇹🇬 Togo</span></span></a><a class="sim" href="nana-fm-togo.html" title="Nana FM Togo"><span class="sic"><span class="fb" style="background:#b45309;color:#fff">N</span><img loading="lazy" src="https://nanafm.tg/wp-content/uploads/2023/06/th.jpeg" alt="" onerror="this.remove()"></span><span class="snm">Nana FM Togo<span class="sm">🇹🇬 Togo</span></span></a><a class="sim" href="radio-maria-4.html" title="Radio Maria"><span class="sic"><span class="fb" style="background:#1d4ed8;color:#fff">R</span><img loading="lazy" src="https://ui-avatars.com/api/?name=Radio+Maria&amp;background=1d4f91&amp;color=fff&amp;size=128&amp;format=png&amp;rounded=true&amp;bold=true" alt="" onerror="this.remove()"></span><span class="snm">Radio Maria<span class="sm">🇹🇬 Togo</span></span></a></div>
     <p style="margin-top:14px"><a href="../countries/togo.html" data-en="All radio stations from Togo →" data-ar="كل محطات توغو ←">All radio stations from Togo →</a></p>
   </div>
 
@@ -292,6 +302,7 @@ var lang=(function(){var s=null;try{s=localStorage.getItem('lr_lang');}catch(e){
   for(var i=0;i<ls.length;i++){if((ls[i]||'').toLowerCase().indexOf('ar')===0)return 'ar';}
   return 'en';})();
 function apply(){
+  document.documentElement.classList.remove('preAr');
   document.documentElement.lang=lang;
   document.documentElement.dir=lang==='ar'?'rtl':'ltr';
   var els=document.querySelectorAll('[data-en]');
