@@ -769,12 +769,31 @@ function stationDesc(s, v) {
   ][v];
   const arTail = `<p>اضغط زر التشغيل للاستماع إلى ${esc(name)} مباشرة، مجاناً من متصفحك — بلا تطبيق وبلا حساب${qual ? '. يعمل البث بجودة ' + esc(qual) : ''}. وفي الأسفل محطات مشابهة والقائمة الكاملة لمحطات ${esc(countryAr)}.</p>`;
   const ctx = arguments[2] || {};
+  /* جملة نكهة حسب نوع المحطة الأول — تنويع حقيقي مبني على وسومها الفعلية */
+  const t0 = (tags[0] || '').toLowerCase();
+  let flEn = '', flAr = '';
+  if (/news|talk|noticias|info/.test(t0)) {
+    flEn = `<p>As a ${esc(tags[0])} station, its day is built around bulletins, interviews and listener calls, with music and features filling the spaces between programmes.</p>`;
+    flAr = `<p>وبوصفها محطة ${esc(tags[0])}، يقوم يومها على النشرات والمقابلات واتصالات المستمعين، وتملأ الموسيقى والفقرات المتنوعة ما بين البرامج.</p>`;
+  } else if (/sport|deporte/.test(t0)) {
+    flEn = `<p>Sport leads the schedule here: live match coverage, results as they land and phone-ins where supporters argue the talking points long after the final whistle.</p>`;
+    flAr = `<p>الرياضة في صدارة برامجها: تغطية مباشرة للمباريات ونتائج لحظة بلحظة وبرامج اتصالات يتناقش فيها الجمهور طويلاً بعد صافرة النهاية.</p>`;
+  } else if (/relig|islam|quran|christian|gospel|kirche/.test(t0)) {
+    flEn = `<p>Its programming is religious in character — recitation, sermons, lessons and programmes for the whole family, broadcast through the day and night.</p>`;
+    flAr = `<p>برامجها ذات طابع ديني — تلاوات ودروس ومواعظ وبرامج لجميع أفراد الأسرة، تُبث على مدار اليوم والليلة.</p>`;
+  } else if (/kids|children|enfant/.test(t0)) {
+    flEn = `<p>The schedule is made for younger listeners and their families: songs, stories and programmes designed to entertain and teach.</p>`;
+    flAr = `<p>برامجها موجّهة للمستمعين الصغار وعائلاتهم: أغنيات وحكايات وفقرات تجمع بين التسلية والفائدة.</p>`;
+  } else if (tags.length) {
+    flEn = `<p>The sound of the station centres on ${esc(tags.slice(0, 3).join(', '))} — the mix its listeners in ${esc(country)} come back for every day.</p>`;
+    flAr = `<p>يتمحور صوت المحطة حول ${esc(tags.slice(0, 3).join('، '))} — المزيج الذي يعود إليه مستمعوها في ${esc(countryAr)} كل يوم.</p>`;
+  }
   let enMore = '', arMore = '';
   if (ctx.rank) {
     enMore = `<p>On LiveRadio, ${esc(name)} currently ranks #${ctx.rank} among the ${ctx.countryCount} featured radio stations from ${esc(country)}, with ${ctx.clicks || 0} listener clicks recorded in the directory. This page brings together its live stream, full station details and similar stations to discover next — everything a listener needs in one place.</p>`;
     arMore = `<p>على LiveRadio تحتل ${esc(name)} حالياً المرتبة #${ctx.rank} بين ${ctx.countryCount} محطة مختارة من ${esc(countryAr)}، بـ${ctx.clicks || 0} نقرة استماع مسجلة في الدليل. تجمع هذه الصفحة بثّها المباشر وبياناتها الكاملة ومحطات مشابهة لاكتشافها — كل ما يحتاجه المستمع في مكان واحد.</p>`;
   }
-  return { en: enOpen + enTail + enMore, ar: arOpen + arTail + arMore };
+  return { en: enOpen + flEn + enTail + enMore, ar: arOpen + flAr + arTail + arMore };
 }
 
 function stationFaq(s, c) {
@@ -814,6 +833,9 @@ function stationLd(s, file) {
 
 async function writeStationPages(root) {
   const out = { urls: [], pool: new Map() };
+  /* معلومات حقيقية من ويكيبيديا (تاريخ/نشأة) إن وُجدت — يبنيها enrich_stations.py */
+  let INFO = {};
+  try { INFO = JSON.parse(fs.readFileSync(path.join(root, 'stations-info.json'), 'utf8')); } catch (e) {}
   try {
     const chartData = await rbFetch('/json/stations/topclick/600?hidebroken=true');
     if (!chartData || !chartData.length) { console.log('stations: لا بيانات جديدة، نبقي الموجود'); return out; }
@@ -892,6 +914,15 @@ async function writeStationPages(root) {
       /* فقرة كلمات بحث قوية باسم المحطة (طلب رشيد 2026-12-04) */
       desc.en += '<p>Looking for ' + esc(s.name.trim()) + ' live? You are in the right place: ' + esc(s.name.trim()) + ' radio streams online around the clock, and this page carries its live broadcast, station facts and similar stations — one of the voices of ' + esc(country) + ' radio, free to hear anywhere.</p>';
       desc.ar += '<p>تبحث عن ' + esc(s.name.trim()) + ' مباشر؟ وصلت إلى المكان الصحيح: راديو ' + esc(s.name.trim()) + ' يبث مباشرة عبر الإنترنت على مدار الساعة، وهذه الصفحة تحمل بثّه المباشر وبياناته ومحطات مشابهة — من أبرز أصوات راديو ' + esc(countryAr) + '، والاستماع مجاني من أي مكان.</p>';
+      /* معلومات حقيقية موثّقة (ويكيبيديا) عند توفرها: تاريخ ونشأة وقصة المحطة */
+      const info = INFO[s.stationuuid];
+      if (info) {
+        if (info.en) desc.en += '<p>' + esc(info.en) + '</p>';
+        if (info.ar) desc.ar += '<p>' + esc(info.ar) + '</p>';
+        else if (info.f) desc.ar += '<p>تأسست ' + esc(s.name.trim()) + ' عام ' + esc(info.f) + '، وما زالت تبث حتى اليوم — وفي هذه الصفحة بثّها المباشر وبياناتها الكاملة ومحطات مشابهة لاكتشافها.</p>';
+        if (info.w) desc.en += '<p>Read more about ' + esc(s.name.trim()) + ' on <a href="' + esc(info.w) + '" target="_blank" rel="noopener">Wikipedia</a>.</p>';
+        if (info.wa || info.w) desc.ar += '<p>اقرأ المزيد عن ' + esc(s.name.trim()) + ' على <a href="' + esc(info.wa || info.w) + '" target="_blank" rel="noopener">ويكيبيديا</a>.</p>';
+      }
       const faq = stationFaq(s, { country, countryAr, tagsTxt: tags.slice(0, 3).join(', '), langname });
       const simHtml = sims.map(x => {
         const letter = esc((x.name || '?').trim().charAt(0).toUpperCase());
@@ -924,6 +955,7 @@ async function writeStationPages(root) {
         .replace(/\{\{langrow\}\}/g, () => langname !== '—' ? '<tr><td data-en="Language" data-ar="اللغة">Language</td><td>' + esc(langname) + '</td></tr>' : '')
         .replace(/\{\{tagsrow\}\}/g, () => tagsline !== '—' ? '<tr><td data-en="Genres" data-ar="الأنواع">Genres</td><td>' + esc(tagsline) + '</td></tr>' : '')
         .replace(/\{\{qualityrow\}\}/g, () => s.bitrate ? '<tr><td data-en="Quality" data-ar="الجودة">Quality</td><td>' + s.bitrate + ' kbps' + (s.codec ? ' · ' + esc(s.codec) : '') + '</td></tr>' : '')
+        .replace(/\{\{foundedrow\}\}/g, () => { const inf = INFO[s.stationuuid]; return inf && inf.f ? '<tr><td data-en="Founded" data-ar="تأسست">Founded</td><td>' + esc(inf.f) + '</td></tr>' : ''; })
         .replace(/\{\{stream\}\}/g, esc(playableStream(s)))
         .replace(/\{\{descEn\}\}/g, () => desc.en)
         .replace(/\{\{descAr\}\}/g, () => desc.ar)
@@ -942,27 +974,39 @@ async function writeStationPages(root) {
       const cross = '<div class="sec"><h2 data-en="Keep exploring" data-ar="واصل الاستكشاف">Keep exploring</h2><div class="simgrid">' +
         '<a class="sim" href="top.html" data-en="Most listened this week" data-ar="الأكثر استماعاً هذا الأسبوع">Most listened this week</a>' +
         GENRES.slice(0, 7).map(x => '<a class="sim" href="genres/' + x.tag + '.html" data-en="' + esc(x.en) + ' radio" data-ar="راديو ' + esc(x.ar) + '">' + esc(x.en) + ' radio</a>').join('') + '</div></div>';
+      const totalN = list.length;
+      const groups = [...byCountry.entries()]
+        .filter(([, l]) => l.length)
+        .sort((a, b) => b[1].length - a[1].length || (a[1][0].country || '').localeCompare(b[1][0].country || ''));
+      const groupedRows = groups.map(([gcc, l]) => {
+        const gname = l[0].country || gcc, gnameAr = CN_AR[gcc] || gname;
+        const head = '<div class="cth" style="grid-column:1/-1;font-size:19px;font-weight:800;margin:14px 0 2px" data-en="' +
+          esc(flagEmoji(gcc) + ' ' + gname + ' — ' + l.length + ' stations') + '" data-ar="' +
+          esc(flagEmoji(gcc) + ' ' + gnameAr + ' — ' + l.length + ' محطة') + '">' +
+          esc(flagEmoji(gcc) + ' ' + gname + ' — ' + l.length + ' stations') + '</div>';
+        return head + l.map((s, i) => landingRow(s, i, out.pool)).join('');
+      }).join('');
       let idx = ltpl
         .replace(/\{\{jsonld\}\}/g, '')
-        .replace(/\{\{titleEn\}\}/g, 'Top 500 Radio Stations in the World — Listen Live')
-        .replace(/\{\{titleAr\}\}/g, 'أفضل 500 محطة إذاعية في العالم — استمع مباشرة')
-        .replace(/\{\{metaDesc\}\}/g, 'The 500 most listened-to radio stations in the world, ranked by listeners on LiveRadio. Open any station page to listen live, read about it and find similar stations.')
-        .replace(/\{\{keywords\}\}/g, 'top radio stations, best radio stations in the world, most popular radio stations, listen radio online, أفضل المحطات الإذاعية, محطات راديو عالمية')
+        .replace(/\{\{titleEn\}\}/g, 'Radio Stations of the World — ' + totalN + ' Stations to Listen Live')
+        .replace(/\{\{titleAr\}\}/g, 'محطات إذاعية من العالم — ' + totalN + ' محطة للاستماع المباشر')
+        .replace(/\{\{metaDesc\}\}/g, 'Browse all ' + totalN + ' radio stations with their own page on LiveRadio, grouped by country. Open any station to listen live, read its story and find similar stations.')
+        .replace(/\{\{keywords\}\}/g, 'radio stations of the world, all radio stations, listen radio online, world radio directory, محطات إذاعية من العالم, كل المحطات الإذاعية, دليل راديو عالمي')
         .replace(/\{\{dir\}\}/g, 'x')
         .replace(/\{\{file\}\}/g, 'stations.html')
         .replace(/\{\{mode\}\}/g, 'index')
         .replace(/\{\{key\}\}/g, '')
         .replace(/\{\{crumbEn\}\}/g, 'Stations')
         .replace(/\{\{crumbAr\}\}/g, 'المحطات')
-        .replace(/\{\{introEn\}\}/g, 'The 500 most listened-to radio stations in the world right now, in listener order. Every station has its own page — press a name to open it, listen live, read about the station and discover similar ones. The chart refreshes with every site update.')
-        .replace(/\{\{introAr\}\}/g, 'أكثر 500 محطة إذاعية استماعاً في العالم الآن، بترتيب المستمعين. لكل محطة صفحتها الخاصة — اضغط اسمها لفتحها والاستماع المباشر وقراءة نبذتها واكتشاف محطات مشابهة. تُحدَّث القائمة مع كل تحديث للموقع.')
-        .replace(/\{\{rows\}\}/g, () => chart.map((s, i) => landingRow(s, i, out.pool)).join(''))
+        .replace(/\{\{introEn\}\}/g, 'Every radio station with its own page on LiveRadio — all ' + totalN + ' of them, grouped by country and ranked by listeners inside each country. Press a name to open the station page, listen live, read about the station and discover similar ones. The index refreshes with every site update.')
+        .replace(/\{\{introAr\}\}/g, 'كل محطة إذاعية لها صفحة خاصة على LiveRadio — كل الـ' + totalN + ' محطة، مجمّعة حسب الدولة ومرتّبة بالمستمعين داخل كل دولة. اضغط اسم أي محطة لفتح صفحتها والاستماع المباشر وقراءة قصتها واكتشاف محطات مشابهة. يُحدَّث الفهرس مع كل تحديث للموقع.')
+        .replace(/\{\{rows\}\}/g, () => groupedRows)
         .replace(/\{\{crosslinks\}\}/g, () => cross)
         .split('https://worldliveradio.com/x/stations.html').join('https://worldliveradio.com/stations.html');
       idx = putTicker(idx, tk.global);
       fs.writeFileSync(path.join(root, 'stations.html'), idx);
       out.urls.push({ loc: 'https://worldliveradio.com/stations.html', mod: today, pr: '0.7' });
-      console.log('stations.html: فهرس الـ500');
+      console.log('stations.html: فهرس كامل — ' + totalN + ' محطة');
     } catch (e) { console.log('stations.html: تعذّر — ' + e.message); }
     /* صفحات تحويل للروابط القديمة التي تغيّر اسمها (أسماء بدل أرقام) حتى لا تنكسر أي روابط منشورة */
     try {

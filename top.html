@@ -25,7 +25,7 @@
 --acc:#22d3a6;--acc2:#6366f1;--font:'Outfit','Cairo',system-ui,sans-serif;box-sizing:border-box}
 *,*::before,*::after{box-sizing:inherit}
 html{scroll-behavior:smooth;height:100%}
-body{margin:0;min-height:100%;background:var(--bg);color:var(--txt);font-family:var(--font);
+body{margin:0;min-height:100%;overflow-x:clip;background:var(--bg);color:var(--txt);font-family:var(--font);
 padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);-webkit-font-smoothing:antialiased}
 html[dir="rtl"] body{font-family:'Cairo',var(--font)}
 a{color:var(--acc);text-decoration:none}
@@ -53,8 +53,8 @@ li{margin-bottom:8px}
 .trow .rk{font-size:17px;font-weight:800;color:var(--acc);min-width:26px;text-align:center}
 .trow img{width:40px;height:40px;border-radius:50%;object-fit:cover;background:var(--card2,#eef3fc)}
 .trow .fb{width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;background:var(--card2,#eef3fc);color:var(--acc)}
-.trow .tx{flex:1;min-width:0}.trow .nm{font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.trow .mt{font-size:13px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.trow .tx{flex:1;min-width:0}.trow .nm{display:block;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.trow .mt{display:block;font-size:13px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .trow .go{font-size:13px;font-weight:700;color:var(--acc);white-space:nowrap}
 footer{border-top:1px solid var(--line);padding:26px 18px;text-align:center;color:var(--mut);font-size:14px}
 footer nav{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin-bottom:12px}
@@ -122,7 +122,7 @@ p,ul,ol{color:var(--txt);opacity:.93}
   <h1 data-en="Most listened this week" data-ar="الأكثر استماعاً هذا الأسبوع">Most listened this week</h1>
   <p data-en="The stations climbing fastest on LiveRadio right now — our weekly top 24, ranked by listening trend across the world and refreshed at every site update. Open any station's country to listen live." data-ar="المحطات الأسرع صعوداً على LiveRadio الآن — قائمتنا الأسبوعية لأفضل 24 محطة، مرتبة باتجاه الاستماع حول العالم وتُحدَّث مع كل تحديث للموقع. افتح دولة أي محطة للاستماع المباشر.">The stations climbing fastest right now — our weekly top 24.</p>
   <div id="topList"></div>
-  <p style="margin-top:18px"><a href="./stations.html" data-en="See all top 500 stations →" data-ar="شاهد كل أفضل ٥٠٠ محطة ←">See all top 500 stations →</a></p>
+  <p style="margin-top:18px"><a href="./stations.html" data-en="Browse all stations →" data-ar="تصفّح كل المحطات ←">Browse all stations →</a></p>
 </main>
 
 <footer>
@@ -151,7 +151,7 @@ function apply(){
   document.documentElement.dir=lang==='ar'?'rtl':'ltr';
   var els=document.querySelectorAll('[data-en]');
   for(var i=0;i<els.length;i++){var v=els[i].getAttribute('data-'+lang);if(v)els[i].innerHTML=v;}
-  document.getElementById('langBtn').textContent=lang==='en'?'العربية':'English';
+  document.getElementById('langBtn').textContent=lang==='en'?'Arabic':'الإنجليزية';
   try{localStorage.setItem('lr_lang',lang);}catch(e){}
 }
 document.getElementById('langBtn').onclick=function(){lang=lang==='en'?'ar':'en';apply();};
