@@ -1708,7 +1708,15 @@ function drawAllFlags(){
   $('allCnt').textContent=T('found').replace('{n}',fmtNum(list.length));
 }
 $('asearch').oninput=function(){drawAllFlags();};
-function openAll(){var sy=window.scrollY||0;saveSY();try{history.pushState({p:'',v:'all',sy:sy},'');}catch(e){}showView('all');drawAllFlags();jumpTo(sy);}
+function openAll(){
+  /* نُبقي شبكة الدول في مكانها البصري نفسه: لا قفز ولا انزياح */
+  var g=$('flags'); var off=g?g.getBoundingClientRect().top:0;
+  saveSY();
+  showView('all');drawAllFlags();
+  var af=$('allFlags'); var target=af?Math.max(0,af.getBoundingClientRect().top+(window.scrollY||0)-off):0;
+  jumpTo(target);
+  try{history.pushState({p:'',v:'all',sy:target},'');}catch(e){}
+}
 $('allCountries').onclick=openAll;
 $('allCountries2').onclick=openAll;
 $('allBack').onclick=function(){if(history.state&&history.state.v==='all')history.back();else showView('home');};
