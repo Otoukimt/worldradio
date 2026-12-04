@@ -806,7 +806,7 @@ async function writeStationPages(root) {
         const ic = x.favicon && x.favicon.startsWith('https')
           ? '<img loading="lazy" src="' + esc(x.favicon) + '" alt="">'
           : '<span class="fb">' + esc((x.name || '?').trim().charAt(0)) + '</span>';
-        return '<a class="sim" href="' + stationFile(x) + '">' + ic + '<span>' + esc(x.name) +
+        return '<a class="sim" href="' + stationFile(x) + '" title="' + esc(x.name) + '">' + ic + '<span class="snm">' + esc(shortName(x.name)) +
           '<span class="sm">' + flagEmoji(x.countrycode) + ' ' + esc(x.country || '') + '</span></span></a>';
       }).join('');
       const logo = s.favicon && s.favicon.startsWith('https')
@@ -930,12 +930,19 @@ const CITIES = [
   { state: 'Zurich', en: 'Zurich', ar: 'زيورخ', cEn: 'Switzerland', cAr: 'سويسرا' }
 ];
 
+function shortName(n) {
+  n = (n || '').trim();
+  if (n.length <= 44) return n;
+  const cut = n.slice(0, 44);
+  const sp = cut.lastIndexOf(' ');
+  return (sp > 18 ? cut.slice(0, sp) : cut) + '…';
+}
 function landingRow(s, i, pool) {
   const target = pool && pool.has(s.stationuuid) ? '../stations/' + stationFile(s) : '../countries/' + slugify(s.country || '') + '.html';
   const ic = s.favicon && s.favicon.startsWith('https')
     ? '<img loading="lazy" src="' + esc(s.favicon) + '" alt="">'
     : '<span class="fb">' + esc((s.name || '?').trim().charAt(0)) + '</span>';
-  return '<a class="sim" href="' + target + '"><span class="rk">' + (i + 1) + '</span>' + ic + '<span>' + esc(s.name) +
+  return '<a class="sim" href="' + target + '" title="' + esc(s.name) + '"><span class="rk">' + (i + 1) + '</span>' + ic + '<span class="snm">' + esc(shortName(s.name)) +
     '<span class="sm">' + flagEmoji(s.countrycode) + ' ' + esc(s.country || '') + '</span></span></a>';
 }
 
@@ -1076,6 +1083,11 @@ function writeArabicArticles(root) {
       const arUrl = 'https://worldliveradio.com/ar/articles/' + a.slug + '.html';
       const trio = '\n<link rel="alternate" hreflang="en" href="' + enUrl + '">\n<link rel="alternate" hreflang="ar" href="' + arUrl + '">\n<link rel="alternate" hreflang="x-default" href="' + enUrl + '">';
       let en = fs.readFileSync(srcPath, 'utf8');
+      /* زر الرجوع: history.back فقط عند القدوم من داخل الموقع (إصلاح 2026-12-04) */
+      if (en.includes('if(window.history.length>1){history.back();return false;}')) {
+        en = en.split('if(window.history.length>1){history.back();return false;}').join('if(document.referrer&&document.referrer.indexOf(location.origin)===0&&history.length>1){history.back();return false;}');
+        fs.writeFileSync(srcPath, en);
+      }
       if (!en.includes('hreflang="ar"')) {
         const en2 = en.replace(/(<link rel="canonical" href="[^"]*">)/, '$1' + trio);
         if (en2 !== en) { fs.writeFileSync(srcPath, en2); en = en2; }

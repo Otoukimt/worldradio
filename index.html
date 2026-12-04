@@ -159,6 +159,7 @@ header.inpage .pgnav{display:inline-flex}
   display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;max-width:98px;
   height:31px}
 .st .cn{font-size:10.5px;color:var(--mut);height:14px;overflow:hidden;white-space:nowrap}
+.st .moreb{display:none;margin-top:5px;font-size:10.5px;font-weight:700;color:var(--acc);background:var(--card2);border:1px solid var(--line);padding:3px 9px;border-radius:99px;white-space:nowrap}
 .st{align-self:start}
 
 /* ===== country explorer ===== */
@@ -312,6 +313,7 @@ html[data-theme="dark"] #page .cbanner{opacity:.55;filter:blur(70px) saturate(1.
 #page .sim .fb{display:flex;align-items:center;justify-content:center;background:var(--card2);color:var(--acc);font-weight:800}
 #page .sim .sm{display:block;font-size:12px;color:var(--mut);font-weight:400}
 #page .sim .rk{font-weight:800;color:var(--acc);font-size:13px}
+#page .sim .snm{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.3;min-width:0}
 #page .qa h3{font-size:16.5px;margin:18px 0 6px}
 #page .qa p{margin:0 0 6px}
 #page .navrow a,.backb{background:var(--cardG);border:1px solid var(--line);color:var(--txt);
@@ -1201,7 +1203,7 @@ var I={
   backHome:'&larr; Home',empty:'Nothing found.',loading:'Loading…',
   nStations:'{n} stations',found:'{n} playable',
   contTitle:'Radio across {c}',yourCountry:'your country',
-  iReport:'Report a problem with this station',reportThanks:'Thanks — we will check this station.',kPage:'Station page',openPage:'Open the station page',allStations:'All top stations',
+  iReport:'Report a problem with this station',reportThanks:'Thanks — we will check this station.',kPage:'Station page',openPage:'Open the station page',moreAbout:'More about this station',allStations:'All top stations',
   gsPh:'Search a station, country or article',gsCountries:'Countries',gsStations:'Stations worldwide',gsArticles:'Articles',
   gsSearching:'Searching stations…',gsNone:'No station found for “{q}”. Try another spelling.',gsFail:'Search is unavailable right now. Check your connection and try again.',
   contAF:'Africa',contAS:'Asia',contEU:'Europe',contNA:'North America',contSA:'South America',contOC:'Oceania',
@@ -1240,7 +1242,7 @@ var I={
   backHome:'&rarr; الرئيسية',empty:'لا نتائج.',loading:'جارٍ التحميل…',
   nStations:'{n} محطة',found:'{n} قابلة للتشغيل',
   contTitle:'إذاعات {c}',yourCountry:'بلدك',
-  iReport:'الإبلاغ عن مشكلة في هذه المحطة',reportThanks:'شكراً، سنراجع هذه المحطة.',kPage:'صفحة المحطة',openPage:'افتح صفحة المحطة',allStations:'كل أفضل المحطات',
+  iReport:'الإبلاغ عن مشكلة في هذه المحطة',reportThanks:'شكراً، سنراجع هذه المحطة.',kPage:'صفحة المحطة',openPage:'افتح صفحة المحطة',moreAbout:'المزيد حول المحطة',allStations:'كل أفضل المحطات',
   gsPh:'ابحث عن محطة أو دولة أو مقال',gsCountries:'الدول',gsStations:'محطات من العالم',gsArticles:'المقالات',
   gsSearching:'جارٍ البحث عن المحطات…',gsNone:'لا محطة باسم «{q}». جرّب كتابة أخرى.',gsFail:'البحث غير متاح الآن. تحقّق من الاتصال وأعد المحاولة.',
   contAF:'إفريقيا',contAS:'آسيا',contEU:'أوروبا',contNA:'أمريكا الشمالية',contSA:'أمريكا الجنوبية',contOC:'أوقيانوسيا',
@@ -1497,7 +1499,10 @@ function card(s){
   var nm=document.createElement('div');nm.className='nm';nm.textContent=s.name.trim();
   var cn=document.createElement('div');cn.className='cn';
   cn.textContent=(flagOf(s.countrycode)+' '+cname(s.countrycode,s.country)).trim();
-  b.appendChild(ring);b.appendChild(h);b.appendChild(inf);b.appendChild(nm);b.appendChild(cn);
+  var mb=document.createElement('span');mb.className='moreb';mb.setAttribute('data-i','moreAbout');mb.textContent=T('moreAbout');
+  mb.onclick=function(e){e.stopPropagation();var f=stMap&&stMap[s.stationuuid];if(f)loadPage(ROOT+'stations/'+f,true);};
+  if(stMap&&stMap[s.stationuuid])mb.style.display='block';
+  b.appendChild(ring);b.appendChild(h);b.appendChild(inf);b.appendChild(nm);b.appendChild(cn);b.appendChild(mb);
   if(s.external){var xb=document.createElement('div');xb.className='xoff';xb.textContent='↗ '+T('official');b.appendChild(xb);
     b.setAttribute('aria-label',s.name+' — '+T('official'));inf.style.display='none';}
   b.onclick=function(){play(s);};
@@ -1718,27 +1723,35 @@ function initTopPage(){
 }
 
 /* خريطة صفحات المحطات (stations.json) — تُجلب مرة واحدة عند الحاجة */
-var stMap=null,stMapWait=[];
+var stMap=null,stMapWait=[],stMapLoading=false;
+function refreshMoreBtns(){
+  if(!stMap)return;
+  var els=document.querySelectorAll('.st');
+  for(var i=0;i<els.length;i++){
+    var mb=els[i].querySelector('.moreb');
+    if(mb)mb.style.display=stMap[els[i].dataset.uuid]?'block':'none';
+  }
+}
 function loadStMap(cb){
-  if(stMap){cb(stMap);return;}
-  stMapWait.push(cb);
-  if(stMapWait.length>1)return;
+  if(stMap){if(cb)cb(stMap);refreshMoreBtns();return;}
+  if(cb)stMapWait.push(cb);
+  if(stMapLoading)return;
+  stMapLoading=true;
   fetch(ROOT+'stations.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null;})
-    .then(function(d){stMap=d||{};var w=stMapWait;stMapWait=[];w.forEach(function(f){f(stMap);});})
-    .catch(function(){stMap={};var w=stMapWait;stMapWait=[];w.forEach(function(f){f(stMap);});});
+    .then(function(d){stMap=d||{};stMapLoading=false;var w=stMapWait;stMapWait=[];w.forEach(function(f){f(stMap);});refreshMoreBtns();})
+    .catch(function(){stMap={};stMapLoading=false;var w=stMapWait;stMapWait=[];w.forEach(function(f){f(stMap);});});
 }
 
 /* صفحة محطة داخل الهيكل: نربط زر التشغيل بمشغّل الهيكل ونخفي الصوت الأصلي */
 function initStationPage(uuid){
-  var au=pageEl.querySelector('#stAudio');if(au)au.style.display='none';
   var b=pageEl.querySelector('#playBtn');if(!b)return;
   b.disabled=true;
   api('/json/stations/byuuid/'+encodeURIComponent(uuid)).then(function(d){
     var s=d&&d[0];
-    if(!s){b.style.display='none';if(au)au.style.display='';return;}
+    if(!s){b.disabled=false;b.onclick=function(){location.href=ROOT+'#s='+uuid;};return;}
     b.disabled=false;
     b.onclick=function(){play(s);};
-  }).catch(function(){b.style.display='none';if(au)au.style.display='';});
+  }).catch(function(){b.disabled=false;b.onclick=function(){location.href=ROOT+'#s='+uuid;};});
 }
 
 /* صفحة نوع/مدينة داخل الهيكل: بلاطات قابلة للتشغيل بدل القائمة الثابتة */
@@ -3083,7 +3096,7 @@ function applyLang(){
   $('gq').placeholder=d.gsPh;$('gq').setAttribute('aria-label',d.gsPh);
   $('langBtn').textContent=d.langBtn;
   headerNav(!isHome());
-  drawLocal();drawRecent();drawBecause();drawTrend();drawFeatured();drawArticles();drawStats();drawUsage();syncQ();drawFooter();drawGuides();
+  drawLocal();drawRecent();drawBecause();drawTrend();drawFeatured();drawArticles();drawStats();drawUsage();syncQ();drawFooter();drawGuides();loadStMap();
   if(window.__redrawSotd)window.__redrawSotd();
   if(isHome()&&d.pgTitle)document.title=d.pgTitle;
   if(countries.length){drawFlags();if(view==='all')drawAllFlags();}
