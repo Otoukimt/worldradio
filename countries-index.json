@@ -105,7 +105,7 @@
     "en": "Italy",
     "ar": "إيطاليا",
     "date": "2026-11-11",
-    "n": 1818,
+    "n": 1816,
     "descEn": "Italy has one of the most crowded radio dials in Europe, and the reason is a court ruling and a generation of young people with transmitters in their ",
     "descAr": "تملك إيطاليا واحداً من أكثر المؤشرات الإذاعية ازدحاماً في أوروبا، والسبب حكم قضائي وجيل من الشباب وضعوا مرسلات في مرائبهم. وما زالت تلك الطاقة تحدّد ش"
   },
@@ -358,6 +358,56 @@
     "n": 20,
     "descEn": "Qatar's first radio station broadcast only on Fridays. In 1965 it carried Quranic recitation, religious programmes and news, one day a week. Today Qat",
     "descAr": "كانت أول محطة إذاعية في قطر تبثّ يوم الجمعة فقط. ففي 1965 كانت تحمل تلاوات القرآن والبرامج الدينية والأخبار، يوماً واحداً في الأسبوع. واليوم تبثّ إذاع"
+  },
+  {
+    "cc": "SD",
+    "slug": "the-sudan",
+    "en": "The Sudan",
+    "ar": "السودان",
+    "date": "2026-12-04",
+    "n": 16,
+    "descEn": "Radio reached Sudan earlier than almost any other medium. For listeners looking for Sudan radio live , the story starts in Omdurman in 1940 and runs t",
+    "descAr": "وصلت الإذاعة إلى السودان قبل أغلب وسائل الإعلام الأخرى، ولم تغادره فعلياً منذ ذلك الحين. فمن يبحث عن إذاعة السودان مباشر سيجد أن الحكاية بدأت في أم در"
+  },
+  {
+    "cc": "LR",
+    "slug": "liberia",
+    "en": "Liberia",
+    "ar": "Liberia",
+    "date": "2026-12-04",
+    "n": 8,
+    "descEn": "Radio is how Liberia talks to itself. Literacy rates are low, newspapers reach only part of the country, and television has never had national reach, ",
+    "descAr": "الراديو هو الوسيلة التي تخاطب بها ليبيريا نفسها. فمعدلات الإلمام بالقراءة منخفضة، والصحف لا تصل إلا إلى جزء من البلاد، والتلفزيون لم يحقق يوماً انتشار"
+  },
+  {
+    "cc": "TM",
+    "slug": "turkmenistan",
+    "en": "Turkmenistan",
+    "ar": "تركمانستان",
+    "date": "2026-12-04",
+    "n": 8,
+    "descEn": "Radio in Turkmenistan means four national channels, all owned by the state and all broadcasting in Turkmen. If you want Turkmenistan radio live , the ",
+    "descAr": "الإذاعة في تركمانستان تعني أربع قنوات وطنية فقط، تملكها الدولة كلها وتبث جميعها باللغة التركمانية. فمن يبحث عن إذاعة تركمانستان مباشر سيختار بين «وطن»"
+  },
+  {
+    "cc": "BW",
+    "slug": "botswana",
+    "en": "Botswana",
+    "ar": "بوتسوانا",
+    "date": "2026-12-04",
+    "n": 8,
+    "descEn": "Radio in Botswana started with a government transmitter in Mafikeng and a station that took the country's name on independence night in 1966. The choi",
+    "descAr": "بدأت الإذاعة في بوتسوانا من جهاز إرسال حكومي في مافيكينغ، ومن محطة حملت اسم البلاد ليلة الاستقلال عام 1966. والخيارات اليوم محدودة لكنها واضحة: قناتان"
+  },
+  {
+    "cc": "MM",
+    "slug": "myanmar",
+    "en": "Myanmar",
+    "ar": "ميانمار",
+    "date": "2026-12-04",
+    "n": 7,
+    "descEn": "Radio has spent most of its life in Myanmar under state control, and that history explains the listening habits you still see today. Battery-powered s",
+    "descAr": "قضت الإذاعة في ميانمار معظم عمرها تحت سيطرة الدولة، وهذا التاريخ يفسّر عادات الاستماع حتى اليوم. فأجهزة الراديو الصغيرة التي تعمل بالبطاريات تصل إلى ق"
   },
   {
     "cc": "AU",
@@ -690,20 +740,20 @@
     "descAr": ""
   },
   {
-    "cc": "HN",
-    "slug": "honduras",
-    "en": "Honduras",
-    "ar": "هندوراس",
+    "cc": "TH",
+    "slug": "thailand",
+    "en": "Thailand",
+    "ar": "تايلاند",
     "date": "2026-11-11",
     "n": 146,
     "descEn": "",
     "descAr": ""
   },
   {
-    "cc": "TH",
-    "slug": "thailand",
-    "en": "Thailand",
-    "ar": "تايلاند",
+    "cc": "HN",
+    "slug": "honduras",
+    "en": "Honduras",
+    "ar": "هندوراس",
     "date": "2026-11-11",
     "n": 146,
     "descEn": "",
@@ -1130,6 +1180,16 @@
     "descAr": ""
   },
   {
+    "cc": "GP",
+    "slug": "guadeloupe",
+    "en": "Guadeloupe",
+    "ar": "Guadeloupe",
+    "date": "2026-11-11",
+    "n": 27,
+    "descEn": "",
+    "descAr": ""
+  },
+  {
     "cc": "ZW",
     "slug": "zimbabwe",
     "en": "Zimbabwe",
@@ -1144,16 +1204,6 @@
     "slug": "suriname",
     "en": "Suriname",
     "ar": "Suriname",
-    "date": "2026-11-11",
-    "n": 27,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "GP",
-    "slug": "guadeloupe",
-    "en": "Guadeloupe",
-    "ar": "Guadeloupe",
     "date": "2026-11-11",
     "n": 27,
     "descEn": "",
@@ -1190,16 +1240,6 @@
     "descAr": ""
   },
   {
-    "cc": "MG",
-    "slug": "madagascar",
-    "en": "Madagascar",
-    "ar": "مدغشقر",
-    "date": "2026-11-11",
-    "n": 25,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
     "cc": "UM",
     "slug": "the-united-states-minor-outlying-islands",
     "en": "The United States Minor Outlying Islands",
@@ -1214,6 +1254,16 @@
     "slug": "syrian-arab-republic",
     "en": "Syrian Arab Republic",
     "ar": "سوريا",
+    "date": "2026-11-11",
+    "n": 25,
+    "descEn": "",
+    "descAr": ""
+  },
+  {
+    "cc": "MG",
+    "slug": "madagascar",
+    "en": "Madagascar",
+    "ar": "مدغشقر",
     "date": "2026-11-11",
     "n": 25,
     "descEn": "",
@@ -1300,6 +1350,16 @@
     "descAr": ""
   },
   {
+    "cc": "FJ",
+    "slug": "fiji",
+    "en": "Fiji",
+    "ar": "Fiji",
+    "date": "2026-11-11",
+    "n": 17,
+    "descEn": "",
+    "descAr": ""
+  },
+  {
     "cc": "AM",
     "slug": "armenia",
     "en": "Armenia",
@@ -1330,46 +1390,6 @@
     "descAr": ""
   },
   {
-    "cc": "FJ",
-    "slug": "fiji",
-    "en": "Fiji",
-    "ar": "Fiji",
-    "date": "2026-11-11",
-    "n": 17,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "UZ",
-    "slug": "uzbekistan",
-    "en": "Uzbekistan",
-    "ar": "أوزبكستان",
-    "date": "2026-11-11",
-    "n": 16,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "SD",
-    "slug": "the-sudan",
-    "en": "The Sudan",
-    "ar": "السودان",
-    "date": "2026-11-18",
-    "n": 16,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "BH",
-    "slug": "bahrain",
-    "en": "Bahrain",
-    "ar": "البحرين",
-    "date": "2026-11-11",
-    "n": 16,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
     "cc": "XK",
     "slug": "kosovo",
     "en": "Kosovo",
@@ -1386,6 +1406,46 @@
     "ar": "Barbados",
     "date": "2026-11-11",
     "n": 16,
+    "descEn": "",
+    "descAr": ""
+  },
+  {
+    "cc": "UZ",
+    "slug": "uzbekistan",
+    "en": "Uzbekistan",
+    "ar": "أوزبكستان",
+    "date": "2026-11-11",
+    "n": 16,
+    "descEn": "",
+    "descAr": ""
+  },
+  {
+    "cc": "BH",
+    "slug": "bahrain",
+    "en": "Bahrain",
+    "ar": "البحرين",
+    "date": "2026-11-11",
+    "n": 16,
+    "descEn": "",
+    "descAr": ""
+  },
+  {
+    "cc": "MC",
+    "slug": "monaco",
+    "en": "Monaco",
+    "ar": "Monaco",
+    "date": "2026-11-11",
+    "n": 15,
+    "descEn": "",
+    "descAr": ""
+  },
+  {
+    "cc": "YE",
+    "slug": "yemen",
+    "en": "Yemen",
+    "ar": "اليمن",
+    "date": "2026-11-11",
+    "n": 15,
     "descEn": "",
     "descAr": ""
   },
@@ -1414,26 +1474,6 @@
     "slug": "guyana",
     "en": "Guyana",
     "ar": "Guyana",
-    "date": "2026-11-11",
-    "n": 15,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "MC",
-    "slug": "monaco",
-    "en": "Monaco",
-    "ar": "Monaco",
-    "date": "2026-11-11",
-    "n": 15,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "YE",
-    "slug": "yemen",
-    "en": "Yemen",
-    "ar": "اليمن",
     "date": "2026-11-11",
     "n": 15,
     "descEn": "",
@@ -1590,6 +1630,16 @@
     "descAr": ""
   },
   {
+    "cc": "KP",
+    "slug": "the-democratic-peoples-republic-of-korea",
+    "en": "The Democratic Peoples Republic Of Korea",
+    "ar": "كوريا الشمالية",
+    "date": "2026-11-11",
+    "n": 9,
+    "descEn": "",
+    "descAr": ""
+  },
+  {
     "cc": "PS",
     "slug": "state-of-palestine",
     "en": "State Of Palestine",
@@ -1610,21 +1660,11 @@
     "descAr": ""
   },
   {
-    "cc": "KP",
-    "slug": "the-democratic-peoples-republic-of-korea",
-    "en": "The Democratic Peoples Republic Of Korea",
-    "ar": "كوريا الشمالية",
+    "cc": "AD",
+    "slug": "andorra",
+    "en": "Andorra",
+    "ar": "أندورا",
     "date": "2026-11-11",
-    "n": 9,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "LR",
-    "slug": "liberia",
-    "en": "Liberia",
-    "ar": "Liberia",
-    "date": "2026-12-04",
     "n": 8,
     "descEn": "",
     "descAr": ""
@@ -1646,46 +1686,6 @@
     "ar": "قيرغيزستان",
     "date": "2026-11-11",
     "n": 8,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "TM",
-    "slug": "turkmenistan",
-    "en": "Turkmenistan",
-    "ar": "تركمانستان",
-    "date": "2026-12-04",
-    "n": 8,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "BW",
-    "slug": "botswana",
-    "en": "Botswana",
-    "ar": "بوتسوانا",
-    "date": "2026-11-30",
-    "n": 8,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "AD",
-    "slug": "andorra",
-    "en": "Andorra",
-    "ar": "أندورا",
-    "date": "2026-11-11",
-    "n": 8,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "MM",
-    "slug": "myanmar",
-    "en": "Myanmar",
-    "ar": "ميانمار",
-    "date": "2026-12-04",
-    "n": 7,
     "descEn": "",
     "descAr": ""
   },
@@ -1750,10 +1750,10 @@
     "descAr": ""
   },
   {
-    "cc": "SC",
-    "slug": "seychelles",
-    "en": "Seychelles",
-    "ar": "Seychelles",
+    "cc": "LI",
+    "slug": "liechtenstein",
+    "en": "Liechtenstein",
+    "ar": "Liechtenstein",
     "date": "2026-12-04",
     "n": 6,
     "descEn": "",
@@ -1770,10 +1770,10 @@
     "descAr": ""
   },
   {
-    "cc": "BZ",
-    "slug": "belize",
-    "en": "Belize",
-    "ar": "Belize",
+    "cc": "SC",
+    "slug": "seychelles",
+    "en": "Seychelles",
+    "ar": "Seychelles",
     "date": "2026-12-04",
     "n": 6,
     "descEn": "",
@@ -1800,6 +1800,16 @@
     "descAr": ""
   },
   {
+    "cc": "BZ",
+    "slug": "belize",
+    "en": "Belize",
+    "ar": "Belize",
+    "date": "2026-12-04",
+    "n": 6,
+    "descEn": "",
+    "descAr": ""
+  },
+  {
     "cc": "LY",
     "slug": "libya",
     "en": "Libya",
@@ -1814,16 +1824,6 @@
     "slug": "eritrea",
     "en": "Eritrea",
     "ar": "Eritrea",
-    "date": "2026-12-04",
-    "n": 6,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "LI",
-    "slug": "liechtenstein",
-    "en": "Liechtenstein",
-    "ar": "Liechtenstein",
     "date": "2026-12-04",
     "n": 6,
     "descEn": "",
@@ -1850,6 +1850,16 @@
     "descAr": ""
   },
   {
+    "cc": "SM",
+    "slug": "san-marino",
+    "en": "San Marino",
+    "ar": "San Marino",
+    "date": "2026-11-11",
+    "n": 5,
+    "descEn": "",
+    "descAr": ""
+  },
+  {
     "cc": "TJ",
     "slug": "tajikistan",
     "en": "Tajikistan",
@@ -1860,12 +1870,12 @@
     "descAr": ""
   },
   {
-    "cc": "SM",
-    "slug": "san-marino",
-    "en": "San Marino",
-    "ar": "San Marino",
-    "date": "2026-11-11",
-    "n": 5,
+    "cc": "KN",
+    "slug": "saint-kitts-and-nevis",
+    "en": "Saint Kitts And Nevis",
+    "ar": "Saint Kitts And Nevis",
+    "date": "2026-12-04",
+    "n": 4,
     "descEn": "",
     "descAr": ""
   },
@@ -1950,20 +1960,10 @@
     "descAr": ""
   },
   {
-    "cc": "KN",
-    "slug": "saint-kitts-and-nevis",
-    "en": "Saint Kitts And Nevis",
-    "ar": "Saint Kitts And Nevis",
-    "date": "2026-12-04",
-    "n": 4,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "TO",
-    "slug": "tonga",
-    "en": "Tonga",
-    "ar": "Tonga",
+    "cc": "BN",
+    "slug": "brunei-darussalam",
+    "en": "Brunei Darussalam",
+    "ar": "Brunei Darussalam",
     "date": "2026-12-04",
     "n": 3,
     "descEn": "",
@@ -1974,6 +1974,16 @@
     "slug": "sierra-leone",
     "en": "Sierra Leone",
     "ar": "Sierra Leone",
+    "date": "2026-12-04",
+    "n": 3,
+    "descEn": "",
+    "descAr": ""
+  },
+  {
+    "cc": "TO",
+    "slug": "tonga",
+    "en": "Tonga",
+    "ar": "Tonga",
     "date": "2026-12-04",
     "n": 3,
     "descEn": "",
@@ -2010,16 +2020,6 @@
     "descAr": ""
   },
   {
-    "cc": "VG",
-    "slug": "british-virgin-islands",
-    "en": "British Virgin Islands",
-    "ar": "British Virgin Islands",
-    "date": "2026-12-04",
-    "n": 3,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
     "cc": "CF",
     "slug": "the-central-african-republic",
     "en": "The Central African Republic",
@@ -2030,20 +2030,20 @@
     "descAr": ""
   },
   {
-    "cc": "TD",
-    "slug": "chad",
-    "en": "Chad",
-    "ar": "تشاد",
+    "cc": "VG",
+    "slug": "british-virgin-islands",
+    "en": "British Virgin Islands",
+    "ar": "British Virgin Islands",
     "date": "2026-12-04",
     "n": 3,
     "descEn": "",
     "descAr": ""
   },
   {
-    "cc": "BN",
-    "slug": "brunei-darussalam",
-    "en": "Brunei Darussalam",
-    "ar": "Brunei Darussalam",
+    "cc": "TD",
+    "slug": "chad",
+    "en": "Chad",
+    "ar": "تشاد",
     "date": "2026-12-04",
     "n": 3,
     "descEn": "",
