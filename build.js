@@ -330,7 +330,9 @@ async function generatePages() {
 
   all.forEach(c => {
     if (!c.iso_3166_1 || c.iso_3166_1.length !== 2) return;
-    if ((c.stationcount || 0) < 5) return;
+    /* العتبة 3 لا 5: دول بمحطات قليلة (3-4) كانت تخرج من الفهرس والخريطة كلما تأرجح
+       عدد محطاتها حول 5، بينما يبقى ملف صفحتها في المستودع يتيماً بلا أي رابط. */
+    if ((c.stationcount || 0) < 3) return;
 
     const cc = c.iso_3166_1.toUpperCase();
     const en = c.name;
