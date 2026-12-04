@@ -196,7 +196,7 @@ footer nav a:hover{color:var(--acc)}
   .picks.n1 .pk p{-webkit-line-clamp:4;font-size:14.5px}
 }
 /* سطر الأرقام يمتد إلى سطرين على الهاتف حين تصل الأرقام: نحجز السطرين من البداية */
-.mstats{min-height:3.4em;align-content:flex-start}
+.mstats{min-height:4.6em;align-content:flex-start}
 @media(min-width:640px){.mstats{min-height:1.8em}}
 /* الوضع الفاتح: درجة أغمق من لون التمييز للنصوص الصغيرة، حتى تكون مقروءة (تباين 5 فأكثر) */
 html:not([data-theme="dark"]) .mcard .t,html:not([data-theme="dark"]) .pk .tg,html:not([data-theme="dark"]) .tag,
@@ -238,7 +238,7 @@ html[data-theme="dark"] .chip{color:#a7b2cf}
       <h1 data-en="Radio Magazine" data-ar="مجلة الراديو">Radio Magazine</h1>
       <p data-en="Country guides, station profiles, explainers and listening tips — written for people who actually listen."
          data-ar="أدلة دول، وملفات محطات، وشروحات، ونصائح استماع — مكتوبة لمن يستمع فعلاً.">
-        Country guides, station profiles, explainers and listening tips.</p>
+        Country guides, station profiles, explainers and listening tips — written for people who actually listen.</p>
       <div class="mstats">
         <span><b id="nArts">0</b> <span data-en="articles" data-ar="مقالاً">articles</span></span>
         <span>·</span>
@@ -431,14 +431,14 @@ function drawMarquee(){
     return (b.date||'').localeCompare(a.date||'');}).slice(0,10);
   if(!latest.length){sec.style.display='none';return;}
   box.innerHTML='';
-  latest.forEach(function(p){
+  latest.forEach(function(p,ix){
     var a=document.createElement('a');a.className='mcard';
     a.dir=(lang==='ar')?'rtl':'ltr';
     a.href='./articles/'+p.slug+'.html';
     var img=p.thumb||p.hero||'';
     a.innerHTML='<div class="mi"></div><div class="mb"><div class="t"></div><div class="h"></div><div class="x"></div><div class="d"></div></div>';
     var mi=a.querySelector('.mi');
-    if(img){var im=document.createElement('img');im.loading='lazy';im.alt='';im.src=(/^https?:/.test(img)?img:'./'+img.replace(/^\.?\//,''));
+    if(img){var im=document.createElement('img');im.loading=ix?'lazy':'eager';if(!ix)im.setAttribute('fetchpriority','high');im.alt='';im.src=(/^https?:/.test(img)?img:'./'+img.replace(/^\.?\//,''));
       im.onerror=function(){mi.classList.add('ph');im.remove();};mi.appendChild(im);}
     else mi.classList.add('ph');
     a.querySelector('.t').textContent=catName(p.cat||'');
