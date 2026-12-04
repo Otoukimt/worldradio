@@ -857,6 +857,15 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
  ]
 }
 </script>
+<script>
+/* منع وميض لغة غير لغة الزائر: نخفي الجسم حتى تُطبَّق لغة الزائر المحفوظة */
+(function(){try{
+var l=null;try{l=JSON.parse(localStorage.getItem('lr_lang')||'null');}catch(e){}
+if(l==='ar'){var d=document.documentElement;d.classList.add('preAr');
+var st=document.createElement('style');st.textContent='html.preAr body{visibility:hidden}';document.head.appendChild(st);
+setTimeout(function(){d.classList.remove('preAr');},1500);}
+}catch(e){}})();
+</script>
 </head>
 <body>
 <div id="prog"></div>
@@ -3118,6 +3127,7 @@ window.addEventListener('popstate',function(e){
 /* ---------- language ---------- */
 function applyLang(){
   var d=I[lang];
+  document.documentElement.classList.remove('preAr');
   document.documentElement.lang=lang;
   document.documentElement.dir=lang==='ar'?'rtl':'ltr';
   var els=document.querySelectorAll('[data-i]');

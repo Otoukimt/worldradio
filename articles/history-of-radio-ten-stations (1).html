@@ -4,4 +4,14 @@
 <link rel="canonical" href="https://worldliveradio.com/articles/history-of-radio-ten-stations.html">
 <meta http-equiv="refresh" content="0; url=/articles/history-of-radio-ten-stations.html">
 <script>location.replace("/articles/history-of-radio-ten-stations.html"+location.search+location.hash);</script>
+<script>
+/* منع وميض لغة غير لغة الزائر: نخفي الجسم حتى يطبّق سكربت الصفحة لغة الزائر المحفوظة */
+(function(){try{
+var pd=location.pathname.indexOf('/ar/')===0?'ar':'en';
+var l=null;try{l=JSON.parse(localStorage.getItem('lr_lang')||'null');}catch(e){}
+if((l||pd)!==pd){var d=document.documentElement;d.classList.add('preAr');
+var st=document.createElement('style');st.textContent='html.preAr body{visibility:hidden}';document.head.appendChild(st);
+setTimeout(function(){d.classList.remove('preAr');},1500);}
+}catch(e){}})();
+</script>
 </head><body><p>This page has moved to <a href="/articles/history-of-radio-ten-stations.html">The history of radio in ten stations</a>.</p></body></html>
