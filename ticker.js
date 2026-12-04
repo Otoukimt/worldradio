@@ -16,7 +16,7 @@
   };
   var css=
     '.lrTk{display:flex;align-items:center;height:46px;padding-inline-start:8px;background:var(--card,#fff);border-bottom:1px solid var(--line,#e5e7eb);overflow:hidden;position:relative;z-index:5}'+
-    '.lrTk[hidden]{display:none}'+
+    '.lrTk[hidden]{display:flex;visibility:hidden}'+
     /* العنوان: كبسولة بحواف دائرية وظل ناعم */
     '.lrTk .lb{flex:none;display:flex;align-items:center;gap:9px;height:30px;padding:0 14px 0 12px;margin-inline-end:6px;border-radius:999px;'+
       'font-size:12px;font-weight:800;color:#fff;letter-spacing:.3px;white-space:nowrap;'+
@@ -88,7 +88,7 @@
     var tr=el.querySelector('.tr');if(!tr)return;
     tr.querySelectorAll('[aria-hidden="true"].dup').forEach(function(d){d.remove();});
     var any=false;tr.querySelectorAll('ul').forEach(function(u){if(u.children.length)any=true;});
-    el.hidden=!any;if(!any)return;
+    el.hidden=!any;el.style.display=any?'':'none';if(!any)return;
     /* نسخة ثانية من القائمة تلي الأولى، فيدور الشريط بلا فراغ */
     tr.querySelectorAll('ul:not(.dup)').forEach(function(u){var d=u.cloneNode(true);d.classList.add('dup');d.setAttribute('aria-hidden','true');
       d.querySelectorAll('a').forEach(function(a){a.tabIndex=-1;});u.after(d);});
@@ -113,7 +113,7 @@
   /* داخل الموقع: نوع الصفحة يحدد الشريط. «global» للرئيسية والمفضلة والمقالات، ورمز دولة لصفحتها، وnull للإخفاء */
   function forView(kind,cc){
     var el=document.getElementById('lrTicker');if(!el)return;
-    if(!kind){el.hidden=true;return;}
+    if(!kind){el.hidden=true;el.style.display='none';return;}
     var key=kind+':'+(cc||'');
     /* الشريط العام مكتوب في الرئيسية وصفحة المقالات أصلاً: لا تحميل */
     if(kind==='global'&&!el.dataset.k&&el.querySelector('li')){el.dataset.k=key;el.hidden=false;run(el);return;}
@@ -125,7 +125,7 @@
       show(list);
     });
     function show(list){
-      if(!list.length){el.hidden=true;return;}
+      if(!list.length){el.hidden=true;el.style.display='none';return;}
       el.dataset.k=key;el.innerHTML=html(list,root);run(el);
     }
   }
