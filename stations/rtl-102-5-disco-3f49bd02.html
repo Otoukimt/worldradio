@@ -167,7 +167,6 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
 .stmeta{color:var(--mut);font-size:14.5px;line-height:1.7}
 .playbig{display:inline-flex;align-items:center;gap:9px;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#fff;border:none;border-radius:999px;padding:13px 26px;font:inherit;font-size:16.5px;font-weight:800;cursor:pointer;margin:8px 0 6px}
 .playbig[disabled]{opacity:.65;cursor:wait}
-#stAudio{width:100%;margin:10px 0 4px}
 .facts{width:100%;border-collapse:collapse;margin:8px 0}
 .facts td{padding:8px 10px;border-bottom:1px solid var(--line);font-size:15px}
 .facts td:first-child{color:var(--mut);width:34%}
@@ -176,6 +175,7 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
 .sim img,.sim .fb{width:34px;height:34px;border-radius:50%;object-fit:cover;flex:0 0 auto}
 .sim .fb{display:flex;align-items:center;justify-content:center;background:var(--card2);color:var(--acc);font-weight:800}
 .sim .sm{display:block;font-size:12px;color:var(--mut);font-weight:400}
+.sim .snm{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.3;min-width:0}
 </style>
 <script>
 (function(){
@@ -202,7 +202,7 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
 
 <main data-type="station" data-uuid="3f49bd02-5f8b-468b-88b0-c7bcdfd8291a" data-cc="IT">
   <nav class="crumb" style="font-size:13px;color:var(--mut);margin-bottom:12px"><a href="../" data-en="Home" data-ar="الرئيسية">Home</a> › <a href="../countries/italy.html">Italy</a> › <span>RTL 102.5 Disco</span></nav>
-  <div class="navrow" style="display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px"><a class="btn" href="../countries/italy.html" onclick="if(window.history.length>1){history.back();return false;}" data-en="&larr; Back" data-ar="&rarr; رجوع">&larr; Back</a></div>
+  <div class="navrow" style="display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px"><a class="btn" href="../countries/italy.html" onclick="if(document.referrer&&document.referrer.indexOf(location.origin)===0&&history.length>1){history.back();return false;}" data-en="&larr; Back" data-ar="&rarr; رجوع">&larr; Back</a></div>
 
   <div class="sthead">
     <img src="https://cloud.rtl.it/assets/www.rtl.it/3.0.64/img/logo/favicon-96x96.png" alt="RTL 102.5 Disco logo" loading="lazy">
@@ -213,7 +213,6 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
   </div>
 
   <button class="playbig" id="playBtn" data-en="▶ Listen live" data-ar="▶ استمع مباشرة">▶ Listen live</button>
-  <audio id="stAudio" controls preload="none" src="https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S51100361/Sz3kCA55PrRh/playlist_audio.m3u8"></audio>
   <p class="stmeta" data-en="Free in your browser — no app, no sign-up. If the stream is silent, the station may be briefly off air; try again in a moment."
      data-ar="مجاناً من متصفحك — بلا تطبيق وبلا تسجيل. إن كان البث صامتاً فقد تكون المحطة متوقفة لحظياً؛ أعد المحاولة بعد قليل.">Free in your browser — no app, no sign-up.</p>
 
@@ -237,7 +236,7 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
 
   <div class="sec" id="simSec">
     <h2 data-en="Similar stations" data-ar="محطات مشابهة">Similar stations</h2>
-    <div class="simgrid"><a class="sim" href="radio-armisa-b1201e74.html"><img loading="lazy" src="https://armisa.it/assets/favicon/android-chrome-512x512.png" alt=""><span>Radio Armisa<span class="sm">🇮🇹 Italy</span></span></a><a class="sim" href="radio-24-il-sole-24-ore-986c5985.html"><img loading="lazy" src="https://www.radio24.ilsole24ore.com/whitelabel/group-2420101401040528/img/apple-touch-icon.png" alt=""><span>Radio 24 il sole 24 ore<span class="sm">🇮🇹 Italy</span></span></a><a class="sim" href="rai-radio-1-96185693.html"><img loading="lazy" src="https://www.rai.it/cropgd/560x292/dl/img/2019/01/07/1280x720_1546854278675_conferenza%20radio1.jpg" alt=""><span>Rai Radio 1<span class="sm">🇮🇹 Italy</span></span></a><a class="sim" href="radio-italia-solo-musica-italiana-216ee092.html"><img loading="lazy" src="https://www.radioitalia.it/images/logo-radioitalia.png" alt=""><span>Radio Italia Solo Musica Italiana<span class="sm">🇮🇹 Italy</span></span></a><a class="sim" href="radio-kiss-kiss-961756e4.html"><img loading="lazy" src="https://kisskiss.it/wp-content/uploads/2022/07/cropped-favicon-new-kisskiss-180x180.png" alt=""><span>Radio Kiss Kiss<span class="sm">🇮🇹 Italy</span></span></a><a class="sim" href="radio-105-network-9619ea14.html"><img loading="lazy" src="https://upload.wikimedia.org/wikipedia/it/0/01/105.png" alt=""><span>Radio 105 Network<span class="sm">🇮🇹 Italy</span></span></a></div>
+    <div class="simgrid"><a class="sim" href="radio-armisa-b1201e74.html" title="Radio Armisa"><img loading="lazy" src="https://armisa.it/assets/favicon/android-chrome-512x512.png" alt=""><span class="snm">Radio Armisa<span class="sm">🇮🇹 Italy</span></span></a><a class="sim" href="radio-24-il-sole-24-ore-986c5985.html" title="Radio 24 il sole 24 ore"><img loading="lazy" src="https://www.radio24.ilsole24ore.com/whitelabel/group-2420101401040528/img/apple-touch-icon.png" alt=""><span class="snm">Radio 24 il sole 24 ore<span class="sm">🇮🇹 Italy</span></span></a><a class="sim" href="rai-radio-1-96185693.html" title="Rai Radio 1"><img loading="lazy" src="https://www.rai.it/cropgd/560x292/dl/img/2019/01/07/1280x720_1546854278675_conferenza%20radio1.jpg" alt=""><span class="snm">Rai Radio 1<span class="sm">🇮🇹 Italy</span></span></a><a class="sim" href="radio-italia-solo-musica-italiana-216ee092.html" title="Radio Italia Solo Musica Italiana"><img loading="lazy" src="https://www.radioitalia.it/images/logo-radioitalia.png" alt=""><span class="snm">Radio Italia Solo Musica Italiana<span class="sm">🇮🇹 Italy</span></span></a><a class="sim" href="radio-kiss-kiss-961756e4.html" title="Radio Kiss Kiss"><img loading="lazy" src="https://kisskiss.it/wp-content/uploads/2022/07/cropped-favicon-new-kisskiss-180x180.png" alt=""><span class="snm">Radio Kiss Kiss<span class="sm">🇮🇹 Italy</span></span></a><a class="sim" href="radio-105-network-9619ea14.html" title="Radio 105 Network"><img loading="lazy" src="https://upload.wikimedia.org/wikipedia/it/0/01/105.png" alt=""><span class="snm">Radio 105 Network<span class="sm">🇮🇹 Italy</span></span></a></div>
     <p style="margin-top:14px"><a href="../countries/italy.html" data-en="All radio stations from Italy →" data-ar="كل محطات إيطاليا ←">All radio stations from Italy →</a></p>
   </div>
 </main>
@@ -278,14 +277,10 @@ function apply(){
 document.getElementById('langBtn').onclick=function(){lang=lang==='en'?'ar':'en';apply();};
 apply();
 (function(){
-  var b=document.getElementById('playBtn'),au=document.getElementById('stAudio');
-  if(!b||!au)return;
-  b.onclick=function(){
-    if(au.paused){b.disabled=true;b.textContent=(lang==='ar'?'… جارٍ الاتصال':'… Connecting');
-      au.play().then(function(){b.style.display='none';}).catch(function(){b.disabled=false;b.textContent=(lang==='ar'?'▶ استمع مباشرة':'▶ Listen live');});
-    }
-  };
-  au.addEventListener('playing',function(){b.style.display='none';});
+  /* مشغّل واحد فقط: مشغّل التطبيق في الصفحة الرئيسية — نمرّر المحطة إليه عبر #s= كما تفعل صفحات الدول */
+  var b=document.getElementById('playBtn');
+  if(!b)return;
+  b.onclick=function(){location.href='../#s=3f49bd02-5f8b-468b-88b0-c7bcdfd8291a';};
 })();
 </script>
 <script src="/ticker.js" defer></script>

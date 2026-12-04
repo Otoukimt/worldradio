@@ -167,7 +167,6 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
 .stmeta{color:var(--mut);font-size:14.5px;line-height:1.7}
 .playbig{display:inline-flex;align-items:center;gap:9px;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#fff;border:none;border-radius:999px;padding:13px 26px;font:inherit;font-size:16.5px;font-weight:800;cursor:pointer;margin:8px 0 6px}
 .playbig[disabled]{opacity:.65;cursor:wait}
-#stAudio{width:100%;margin:10px 0 4px}
 .facts{width:100%;border-collapse:collapse;margin:8px 0}
 .facts td{padding:8px 10px;border-bottom:1px solid var(--line);font-size:15px}
 .facts td:first-child{color:var(--mut);width:34%}
@@ -176,6 +175,7 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
 .sim img,.sim .fb{width:34px;height:34px;border-radius:50%;object-fit:cover;flex:0 0 auto}
 .sim .fb{display:flex;align-items:center;justify-content:center;background:var(--card2);color:var(--acc);font-weight:800}
 .sim .sm{display:block;font-size:12px;color:var(--mut);font-weight:400}
+.sim .snm{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.3;min-width:0}
 </style>
 <script>
 (function(){
@@ -202,7 +202,7 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
 
 <main data-type="station" data-uuid="40c2a3dd-33c6-4196-b45e-8790b4f8c636" data-cc="SY">
   <nav class="crumb" style="font-size:13px;color:var(--mut);margin-bottom:12px"><a href="../" data-en="Home" data-ar="الرئيسية">Home</a> › <a href="../countries/syrian-arab-republic.html">Syrian Arab Republic</a> › <span>قديم FM</span></nav>
-  <div class="navrow" style="display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px"><a class="btn" href="../countries/syrian-arab-republic.html" onclick="if(window.history.length>1){history.back();return false;}" data-en="&larr; Back" data-ar="&rarr; رجوع">&larr; Back</a></div>
+  <div class="navrow" style="display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px"><a class="btn" href="../countries/syrian-arab-republic.html" onclick="if(document.referrer&&document.referrer.indexOf(location.origin)===0&&history.length>1){history.back();return false;}" data-en="&larr; Back" data-ar="&rarr; رجوع">&larr; Back</a></div>
 
   <div class="sthead">
     <div class="fb">ق</div>
@@ -213,7 +213,6 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
   </div>
 
   <button class="playbig" id="playBtn" data-en="▶ Listen live" data-ar="▶ استمع مباشرة">▶ Listen live</button>
-  <audio id="stAudio" controls preload="none" src="https://usa6.fastcast4u.com:5109/live"></audio>
   <p class="stmeta" data-en="Free in your browser — no app, no sign-up. If the stream is silent, the station may be briefly off air; try again in a moment."
      data-ar="مجاناً من متصفحك — بلا تطبيق وبلا تسجيل. إن كان البث صامتاً فقد تكون المحطة متوقفة لحظياً؛ أعد المحاولة بعد قليل.">Free in your browser — no app, no sign-up.</p>
 
@@ -237,7 +236,7 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
 
   <div class="sec" id="simSec">
     <h2 data-en="Similar stations" data-ar="محطات مشابهة">Similar stations</h2>
-    <div class="simgrid"><a class="sim" href="radio-nasaem-d120bfd3.html"><img loading="lazy" src="https://nasaem.fm/wp-content/uploads/2026/01/Logo-N-26.jpg" alt=""><span>Radio Nasaem راديو نسائم<span class="sm">🇸🇾 Syrian Arab Republic</span></span></a><a class="sim" href="your-classical-relax-960ac54b.html"><span class="fb">Y</span><span>Your Classical - Relax<span class="sm">🇺🇸 The United States Of America</span></span></a><a class="sim" href="alem-fm-a96f83d1.html"><img loading="lazy" src="https://www.alemfm.com/assets/img/alemfm-apple-touch-icon.png" alt=""><span>Alem Fm<span class="sm">🇹🇷 Türkiye</span></span></a><a class="sim" href="rai-radio-3-9608eb3e.html"><img loading="lazy" src="https://www.raicom.rai.it/wp-content/uploads/2021/12/RADIO3-1024x1024.jpg" alt=""><span>Rai Radio 3<span class="sm">🇮🇹 Italy</span></span></a><a class="sim" href="radio-rmf-fm-97b1aec1.html"><span class="fb">R</span><span>Radio RMF FM<span class="sm">🇵🇱 Poland</span></span></a><a class="sim" href="classic-fm-hd-bd1c441c.html"><img loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/bd/a7/bf/bda7bf4f-16e9-6b60-0d87-a39d432b505e/AppIcon-1x_U007emarketing-0-7-0-85-220.png/492x0w.webp" alt=""><span>Classic FM HD<span class="sm">🇬🇧 The United Kingdom Of Great Britain And Northern Ireland</span></span></a></div>
+    <div class="simgrid"><a class="sim" href="radio-nasaem-d120bfd3.html" title="Radio Nasaem راديو نسائم"><img loading="lazy" src="https://nasaem.fm/wp-content/uploads/2026/01/Logo-N-26.jpg" alt=""><span class="snm">Radio Nasaem راديو نسائم<span class="sm">🇸🇾 Syrian Arab Republic</span></span></a><a class="sim" href="your-classical-relax-960ac54b.html" title="Your Classical - Relax"><span class="fb">Y</span><span class="snm">Your Classical - Relax<span class="sm">🇺🇸 The United States Of America</span></span></a><a class="sim" href="alem-fm-a96f83d1.html" title="Alem Fm"><img loading="lazy" src="https://www.alemfm.com/assets/img/alemfm-apple-touch-icon.png" alt=""><span class="snm">Alem Fm<span class="sm">🇹🇷 Türkiye</span></span></a><a class="sim" href="rai-radio-3-9608eb3e.html" title="Rai Radio 3"><img loading="lazy" src="https://www.raicom.rai.it/wp-content/uploads/2021/12/RADIO3-1024x1024.jpg" alt=""><span class="snm">Rai Radio 3<span class="sm">🇮🇹 Italy</span></span></a><a class="sim" href="radio-rmf-fm-97b1aec1.html" title="Radio RMF FM"><span class="fb">R</span><span class="snm">Radio RMF FM<span class="sm">🇵🇱 Poland</span></span></a><a class="sim" href="classic-fm-hd-bd1c441c.html" title="Classic FM HD"><img loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/bd/a7/bf/bda7bf4f-16e9-6b60-0d87-a39d432b505e/AppIcon-1x_U007emarketing-0-7-0-85-220.png/492x0w.webp" alt=""><span class="snm">Classic FM HD<span class="sm">🇬🇧 The United Kingdom Of Great Britain And Northern Ireland</span></span></a></div>
     <p style="margin-top:14px"><a href="../countries/syrian-arab-republic.html" data-en="All radio stations from Syrian Arab Republic →" data-ar="كل محطات سوريا ←">All radio stations from Syrian Arab Republic →</a></p>
   </div>
 </main>
@@ -278,14 +277,10 @@ function apply(){
 document.getElementById('langBtn').onclick=function(){lang=lang==='en'?'ar':'en';apply();};
 apply();
 (function(){
-  var b=document.getElementById('playBtn'),au=document.getElementById('stAudio');
-  if(!b||!au)return;
-  b.onclick=function(){
-    if(au.paused){b.disabled=true;b.textContent=(lang==='ar'?'… جارٍ الاتصال':'… Connecting');
-      au.play().then(function(){b.style.display='none';}).catch(function(){b.disabled=false;b.textContent=(lang==='ar'?'▶ استمع مباشرة':'▶ Listen live');});
-    }
-  };
-  au.addEventListener('playing',function(){b.style.display='none';});
+  /* مشغّل واحد فقط: مشغّل التطبيق في الصفحة الرئيسية — نمرّر المحطة إليه عبر #s= كما تفعل صفحات الدول */
+  var b=document.getElementById('playBtn');
+  if(!b)return;
+  b.onclick=function(){location.href='../#s=40c2a3dd-33c6-4196-b45e-8790b4f8c636';};
 })();
 </script>
 <script src="/ticker.js" defer></script>

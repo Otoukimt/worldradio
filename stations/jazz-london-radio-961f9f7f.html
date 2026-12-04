@@ -167,7 +167,6 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
 .stmeta{color:var(--mut);font-size:14.5px;line-height:1.7}
 .playbig{display:inline-flex;align-items:center;gap:9px;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#fff;border:none;border-radius:999px;padding:13px 26px;font:inherit;font-size:16.5px;font-weight:800;cursor:pointer;margin:8px 0 6px}
 .playbig[disabled]{opacity:.65;cursor:wait}
-#stAudio{width:100%;margin:10px 0 4px}
 .facts{width:100%;border-collapse:collapse;margin:8px 0}
 .facts td{padding:8px 10px;border-bottom:1px solid var(--line);font-size:15px}
 .facts td:first-child{color:var(--mut);width:34%}
@@ -176,6 +175,7 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
 .sim img,.sim .fb{width:34px;height:34px;border-radius:50%;object-fit:cover;flex:0 0 auto}
 .sim .fb{display:flex;align-items:center;justify-content:center;background:var(--card2);color:var(--acc);font-weight:800}
 .sim .sm{display:block;font-size:12px;color:var(--mut);font-weight:400}
+.sim .snm{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.3;min-width:0}
 </style>
 <script>
 (function(){
@@ -202,7 +202,7 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
 
 <main data-type="station" data-uuid="961f9f7f-0601-11e8-ae97-52543be04c81" data-cc="GB">
   <nav class="crumb" style="font-size:13px;color:var(--mut);margin-bottom:12px"><a href="../" data-en="Home" data-ar="الرئيسية">Home</a> › <a href="../countries/the-united-kingdom-of-great-britain-and-northern-ireland.html">The United Kingdom Of Great Britain And Northern Ireland</a> › <span>Jazz London Radio</span></nav>
-  <div class="navrow" style="display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px"><a class="btn" href="../countries/the-united-kingdom-of-great-britain-and-northern-ireland.html" onclick="if(window.history.length>1){history.back();return false;}" data-en="&larr; Back" data-ar="&rarr; رجوع">&larr; Back</a></div>
+  <div class="navrow" style="display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px"><a class="btn" href="../countries/the-united-kingdom-of-great-britain-and-northern-ireland.html" onclick="if(document.referrer&&document.referrer.indexOf(location.origin)===0&&history.length>1){history.back();return false;}" data-en="&larr; Back" data-ar="&rarr; رجوع">&larr; Back</a></div>
 
   <div class="sthead">
     <img src="https://www.jazzlondonradio.com/images/favicon.ico" alt="Jazz London Radio logo" loading="lazy">
@@ -213,14 +213,13 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
   </div>
 
   <button class="playbig" id="playBtn" data-en="▶ Listen live" data-ar="▶ استمع مباشرة">▶ Listen live</button>
-  <audio id="stAudio" controls preload="none" src="https://radio.canstream.co.uk:8075/live.mp3"></audio>
   <p class="stmeta" data-en="Free in your browser — no app, no sign-up. If the stream is silent, the station may be briefly off air; try again in a moment."
      data-ar="مجاناً من متصفحك — بلا تطبيق وبلا تسجيل. إن كان البث صامتاً فقد تكون المحطة متوقفة لحظياً؛ أعد المحاولة بعد قليل.">Free in your browser — no app, no sign-up.</p>
 
   <div class="sec">
     <h2 data-en="About Jazz London Radio" data-ar="عن Jazz London Radio">About Jazz London Radio</h2>
-    <div class="lang-en" id="inEn"><p>Jazz London Radio is a radio station from The United Kingdom Of Great Britain And Northern Ireland. It streams live online, with a mix of jazz. Listeners tune in throughout the day, and the station has collected 12705 votes from the LiveRadio directory community.</p><p>Press play to listen to Jazz London Radio live, free in your browser — no app and no account needed. The stream runs at 256 kbps MP3. Below you will find similar stations and the full list of radio stations from The United Kingdom Of Great Britain And Northern Ireland.</p></div>
-    <div class="lang-ar" id="inAr"><p>Jazz London Radio محطة إذاعية من المملكة المتحدة، تبث مباشرة عبر الإنترنت، وتقدّم مزيجاً من: jazz. يتابعها المستمعون على مدار اليوم، وقد جمعت 12705 صوتاً من مجتمع دليل LiveRadio.</p><p>اضغط زر التشغيل للاستماع إلى Jazz London Radio مباشرة، مجاناً من متصفحك — بلا تطبيق وبلا حساب. يعمل البث بجودة 256 kbps MP3. وفي الأسفل محطات مشابهة والقائمة الكاملة لمحطات المملكة المتحدة.</p></div>
+    <div class="lang-en" id="inEn"><p>Jazz London Radio is a radio station from The United Kingdom Of Great Britain And Northern Ireland. It streams live online, with a mix of jazz. Listeners tune in throughout the day, and the station has collected 12706 votes from the LiveRadio directory community.</p><p>Press play to listen to Jazz London Radio live, free in your browser — no app and no account needed. The stream runs at 256 kbps MP3. Below you will find similar stations and the full list of radio stations from The United Kingdom Of Great Britain And Northern Ireland.</p></div>
+    <div class="lang-ar" id="inAr"><p>Jazz London Radio محطة إذاعية من المملكة المتحدة، تبث مباشرة عبر الإنترنت، وتقدّم مزيجاً من: jazz. يتابعها المستمعون على مدار اليوم، وقد جمعت 12706 صوتاً من مجتمع دليل LiveRadio.</p><p>اضغط زر التشغيل للاستماع إلى Jazz London Radio مباشرة، مجاناً من متصفحك — بلا تطبيق وبلا حساب. يعمل البث بجودة 256 kbps MP3. وفي الأسفل محطات مشابهة والقائمة الكاملة لمحطات المملكة المتحدة.</p></div>
   </div>
 
   <div class="sec">
@@ -230,14 +229,14 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
       <tr><td data-en="Language" data-ar="اللغة">Language</td><td>—</td></tr>
       <tr><td data-en="Genres" data-ar="الأنواع">Genres</td><td>jazz</td></tr>
       <tr><td data-en="Quality" data-ar="الجودة">Quality</td><td>256 kbps · MP3</td></tr>
-      <tr><td data-en="Listener votes" data-ar="أصوات المستمعين">Listener votes</td><td>12705</td></tr>
+      <tr><td data-en="Listener votes" data-ar="أصوات المستمعين">Listener votes</td><td>12706</td></tr>
       <tr><td data-en="Website" data-ar="الموقع الرسمي">Website</td><td><a href="http://www.jazzlondonradio.com/" target="_blank" rel="noopener nofollow">www.jazzlondonradio.com</a></td></tr>
     </table>
   </div>
 
   <div class="sec" id="simSec">
     <h2 data-en="Similar stations" data-ar="محطات مشابهة">Similar stations</h2>
-    <div class="simgrid"><a class="sim" href="heart-80s-c4077677.html"><img loading="lazy" src="https://www.heart.co.uk/assets_v4r/heart/img/favicon-196x196.png" alt=""><span>Heart 80s<span class="sm">🇬🇧 The United Kingdom Of Great Britain And Northern Ireland</span></span></a><a class="sim" href="bbc-world-service-598c4d0e.html"><img loading="lazy" src="https://rmp.files.bbci.co.uk/rmp-shared-assets/1.4.0/img/network-logos/national/bbc_world_service_colour.svg" alt=""><span>BBC World Service<span class="sm">🇬🇧 The United Kingdom Of Great Britain And Northern Ireland</span></span></a><a class="sim" href="capital-the-uk-s-no-1-hit-music-station-4ad5bdc7.html"><img loading="lazy" src="https://cdn-profiles.tunein.com/s241396/images/logod.jpg" alt=""><span> CAPITAL - The UK's No.1 Hit Music Station<span class="sm">🇬🇧 The United Kingdom Of Great Britain And Northern Ireland</span></span></a><a class="sim" href="lbc-radio-9614bbb6.html"><span class="fb">L</span><span>LBC Radio<span class="sm">🇬🇧 The United Kingdom Of Great Britain And Northern Ireland</span></span></a><a class="sim" href="bbc-radio-4-19621204.html"><img loading="lazy" src="https://sounds.files.bbci.co.uk/3.7.0/networks/bbc_radio_four/colour_default.svg" alt=""><span>BBC Radio 4<span class="sm">🇬🇧 The United Kingdom Of Great Britain And Northern Ireland</span></span></a><a class="sim" href="bbc-radio-6-music-1c6dcd6f.html"><img loading="lazy" src="https://de8as167a043l.cloudfront.net/styles/images/logosplus/120x120xBBCR6.png" alt=""><span>BBC Radio 6 Music<span class="sm">🇬🇧 The United Kingdom Of Great Britain And Northern Ireland</span></span></a></div>
+    <div class="simgrid"><a class="sim" href="heart-80s-c4077677.html" title="Heart 80s"><img loading="lazy" src="https://www.heart.co.uk/assets_v4r/heart/img/favicon-196x196.png" alt=""><span class="snm">Heart 80s<span class="sm">🇬🇧 The United Kingdom Of Great Britain And Northern Ireland</span></span></a><a class="sim" href="bbc-world-service-598c4d0e.html" title="BBC World Service"><img loading="lazy" src="https://rmp.files.bbci.co.uk/rmp-shared-assets/1.4.0/img/network-logos/national/bbc_world_service_colour.svg" alt=""><span class="snm">BBC World Service<span class="sm">🇬🇧 The United Kingdom Of Great Britain And Northern Ireland</span></span></a><a class="sim" href="capital-the-uk-s-no-1-hit-music-station-4ad5bdc7.html" title=" CAPITAL - The UK's No.1 Hit Music Station"><img loading="lazy" src="https://cdn-profiles.tunein.com/s241396/images/logod.jpg" alt=""><span class="snm">CAPITAL - The UK's No.1 Hit Music Station<span class="sm">🇬🇧 The United Kingdom Of Great Britain And Northern Ireland</span></span></a><a class="sim" href="lbc-radio-9614bbb6.html" title="LBC Radio"><span class="fb">L</span><span class="snm">LBC Radio<span class="sm">🇬🇧 The United Kingdom Of Great Britain And Northern Ireland</span></span></a><a class="sim" href="bbc-radio-4-19621204.html" title="BBC Radio 4"><img loading="lazy" src="https://sounds.files.bbci.co.uk/3.7.0/networks/bbc_radio_four/colour_default.svg" alt=""><span class="snm">BBC Radio 4<span class="sm">🇬🇧 The United Kingdom Of Great Britain And Northern Ireland</span></span></a><a class="sim" href="bbc-radio-6-music-1c6dcd6f.html" title="BBC Radio 6 Music"><img loading="lazy" src="https://de8as167a043l.cloudfront.net/styles/images/logosplus/120x120xBBCR6.png" alt=""><span class="snm">BBC Radio 6 Music<span class="sm">🇬🇧 The United Kingdom Of Great Britain And Northern Ireland</span></span></a></div>
     <p style="margin-top:14px"><a href="../countries/the-united-kingdom-of-great-britain-and-northern-ireland.html" data-en="All radio stations from The United Kingdom Of Great Britain And Northern Ireland →" data-ar="كل محطات المملكة المتحدة ←">All radio stations from The United Kingdom Of Great Britain And Northern Ireland →</a></p>
   </div>
 </main>
@@ -278,14 +277,10 @@ function apply(){
 document.getElementById('langBtn').onclick=function(){lang=lang==='en'?'ar':'en';apply();};
 apply();
 (function(){
-  var b=document.getElementById('playBtn'),au=document.getElementById('stAudio');
-  if(!b||!au)return;
-  b.onclick=function(){
-    if(au.paused){b.disabled=true;b.textContent=(lang==='ar'?'… جارٍ الاتصال':'… Connecting');
-      au.play().then(function(){b.style.display='none';}).catch(function(){b.disabled=false;b.textContent=(lang==='ar'?'▶ استمع مباشرة':'▶ Listen live');});
-    }
-  };
-  au.addEventListener('playing',function(){b.style.display='none';});
+  /* مشغّل واحد فقط: مشغّل التطبيق في الصفحة الرئيسية — نمرّر المحطة إليه عبر #s= كما تفعل صفحات الدول */
+  var b=document.getElementById('playBtn');
+  if(!b)return;
+  b.onclick=function(){location.href='../#s=961f9f7f-0601-11e8-ae97-52543be04c81';};
 })();
 </script>
 <script src="/ticker.js" defer></script>

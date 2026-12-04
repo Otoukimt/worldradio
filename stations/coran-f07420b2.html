@@ -167,7 +167,6 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
 .stmeta{color:var(--mut);font-size:14.5px;line-height:1.7}
 .playbig{display:inline-flex;align-items:center;gap:9px;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#fff;border:none;border-radius:999px;padding:13px 26px;font:inherit;font-size:16.5px;font-weight:800;cursor:pointer;margin:8px 0 6px}
 .playbig[disabled]{opacity:.65;cursor:wait}
-#stAudio{width:100%;margin:10px 0 4px}
 .facts{width:100%;border-collapse:collapse;margin:8px 0}
 .facts td{padding:8px 10px;border-bottom:1px solid var(--line);font-size:15px}
 .facts td:first-child{color:var(--mut);width:34%}
@@ -176,6 +175,7 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
 .sim img,.sim .fb{width:34px;height:34px;border-radius:50%;object-fit:cover;flex:0 0 auto}
 .sim .fb{display:flex;align-items:center;justify-content:center;background:var(--card2);color:var(--acc);font-weight:800}
 .sim .sm{display:block;font-size:12px;color:var(--mut);font-weight:400}
+.sim .snm{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.3;min-width:0}
 </style>
 <script>
 (function(){
@@ -202,7 +202,7 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
 
 <main data-type="station" data-uuid="f07420b2-244c-45fd-aa5a-321f4dbf8df6" data-cc="DZ">
   <nav class="crumb" style="font-size:13px;color:var(--mut);margin-bottom:12px"><a href="../" data-en="Home" data-ar="الرئيسية">Home</a> › <a href="../countries/algeria.html">Algeria</a> › <span>Coran القرآن الكريم</span></nav>
-  <div class="navrow" style="display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px"><a class="btn" href="../countries/algeria.html" onclick="if(window.history.length>1){history.back();return false;}" data-en="&larr; Back" data-ar="&rarr; رجوع">&larr; Back</a></div>
+  <div class="navrow" style="display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px"><a class="btn" href="../countries/algeria.html" onclick="if(document.referrer&&document.referrer.indexOf(location.origin)===0&&history.length>1){history.back();return false;}" data-en="&larr; Back" data-ar="&rarr; رجوع">&larr; Back</a></div>
 
   <div class="sthead">
     <img src="https://my.radioalgerie.dz/sites/default/files/styles/d02/public/2021-09/coran.png" alt="Coran القرآن الكريم logo" loading="lazy">
@@ -213,14 +213,13 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
   </div>
 
   <button class="playbig" id="playBtn" data-en="▶ Listen live" data-ar="▶ استمع مباشرة">▶ Listen live</button>
-  <audio id="stAudio" controls preload="none" src="https://webradio1.tda.dz:8001/Coran_64K.mp3"></audio>
   <p class="stmeta" data-en="Free in your browser — no app, no sign-up. If the stream is silent, the station may be briefly off air; try again in a moment."
      data-ar="مجاناً من متصفحك — بلا تطبيق وبلا تسجيل. إن كان البث صامتاً فقد تكون المحطة متوقفة لحظياً؛ أعد المحاولة بعد قليل.">Free in your browser — no app, no sign-up.</p>
 
   <div class="sec">
     <h2 data-en="About Coran القرآن الكريم" data-ar="عن Coran القرآن الكريم">About Coran القرآن الكريم</h2>
-    <div class="lang-en" id="inEn"><p>Coran القرآن الكريم is a radio station from Algeria. It streams live online, with a mix of coran, news, religion, broadcasting in Arabic. Listeners tune in throughout the day, and the station has collected 350 votes from the LiveRadio directory community.</p><p>Press play to listen to Coran القرآن الكريم live, free in your browser — no app and no account needed. The stream runs at 64 kbps MP3. Below you will find similar stations and the full list of radio stations from Algeria.</p></div>
-    <div class="lang-ar" id="inAr"><p>Coran القرآن الكريم محطة إذاعية من الجزائر، تبث مباشرة عبر الإنترنت، وتقدّم مزيجاً من: coran, news, religion، وتبث بـArabic. يتابعها المستمعون على مدار اليوم، وقد جمعت 350 صوتاً من مجتمع دليل LiveRadio.</p><p>اضغط زر التشغيل للاستماع إلى Coran القرآن الكريم مباشرة، مجاناً من متصفحك — بلا تطبيق وبلا حساب. يعمل البث بجودة 64 kbps MP3. وفي الأسفل محطات مشابهة والقائمة الكاملة لمحطات الجزائر.</p></div>
+    <div class="lang-en" id="inEn"><p>Coran القرآن الكريم is a radio station from Algeria. It streams live online, with a mix of coran, news, religion, broadcasting in Arabic. Listeners tune in throughout the day, and the station has collected 351 votes from the LiveRadio directory community.</p><p>Press play to listen to Coran القرآن الكريم live, free in your browser — no app and no account needed. The stream runs at 64 kbps MP3. Below you will find similar stations and the full list of radio stations from Algeria.</p></div>
+    <div class="lang-ar" id="inAr"><p>Coran القرآن الكريم محطة إذاعية من الجزائر، تبث مباشرة عبر الإنترنت، وتقدّم مزيجاً من: coran, news, religion، وتبث بـArabic. يتابعها المستمعون على مدار اليوم، وقد جمعت 351 صوتاً من مجتمع دليل LiveRadio.</p><p>اضغط زر التشغيل للاستماع إلى Coran القرآن الكريم مباشرة، مجاناً من متصفحك — بلا تطبيق وبلا حساب. يعمل البث بجودة 64 kbps MP3. وفي الأسفل محطات مشابهة والقائمة الكاملة لمحطات الجزائر.</p></div>
   </div>
 
   <div class="sec">
@@ -230,14 +229,14 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
       <tr><td data-en="Language" data-ar="اللغة">Language</td><td>Arabic</td></tr>
       <tr><td data-en="Genres" data-ar="الأنواع">Genres</td><td>coran · news · religion</td></tr>
       <tr><td data-en="Quality" data-ar="الجودة">Quality</td><td>64 kbps · MP3</td></tr>
-      <tr><td data-en="Listener votes" data-ar="أصوات المستمعين">Listener votes</td><td>350</td></tr>
+      <tr><td data-en="Listener votes" data-ar="أصوات المستمعين">Listener votes</td><td>351</td></tr>
       <tr><td data-en="Website" data-ar="الموقع الرسمي">Website</td><td><a href="https://my.radioalgerie.dz/fr/coran" target="_blank" rel="noopener nofollow">my.radioalgerie.dz/fr/coran</a></td></tr>
     </table>
   </div>
 
   <div class="sec" id="simSec">
     <h2 data-en="Similar stations" data-ar="محطات مشابهة">Similar stations</h2>
-    <div class="simgrid"><a class="sim" href="station-a2c020ae.html"><span class="fb">ا</span><span>اذاعة القرآن الكريم<span class="sm">🇩🇿 Algeria</span></span></a><a class="sim" href="hits-1-algerie-f2d01650.html"><span class="fb">H</span><span>Hits 1 Algérie<span class="sm">🇩🇿 Algeria</span></span></a><a class="sim" href="jil-fm-ed186ea7.html"><img loading="lazy" src="https://my.radioalgerie.dz/sites/default/files/styles/d02/public/2021-09/jilfm.png" alt=""><span>Jil FM<span class="sm">🇩🇿 Algeria</span></span></a><a class="sim" href="el-bahdja-05fb8b90.html"><img loading="lazy" src="https://my.radioalgerie.dz/sites/default/files/styles/d02/public/2021-10/Logo-Bahdja.png" alt=""><span>El Bahdja - الجزائر العاصمة<span class="sm">🇩🇿 Algeria</span></span></a></div>
+    <div class="simgrid"><a class="sim" href="hits-1-algerie-f2d01650.html" title="Hits 1 Algérie"><span class="fb">H</span><span class="snm">Hits 1 Algérie<span class="sm">🇩🇿 Algeria</span></span></a><a class="sim" href="station-a2c020ae.html" title="اذاعة القرآن الكريم"><span class="fb">ا</span><span class="snm">اذاعة القرآن الكريم<span class="sm">🇩🇿 Algeria</span></span></a><a class="sim" href="jil-fm-ed186ea7.html" title="Jil FM"><img loading="lazy" src="https://my.radioalgerie.dz/sites/default/files/styles/d02/public/2021-09/jilfm.png" alt=""><span class="snm">Jil FM<span class="sm">🇩🇿 Algeria</span></span></a><a class="sim" href="el-bahdja-05fb8b90.html" title="El Bahdja - الجزائر العاصمة"><img loading="lazy" src="https://my.radioalgerie.dz/sites/default/files/styles/d02/public/2021-10/Logo-Bahdja.png" alt=""><span class="snm">El Bahdja - الجزائر العاصمة<span class="sm">🇩🇿 Algeria</span></span></a></div>
     <p style="margin-top:14px"><a href="../countries/algeria.html" data-en="All radio stations from Algeria →" data-ar="كل محطات الجزائر ←">All radio stations from Algeria →</a></p>
   </div>
 </main>
@@ -278,14 +277,10 @@ function apply(){
 document.getElementById('langBtn').onclick=function(){lang=lang==='en'?'ar':'en';apply();};
 apply();
 (function(){
-  var b=document.getElementById('playBtn'),au=document.getElementById('stAudio');
-  if(!b||!au)return;
-  b.onclick=function(){
-    if(au.paused){b.disabled=true;b.textContent=(lang==='ar'?'… جارٍ الاتصال':'… Connecting');
-      au.play().then(function(){b.style.display='none';}).catch(function(){b.disabled=false;b.textContent=(lang==='ar'?'▶ استمع مباشرة':'▶ Listen live');});
-    }
-  };
-  au.addEventListener('playing',function(){b.style.display='none';});
+  /* مشغّل واحد فقط: مشغّل التطبيق في الصفحة الرئيسية — نمرّر المحطة إليه عبر #s= كما تفعل صفحات الدول */
+  var b=document.getElementById('playBtn');
+  if(!b)return;
+  b.onclick=function(){location.href='../#s=f07420b2-244c-45fd-aa5a-321f4dbf8df6';};
 })();
 </script>
 <script src="/ticker.js" defer></script>

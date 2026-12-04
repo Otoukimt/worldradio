@@ -167,7 +167,6 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
 .stmeta{color:var(--mut);font-size:14.5px;line-height:1.7}
 .playbig{display:inline-flex;align-items:center;gap:9px;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#fff;border:none;border-radius:999px;padding:13px 26px;font:inherit;font-size:16.5px;font-weight:800;cursor:pointer;margin:8px 0 6px}
 .playbig[disabled]{opacity:.65;cursor:wait}
-#stAudio{width:100%;margin:10px 0 4px}
 .facts{width:100%;border-collapse:collapse;margin:8px 0}
 .facts td{padding:8px 10px;border-bottom:1px solid var(--line);font-size:15px}
 .facts td:first-child{color:var(--mut);width:34%}
@@ -176,6 +175,7 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
 .sim img,.sim .fb{width:34px;height:34px;border-radius:50%;object-fit:cover;flex:0 0 auto}
 .sim .fb{display:flex;align-items:center;justify-content:center;background:var(--card2);color:var(--acc);font-weight:800}
 .sim .sm{display:block;font-size:12px;color:var(--mut);font-weight:400}
+.sim .snm{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.3;min-width:0}
 </style>
 <script>
 (function(){
@@ -202,7 +202,7 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
 
 <main data-type="station" data-uuid="962e7e22-0601-11e8-ae97-52543be04c81" data-cc="NL">
   <nav class="crumb" style="font-size:13px;color:var(--mut);margin-bottom:12px"><a href="../" data-en="Home" data-ar="الرئيسية">Home</a> › <a href="../countries/the-netherlands.html">The Netherlands</a> › <span>SLAM!</span></nav>
-  <div class="navrow" style="display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px"><a class="btn" href="../countries/the-netherlands.html" onclick="if(window.history.length>1){history.back();return false;}" data-en="&larr; Back" data-ar="&rarr; رجوع">&larr; Back</a></div>
+  <div class="navrow" style="display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px"><a class="btn" href="../countries/the-netherlands.html" onclick="if(document.referrer&&document.referrer.indexOf(location.origin)===0&&history.length>1){history.back();return false;}" data-en="&larr; Back" data-ar="&rarr; رجوع">&larr; Back</a></div>
 
   <div class="sthead">
     <img src="https://www.slam.nl/favicon.ico" alt="SLAM! logo" loading="lazy">
@@ -213,14 +213,13 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
   </div>
 
   <button class="playbig" id="playBtn" data-en="▶ Listen live" data-ar="▶ استمع مباشرة">▶ Listen live</button>
-  <audio id="stAudio" controls preload="none" src="https://stream.slam.nl/slam"></audio>
   <p class="stmeta" data-en="Free in your browser — no app, no sign-up. If the stream is silent, the station may be briefly off air; try again in a moment."
      data-ar="مجاناً من متصفحك — بلا تطبيق وبلا تسجيل. إن كان البث صامتاً فقد تكون المحطة متوقفة لحظياً؛ أعد المحاولة بعد قليل.">Free in your browser — no app, no sign-up.</p>
 
   <div class="sec">
     <h2 data-en="About SLAM!" data-ar="عن SLAM!">About SLAM!</h2>
-    <div class="lang-en" id="inEn"><p>SLAM! is a radio station from The Netherlands. It streams live online, with a mix of dance, electro, house, broadcasting in Dutch. Listeners tune in throughout the day, and the station has collected 4564 votes from the LiveRadio directory community.</p><p>Press play to listen to SLAM! live, free in your browser — no app and no account needed. The stream runs at 128 kbps MP3. Below you will find similar stations and the full list of radio stations from The Netherlands.</p></div>
-    <div class="lang-ar" id="inAr"><p>SLAM! محطة إذاعية من هولندا، تبث مباشرة عبر الإنترنت، وتقدّم مزيجاً من: dance, electro, house، وتبث بـDutch. يتابعها المستمعون على مدار اليوم، وقد جمعت 4564 صوتاً من مجتمع دليل LiveRadio.</p><p>اضغط زر التشغيل للاستماع إلى SLAM! مباشرة، مجاناً من متصفحك — بلا تطبيق وبلا حساب. يعمل البث بجودة 128 kbps MP3. وفي الأسفل محطات مشابهة والقائمة الكاملة لمحطات هولندا.</p></div>
+    <div class="lang-en" id="inEn"><p>SLAM! is a radio station from The Netherlands. It streams live online, with a mix of dance, electro, house, broadcasting in Dutch. Listeners tune in throughout the day, and the station has collected 4565 votes from the LiveRadio directory community.</p><p>Press play to listen to SLAM! live, free in your browser — no app and no account needed. The stream runs at 128 kbps MP3. Below you will find similar stations and the full list of radio stations from The Netherlands.</p></div>
+    <div class="lang-ar" id="inAr"><p>SLAM! محطة إذاعية من هولندا، تبث مباشرة عبر الإنترنت، وتقدّم مزيجاً من: dance, electro, house، وتبث بـDutch. يتابعها المستمعون على مدار اليوم، وقد جمعت 4565 صوتاً من مجتمع دليل LiveRadio.</p><p>اضغط زر التشغيل للاستماع إلى SLAM! مباشرة، مجاناً من متصفحك — بلا تطبيق وبلا حساب. يعمل البث بجودة 128 kbps MP3. وفي الأسفل محطات مشابهة والقائمة الكاملة لمحطات هولندا.</p></div>
   </div>
 
   <div class="sec">
@@ -230,14 +229,14 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
       <tr><td data-en="Language" data-ar="اللغة">Language</td><td>Dutch</td></tr>
       <tr><td data-en="Genres" data-ar="الأنواع">Genres</td><td>dance · electro · house · pop</td></tr>
       <tr><td data-en="Quality" data-ar="الجودة">Quality</td><td>128 kbps · MP3</td></tr>
-      <tr><td data-en="Listener votes" data-ar="أصوات المستمعين">Listener votes</td><td>4564</td></tr>
+      <tr><td data-en="Listener votes" data-ar="أصوات المستمعين">Listener votes</td><td>4565</td></tr>
       <tr><td data-en="Website" data-ar="الموقع الرسمي">Website</td><td><a href="https://www.slam.nl/" target="_blank" rel="noopener nofollow">www.slam.nl</a></td></tr>
     </table>
   </div>
 
   <div class="sec" id="simSec">
     <h2 data-en="Similar stations" data-ar="محطات مشابهة">Similar stations</h2>
-    <div class="simgrid"><a class="sim" href="christmas-hits-radio-nl-bd561f63.html"><span class="fb">C</span><span>Christmas Hits Radio NL<span class="sm">🇳🇱 The Netherlands</span></span></a><a class="sim" href="radio-538-fd059cc5.html"><img loading="lazy" src="https://www.538.nl/favicon.ico" alt=""><span>Radio 538<span class="sm">🇳🇱 The Netherlands</span></span></a><a class="sim" href="intense-radio-we-love-dance-256k-af6f51b1.html"><img loading="lazy" src="https://www.intenseradio.net/wp-content/uploads/2023/09/intense-radio-vierkant-4d-2026.jpg" alt=""><span>Intense Radio - We love Dance 256K<span class="sm">🇳🇱 The Netherlands</span></span></a><a class="sim" href="npo-radio-1-962894ff.html"><span class="fb">N</span><span>NPO Radio 1<span class="sm">🇳🇱 The Netherlands</span></span></a><a class="sim" href="npo-radio-2-961e3b9a.html"><span class="fb">N</span><span>NPO Radio 2<span class="sm">🇳🇱 The Netherlands</span></span></a><a class="sim" href="sky-radio-christmas-961f1bea.html"><span class="fb">S</span><span>Sky Radio Christmas<span class="sm">🇳🇱 The Netherlands</span></span></a></div>
+    <div class="simgrid"><a class="sim" href="christmas-hits-radio-nl-bd561f63.html" title="Christmas Hits Radio NL"><span class="fb">C</span><span class="snm">Christmas Hits Radio NL<span class="sm">🇳🇱 The Netherlands</span></span></a><a class="sim" href="radio-538-fd059cc5.html" title="Radio 538"><img loading="lazy" src="https://www.538.nl/favicon.ico" alt=""><span class="snm">Radio 538<span class="sm">🇳🇱 The Netherlands</span></span></a><a class="sim" href="intense-radio-we-love-dance-256k-af6f51b1.html" title="Intense Radio - We love Dance 256K"><img loading="lazy" src="https://www.intenseradio.net/wp-content/uploads/2023/09/intense-radio-vierkant-4d-2026.jpg" alt=""><span class="snm">Intense Radio - We love Dance 256K<span class="sm">🇳🇱 The Netherlands</span></span></a><a class="sim" href="npo-radio-1-962894ff.html" title="NPO Radio 1"><span class="fb">N</span><span class="snm">NPO Radio 1<span class="sm">🇳🇱 The Netherlands</span></span></a><a class="sim" href="npo-radio-2-961e3b9a.html" title="NPO Radio 2"><span class="fb">N</span><span class="snm">NPO Radio 2<span class="sm">🇳🇱 The Netherlands</span></span></a><a class="sim" href="sky-radio-christmas-961f1bea.html" title="Sky Radio Christmas"><span class="fb">S</span><span class="snm">Sky Radio Christmas<span class="sm">🇳🇱 The Netherlands</span></span></a></div>
     <p style="margin-top:14px"><a href="../countries/the-netherlands.html" data-en="All radio stations from The Netherlands →" data-ar="كل محطات هولندا ←">All radio stations from The Netherlands →</a></p>
   </div>
 </main>
@@ -278,14 +277,10 @@ function apply(){
 document.getElementById('langBtn').onclick=function(){lang=lang==='en'?'ar':'en';apply();};
 apply();
 (function(){
-  var b=document.getElementById('playBtn'),au=document.getElementById('stAudio');
-  if(!b||!au)return;
-  b.onclick=function(){
-    if(au.paused){b.disabled=true;b.textContent=(lang==='ar'?'… جارٍ الاتصال':'… Connecting');
-      au.play().then(function(){b.style.display='none';}).catch(function(){b.disabled=false;b.textContent=(lang==='ar'?'▶ استمع مباشرة':'▶ Listen live');});
-    }
-  };
-  au.addEventListener('playing',function(){b.style.display='none';});
+  /* مشغّل واحد فقط: مشغّل التطبيق في الصفحة الرئيسية — نمرّر المحطة إليه عبر #s= كما تفعل صفحات الدول */
+  var b=document.getElementById('playBtn');
+  if(!b)return;
+  b.onclick=function(){location.href='../#s=962e7e22-0601-11e8-ae97-52543be04c81';};
 })();
 </script>
 <script src="/ticker.js" defer></script>

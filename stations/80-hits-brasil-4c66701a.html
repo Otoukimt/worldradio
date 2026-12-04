@@ -167,7 +167,6 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
 .stmeta{color:var(--mut);font-size:14.5px;line-height:1.7}
 .playbig{display:inline-flex;align-items:center;gap:9px;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#fff;border:none;border-radius:999px;padding:13px 26px;font:inherit;font-size:16.5px;font-weight:800;cursor:pointer;margin:8px 0 6px}
 .playbig[disabled]{opacity:.65;cursor:wait}
-#stAudio{width:100%;margin:10px 0 4px}
 .facts{width:100%;border-collapse:collapse;margin:8px 0}
 .facts td{padding:8px 10px;border-bottom:1px solid var(--line);font-size:15px}
 .facts td:first-child{color:var(--mut);width:34%}
@@ -176,6 +175,7 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
 .sim img,.sim .fb{width:34px;height:34px;border-radius:50%;object-fit:cover;flex:0 0 auto}
 .sim .fb{display:flex;align-items:center;justify-content:center;background:var(--card2);color:var(--acc);font-weight:800}
 .sim .sm{display:block;font-size:12px;color:var(--mut);font-weight:400}
+.sim .snm{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.3;min-width:0}
 </style>
 <script>
 (function(){
@@ -202,7 +202,7 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
 
 <main data-type="station" data-uuid="4c66701a-2486-421e-87c7-a53879b069c1" data-cc="BR">
   <nav class="crumb" style="font-size:13px;color:var(--mut);margin-bottom:12px"><a href="../" data-en="Home" data-ar="الرئيسية">Home</a> › <a href="../countries/brazil.html">Brazil</a> › <span>80 Hits Brasil</span></nav>
-  <div class="navrow" style="display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px"><a class="btn" href="../countries/brazil.html" onclick="if(window.history.length>1){history.back();return false;}" data-en="&larr; Back" data-ar="&rarr; رجوع">&larr; Back</a></div>
+  <div class="navrow" style="display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px"><a class="btn" href="../countries/brazil.html" onclick="if(document.referrer&&document.referrer.indexOf(location.origin)===0&&history.length>1){history.back();return false;}" data-en="&larr; Back" data-ar="&rarr; رجوع">&larr; Back</a></div>
 
   <div class="sthead">
     <img src="https://i.ibb.co/5x1yHdR0/LOGO2025.png" alt="80 Hits Brasil logo" loading="lazy">
@@ -213,7 +213,6 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
   </div>
 
   <button class="playbig" id="playBtn" data-en="▶ Listen live" data-ar="▶ استمع مباشرة">▶ Listen live</button>
-  <audio id="stAudio" controls preload="none" src="https://stm5.painelcast.com:7662/stream"></audio>
   <p class="stmeta" data-en="Free in your browser — no app, no sign-up. If the stream is silent, the station may be briefly off air; try again in a moment."
      data-ar="مجاناً من متصفحك — بلا تطبيق وبلا تسجيل. إن كان البث صامتاً فقد تكون المحطة متوقفة لحظياً؛ أعد المحاولة بعد قليل.">Free in your browser — no app, no sign-up.</p>
 
@@ -237,7 +236,7 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
 
   <div class="sec" id="simSec">
     <h2 data-en="Similar stations" data-ar="محطات مشابهة">Similar stations</h2>
-    <div class="simgrid"><a class="sim" href="radio-jovem-pan-100-9-fm-8e9b5ba4.html"><img loading="lazy" src="https://img.radios.com.br/radio/lg/radio8829_1708517690.png" alt=""><span>Rádio Jovem Pan 100.9 FM<span class="sm">🇧🇷 Brazil</span></span></a><a class="sim" href="smooth-jazz-lounge-ef07dbb2.html"><img loading="lazy" src="https://www.vip-radios.fm/favicon.ico" alt=""><span>Smooth Jazz Lounge<span class="sm">🇧🇷 Brazil</span></span></a><a class="sim" href="sertaneja-106-7-00bc4f1d.html"><img loading="lazy" src="https://assets.clubefm.com.br/uploads/site/logo/2/106-sertaneja-4fff3e1f118ab621432fa4d74136e042e86b6eedbabf561ded0dfd61123d980e.png" alt=""><span>Sertaneja 106.7<span class="sm">🇧🇷 Brazil</span></span></a><a class="sim" href="radio-mix-106-3-fm-3453d39d.html"><img loading="lazy" src="https://img.radios.com.br/radio/lg/radio13955_1720711597.png" alt=""><span>Rádio Mix 106.3 FM<span class="sm">🇧🇷 Brazil</span></span></a><a class="sim" href="antena-1-sao-paulo-sp-zyd823-94-7-mhz-fm-aac-963fa65f.html"><span class="fb">A</span><span>Antena 1 São Paulo, SP (ZYD823 94,7 MHz FM) [aac]<span class="sm">🇧🇷 Brazil</span></span></a><a class="sim" href="radio-studio-flashback-c064c241.html"><img loading="lazy" src="https://pbs.twimg.com/media/GE7jNgZWQAEcxNb?format=png&amp;name=240x240" alt=""><span>Rádio Studio Flashback<span class="sm">🇧🇷 Brazil</span></span></a></div>
+    <div class="simgrid"><a class="sim" href="radio-jovem-pan-100-9-fm-8e9b5ba4.html" title="Rádio Jovem Pan 100.9 FM"><img loading="lazy" src="https://img.radios.com.br/radio/lg/radio8829_1708517690.png" alt=""><span class="snm">Rádio Jovem Pan 100.9 FM<span class="sm">🇧🇷 Brazil</span></span></a><a class="sim" href="smooth-jazz-lounge-ef07dbb2.html" title="Smooth Jazz Lounge"><img loading="lazy" src="https://www.vip-radios.fm/favicon.ico" alt=""><span class="snm">Smooth Jazz Lounge<span class="sm">🇧🇷 Brazil</span></span></a><a class="sim" href="sertaneja-106-7-00bc4f1d.html" title="Sertaneja 106.7"><img loading="lazy" src="https://assets.clubefm.com.br/uploads/site/logo/2/106-sertaneja-4fff3e1f118ab621432fa4d74136e042e86b6eedbabf561ded0dfd61123d980e.png" alt=""><span class="snm">Sertaneja 106.7<span class="sm">🇧🇷 Brazil</span></span></a><a class="sim" href="antena-1-sao-paulo-sp-zyd823-94-7-mhz-fm-aac-963fa65f.html" title="Antena 1 São Paulo, SP (ZYD823 94,7 MHz FM) [aac]"><span class="fb">A</span><span class="snm">Antena 1 São Paulo, SP (ZYD823 94,7 MHz FM)…<span class="sm">🇧🇷 Brazil</span></span></a><a class="sim" href="radio-mix-106-3-fm-3453d39d.html" title="Rádio Mix 106.3 FM"><img loading="lazy" src="https://img.radios.com.br/radio/lg/radio13955_1720711597.png" alt=""><span class="snm">Rádio Mix 106.3 FM<span class="sm">🇧🇷 Brazil</span></span></a><a class="sim" href="radio-studio-flashback-c064c241.html" title="Rádio Studio Flashback"><img loading="lazy" src="https://pbs.twimg.com/media/GE7jNgZWQAEcxNb?format=png&amp;name=240x240" alt=""><span class="snm">Rádio Studio Flashback<span class="sm">🇧🇷 Brazil</span></span></a></div>
     <p style="margin-top:14px"><a href="../countries/brazil.html" data-en="All radio stations from Brazil →" data-ar="كل محطات البرازيل ←">All radio stations from Brazil →</a></p>
   </div>
 </main>
@@ -278,14 +277,10 @@ function apply(){
 document.getElementById('langBtn').onclick=function(){lang=lang==='en'?'ar':'en';apply();};
 apply();
 (function(){
-  var b=document.getElementById('playBtn'),au=document.getElementById('stAudio');
-  if(!b||!au)return;
-  b.onclick=function(){
-    if(au.paused){b.disabled=true;b.textContent=(lang==='ar'?'… جارٍ الاتصال':'… Connecting');
-      au.play().then(function(){b.style.display='none';}).catch(function(){b.disabled=false;b.textContent=(lang==='ar'?'▶ استمع مباشرة':'▶ Listen live');});
-    }
-  };
-  au.addEventListener('playing',function(){b.style.display='none';});
+  /* مشغّل واحد فقط: مشغّل التطبيق في الصفحة الرئيسية — نمرّر المحطة إليه عبر #s= كما تفعل صفحات الدول */
+  var b=document.getElementById('playBtn');
+  if(!b)return;
+  b.onclick=function(){location.href='../#s=4c66701a-2486-421e-87c7-a53879b069c1';};
 })();
 </script>
 <script src="/ticker.js" defer></script>

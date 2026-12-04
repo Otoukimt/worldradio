@@ -167,7 +167,6 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
 .stmeta{color:var(--mut);font-size:14.5px;line-height:1.7}
 .playbig{display:inline-flex;align-items:center;gap:9px;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#fff;border:none;border-radius:999px;padding:13px 26px;font:inherit;font-size:16.5px;font-weight:800;cursor:pointer;margin:8px 0 6px}
 .playbig[disabled]{opacity:.65;cursor:wait}
-#stAudio{width:100%;margin:10px 0 4px}
 .facts{width:100%;border-collapse:collapse;margin:8px 0}
 .facts td{padding:8px 10px;border-bottom:1px solid var(--line);font-size:15px}
 .facts td:first-child{color:var(--mut);width:34%}
@@ -176,6 +175,7 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
 .sim img,.sim .fb{width:34px;height:34px;border-radius:50%;object-fit:cover;flex:0 0 auto}
 .sim .fb{display:flex;align-items:center;justify-content:center;background:var(--card2);color:var(--acc);font-weight:800}
 .sim .sm{display:block;font-size:12px;color:var(--mut);font-weight:400}
+.sim .snm{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.3;min-width:0}
 </style>
 <script>
 (function(){
@@ -202,7 +202,7 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
 
 <main data-type="station" data-uuid="0d9fefee-774a-469c-9610-af4cf2615a38" data-cc="AU">
   <nav class="crumb" style="font-size:13px;color:var(--mut);margin-bottom:12px"><a href="../" data-en="Home" data-ar="الرئيسية">Home</a> › <a href="../countries/australia.html">Australia</a> › <span>80s 90s Super Pop Hits</span></nav>
-  <div class="navrow" style="display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px"><a class="btn" href="../countries/australia.html" onclick="if(window.history.length>1){history.back();return false;}" data-en="&larr; Back" data-ar="&rarr; رجوع">&larr; Back</a></div>
+  <div class="navrow" style="display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px"><a class="btn" href="../countries/australia.html" onclick="if(document.referrer&&document.referrer.indexOf(location.origin)===0&&history.length>1){history.back();return false;}" data-en="&larr; Back" data-ar="&rarr; رجوع">&larr; Back</a></div>
 
   <div class="sthead">
     <img src="https://cdn.mytuner.mobi/static/ctr/icons/App_192x192/au.png" alt="80s 90s Super Pop Hits logo" loading="lazy">
@@ -213,7 +213,6 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
   </div>
 
   <button class="playbig" id="playBtn" data-en="▶ Listen live" data-ar="▶ استمع مباشرة">▶ Listen live</button>
-  <audio id="stAudio" controls preload="none" src="https://s4.myradiostream.com:7344/listen.mp3?"></audio>
   <p class="stmeta" data-en="Free in your browser — no app, no sign-up. If the stream is silent, the station may be briefly off air; try again in a moment."
      data-ar="مجاناً من متصفحك — بلا تطبيق وبلا تسجيل. إن كان البث صامتاً فقد تكون المحطة متوقفة لحظياً؛ أعد المحاولة بعد قليل.">Free in your browser — no app, no sign-up.</p>
 
@@ -237,7 +236,7 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
 
   <div class="sec" id="simSec">
     <h2 data-en="Similar stations" data-ar="محطات مشابهة">Similar stations</h2>
-    <div class="simgrid"><a class="sim" href="sky-news-australia-radio-1653b791.html"><img loading="lazy" src="https://raw.githubusercontent.com/AusIPTV/IPTVLogos/master/SKY_News_Australia_logo.png" alt=""><span> Sky News Australia Radio<span class="sm">🇦🇺 Australia</span></span></a><a class="sim" href="heart-80s-c4077677.html"><img loading="lazy" src="https://www.heart.co.uk/assets_v4r/heart/img/favicon-196x196.png" alt=""><span>Heart 80s<span class="sm">🇬🇧 The United Kingdom Of Great Britain And Northern Ireland</span></span></a><a class="sim" href="power-pop-fb1fd397.html"><img loading="lazy" src="https://www.powerapp.com.tr/i/favicov2/apple-icon-120x120.png?v=817" alt=""><span>Power POP<span class="sm">🇹🇷 Türkiye</span></span></a><a class="sim" href="80s80s-radio-1b762b21.html"><img loading="lazy" src="https://upload.80s80s.de/production/static/1697296555757/icons/icon_512.ewwAEi8A30w.png" alt=""><span>80s80s Radio<span class="sm">🇩🇪 Germany</span></span></a><a class="sim" href="rdmix-classic-rock-70s-80s-90s-7afae7e3.html"><img loading="lazy" src="https://static.wixstatic.com/media/f361b3_1bad7e5fb9a54196b2ac2c2fe71d6e4f~mv2.jpg" alt=""><span> # RdMix Classic Rock 70s 80s 90s<span class="sm">🇨🇦 Canada</span></span></a><a class="sim" href="977-80s-961b7325.html"><span class="fb">.</span><span>.977 80s<span class="sm">🇺🇸 The United States Of America</span></span></a></div>
+    <div class="simgrid"><a class="sim" href="sky-news-australia-radio-1653b791.html" title=" Sky News Australia Radio"><img loading="lazy" src="https://raw.githubusercontent.com/AusIPTV/IPTVLogos/master/SKY_News_Australia_logo.png" alt=""><span class="snm">Sky News Australia Radio<span class="sm">🇦🇺 Australia</span></span></a><a class="sim" href="heart-80s-c4077677.html" title="Heart 80s"><img loading="lazy" src="https://www.heart.co.uk/assets_v4r/heart/img/favicon-196x196.png" alt=""><span class="snm">Heart 80s<span class="sm">🇬🇧 The United Kingdom Of Great Britain And Northern Ireland</span></span></a><a class="sim" href="power-pop-fb1fd397.html" title="Power POP"><img loading="lazy" src="https://www.powerapp.com.tr/i/favicov2/apple-icon-120x120.png?v=817" alt=""><span class="snm">Power POP<span class="sm">🇹🇷 Türkiye</span></span></a><a class="sim" href="80s80s-radio-1b762b21.html" title="80s80s Radio"><img loading="lazy" src="https://upload.80s80s.de/production/static/1697296555757/icons/icon_512.ewwAEi8A30w.png" alt=""><span class="snm">80s80s Radio<span class="sm">🇩🇪 Germany</span></span></a><a class="sim" href="rdmix-classic-rock-70s-80s-90s-7afae7e3.html" title=" # RdMix Classic Rock 70s 80s 90s"><img loading="lazy" src="https://static.wixstatic.com/media/f361b3_1bad7e5fb9a54196b2ac2c2fe71d6e4f~mv2.jpg" alt=""><span class="snm"># RdMix Classic Rock 70s 80s 90s<span class="sm">🇨🇦 Canada</span></span></a><a class="sim" href="977-80s-961b7325.html" title=".977 80s"><span class="fb">.</span><span class="snm">.977 80s<span class="sm">🇺🇸 The United States Of America</span></span></a></div>
     <p style="margin-top:14px"><a href="../countries/australia.html" data-en="All radio stations from Australia →" data-ar="كل محطات أستراليا ←">All radio stations from Australia →</a></p>
   </div>
 </main>
@@ -278,14 +277,10 @@ function apply(){
 document.getElementById('langBtn').onclick=function(){lang=lang==='en'?'ar':'en';apply();};
 apply();
 (function(){
-  var b=document.getElementById('playBtn'),au=document.getElementById('stAudio');
-  if(!b||!au)return;
-  b.onclick=function(){
-    if(au.paused){b.disabled=true;b.textContent=(lang==='ar'?'… جارٍ الاتصال':'… Connecting');
-      au.play().then(function(){b.style.display='none';}).catch(function(){b.disabled=false;b.textContent=(lang==='ar'?'▶ استمع مباشرة':'▶ Listen live');});
-    }
-  };
-  au.addEventListener('playing',function(){b.style.display='none';});
+  /* مشغّل واحد فقط: مشغّل التطبيق في الصفحة الرئيسية — نمرّر المحطة إليه عبر #s= كما تفعل صفحات الدول */
+  var b=document.getElementById('playBtn');
+  if(!b)return;
+  b.onclick=function(){location.href='../#s=0d9fefee-774a-469c-9610-af4cf2615a38';};
 })();
 </script>
 <script src="/ticker.js" defer></script>

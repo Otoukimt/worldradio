@@ -167,7 +167,6 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
 .stmeta{color:var(--mut);font-size:14.5px;line-height:1.7}
 .playbig{display:inline-flex;align-items:center;gap:9px;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#fff;border:none;border-radius:999px;padding:13px 26px;font:inherit;font-size:16.5px;font-weight:800;cursor:pointer;margin:8px 0 6px}
 .playbig[disabled]{opacity:.65;cursor:wait}
-#stAudio{width:100%;margin:10px 0 4px}
 .facts{width:100%;border-collapse:collapse;margin:8px 0}
 .facts td{padding:8px 10px;border-bottom:1px solid var(--line);font-size:15px}
 .facts td:first-child{color:var(--mut);width:34%}
@@ -176,6 +175,7 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
 .sim img,.sim .fb{width:34px;height:34px;border-radius:50%;object-fit:cover;flex:0 0 auto}
 .sim .fb{display:flex;align-items:center;justify-content:center;background:var(--card2);color:var(--acc);font-weight:800}
 .sim .sm{display:block;font-size:12px;color:var(--mut);font-weight:400}
+.sim .snm{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.3;min-width:0}
 </style>
 <script>
 (function(){
@@ -202,7 +202,7 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
 
 <main data-type="station" data-uuid="1bbb4664-d187-49f1-b328-b2f3888fef36" data-cc="IN">
   <nav class="crumb" style="font-size:13px;color:var(--mut);margin-bottom:12px"><a href="../" data-en="Home" data-ar="الرئيسية">Home</a> › <a href="../countries/india.html">India</a> › <span>New Hits Of Bollywood</span></nav>
-  <div class="navrow" style="display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px"><a class="btn" href="../countries/india.html" onclick="if(window.history.length>1){history.back();return false;}" data-en="&larr; Back" data-ar="&rarr; رجوع">&larr; Back</a></div>
+  <div class="navrow" style="display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px"><a class="btn" href="../countries/india.html" onclick="if(document.referrer&&document.referrer.indexOf(location.origin)===0&&history.length>1){history.back();return false;}" data-en="&larr; Back" data-ar="&rarr; رجوع">&larr; Back</a></div>
 
   <div class="sthead">
     <div class="fb">N</div>
@@ -213,7 +213,6 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
   </div>
 
   <button class="playbig" id="playBtn" data-en="▶ Listen live" data-ar="▶ استمع مباشرة">▶ Listen live</button>
-  <audio id="stAudio" controls preload="none" src="https://stream-146.zeno.fm/rqqps6cbe3quv?zs=loHp_DNyRPiAxC52AL95hg"></audio>
   <p class="stmeta" data-en="Free in your browser — no app, no sign-up. If the stream is silent, the station may be briefly off air; try again in a moment."
      data-ar="مجاناً من متصفحك — بلا تطبيق وبلا تسجيل. إن كان البث صامتاً فقد تكون المحطة متوقفة لحظياً؛ أعد المحاولة بعد قليل.">Free in your browser — no app, no sign-up.</p>
 
@@ -237,7 +236,7 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
 
   <div class="sec" id="simSec">
     <h2 data-en="Similar stations" data-ar="محطات مشابهة">Similar stations</h2>
-    <div class="simgrid"><a class="sim" href="bollywood-gaane-purane-e928bf7b.html"><img loading="lazy" src="https://mytuner.global.ssl.fastly.net/media/tvos_radios/ppqbgfej6skx.jpeg" alt=""><span>Bollywood Gaane Purane<span class="sm">🇮🇳 India</span></span></a><a class="sim" href="hindi-gold-radio-7dd71b85.html"><img loading="lazy" src="https://onlineradiohub.com/wp-content/uploads/2023/07/hindi-gold-radio.jpg" alt=""><span>Hindi Gold Radio<span class="sm">🇮🇳 India</span></span></a><a class="sim" href="big-92-7-fm-3bf95cf7.html"><img loading="lazy" src="https://bigfmindia.com/wp-content/themes/big-fm/assets/images/favicon.png" alt=""><span>BIG 92.7 FM<span class="sm">🇮🇳 India</span></span></a><a class="sim" href="diverse-fm-5b7687b7.html"><img loading="lazy" src="https://onlineradiohub.com/wp-content/uploads/2023/05/diverse-fm-hindi.jpg" alt=""><span>Diverse FM<span class="sm">🇮🇳 India</span></span></a><a class="sim" href="my-radio-dj-0e54935f.html"><span class="fb">M</span><span>MY RADIO DJ<span class="sm">🇮🇳 India</span></span></a><a class="sim" href="hits-of-bollywood-6de7e6da.html"><span class="fb">H</span><span>Hits Of Bollywood<span class="sm">🇮🇳 India</span></span></a></div>
+    <div class="simgrid"><a class="sim" href="bollywood-gaane-purane-e928bf7b.html" title="Bollywood Gaane Purane"><img loading="lazy" src="https://mytuner.global.ssl.fastly.net/media/tvos_radios/ppqbgfej6skx.jpeg" alt=""><span class="snm">Bollywood Gaane Purane<span class="sm">🇮🇳 India</span></span></a><a class="sim" href="hindi-gold-radio-7dd71b85.html" title="Hindi Gold Radio"><img loading="lazy" src="https://onlineradiohub.com/wp-content/uploads/2023/07/hindi-gold-radio.jpg" alt=""><span class="snm">Hindi Gold Radio<span class="sm">🇮🇳 India</span></span></a><a class="sim" href="big-92-7-fm-3bf95cf7.html" title="BIG 92.7 FM"><img loading="lazy" src="https://bigfmindia.com/wp-content/themes/big-fm/assets/images/favicon.png" alt=""><span class="snm">BIG 92.7 FM<span class="sm">🇮🇳 India</span></span></a><a class="sim" href="diverse-fm-5b7687b7.html" title="Diverse FM"><img loading="lazy" src="https://onlineradiohub.com/wp-content/uploads/2023/05/diverse-fm-hindi.jpg" alt=""><span class="snm">Diverse FM<span class="sm">🇮🇳 India</span></span></a><a class="sim" href="my-radio-dj-0e54935f.html" title="MY RADIO DJ"><span class="fb">M</span><span class="snm">MY RADIO DJ<span class="sm">🇮🇳 India</span></span></a><a class="sim" href="kishorekumarradio-c6a3534f.html" title="kishorekumarradio"><img loading="lazy" src="https://radiosindia.com/images/kishorekumarradio.jpg" alt=""><span class="snm">kishorekumarradio<span class="sm">🇮🇳 India</span></span></a></div>
     <p style="margin-top:14px"><a href="../countries/india.html" data-en="All radio stations from India →" data-ar="كل محطات الهند ←">All radio stations from India →</a></p>
   </div>
 </main>
@@ -278,14 +277,10 @@ function apply(){
 document.getElementById('langBtn').onclick=function(){lang=lang==='en'?'ar':'en';apply();};
 apply();
 (function(){
-  var b=document.getElementById('playBtn'),au=document.getElementById('stAudio');
-  if(!b||!au)return;
-  b.onclick=function(){
-    if(au.paused){b.disabled=true;b.textContent=(lang==='ar'?'… جارٍ الاتصال':'… Connecting');
-      au.play().then(function(){b.style.display='none';}).catch(function(){b.disabled=false;b.textContent=(lang==='ar'?'▶ استمع مباشرة':'▶ Listen live');});
-    }
-  };
-  au.addEventListener('playing',function(){b.style.display='none';});
+  /* مشغّل واحد فقط: مشغّل التطبيق في الصفحة الرئيسية — نمرّر المحطة إليه عبر #s= كما تفعل صفحات الدول */
+  var b=document.getElementById('playBtn');
+  if(!b)return;
+  b.onclick=function(){location.href='../#s=1bbb4664-d187-49f1-b328-b2f3888fef36';};
 })();
 </script>
 <script src="/ticker.js" defer></script>

@@ -167,7 +167,6 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
 .stmeta{color:var(--mut);font-size:14.5px;line-height:1.7}
 .playbig{display:inline-flex;align-items:center;gap:9px;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#fff;border:none;border-radius:999px;padding:13px 26px;font:inherit;font-size:16.5px;font-weight:800;cursor:pointer;margin:8px 0 6px}
 .playbig[disabled]{opacity:.65;cursor:wait}
-#stAudio{width:100%;margin:10px 0 4px}
 .facts{width:100%;border-collapse:collapse;margin:8px 0}
 .facts td{padding:8px 10px;border-bottom:1px solid var(--line);font-size:15px}
 .facts td:first-child{color:var(--mut);width:34%}
@@ -176,6 +175,7 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
 .sim img,.sim .fb{width:34px;height:34px;border-radius:50%;object-fit:cover;flex:0 0 auto}
 .sim .fb{display:flex;align-items:center;justify-content:center;background:var(--card2);color:var(--acc);font-weight:800}
 .sim .sm{display:block;font-size:12px;color:var(--mut);font-weight:400}
+.sim .snm{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.3;min-width:0}
 </style>
 <script>
 (function(){
@@ -202,7 +202,7 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
 
 <main data-type="station" data-uuid="a1fbace9-f758-443d-8bca-2dd43c64898a" data-cc="IR">
   <nav class="crumb" style="font-size:13px;color:var(--mut);margin-bottom:12px"><a href="../" data-en="Home" data-ar="الرئيسية">Home</a> › <a href="../countries/islamic-republic-of-iran.html">Islamic Republic Of Iran</a> › <span>RadioSimorgh Authentic Iranian music</span></nav>
-  <div class="navrow" style="display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px"><a class="btn" href="../countries/islamic-republic-of-iran.html" onclick="if(window.history.length>1){history.back();return false;}" data-en="&larr; Back" data-ar="&rarr; رجوع">&larr; Back</a></div>
+  <div class="navrow" style="display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px"><a class="btn" href="../countries/islamic-republic-of-iran.html" onclick="if(document.referrer&&document.referrer.indexOf(location.origin)===0&&history.length>1){history.back();return false;}" data-en="&larr; Back" data-ar="&rarr; رجوع">&larr; Back</a></div>
 
   <div class="sthead">
     <img src="https://drive.google.com/file/d/14pqOm4XzVJvRZa9oV3Iq9GeTPlIVhxdV/view?usp=drivesdk" alt="RadioSimorgh Authentic Iranian music logo" loading="lazy">
@@ -213,14 +213,13 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
   </div>
 
   <button class="playbig" id="playBtn" data-en="▶ Listen live" data-ar="▶ استمع مباشرة">▶ Listen live</button>
-  <audio id="stAudio" controls preload="none" src="https://stream.zeno.fm/9svfnobkrxrvv"></audio>
   <p class="stmeta" data-en="Free in your browser — no app, no sign-up. If the stream is silent, the station may be briefly off air; try again in a moment."
      data-ar="مجاناً من متصفحك — بلا تطبيق وبلا تسجيل. إن كان البث صامتاً فقد تكون المحطة متوقفة لحظياً؛ أعد المحاولة بعد قليل.">Free in your browser — no app, no sign-up.</p>
 
   <div class="sec">
     <h2 data-en="About RadioSimorgh Authentic Iranian music" data-ar="عن RadioSimorgh Authentic Iranian music">About RadioSimorgh Authentic Iranian music</h2>
-    <div class="lang-en" id="inEn"><p>RadioSimorgh Authentic Iranian music broadcasts live from Islamic Republic Of Iran, playing and covering classical. With 11435 votes from listeners, it is among the stations followed on LiveRadio from Islamic Republic Of Iran.</p><p>Press play to listen to RadioSimorgh Authentic Iranian music live, free in your browser — no app and no account needed. The stream runs at 128 kbps MP3. Below you will find similar stations and the full list of radio stations from Islamic Republic Of Iran.</p></div>
-    <div class="lang-ar" id="inAr"><p>تبث RadioSimorgh Authentic Iranian music مباشرة من إيران، وتقدّم: classical. وبـ11435 صوتاً من المستمعين، هي من المحطات المتابَعة على LiveRadio من إيران.</p><p>اضغط زر التشغيل للاستماع إلى RadioSimorgh Authentic Iranian music مباشرة، مجاناً من متصفحك — بلا تطبيق وبلا حساب. يعمل البث بجودة 128 kbps MP3. وفي الأسفل محطات مشابهة والقائمة الكاملة لمحطات إيران.</p></div>
+    <div class="lang-en" id="inEn"><p>RadioSimorgh Authentic Iranian music broadcasts live from Islamic Republic Of Iran, playing and covering classical. With 11436 votes from listeners, it is among the stations followed on LiveRadio from Islamic Republic Of Iran.</p><p>Press play to listen to RadioSimorgh Authentic Iranian music live, free in your browser — no app and no account needed. The stream runs at 128 kbps MP3. Below you will find similar stations and the full list of radio stations from Islamic Republic Of Iran.</p></div>
+    <div class="lang-ar" id="inAr"><p>تبث RadioSimorgh Authentic Iranian music مباشرة من إيران، وتقدّم: classical. وبـ11436 صوتاً من المستمعين، هي من المحطات المتابَعة على LiveRadio من إيران.</p><p>اضغط زر التشغيل للاستماع إلى RadioSimorgh Authentic Iranian music مباشرة، مجاناً من متصفحك — بلا تطبيق وبلا حساب. يعمل البث بجودة 128 kbps MP3. وفي الأسفل محطات مشابهة والقائمة الكاملة لمحطات إيران.</p></div>
   </div>
 
   <div class="sec">
@@ -230,14 +229,14 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
       <tr><td data-en="Language" data-ar="اللغة">Language</td><td>—</td></tr>
       <tr><td data-en="Genres" data-ar="الأنواع">Genres</td><td>classical</td></tr>
       <tr><td data-en="Quality" data-ar="الجودة">Quality</td><td>128 kbps · MP3</td></tr>
-      <tr><td data-en="Listener votes" data-ar="أصوات المستمعين">Listener votes</td><td>11435</td></tr>
+      <tr><td data-en="Listener votes" data-ar="أصوات المستمعين">Listener votes</td><td>11436</td></tr>
       <tr><td data-en="Website" data-ar="الموقع الرسمي">Website</td><td><a href="https://is.gd/y3vO00" target="_blank" rel="noopener nofollow">is.gd/y3vO00</a></td></tr>
     </table>
   </div>
 
   <div class="sec" id="simSec">
     <h2 data-en="Similar stations" data-ar="محطات مشابهة">Similar stations</h2>
-    <div class="simgrid"><a class="sim" href="iran-international-https-stream-37acc36e.html"><img loading="lazy" src="https://www.iranintl.com/favicon.ico" alt=""><span>Iran International (HTTPS stream)<span class="sm">🇮🇷 Islamic Republic Of Iran</span></span></a><a class="sim" href="radio-navahang-aa408a3b.html"><img loading="lazy" src="https://www.navahang.com/apple-touch-icon.png" alt=""><span> Radio Navahang<span class="sm">🇮🇷 Islamic Republic Of Iran</span></span></a><a class="sim" href="parsa-dcb4d366.html"><img loading="lazy" src="https://lh5.googleusercontent.com/proxy/25PMsUBa3Z6So8cdvAyZT7_93NyV26cJNuTTDY4xk6aJU1lcKPByf2C7o2HbrGrv-QxPvbI3dio2D39zYlgi1v6nLg" alt=""><span>parsa<span class="sm">🇮🇷 Islamic Republic Of Iran</span></span></a><a class="sim" href="faz-5aaddcc0.html"><span class="fb">F</span><span>Faz<span class="sm">🇮🇷 Islamic Republic Of Iran</span></span></a><a class="sim" href="your-classical-relax-960ac54b.html"><span class="fb">Y</span><span>Your Classical - Relax<span class="sm">🇺🇸 The United States Of America</span></span></a><a class="sim" href="alem-fm-a96f83d1.html"><img loading="lazy" src="https://www.alemfm.com/assets/img/alemfm-apple-touch-icon.png" alt=""><span>Alem Fm<span class="sm">🇹🇷 Türkiye</span></span></a></div>
+    <div class="simgrid"><a class="sim" href="iran-international-https-stream-37acc36e.html" title="Iran International (HTTPS stream)"><img loading="lazy" src="https://www.iranintl.com/favicon.ico" alt=""><span class="snm">Iran International (HTTPS stream)<span class="sm">🇮🇷 Islamic Republic Of Iran</span></span></a><a class="sim" href="radio-navahang-aa408a3b.html" title=" Radio Navahang"><img loading="lazy" src="https://www.navahang.com/apple-touch-icon.png" alt=""><span class="snm">Radio Navahang<span class="sm">🇮🇷 Islamic Republic Of Iran</span></span></a><a class="sim" href="parsa-dcb4d366.html" title="parsa"><img loading="lazy" src="https://lh5.googleusercontent.com/proxy/25PMsUBa3Z6So8cdvAyZT7_93NyV26cJNuTTDY4xk6aJU1lcKPByf2C7o2HbrGrv-QxPvbI3dio2D39zYlgi1v6nLg" alt=""><span class="snm">parsa<span class="sm">🇮🇷 Islamic Republic Of Iran</span></span></a><a class="sim" href="faz-5aaddcc0.html" title="Faz"><span class="fb">F</span><span class="snm">Faz<span class="sm">🇮🇷 Islamic Republic Of Iran</span></span></a><a class="sim" href="your-classical-relax-960ac54b.html" title="Your Classical - Relax"><span class="fb">Y</span><span class="snm">Your Classical - Relax<span class="sm">🇺🇸 The United States Of America</span></span></a><a class="sim" href="alem-fm-a96f83d1.html" title="Alem Fm"><img loading="lazy" src="https://www.alemfm.com/assets/img/alemfm-apple-touch-icon.png" alt=""><span class="snm">Alem Fm<span class="sm">🇹🇷 Türkiye</span></span></a></div>
     <p style="margin-top:14px"><a href="../countries/islamic-republic-of-iran.html" data-en="All radio stations from Islamic Republic Of Iran →" data-ar="كل محطات إيران ←">All radio stations from Islamic Republic Of Iran →</a></p>
   </div>
 </main>
@@ -278,14 +277,10 @@ function apply(){
 document.getElementById('langBtn').onclick=function(){lang=lang==='en'?'ar':'en';apply();};
 apply();
 (function(){
-  var b=document.getElementById('playBtn'),au=document.getElementById('stAudio');
-  if(!b||!au)return;
-  b.onclick=function(){
-    if(au.paused){b.disabled=true;b.textContent=(lang==='ar'?'… جارٍ الاتصال':'… Connecting');
-      au.play().then(function(){b.style.display='none';}).catch(function(){b.disabled=false;b.textContent=(lang==='ar'?'▶ استمع مباشرة':'▶ Listen live');});
-    }
-  };
-  au.addEventListener('playing',function(){b.style.display='none';});
+  /* مشغّل واحد فقط: مشغّل التطبيق في الصفحة الرئيسية — نمرّر المحطة إليه عبر #s= كما تفعل صفحات الدول */
+  var b=document.getElementById('playBtn');
+  if(!b)return;
+  b.onclick=function(){location.href='../#s=a1fbace9-f758-443d-8bca-2dd43c64898a';};
 })();
 </script>
 <script src="/ticker.js" defer></script>

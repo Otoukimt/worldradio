@@ -167,7 +167,6 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
 .stmeta{color:var(--mut);font-size:14.5px;line-height:1.7}
 .playbig{display:inline-flex;align-items:center;gap:9px;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#fff;border:none;border-radius:999px;padding:13px 26px;font:inherit;font-size:16.5px;font-weight:800;cursor:pointer;margin:8px 0 6px}
 .playbig[disabled]{opacity:.65;cursor:wait}
-#stAudio{width:100%;margin:10px 0 4px}
 .facts{width:100%;border-collapse:collapse;margin:8px 0}
 .facts td{padding:8px 10px;border-bottom:1px solid var(--line);font-size:15px}
 .facts td:first-child{color:var(--mut);width:34%}
@@ -176,6 +175,7 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
 .sim img,.sim .fb{width:34px;height:34px;border-radius:50%;object-fit:cover;flex:0 0 auto}
 .sim .fb{display:flex;align-items:center;justify-content:center;background:var(--card2);color:var(--acc);font-weight:800}
 .sim .sm{display:block;font-size:12px;color:var(--mut);font-weight:400}
+.sim .snm{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.3;min-width:0}
 </style>
 <script>
 (function(){
@@ -202,7 +202,7 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
 
 <main data-type="station" data-uuid="9617a958-0601-11e8-ae97-52543be04c81" data-cc="US">
   <nav class="crumb" style="font-size:13px;color:var(--mut);margin-bottom:12px"><a href="../" data-en="Home" data-ar="الرئيسية">Home</a> › <a href="../countries/the-united-states-of-america.html">The United States Of America</a> › <span>Radio Paradise Main Mix (EU) 320k AAC</span></nav>
-  <div class="navrow" style="display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px"><a class="btn" href="../countries/the-united-states-of-america.html" onclick="if(window.history.length>1){history.back();return false;}" data-en="&larr; Back" data-ar="&rarr; رجوع">&larr; Back</a></div>
+  <div class="navrow" style="display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px"><a class="btn" href="../countries/the-united-states-of-america.html" onclick="if(document.referrer&&document.referrer.indexOf(location.origin)===0&&history.length>1){history.back();return false;}" data-en="&larr; Back" data-ar="&rarr; رجوع">&larr; Back</a></div>
 
   <div class="sthead">
     <img src="https://radioparadise.com/apple-touch-icon.png" alt="Radio Paradise Main Mix (EU) 320k AAC logo" loading="lazy">
@@ -213,14 +213,13 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
   </div>
 
   <button class="playbig" id="playBtn" data-en="▶ Listen live" data-ar="▶ استمع مباشرة">▶ Listen live</button>
-  <audio id="stAudio" controls preload="none" src="https://stream-uk1.radioparadise.com/aac-320"></audio>
   <p class="stmeta" data-en="Free in your browser — no app, no sign-up. If the stream is silent, the station may be briefly off air; try again in a moment."
      data-ar="مجاناً من متصفحك — بلا تطبيق وبلا تسجيل. إن كان البث صامتاً فقد تكون المحطة متوقفة لحظياً؛ أعد المحاولة بعد قليل.">Free in your browser — no app, no sign-up.</p>
 
   <div class="sec">
     <h2 data-en="About Radio Paradise Main Mix (EU) 320k AAC" data-ar="عن Radio Paradise Main Mix (EU) 320k AAC">About Radio Paradise Main Mix (EU) 320k AAC</h2>
-    <div class="lang-en" id="inEn"><p>Radio Paradise Main Mix (EU) 320k AAC is a radio station from The United States Of America, based in California. It streams live online, with a mix of california, eclectic, free, broadcasting in English. Listeners tune in throughout the day, and the station has collected 325589 votes from the LiveRadio directory community.</p><p>Press play to listen to Radio Paradise Main Mix (EU) 320k AAC live, free in your browser — no app and no account needed. The stream runs at 320 kbps AAC. Below you will find similar stations and the full list of radio stations from The United States Of America.</p></div>
-    <div class="lang-ar" id="inAr"><p>Radio Paradise Main Mix (EU) 320k AAC محطة إذاعية من الولايات المتحدة، مقرّها California، تبث مباشرة عبر الإنترنت، وتقدّم مزيجاً من: california, eclectic, free، وتبث بـEnglish. يتابعها المستمعون على مدار اليوم، وقد جمعت 325589 صوتاً من مجتمع دليل LiveRadio.</p><p>اضغط زر التشغيل للاستماع إلى Radio Paradise Main Mix (EU) 320k AAC مباشرة، مجاناً من متصفحك — بلا تطبيق وبلا حساب. يعمل البث بجودة 320 kbps AAC. وفي الأسفل محطات مشابهة والقائمة الكاملة لمحطات الولايات المتحدة.</p></div>
+    <div class="lang-en" id="inEn"><p>Radio Paradise Main Mix (EU) 320k AAC is a radio station from The United States Of America, based in California. It streams live online, with a mix of california, eclectic, free, broadcasting in English. Listeners tune in throughout the day, and the station has collected 325593 votes from the LiveRadio directory community.</p><p>Press play to listen to Radio Paradise Main Mix (EU) 320k AAC live, free in your browser — no app and no account needed. The stream runs at 320 kbps AAC. Below you will find similar stations and the full list of radio stations from The United States Of America.</p></div>
+    <div class="lang-ar" id="inAr"><p>Radio Paradise Main Mix (EU) 320k AAC محطة إذاعية من الولايات المتحدة، مقرّها California، تبث مباشرة عبر الإنترنت، وتقدّم مزيجاً من: california, eclectic, free، وتبث بـEnglish. يتابعها المستمعون على مدار اليوم، وقد جمعت 325593 صوتاً من مجتمع دليل LiveRadio.</p><p>اضغط زر التشغيل للاستماع إلى Radio Paradise Main Mix (EU) 320k AAC مباشرة، مجاناً من متصفحك — بلا تطبيق وبلا حساب. يعمل البث بجودة 320 kbps AAC. وفي الأسفل محطات مشابهة والقائمة الكاملة لمحطات الولايات المتحدة.</p></div>
   </div>
 
   <div class="sec">
@@ -230,14 +229,14 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
       <tr><td data-en="Language" data-ar="اللغة">Language</td><td>English</td></tr>
       <tr><td data-en="Genres" data-ar="الأنواع">Genres</td><td>california · eclectic · free · internet</td></tr>
       <tr><td data-en="Quality" data-ar="الجودة">Quality</td><td>320 kbps · AAC</td></tr>
-      <tr><td data-en="Listener votes" data-ar="أصوات المستمعين">Listener votes</td><td>325589</td></tr>
+      <tr><td data-en="Listener votes" data-ar="أصوات المستمعين">Listener votes</td><td>325593</td></tr>
       <tr><td data-en="Website" data-ar="الموقع الرسمي">Website</td><td><a href="https://radioparadise.com/" target="_blank" rel="noopener nofollow">radioparadise.com</a></td></tr>
     </table>
   </div>
 
   <div class="sec" id="simSec">
     <h2 data-en="Similar stations" data-ar="محطات مشابهة">Similar stations</h2>
-    <div class="simgrid"><a class="sim" href="classic-vinyl-hd-d1a54d2e.html"><img loading="lazy" src="https://icecast.walmradio.com:8443/classic.jpg" alt=""><span>Classic Vinyl HD<span class="sm">🇺🇸 The United States Of America</span></span></a><a class="sim" href="101-smooth-jazz-d28420a4.html"><span class="fb">1</span><span>101 SMOOTH JAZZ<span class="sm">🇺🇸 The United States Of America</span></span></a><a class="sim" href="fox-news-radio-510aeeac.html"><img loading="lazy" src="https://static.foxnews.com/radio.foxnews.com/content/uploads/2017/10/default_logo-150x150.png" alt=""><span>Fox News Radio<span class="sm">🇺🇸 The United States Of America</span></span></a><a class="sim" href="walm-2-hd-64bb1467.html"><img loading="lazy" src="https://icecast.walmradio.com:8443/walm.jpg" alt=""><span>WALM 2 HD<span class="sm">🇺🇸 The United States Of America</span></span></a><a class="sim" href="somafm-groove-salad-128k-mp3-960cf833.html"><img loading="lazy" src="https://somafm.com/img3/groovesalad-400.jpg" alt=""><span>SomaFM Groove Salad (128k MP3)<span class="sm">🇺🇸 The United States Of America</span></span></a><a class="sim" href="your-classical-relax-960ac54b.html"><span class="fb">Y</span><span>Your Classical - Relax<span class="sm">🇺🇸 The United States Of America</span></span></a></div>
+    <div class="simgrid"><a class="sim" href="classic-vinyl-hd-d1a54d2e.html" title="Classic Vinyl HD"><img loading="lazy" src="https://icecast.walmradio.com:8443/classic.jpg" alt=""><span class="snm">Classic Vinyl HD<span class="sm">🇺🇸 The United States Of America</span></span></a><a class="sim" href="101-smooth-jazz-d28420a4.html" title="101 SMOOTH JAZZ"><span class="fb">1</span><span class="snm">101 SMOOTH JAZZ<span class="sm">🇺🇸 The United States Of America</span></span></a><a class="sim" href="fox-news-radio-510aeeac.html" title="Fox News Radio"><img loading="lazy" src="https://static.foxnews.com/radio.foxnews.com/content/uploads/2017/10/default_logo-150x150.png" alt=""><span class="snm">Fox News Radio<span class="sm">🇺🇸 The United States Of America</span></span></a><a class="sim" href="walm-2-hd-64bb1467.html" title="WALM 2 HD"><img loading="lazy" src="https://icecast.walmradio.com:8443/walm.jpg" alt=""><span class="snm">WALM 2 HD<span class="sm">🇺🇸 The United States Of America</span></span></a><a class="sim" href="somafm-groove-salad-128k-mp3-960cf833.html" title="SomaFM Groove Salad (128k MP3)"><img loading="lazy" src="https://somafm.com/img3/groovesalad-400.jpg" alt=""><span class="snm">SomaFM Groove Salad (128k MP3)<span class="sm">🇺🇸 The United States Of America</span></span></a><a class="sim" href="your-classical-relax-960ac54b.html" title="Your Classical - Relax"><span class="fb">Y</span><span class="snm">Your Classical - Relax<span class="sm">🇺🇸 The United States Of America</span></span></a></div>
     <p style="margin-top:14px"><a href="../countries/the-united-states-of-america.html" data-en="All radio stations from The United States Of America →" data-ar="كل محطات الولايات المتحدة ←">All radio stations from The United States Of America →</a></p>
   </div>
 </main>
@@ -278,14 +277,10 @@ function apply(){
 document.getElementById('langBtn').onclick=function(){lang=lang==='en'?'ar':'en';apply();};
 apply();
 (function(){
-  var b=document.getElementById('playBtn'),au=document.getElementById('stAudio');
-  if(!b||!au)return;
-  b.onclick=function(){
-    if(au.paused){b.disabled=true;b.textContent=(lang==='ar'?'… جارٍ الاتصال':'… Connecting');
-      au.play().then(function(){b.style.display='none';}).catch(function(){b.disabled=false;b.textContent=(lang==='ar'?'▶ استمع مباشرة':'▶ Listen live');});
-    }
-  };
-  au.addEventListener('playing',function(){b.style.display='none';});
+  /* مشغّل واحد فقط: مشغّل التطبيق في الصفحة الرئيسية — نمرّر المحطة إليه عبر #s= كما تفعل صفحات الدول */
+  var b=document.getElementById('playBtn');
+  if(!b)return;
+  b.onclick=function(){location.href='../#s=9617a958-0601-11e8-ae97-52543be04c81';};
 })();
 </script>
 <script src="/ticker.js" defer></script>

@@ -167,7 +167,6 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
 .stmeta{color:var(--mut);font-size:14.5px;line-height:1.7}
 .playbig{display:inline-flex;align-items:center;gap:9px;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#fff;border:none;border-radius:999px;padding:13px 26px;font:inherit;font-size:16.5px;font-weight:800;cursor:pointer;margin:8px 0 6px}
 .playbig[disabled]{opacity:.65;cursor:wait}
-#stAudio{width:100%;margin:10px 0 4px}
 .facts{width:100%;border-collapse:collapse;margin:8px 0}
 .facts td{padding:8px 10px;border-bottom:1px solid var(--line);font-size:15px}
 .facts td:first-child{color:var(--mut);width:34%}
@@ -176,6 +175,7 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
 .sim img,.sim .fb{width:34px;height:34px;border-radius:50%;object-fit:cover;flex:0 0 auto}
 .sim .fb{display:flex;align-items:center;justify-content:center;background:var(--card2);color:var(--acc);font-weight:800}
 .sim .sm{display:block;font-size:12px;color:var(--mut);font-weight:400}
+.sim .snm{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.3;min-width:0}
 </style>
 <script>
 (function(){
@@ -202,7 +202,7 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
 
 <main data-type="station" data-uuid="d06dd5cb-97f4-48f6-8146-ec89e7b94cc0" data-cc="DE">
   <nav class="crumb" style="font-size:13px;color:var(--mut);margin-bottom:12px"><a href="../" data-en="Home" data-ar="الرئيسية">Home</a> › <a href="../countries/germany.html">Germany</a> › <span>-- # TOP 100 CHARTS --- DJ MIXES -- Pop, Rock, Dance, House, Techno, Trance, Electro, Hip-Hop, Rap, RnB, Reggaeton, Latin, Jazz, Blues, Soul, Funk, Metal, Indie, Alternative, Chillout, Lounge, Ambient, Classical, Acoustic, Party, Hits, Charts, Oldies, 80s, 90s, EDM, Club, Deep House, Tropical, Mood, Love Songs, Workout, Relax</span></nav>
-  <div class="navrow" style="display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px"><a class="btn" href="../countries/germany.html" onclick="if(window.history.length>1){history.back();return false;}" data-en="&larr; Back" data-ar="&rarr; رجوع">&larr; Back</a></div>
+  <div class="navrow" style="display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px"><a class="btn" href="../countries/germany.html" onclick="if(document.referrer&&document.referrer.indexOf(location.origin)===0&&history.length>1){history.back();return false;}" data-en="&larr; Back" data-ar="&rarr; رجوع">&larr; Back</a></div>
 
   <div class="sthead">
     <img src="https://i.ibb.co/m5695X1x/T100-BRR-CH.png" alt="-- # TOP 100 CHARTS --- DJ MIXES -- Pop, Rock, Dance, House, Techno, Trance, Electro, Hip-Hop, Rap, RnB, Reggaeton, Latin, Jazz, Blues, Soul, Funk, Metal, Indie, Alternative, Chillout, Lounge, Ambient, Classical, Acoustic, Party, Hits, Charts, Oldies, 80s, 90s, EDM, Club, Deep House, Tropical, Mood, Love Songs, Workout, Relax logo" loading="lazy">
@@ -213,14 +213,13 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
   </div>
 
   <button class="playbig" id="playBtn" data-en="▶ Listen live" data-ar="▶ استمع مباشرة">▶ Listen live</button>
-  <audio id="stAudio" controls preload="none" src="https://breakz-high.rautemusik.fm/?ref=rb-djclubcharts0326"></audio>
   <p class="stmeta" data-en="Free in your browser — no app, no sign-up. If the stream is silent, the station may be briefly off air; try again in a moment."
      data-ar="مجاناً من متصفحك — بلا تطبيق وبلا تسجيل. إن كان البث صامتاً فقد تكون المحطة متوقفة لحظياً؛ أعد المحاولة بعد قليل.">Free in your browser — no app, no sign-up.</p>
 
   <div class="sec">
     <h2 data-en="About -- # TOP 100 CHARTS --- DJ MIXES -- Pop, Rock, Dance, House, Techno, Trance, Electro, Hip-Hop, Rap, RnB, Reggaeton, Latin, Jazz, Blues, Soul, Funk, Metal, Indie, Alternative, Chillout, Lounge, Ambient, Classical, Acoustic, Party, Hits, Charts, Oldies, 80s, 90s, EDM, Club, Deep House, Tropical, Mood, Love Songs, Workout, Relax" data-ar="عن -- # TOP 100 CHARTS --- DJ MIXES -- Pop, Rock, Dance, House, Techno, Trance, Electro, Hip-Hop, Rap, RnB, Reggaeton, Latin, Jazz, Blues, Soul, Funk, Metal, Indie, Alternative, Chillout, Lounge, Ambient, Classical, Acoustic, Party, Hits, Charts, Oldies, 80s, 90s, EDM, Club, Deep House, Tropical, Mood, Love Songs, Workout, Relax">About -- # TOP 100 CHARTS --- DJ MIXES -- Pop, Rock, Dance, House, Techno, Trance, Electro, Hip-Hop, Rap, RnB, Reggaeton, Latin, Jazz, Blues, Soul, Funk, Metal, Indie, Alternative, Chillout, Lounge, Ambient, Classical, Acoustic, Party, Hits, Charts, Oldies, 80s, 90s, EDM, Club, Deep House, Tropical, Mood, Love Songs, Workout, Relax</h2>
-    <div class="lang-en" id="inEn"><p>Broadcasting from Germany (Bavaria), -- # TOP 100 CHARTS --- DJ MIXES -- Pop, Rock, Dance, House, Techno, Trance, Electro, Hip-Hop, Rap, RnB, Reggaeton, Latin, Jazz, Blues, Soul, Funk, Metal, Indie, Alternative, Chillout, Lounge, Ambient, Classical, Acoustic, Party, Hits, Charts, Oldies, 80s, 90s, EDM, Club, Deep House, Tropical, Mood, Love Songs, Workout, Relax is one of the country's stations you can hear live on the web — expect charts, chillout, edm, in English. It holds 300 listener votes in the directory and streams around the clock.</p><p>Press play to listen to -- # TOP 100 CHARTS --- DJ MIXES -- Pop, Rock, Dance, House, Techno, Trance, Electro, Hip-Hop, Rap, RnB, Reggaeton, Latin, Jazz, Blues, Soul, Funk, Metal, Indie, Alternative, Chillout, Lounge, Ambient, Classical, Acoustic, Party, Hits, Charts, Oldies, 80s, 90s, EDM, Club, Deep House, Tropical, Mood, Love Songs, Workout, Relax live, free in your browser — no app and no account needed. The stream runs at 192 kbps MP3. Below you will find similar stations and the full list of radio stations from Germany.</p></div>
-    <div class="lang-ar" id="inAr"><p>من ألمانيا (Bavaria) تبث -- # TOP 100 CHARTS --- DJ MIXES -- Pop, Rock, Dance, House, Techno, Trance, Electro, Hip-Hop, Rap, RnB, Reggaeton, Latin, Jazz, Blues, Soul, Funk, Metal, Indie, Alternative, Chillout, Lounge, Ambient, Classical, Acoustic, Party, Hits, Charts, Oldies, 80s, 90s, EDM, Club, Deep House, Tropical, Mood, Love Songs, Workout, Relax مباشرة على الويب — توقّع: charts, chillout, edm، بـEnglish. تحمل المحطة 300 صوتاً من المستمعين في الدليل، وبثّها متواصل على مدار الساعة.</p><p>اضغط زر التشغيل للاستماع إلى -- # TOP 100 CHARTS --- DJ MIXES -- Pop, Rock, Dance, House, Techno, Trance, Electro, Hip-Hop, Rap, RnB, Reggaeton, Latin, Jazz, Blues, Soul, Funk, Metal, Indie, Alternative, Chillout, Lounge, Ambient, Classical, Acoustic, Party, Hits, Charts, Oldies, 80s, 90s, EDM, Club, Deep House, Tropical, Mood, Love Songs, Workout, Relax مباشرة، مجاناً من متصفحك — بلا تطبيق وبلا حساب. يعمل البث بجودة 192 kbps MP3. وفي الأسفل محطات مشابهة والقائمة الكاملة لمحطات ألمانيا.</p></div>
+    <div class="lang-en" id="inEn"><p>Broadcasting from Germany (Bavaria), -- # TOP 100 CHARTS --- DJ MIXES -- Pop, Rock, Dance, House, Techno, Trance, Electro, Hip-Hop, Rap, RnB, Reggaeton, Latin, Jazz, Blues, Soul, Funk, Metal, Indie, Alternative, Chillout, Lounge, Ambient, Classical, Acoustic, Party, Hits, Charts, Oldies, 80s, 90s, EDM, Club, Deep House, Tropical, Mood, Love Songs, Workout, Relax is one of the country's stations you can hear live on the web — expect charts, chillout, edm, in English. It holds 301 listener votes in the directory and streams around the clock.</p><p>Press play to listen to -- # TOP 100 CHARTS --- DJ MIXES -- Pop, Rock, Dance, House, Techno, Trance, Electro, Hip-Hop, Rap, RnB, Reggaeton, Latin, Jazz, Blues, Soul, Funk, Metal, Indie, Alternative, Chillout, Lounge, Ambient, Classical, Acoustic, Party, Hits, Charts, Oldies, 80s, 90s, EDM, Club, Deep House, Tropical, Mood, Love Songs, Workout, Relax live, free in your browser — no app and no account needed. The stream runs at 192 kbps MP3. Below you will find similar stations and the full list of radio stations from Germany.</p></div>
+    <div class="lang-ar" id="inAr"><p>من ألمانيا (Bavaria) تبث -- # TOP 100 CHARTS --- DJ MIXES -- Pop, Rock, Dance, House, Techno, Trance, Electro, Hip-Hop, Rap, RnB, Reggaeton, Latin, Jazz, Blues, Soul, Funk, Metal, Indie, Alternative, Chillout, Lounge, Ambient, Classical, Acoustic, Party, Hits, Charts, Oldies, 80s, 90s, EDM, Club, Deep House, Tropical, Mood, Love Songs, Workout, Relax مباشرة على الويب — توقّع: charts, chillout, edm، بـEnglish. تحمل المحطة 301 صوتاً من المستمعين في الدليل، وبثّها متواصل على مدار الساعة.</p><p>اضغط زر التشغيل للاستماع إلى -- # TOP 100 CHARTS --- DJ MIXES -- Pop, Rock, Dance, House, Techno, Trance, Electro, Hip-Hop, Rap, RnB, Reggaeton, Latin, Jazz, Blues, Soul, Funk, Metal, Indie, Alternative, Chillout, Lounge, Ambient, Classical, Acoustic, Party, Hits, Charts, Oldies, 80s, 90s, EDM, Club, Deep House, Tropical, Mood, Love Songs, Workout, Relax مباشرة، مجاناً من متصفحك — بلا تطبيق وبلا حساب. يعمل البث بجودة 192 kbps MP3. وفي الأسفل محطات مشابهة والقائمة الكاملة لمحطات ألمانيا.</p></div>
   </div>
 
   <div class="sec">
@@ -230,14 +229,14 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
       <tr><td data-en="Language" data-ar="اللغة">Language</td><td>English</td></tr>
       <tr><td data-en="Genres" data-ar="الأنواع">Genres</td><td>charts · chillout · edm · edm festival</td></tr>
       <tr><td data-en="Quality" data-ar="الجودة">Quality</td><td>192 kbps · MP3</td></tr>
-      <tr><td data-en="Listener votes" data-ar="أصوات المستمعين">Listener votes</td><td>300</td></tr>
+      <tr><td data-en="Listener votes" data-ar="أصوات المستمعين">Listener votes</td><td>301</td></tr>
       <tr><td data-en="Website" data-ar="الموقع الرسمي">Website</td><td><a href="https://www.breakz.fm/" target="_blank" rel="noopener nofollow">www.breakz.fm</a></td></tr>
     </table>
   </div>
 
   <div class="sec" id="simSec">
     <h2 data-en="Similar stations" data-ar="محطات مشابهة">Similar stations</h2>
-    <div class="simgrid"><a class="sim" href="mangoradio-78012206.html"><img loading="lazy" src="https://mangoradio.de/wp-content/uploads/cropped-Logo-192x192.webp" alt=""><span>MANGORADIO<span class="sm">🇩🇪 Germany</span></span></a><a class="sim" href="swr3-240d28b9.html"><img loading="lazy" src="https://swr3.de/assets/swr3/icons/apple-touch-icon.png" alt=""><span>SWR3<span class="sm">🇩🇪 Germany</span></span></a><a class="sim" href="deutschlandfunk-dlf-mp3-128k-1c3e8be2.html"><img loading="lazy" src="https://www.deutschlandfunk.de/static/img/deutschlandfunk/icons/apple-touch-icon-128x128.png" alt=""><span>Deutschlandfunk | DLF | MP3 128k<span class="sm">🇩🇪 Germany</span></span></a><a class="sim" href="80s80s-radio-1b762b21.html"><img loading="lazy" src="https://upload.80s80s.de/production/static/1697296555757/icons/icon_512.ewwAEi8A30w.png" alt=""><span>80s80s Radio<span class="sm">🇩🇪 Germany</span></span></a><a class="sim" href="bayern-3-0de82079.html"><img loading="lazy" src="https://api.ardmediathek.de/image-service/images/urn:ard:image:52fd25fc45de7c6a?w=512" alt=""><span>Bayern 3<span class="sm">🇩🇪 Germany</span></span></a><a class="sim" href="1live-b2cbd1fd.html"><img loading="lazy" src="https://www1.wdr.de/radio/1live/resources/img/favicon/apple-touch-icon.png" alt=""><span>1LIVE<span class="sm">🇩🇪 Germany</span></span></a></div>
+    <div class="simgrid"><a class="sim" href="mangoradio-78012206.html" title="MANGORADIO"><img loading="lazy" src="https://mangoradio.de/wp-content/uploads/cropped-Logo-192x192.webp" alt=""><span class="snm">MANGORADIO<span class="sm">🇩🇪 Germany</span></span></a><a class="sim" href="swr3-240d28b9.html" title="SWR3"><img loading="lazy" src="https://swr3.de/assets/swr3/icons/apple-touch-icon.png" alt=""><span class="snm">SWR3<span class="sm">🇩🇪 Germany</span></span></a><a class="sim" href="deutschlandfunk-dlf-mp3-128k-1c3e8be2.html" title="Deutschlandfunk | DLF | MP3 128k"><img loading="lazy" src="https://www.deutschlandfunk.de/static/img/deutschlandfunk/icons/apple-touch-icon-128x128.png" alt=""><span class="snm">Deutschlandfunk | DLF | MP3 128k<span class="sm">🇩🇪 Germany</span></span></a><a class="sim" href="80s80s-radio-1b762b21.html" title="80s80s Radio"><img loading="lazy" src="https://upload.80s80s.de/production/static/1697296555757/icons/icon_512.ewwAEi8A30w.png" alt=""><span class="snm">80s80s Radio<span class="sm">🇩🇪 Germany</span></span></a><a class="sim" href="bayern-3-0de82079.html" title="Bayern 3"><img loading="lazy" src="https://api.ardmediathek.de/image-service/images/urn:ard:image:52fd25fc45de7c6a?w=512" alt=""><span class="snm">Bayern 3<span class="sm">🇩🇪 Germany</span></span></a><a class="sim" href="1live-b2cbd1fd.html" title="1LIVE"><img loading="lazy" src="https://www1.wdr.de/radio/1live/resources/img/favicon/apple-touch-icon.png" alt=""><span class="snm">1LIVE<span class="sm">🇩🇪 Germany</span></span></a></div>
     <p style="margin-top:14px"><a href="../countries/germany.html" data-en="All radio stations from Germany →" data-ar="كل محطات ألمانيا ←">All radio stations from Germany →</a></p>
   </div>
 </main>
@@ -278,14 +277,10 @@ function apply(){
 document.getElementById('langBtn').onclick=function(){lang=lang==='en'?'ar':'en';apply();};
 apply();
 (function(){
-  var b=document.getElementById('playBtn'),au=document.getElementById('stAudio');
-  if(!b||!au)return;
-  b.onclick=function(){
-    if(au.paused){b.disabled=true;b.textContent=(lang==='ar'?'… جارٍ الاتصال':'… Connecting');
-      au.play().then(function(){b.style.display='none';}).catch(function(){b.disabled=false;b.textContent=(lang==='ar'?'▶ استمع مباشرة':'▶ Listen live');});
-    }
-  };
-  au.addEventListener('playing',function(){b.style.display='none';});
+  /* مشغّل واحد فقط: مشغّل التطبيق في الصفحة الرئيسية — نمرّر المحطة إليه عبر #s= كما تفعل صفحات الدول */
+  var b=document.getElementById('playBtn');
+  if(!b)return;
+  b.onclick=function(){location.href='../#s=d06dd5cb-97f4-48f6-8146-ec89e7b94cc0';};
 })();
 </script>
 <script src="/ticker.js" defer></script>

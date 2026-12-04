@@ -167,7 +167,6 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
 .stmeta{color:var(--mut);font-size:14.5px;line-height:1.7}
 .playbig{display:inline-flex;align-items:center;gap:9px;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#fff;border:none;border-radius:999px;padding:13px 26px;font:inherit;font-size:16.5px;font-weight:800;cursor:pointer;margin:8px 0 6px}
 .playbig[disabled]{opacity:.65;cursor:wait}
-#stAudio{width:100%;margin:10px 0 4px}
 .facts{width:100%;border-collapse:collapse;margin:8px 0}
 .facts td{padding:8px 10px;border-bottom:1px solid var(--line);font-size:15px}
 .facts td:first-child{color:var(--mut);width:34%}
@@ -176,6 +175,7 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
 .sim img,.sim .fb{width:34px;height:34px;border-radius:50%;object-fit:cover;flex:0 0 auto}
 .sim .fb{display:flex;align-items:center;justify-content:center;background:var(--card2);color:var(--acc);font-weight:800}
 .sim .sm{display:block;font-size:12px;color:var(--mut);font-weight:400}
+.sim .snm{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.3;min-width:0}
 </style>
 <script>
 (function(){
@@ -202,7 +202,7 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
 
 <main data-type="station" data-uuid="0ac7f5db-6f86-428f-8bb2-66ecce89ad1a" data-cc="CH">
   <nav class="crumb" style="font-size:13px;color:var(--mut);margin-bottom:12px"><a href="../" data-en="Home" data-ar="الرئيسية">Home</a> › <a href="../countries/switzerland.html">Switzerland</a> › <span>1.FM - Deep Techno &amp; Deep House</span></nav>
-  <div class="navrow" style="display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px"><a class="btn" href="../countries/switzerland.html" onclick="if(window.history.length>1){history.back();return false;}" data-en="&larr; Back" data-ar="&rarr; رجوع">&larr; Back</a></div>
+  <div class="navrow" style="display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px"><a class="btn" href="../countries/switzerland.html" onclick="if(document.referrer&&document.referrer.indexOf(location.origin)===0&&history.length>1){history.back();return false;}" data-en="&larr; Back" data-ar="&rarr; رجوع">&larr; Back</a></div>
 
   <div class="sthead">
     <div class="fb">1</div>
@@ -213,7 +213,6 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
   </div>
 
   <button class="playbig" id="playBtn" data-en="▶ Listen live" data-ar="▶ استمع مباشرة">▶ Listen live</button>
-  <audio id="stAudio" controls preload="none" src="https://strm112.1.fm/deeptech_mobile_mp3"></audio>
   <p class="stmeta" data-en="Free in your browser — no app, no sign-up. If the stream is silent, the station may be briefly off air; try again in a moment."
      data-ar="مجاناً من متصفحك — بلا تطبيق وبلا تسجيل. إن كان البث صامتاً فقد تكون المحطة متوقفة لحظياً؛ أعد المحاولة بعد قليل.">Free in your browser — no app, no sign-up.</p>
 
@@ -237,7 +236,7 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
 
   <div class="sec" id="simSec">
     <h2 data-en="Similar stations" data-ar="محطات مشابهة">Similar stations</h2>
-    <div class="simgrid"><a class="sim" href="radio-swiss-jazz-aac-192-766a0b33.html"><img loading="lazy" src="https://www.radioswissjazz.ch/social-media/rsj-web.png" alt=""><span>Radio Swiss Jazz (AAC 192)<span class="sm">🇨🇭 Switzerland</span></span></a><a class="sim" href="1-fm-deep-house-radio-962a748b.html"><span class="fb">1</span><span>1.FM - Deep House Radio<span class="sm">🇨🇭 Switzerland</span></span></a><a class="sim" href="1-fm-amsterdam-trance-radio-962a61bf.html"><span class="fb">1</span><span>1.FM - Amsterdam Trance Radio<span class="sm">🇨🇭 Switzerland</span></span></a><a class="sim" href="radio-srf-3-be0048b7.html"><img loading="lazy" src="https://www.srf.ch/var/storage/assets/webpack/favicons/srf-apple-touch-icon.png" alt=""><span>Radio SRF 3<span class="sm">🇨🇭 Switzerland</span></span></a><a class="sim" href="top-100-dj-charts-dj-remix-charts-radio-tiktok-cha-5bc44bcd.html"><img loading="lazy" src="https://i.ibb.co/jMmvLjz/TOP100-DJ-CHARTS-RADIO.png" alt=""><span># TOP 100 DJ CHARTS - DJ REMIX &amp; CHARTS RADIO @ TikTok Charts, Electronic Music, EDM, House, Deep House, Dance Music, Techno &amp; Hypertechno, Top40, Latin Charts, Reggaeton, Urban, HipHop, Club &amp; Party Radio - &amp; LIVE DJ SETS <span class="sm">🇩🇪 Germany</span></span></a><a class="sim" href="ibiza-chillout-lounge-ambient-deep-house-balearic--d271b4e8.html"><img loading="lazy" src="https://i.ibb.co/jPkfdprq/rb-Ibiza.png" alt=""><span>IBIZA CHILLOUT LOUNGE - Ambient, Deep House, Balearic, Smooth Jazz, Acoustic, Chill House, Lo-Fi, Chillwave, Dream Pop, Electro, Tropical House, Sunset Chill, Café del Mar, Soft Electronica, Slow House, Ambient, Relax, Easy Listening, Beach Vibes, Summer<span class="sm">🇩🇪 Germany</span></span></a></div>
+    <div class="simgrid"><a class="sim" href="radio-swiss-jazz-aac-192-766a0b33.html" title="Radio Swiss Jazz (AAC 192)"><img loading="lazy" src="https://www.radioswissjazz.ch/social-media/rsj-web.png" alt=""><span class="snm">Radio Swiss Jazz (AAC 192)<span class="sm">🇨🇭 Switzerland</span></span></a><a class="sim" href="1-fm-deep-house-radio-962a748b.html" title="1.FM - Deep House Radio"><span class="fb">1</span><span class="snm">1.FM - Deep House Radio<span class="sm">🇨🇭 Switzerland</span></span></a><a class="sim" href="1-fm-amsterdam-trance-radio-962a61bf.html" title="1.FM - Amsterdam Trance Radio"><span class="fb">1</span><span class="snm">1.FM - Amsterdam Trance Radio<span class="sm">🇨🇭 Switzerland</span></span></a><a class="sim" href="radio-srf-3-be0048b7.html" title="Radio SRF 3"><img loading="lazy" src="https://www.srf.ch/var/storage/assets/webpack/favicons/srf-apple-touch-icon.png" alt=""><span class="snm">Radio SRF 3<span class="sm">🇨🇭 Switzerland</span></span></a><a class="sim" href="top-100-dj-charts-dj-remix-charts-radio-tiktok-cha-5bc44bcd.html" title="# TOP 100 DJ CHARTS - DJ REMIX &amp; CHARTS RADIO @ TikTok Charts, Electronic Music, EDM, House, Deep House, Dance Music, Techno &amp; Hypertechno, Top40, Latin Charts, Reggaeton, Urban, HipHop, Club &amp; Party Radio - &amp; LIVE DJ SETS "><img loading="lazy" src="https://i.ibb.co/jMmvLjz/TOP100-DJ-CHARTS-RADIO.png" alt=""><span class="snm"># TOP 100 DJ CHARTS - DJ REMIX &amp; CHARTS…<span class="sm">🇩🇪 Germany</span></span></a><a class="sim" href="ibiza-chillout-lounge-ambient-deep-house-balearic--d271b4e8.html" title="IBIZA CHILLOUT LOUNGE - Ambient, Deep House, Balearic, Smooth Jazz, Acoustic, Chill House, Lo-Fi, Chillwave, Dream Pop, Electro, Tropical House, Sunset Chill, Café del Mar, Soft Electronica, Slow House, Ambient, Relax, Easy Listening, Beach Vibes, Summer"><img loading="lazy" src="https://i.ibb.co/jPkfdprq/rb-Ibiza.png" alt=""><span class="snm">IBIZA CHILLOUT LOUNGE - Ambient, Deep…<span class="sm">🇩🇪 Germany</span></span></a></div>
     <p style="margin-top:14px"><a href="../countries/switzerland.html" data-en="All radio stations from Switzerland →" data-ar="كل محطات سويسرا ←">All radio stations from Switzerland →</a></p>
   </div>
 </main>
@@ -278,14 +277,10 @@ function apply(){
 document.getElementById('langBtn').onclick=function(){lang=lang==='en'?'ar':'en';apply();};
 apply();
 (function(){
-  var b=document.getElementById('playBtn'),au=document.getElementById('stAudio');
-  if(!b||!au)return;
-  b.onclick=function(){
-    if(au.paused){b.disabled=true;b.textContent=(lang==='ar'?'… جارٍ الاتصال':'… Connecting');
-      au.play().then(function(){b.style.display='none';}).catch(function(){b.disabled=false;b.textContent=(lang==='ar'?'▶ استمع مباشرة':'▶ Listen live');});
-    }
-  };
-  au.addEventListener('playing',function(){b.style.display='none';});
+  /* مشغّل واحد فقط: مشغّل التطبيق في الصفحة الرئيسية — نمرّر المحطة إليه عبر #s= كما تفعل صفحات الدول */
+  var b=document.getElementById('playBtn');
+  if(!b)return;
+  b.onclick=function(){location.href='../#s=0ac7f5db-6f86-428f-8bb2-66ecce89ad1a';};
 })();
 </script>
 <script src="/ticker.js" defer></script>

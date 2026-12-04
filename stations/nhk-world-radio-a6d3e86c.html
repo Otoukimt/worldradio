@@ -167,7 +167,6 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
 .stmeta{color:var(--mut);font-size:14.5px;line-height:1.7}
 .playbig{display:inline-flex;align-items:center;gap:9px;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#fff;border:none;border-radius:999px;padding:13px 26px;font:inherit;font-size:16.5px;font-weight:800;cursor:pointer;margin:8px 0 6px}
 .playbig[disabled]{opacity:.65;cursor:wait}
-#stAudio{width:100%;margin:10px 0 4px}
 .facts{width:100%;border-collapse:collapse;margin:8px 0}
 .facts td{padding:8px 10px;border-bottom:1px solid var(--line);font-size:15px}
 .facts td:first-child{color:var(--mut);width:34%}
@@ -176,6 +175,7 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
 .sim img,.sim .fb{width:34px;height:34px;border-radius:50%;object-fit:cover;flex:0 0 auto}
 .sim .fb{display:flex;align-items:center;justify-content:center;background:var(--card2);color:var(--acc);font-weight:800}
 .sim .sm{display:block;font-size:12px;color:var(--mut);font-weight:400}
+.sim .snm{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.3;min-width:0}
 </style>
 <script>
 (function(){
@@ -202,7 +202,7 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
 
 <main data-type="station" data-uuid="a6d3e86c-0d17-4dd5-a587-5b30f31fd837" data-cc="JP">
   <nav class="crumb" style="font-size:13px;color:var(--mut);margin-bottom:12px"><a href="../" data-en="Home" data-ar="الرئيسية">Home</a> › <a href="../countries/japan.html">Japan</a> › <span>NHK WORLD RADIO</span></nav>
-  <div class="navrow" style="display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px"><a class="btn" href="../countries/japan.html" onclick="if(window.history.length>1){history.back();return false;}" data-en="&larr; Back" data-ar="&rarr; رجوع">&larr; Back</a></div>
+  <div class="navrow" style="display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px"><a class="btn" href="../countries/japan.html" onclick="if(document.referrer&&document.referrer.indexOf(location.origin)===0&&history.length>1){history.back();return false;}" data-en="&larr; Back" data-ar="&rarr; رجوع">&larr; Back</a></div>
 
   <div class="sthead">
     <img src="https://www3.nhk.or.jp/nhkworld/common/assets/parts/images/logo_world.svg" alt="NHK WORLD RADIO logo" loading="lazy">
@@ -213,7 +213,6 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
   </div>
 
   <button class="playbig" id="playBtn" data-en="▶ Listen live" data-ar="▶ استمع مباشرة">▶ Listen live</button>
-  <audio id="stAudio" controls preload="none" src="https://nhkworld-radio.nhkworld.jp/hls/live/nhkworld-radio-media2/index.m3u8"></audio>
   <p class="stmeta" data-en="Free in your browser — no app, no sign-up. If the stream is silent, the station may be briefly off air; try again in a moment."
      data-ar="مجاناً من متصفحك — بلا تطبيق وبلا تسجيل. إن كان البث صامتاً فقد تكون المحطة متوقفة لحظياً؛ أعد المحاولة بعد قليل.">Free in your browser — no app, no sign-up.</p>
 
@@ -237,7 +236,7 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
 
   <div class="sec" id="simSec">
     <h2 data-en="Similar stations" data-ar="محطات مشابهة">Similar stations</h2>
-    <div class="simgrid"><a class="sim" href="retro-ko-radio-c1792128.html"><img loading="lazy" src="https://radio.retroko.com/static/uploads/browser_icon/original.1794115059.png" alt=""><span>Retro-Ko Radio<span class="sm">🇯🇵 Japan</span></span></a><a class="sim" href="jazz-sakura-asia-dream-radio-9766d47a.html"><span class="fb">J</span><span>Jazz Sakura (asia dream radio)<span class="sm">🇯🇵 Japan</span></span></a><a class="sim" href="gensokyo-radio-248a7684.html"><img loading="lazy" src="https://gensokyoradio.net/favicon.ico" alt=""><span>Gensokyo Radio<span class="sm">🇯🇵 Japan</span></span></a><a class="sim" href="nhk-0eed3332.html"><img loading="lazy" src="https://www3.nhk.or.jp/nhkworld/assets/images/statics/ja_nw_premium_img_2019.png" alt=""><span>NHKワールド・ラジオ日本<span class="sm">🇯🇵 Japan</span></span></a><a class="sim" href="box-japan-city-pop-90cbb60b.html"><img loading="lazy" src="https://assets.radioapi.me/radios/01J65CR99GVHS3A7CT7D53C415.jpg" alt=""><span>BOX : Japan City Pop - 日本のシティポップ<span class="sm">🇯🇵 Japan</span></span></a><a class="sim" href="sound-up-station-nfrs-1bca74bf.html"><img loading="lazy" src="https://static.wixstatic.com/ficons/1173e1_15807acf4a474b03a67c854178f38727~mv2.ico" alt=""><span>SOUND UP STATION NFRS<span class="sm">🇯🇵 Japan</span></span></a></div>
+    <div class="simgrid"><a class="sim" href="retro-ko-radio-c1792128.html" title="Retro-Ko Radio"><img loading="lazy" src="https://radio.retroko.com/static/uploads/browser_icon/original.1794115059.png" alt=""><span class="snm">Retro-Ko Radio<span class="sm">🇯🇵 Japan</span></span></a><a class="sim" href="jazz-sakura-asia-dream-radio-9766d47a.html" title="Jazz Sakura (asia dream radio)"><span class="fb">J</span><span class="snm">Jazz Sakura (asia dream radio)<span class="sm">🇯🇵 Japan</span></span></a><a class="sim" href="gensokyo-radio-248a7684.html" title="Gensokyo Radio"><img loading="lazy" src="https://gensokyoradio.net/favicon.ico" alt=""><span class="snm">Gensokyo Radio<span class="sm">🇯🇵 Japan</span></span></a><a class="sim" href="nhk-0eed3332.html" title="NHKワールド・ラジオ日本"><img loading="lazy" src="https://www3.nhk.or.jp/nhkworld/assets/images/statics/ja_nw_premium_img_2019.png" alt=""><span class="snm">NHKワールド・ラジオ日本<span class="sm">🇯🇵 Japan</span></span></a><a class="sim" href="box-japan-city-pop-90cbb60b.html" title="BOX : Japan City Pop - 日本のシティポップ"><img loading="lazy" src="https://assets.radioapi.me/radios/01J65CR99GVHS3A7CT7D53C415.jpg" alt=""><span class="snm">BOX : Japan City Pop - 日本のシティポップ<span class="sm">🇯🇵 Japan</span></span></a><a class="sim" href="sound-up-station-nfrs-1bca74bf.html" title="SOUND UP STATION NFRS"><img loading="lazy" src="https://static.wixstatic.com/ficons/1173e1_15807acf4a474b03a67c854178f38727~mv2.ico" alt=""><span class="snm">SOUND UP STATION NFRS<span class="sm">🇯🇵 Japan</span></span></a></div>
     <p style="margin-top:14px"><a href="../countries/japan.html" data-en="All radio stations from Japan →" data-ar="كل محطات اليابان ←">All radio stations from Japan →</a></p>
   </div>
 </main>
@@ -278,14 +277,10 @@ function apply(){
 document.getElementById('langBtn').onclick=function(){lang=lang==='en'?'ar':'en';apply();};
 apply();
 (function(){
-  var b=document.getElementById('playBtn'),au=document.getElementById('stAudio');
-  if(!b||!au)return;
-  b.onclick=function(){
-    if(au.paused){b.disabled=true;b.textContent=(lang==='ar'?'… جارٍ الاتصال':'… Connecting');
-      au.play().then(function(){b.style.display='none';}).catch(function(){b.disabled=false;b.textContent=(lang==='ar'?'▶ استمع مباشرة':'▶ Listen live');});
-    }
-  };
-  au.addEventListener('playing',function(){b.style.display='none';});
+  /* مشغّل واحد فقط: مشغّل التطبيق في الصفحة الرئيسية — نمرّر المحطة إليه عبر #s= كما تفعل صفحات الدول */
+  var b=document.getElementById('playBtn');
+  if(!b)return;
+  b.onclick=function(){location.href='../#s=a6d3e86c-0d17-4dd5-a587-5b30f31fd837';};
 })();
 </script>
 <script src="/ticker.js" defer></script>
