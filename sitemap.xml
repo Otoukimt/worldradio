@@ -41,6 +41,11 @@
     <priority>0.3</priority>
   </url>
   <url>
+    <loc>https://worldliveradio.com/top.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
     <loc>https://worldliveradio.com/countries/the-united-states-of-america.html</loc>
     <lastmod>2026-11-11</lastmod>
     <priority>0.8</priority>
@@ -631,12 +636,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://worldliveradio.com/countries/curacao.html</loc>
+    <loc>https://worldliveradio.com/countries/mali.html</loc>
     <lastmod>2026-12-04</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://worldliveradio.com/countries/mali.html</loc>
+    <loc>https://worldliveradio.com/countries/curacao.html</loc>
     <lastmod>2026-12-04</lastmod>
     <priority>0.8</priority>
   </url>
@@ -901,21 +906,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://worldliveradio.com/countries/libya.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://worldliveradio.com/countries/eritrea.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://worldliveradio.com/countries/liechtenstein.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://worldliveradio.com/countries/seychelles.html</loc>
     <lastmod>2026-12-04</lastmod>
     <priority>0.8</priority>
@@ -927,6 +917,21 @@
   </url>
   <url>
     <loc>https://worldliveradio.com/countries/isle-of-man.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://worldliveradio.com/countries/libya.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://worldliveradio.com/countries/eritrea.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://worldliveradio.com/countries/liechtenstein.html</loc>
     <lastmod>2026-12-04</lastmod>
     <priority>0.8</priority>
   </url>
@@ -966,6 +971,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://worldliveradio.com/countries/vanuatu.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://worldliveradio.com/countries/the-lao-peoples-democratic-republic.html</loc>
     <lastmod>2026-12-04</lastmod>
     <priority>0.8</priority>
@@ -991,22 +1001,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://worldliveradio.com/countries/vanuatu.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://worldliveradio.com/countries/turkmenistan.html</loc>
     <lastmod>2026-12-04</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldliveradio.com/countries/anguilla.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://worldliveradio.com/countries/saint-kitts-and-nevis.html</loc>
     <lastmod>2026-12-04</lastmod>
     <priority>0.8</priority>
   </url>
@@ -1021,22 +1021,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://worldliveradio.com/countries/the-central-african-republic.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://worldliveradio.com/countries/chad.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://worldliveradio.com/countries/tonga.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://worldliveradio.com/countries/brunei-darussalam.html</loc>
+    <loc>https://worldliveradio.com/countries/saint-kitts-and-nevis.html</loc>
     <lastmod>2026-12-04</lastmod>
     <priority>0.8</priority>
   </url>
@@ -1051,12 +1036,32 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://worldliveradio.com/countries/british-virgin-islands.html</loc>
+    <loc>https://worldliveradio.com/countries/the-central-african-republic.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://worldliveradio.com/countries/chad.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://worldliveradio.com/countries/brunei-darussalam.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://worldliveradio.com/countries/tonga.html</loc>
     <lastmod>2026-12-04</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://worldliveradio.com/countries/mayotte.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://worldliveradio.com/countries/british-virgin-islands.html</loc>
     <lastmod>2026-12-04</lastmod>
     <priority>0.8</priority>
   </url>
