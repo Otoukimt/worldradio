@@ -925,7 +925,7 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
     </section>
 
     <section class="sec" id="genreSec">
-      <div class="sechead"><h2 data-i="browseGenres">Browse by genre</h2></div>
+      <div class="sechead"><h2 data-i="browseGenres">Browse by genre</h2><a class="more" href="./stations.html" data-i="allStations">All top stations &rarr;</a></div>
       <div class="gchips">
         <a class="gchip" href="./genres/pop.html">Pop</a><a class="gchip" href="./genres/rock.html">Rock</a><a class="gchip" href="./genres/news.html">News</a><a class="gchip" href="./genres/sports.html">Sports</a><a class="gchip" href="./genres/music.html">Music</a><a class="gchip" href="./genres/talk.html">Talk</a><a class="gchip" href="./genres/jazz.html">Jazz</a><a class="gchip" href="./genres/classical.html">Classical</a><a class="gchip" href="./genres/dance.html">Dance</a><a class="gchip" href="./genres/hip-hop.html">Hip-Hop</a><a class="gchip" href="./genres/latin.html">Latin</a><a class="gchip" href="./genres/oldies.html">Oldies</a><a class="gchip" href="./genres/folk.html">Folk</a><a class="gchip" href="./genres/metal.html">Metal</a><a class="gchip" href="./genres/alternative.html">Alternative</a><a class="gchip" href="./genres/soul.html">Soul</a><a class="gchip" href="./genres/country.html">Country</a><a class="gchip" href="./genres/electronic.html">Electronic</a><a class="gchip" href="./genres/chillout.html">Chillout</a><a class="gchip" href="./genres/religious.html">Religious</a>
       </div>
@@ -1053,6 +1053,7 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
     <div class="kv"><span class="k" data-i="kVotes">Listener votes</span><span class="v" id="iVotes">—</span></div>
     <div class="kv"><span class="k" data-i="kStream">Stream</span><span class="v" id="iStream" style="font-size:11px;direction:ltr">—</span></div>
     <div class="kv" id="iSiteRow" style="display:none"><span class="k" data-i="kSite">Website</span><span class="v"><a id="iSite" href="#" target="_blank" rel="noopener nofollow" style="color:var(--acc)">—</a></span></div>
+    <div class="kv" id="iPageRow" style="display:none"><span class="k" data-i="kPage">Station page</span><span class="v"><a id="iPage" href="#" style="color:var(--acc)">—</a></span></div>
     <div class="ibtns" style="margin-top:18px">
       <button class="main" id="iPlay" data-i="iPlay">Play</button>
       <button id="iFav" data-i="iFav">Favourite</button>
@@ -1200,7 +1201,7 @@ var I={
   backHome:'&larr; Home',empty:'Nothing found.',loading:'Loading…',
   nStations:'{n} stations',found:'{n} playable',
   contTitle:'Radio across {c}',yourCountry:'your country',
-  iReport:'Report a problem with this station',reportThanks:'Thanks — we will check this station.',
+  iReport:'Report a problem with this station',reportThanks:'Thanks — we will check this station.',kPage:'Station page',openPage:'Open the station page',allStations:'All top stations',
   gsPh:'Search a station, country or article',gsCountries:'Countries',gsStations:'Stations worldwide',gsArticles:'Articles',
   gsSearching:'Searching stations…',gsNone:'No station found for “{q}”. Try another spelling.',gsFail:'Search is unavailable right now. Check your connection and try again.',
   contAF:'Africa',contAS:'Asia',contEU:'Europe',contNA:'North America',contSA:'South America',contOC:'Oceania',
@@ -1239,7 +1240,7 @@ var I={
   backHome:'&rarr; الرئيسية',empty:'لا نتائج.',loading:'جارٍ التحميل…',
   nStations:'{n} محطة',found:'{n} قابلة للتشغيل',
   contTitle:'إذاعات {c}',yourCountry:'بلدك',
-  iReport:'الإبلاغ عن مشكلة في هذه المحطة',reportThanks:'شكراً، سنراجع هذه المحطة.',
+  iReport:'الإبلاغ عن مشكلة في هذه المحطة',reportThanks:'شكراً، سنراجع هذه المحطة.',kPage:'صفحة المحطة',openPage:'افتح صفحة المحطة',allStations:'كل أفضل المحطات',
   gsPh:'ابحث عن محطة أو دولة أو مقال',gsCountries:'الدول',gsStations:'محطات من العالم',gsArticles:'المقالات',
   gsSearching:'جارٍ البحث عن المحطات…',gsNone:'لا محطة باسم «{q}». جرّب كتابة أخرى.',gsFail:'البحث غير متاح الآن. تحقّق من الاتصال وأعد المحاولة.',
   contAF:'إفريقيا',contAS:'آسيا',contEU:'أوروبا',contNA:'أمريكا الشمالية',contSA:'أمريكا الجنوبية',contOC:'أوقيانوسيا',
@@ -1716,6 +1717,17 @@ function initTopPage(){
     }).catch(function(){});
 }
 
+/* خريطة صفحات المحطات (stations.json) — تُجلب مرة واحدة عند الحاجة */
+var stMap=null,stMapWait=[];
+function loadStMap(cb){
+  if(stMap){cb(stMap);return;}
+  stMapWait.push(cb);
+  if(stMapWait.length>1)return;
+  fetch(ROOT+'stations.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null;})
+    .then(function(d){stMap=d||{};var w=stMapWait;stMapWait=[];w.forEach(function(f){f(stMap);});})
+    .catch(function(){stMap={};var w=stMapWait;stMapWait=[];w.forEach(function(f){f(stMap);});});
+}
+
 /* صفحة محطة داخل الهيكل: نربط زر التشغيل بمشغّل الهيكل ونخفي الصوت الأصلي */
 function initStationPage(uuid){
   var au=pageEl.querySelector('#stAudio');if(au)au.style.display='none';
@@ -2157,6 +2169,14 @@ function showInfo(s){
     $('iSiteRow').style.display='flex';$('iSite').href=s.homepage;
     $('iSite').textContent=s.homepage.replace(/^https?:\/\//,'').replace(/\/$/,'').slice(0,30);
   }else $('iSiteRow').style.display='none';
+  var pr=$('iPageRow');pr.style.display='none';
+  loadStMap(function(mp){
+    var f=mp&&mp[s.stationuuid];
+    if(!f)return;
+    var a=$('iPage');a.textContent=T('openPage');
+    a.onclick=function(e){e.preventDefault();$('iSheet').classList.remove('on');loadPage(ROOT+'stations/'+f,true);};
+    pr.style.display='flex';
+  });
   $('iFav').style.borderColor=isFav(s.stationuuid)?'#e11d48':'var(--line)';
   var rb=$('iReport'),done=!!reported['user:'+s.stationuuid];
   rb.classList.toggle('done',done);rb.textContent=done?T('reportThanks'):T('iReport');

@@ -839,6 +839,34 @@ async function writeStationPages(root) {
       fs.writeFileSync(path.join(dir, file), html);
       out.urls.push({ loc: 'https://worldliveradio.com/stations/' + file, mod: today, pr: '0.5' });
     }
+    /* صفحة فهرس المحطات stations.html: قائمة الـ500 كلها بروابط لصفحاتها */
+    try {
+      const ltpl = fs.readFileSync(path.join(root, 'landing-template.html'), 'utf8');
+      const cross = '<div class="sec"><h2 data-en="Keep exploring" data-ar="واصل الاستكشاف">Keep exploring</h2><div class="simgrid">' +
+        '<a class="sim" href="top.html" data-en="Most listened this week" data-ar="الأكثر استماعاً هذا الأسبوع">Most listened this week</a>' +
+        GENRES.slice(0, 7).map(x => '<a class="sim" href="genres/' + x.tag + '.html" data-en="' + esc(x.en) + ' radio" data-ar="راديو ' + esc(x.ar) + '">' + esc(x.en) + ' radio</a>').join('') + '</div></div>';
+      let idx = ltpl
+        .replace(/\{\{jsonld\}\}/g, '')
+        .replace(/\{\{titleEn\}\}/g, 'Top 500 Radio Stations in the World — Listen Live')
+        .replace(/\{\{titleAr\}\}/g, 'أفضل 500 محطة إذاعية في العالم — استمع مباشرة')
+        .replace(/\{\{metaDesc\}\}/g, 'The 500 most listened-to radio stations in the world, ranked by listeners on LiveRadio. Open any station page to listen live, read about it and find similar stations.')
+        .replace(/\{\{keywords\}\}/g, 'top radio stations, best radio stations in the world, most popular radio stations, listen radio online, أفضل المحطات الإذاعية, محطات راديو عالمية')
+        .replace(/\{\{dir\}\}/g, 'x')
+        .replace(/\{\{file\}\}/g, 'stations.html')
+        .replace(/\{\{mode\}\}/g, 'index')
+        .replace(/\{\{key\}\}/g, '')
+        .replace(/\{\{crumbEn\}\}/g, 'Stations')
+        .replace(/\{\{crumbAr\}\}/g, 'المحطات')
+        .replace(/\{\{introEn\}\}/g, 'The 500 most listened-to radio stations in the world right now, in listener order. Every station has its own page — press a name to open it, listen live, read about the station and discover similar ones. The chart refreshes with every site update.')
+        .replace(/\{\{introAr\}\}/g, 'أكثر 500 محطة إذاعية استماعاً في العالم الآن، بترتيب المستمعين. لكل محطة صفحتها الخاصة — اضغط اسمها لفتحها والاستماع المباشر وقراءة نبذتها واكتشاف محطات مشابهة. تُحدَّث القائمة مع كل تحديث للموقع.')
+        .replace(/\{\{rows\}\}/g, () => list.map((s, i) => landingRow(s, i, out.pool)).join(''))
+        .replace(/\{\{crosslinks\}\}/g, () => cross)
+        .split('https://worldliveradio.com/x/stations.html').join('https://worldliveradio.com/stations.html');
+      idx = putTicker(idx, tk.global);
+      fs.writeFileSync(path.join(root, 'stations.html'), idx);
+      out.urls.push({ loc: 'https://worldliveradio.com/stations.html', mod: today, pr: '0.7' });
+      console.log('stations.html: فهرس الـ500');
+    } catch (e) { console.log('stations.html: تعذّر — ' + e.message); }
     for (const f of fs.readdirSync(dir)) if (f.endsWith('.html') && !files.has(f)) fs.unlinkSync(path.join(dir, f));
     const idx = {}; list.forEach(s => { idx[s.stationuuid] = stationFile(s); });
     fs.writeFileSync(path.join(root, 'stations.json'), JSON.stringify(idx));
