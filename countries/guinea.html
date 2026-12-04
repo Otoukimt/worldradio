@@ -445,6 +445,14 @@ function playableUrl(s){
   if(u.indexOf('http://')===0)return 'https://'+u.slice(7);
   return '';
 }
+/* بث http على عنوان IP عددي لا شهادة أمان له عمليًا: يفشل في المتصفح
+   دائمًا، فلا يدخل القائمة ولا العدّاد */
+function isIpHttp(s){
+  var u=s.url_resolved||s.url||'';
+  if(u.indexOf('http://')!==0)return false;
+  var h=u.slice(7).split('/')[0].split(':')[0];
+  return /^\d{1,3}(\.\d{1,3}){3}$/.test(h);
+}
 
 var PAGE=600, off=0, done=false, busy=false, loading=true;
 /* المحطات المحذوفة بطلب أصحابها */
@@ -558,6 +566,7 @@ function fetchPage(){
           if(blocked(s))return;
           /* محطة تُسمع على موقعها الرسمي: تُعرض، والضغط يفتح صفحتها */
           if(s.external&&s.link){if(seen.id[s.stationuuid])return;seen.id[s.stationuuid]=1;list.push(s);return;}
+          if(isIpHttp(s))return;
           var u=playableUrl(s);
           if(!u||!s.name||s.name.trim().length<2)return;
           if(seen.id[s.stationuuid])return;

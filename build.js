@@ -50,6 +50,61 @@ async function fetchCountries() {
   return [];
 }
 
+/* العدد الحقيقي القابل للتشغيل في المتصفح لكل دولة — لا العدد الخام عند
+   Radio Browser. القاعدة مطابقة لمنطق clean() في الصفحات: hidebroken=true،
+   بلا بث http على عنوان IP عددي (لا شهادة أمان له فيفشل دائمًا)، بلا
+   المحظورات، وبلا المكرّرات بالرابط نفسه. أي فشل يعيد خريطة ناقصة،
+   والدول الناقصة تستخدم العدد الخام كما كان. */
+async function fetchPlayableCounts(all) {
+  let blocked = {};
+  try { blocked = JSON.parse(fs.readFileSync(path.join(ROOT_DIR, 'blocked-stations.json'), 'utf8')); } catch (e) {}
+  const bu = new Set((blocked.uuids || []).map(x => String(x).toLowerCase()));
+  const bh = (blocked.hosts || []).map(x => String(x).toLowerCase()).filter(Boolean);
+  const norm = u => String(u || '').toLowerCase().replace(/^https?:\/\//, '').replace(/[?#].*$/, '').replace(/\/+$/, '');
+  const ipRe = /^\d{1,3}(\.\d{1,3}){3}$/;
+  const counts = {};
+  const ccs = all.map(c => (c.iso_3166_1 || '').toUpperCase()).filter(x => x.length === 2);
+  let idx = 0;
+  async function worker() {
+    while (idx < ccs.length) {
+      const cc = ccs[idx++];
+      for (const m of MIRRORS) {
+        try {
+          const res = await fetch(m + '/json/stations/search?hidebroken=true&limit=20000&countrycode=' + cc, {
+            headers: { 'User-Agent': 'worldliveradio-ssg/1.0' },
+            signal: AbortSignal.timeout(25000)
+          });
+          if (!res.ok) continue;
+          const d = await res.json();
+          if (!Array.isArray(d)) continue;
+          const seen = new Set();
+          let n = 0;
+          for (const s of d) {
+            if (s.stationuuid && bu.has(String(s.stationuuid).toLowerCase())) continue;
+            const hay = ((s.url || '') + ' ' + (s.url_resolved || '') + ' ' + (s.homepage || '')).toLowerCase();
+            if (bh.some(h => hay.includes(h))) continue;
+            if (!s.name || s.name.trim().length < 2) continue;
+            let u = s.url_resolved || s.url || '';
+            if (u.startsWith('http://')) {
+              const host = u.slice(7).split('/')[0].split(':')[0];
+              if (ipRe.test(host)) continue;
+              u = 'https://' + u.slice(7);
+            }
+            if (!u.startsWith('https://')) continue;
+            const k = norm(u);
+            if (!k || seen.has(k)) continue;
+            seen.add(k); n++;
+          }
+          counts[cc] = n;
+          break;
+        } catch (e) {}
+      }
+    }
+  }
+  await Promise.all(Array.from({ length: 8 }, worker));
+  return counts;
+}
+
 /* الحروف المزيّنة تتحول إلى أصلها: Côte → cote، Türkiye → turkiye، Réunion → reunion */
 function slugify(name) {
   return String(name || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '')
@@ -320,6 +375,8 @@ async function generatePages() {
   console.log('جاري جلب الدول...');
   const all = await fetchCountries();
   if (!all.length) { console.error('تعذّر جلب الدول — تم إيقاف التوليد'); process.exit(1); }
+  const playableCounts = await fetchPlayableCounts(all).catch(() => ({}));
+  console.log('أعداد قابلة للتشغيل: ' + Object.keys(playableCounts).length + ' دولة');
 
   const outDir = path.join(root, 'countries');
   if (!fs.existsSync(outDir)) fs.mkdirSync(outDir);
@@ -376,7 +433,7 @@ async function generatePages() {
     const pageHtml = putTicker(html, tk.countries[cc.toUpperCase()] || tk.global);
 
     fs.writeFileSync(path.join(outDir, slug + '.html'), pageHtml);
-    pages.push({ cc, slug, en, ar, n: c.stationcount, hasArticle: !!(artEn || artAr), hasIntro: !!intro, date });
+    pages.push({ cc, slug, en, ar, n: (cc in playableCounts ? playableCounts[cc] : c.stationcount), hasArticle: !!(artEn || artAr), hasIntro: !!intro, date });
     const legacy = oldSlugify(en);
     if (legacy && legacy !== slug) fs.writeFileSync(path.join(outDir, legacy + '.html'), redirectPage(slug, en));
   });
