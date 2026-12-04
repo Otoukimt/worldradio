@@ -393,9 +393,10 @@ html[data-theme="dark"] #page .cbanner{opacity:.55;filter:blur(70px) saturate(1.
   background:var(--card2);border:1px solid var(--line);border-radius:999px;padding:2px 8px}
 #page .pbar{height:4px;background:var(--card2);border-radius:3px;margin-top:10px;overflow:hidden}
 #page .pbar i{display:block;height:100%;background:linear-gradient(90deg,var(--acc),var(--acc2))}
-#page .moreb{display:block;width:100%;margin-top:16px;padding:14px;border-radius:14px;
-  border:1px solid var(--line);cursor:pointer;font-family:inherit;font-size:15px;font-weight:800;
-  color:#fff;background:linear-gradient(135deg,var(--acc),var(--acc2));box-shadow:0 6px 18px var(--shadow)}
+#page .moreb{display:none;margin:5px auto 0;font-size:10.5px;font-weight:700;
+  color:var(--acc);background:var(--card2);border:1px solid var(--line);cursor:pointer;
+  font-family:inherit;padding:3px 9px;border-radius:99px;white-space:normal;
+  text-align:center;line-height:1.3;max-width:100%}
 #page .empty{color:var(--mut);padding:26px 0;text-align:center}
 #page .srcs{margin-top:18px;padding-top:14px;border-top:1px solid var(--line)}
 #page .srcs h3{font-size:14px;margin:0 0 8px;color:var(--mut);font-weight:800}
@@ -1506,6 +1507,7 @@ function card(s){
   var mb=document.createElement('span');mb.className='moreb';mb.setAttribute('data-i','moreAbout');mb.textContent=T('moreAbout');
   mb.onclick=function(e){e.stopPropagation();var f=stMap&&stMap[s.stationuuid];if(f)loadPage(ROOT+'stations/'+f,true);};
   if(stMap&&stMap[s.stationuuid])mb.style.display='block';
+  else if(!stMap)loadStMap();
   b.appendChild(ring);b.appendChild(h);b.appendChild(inf);b.appendChild(nm);b.appendChild(cn);b.appendChild(mb);
   if(s.external){var xb=document.createElement('div');xb.className='xoff';xb.textContent='↗ '+T('official');b.appendChild(xb);
     b.setAttribute('aria-label',s.name+' — '+T('official'));inf.style.display='none';}
@@ -1742,8 +1744,22 @@ function loadStMap(cb){
   if(stMapLoading)return;
   stMapLoading=true;
   fetch(ROOT+'stations.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null;})
-    .then(function(d){stMap=d||{};stMapLoading=false;var w=stMapWait;stMapWait=[];w.forEach(function(f){f(stMap);});refreshMoreBtns();})
-    .catch(function(){stMap={};stMapLoading=false;var w=stMapWait;stMapWait=[];w.forEach(function(f){f(stMap);});});
+    .then(function(d){
+      if(!d)throw 0;
+      stMap=d;stMapLoading=false;var w=stMapWait;stMapWait=[];w.forEach(function(f){f(stMap);});refreshMoreBtns();
+    })
+    .catch(function(){
+      /* فشل الجلب لا يُخزَّن: نبقي stMap فارغة (null) لتنجح إعادة المحاولة لاحقاً،
+         بدل خريطة فارغة تُخفي الأزرار نهائياً حتى تحديث الصفحة */
+      stMapLoading=false;
+      setTimeout(function(){if(!stMap&&!stMapLoading)loadStMap();},4000);
+    });
+}
+/* أي بطاقة تُرسم لاحقاً (قوائم تُجلب بعد خريطة المحطات) تحصل على زرّها تلقائياً */
+if(window.MutationObserver){
+  var __mbT=null;
+  new MutationObserver(function(){clearTimeout(__mbT);__mbT=setTimeout(refreshMoreBtns,150);})
+    .observe(document.body,{childList:true,subtree:true});
 }
 
 /* صفحة محطة داخل الهيكل: نربط زر التشغيل بمشغّل الهيكل ونخفي الصوت الأصلي */
