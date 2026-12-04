@@ -1,7 +1,7 @@
 /* LiveRadio — يجعل الموقع قابلاً للتثبيت كتطبيق، ويفتح واجهته حتى مع اتصال ضعيف.
-   الصفحات والبيانات: من الشبكة أولاً (لتبقى محدّثة)، والنسخة المحفوظة فقط إن انقطع الاتصال.
+   الصفحات والبيانات: من الشبكة أولاً دائماً مع إعادة تحقق (لا نسخ قديمة)، والنسخة المحفوظة فقط إن انقطع الاتصال.
    الصور والأيقونات: من المحفوظ أولاً. ولا نلمس البثّ ولا طلبات المواقع الأخرى. */
-const V = 'lr-v1';
+const V = 'lr-v2';
 const SHELL = ['/', '/articles.html', '/manifest.json', '/icon-192.png', '/icon-512.png'];
 
 self.addEventListener('install', e => {
@@ -21,7 +21,7 @@ self.addEventListener('fetch', e => {
     })));
     return;
   }
-  e.respondWith(fetch(r).then(res => {
+  e.respondWith(fetch(r, {cache: 'no-cache'}).then(res => {
     if (res.ok && (r.mode === 'navigate' || /\.(json|js|css|html)$/i.test(u.pathname))) { const cp = res.clone(); caches.open(V).then(c => c.put(r, cp)); }
     return res;
   }).catch(() => caches.match(r).then(hit => hit || (r.mode === 'navigate' ? caches.match('/') : Response.error()))));
