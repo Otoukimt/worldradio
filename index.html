@@ -293,6 +293,24 @@ html[data-theme="dark"] #page .cbanner{opacity:.55;filter:blur(70px) saturate(1.
 #page #topList{display:flex;flex-wrap:wrap;gap:18px 14px;justify-content:center;max-width:560px;margin:0 auto}
 #page .topItem{display:flex;flex-direction:column;align-items:center;gap:4px;width:92px;text-align:center}
 #page .topRank{font-size:15px;font-weight:800;color:var(--acc)}
+#page #landTiles{display:flex;flex-wrap:wrap;gap:12px 10px;justify-content:center}
+#page #stAudio{width:100%;margin:10px 0 4px}
+#page .playbig{display:inline-flex;align-items:center;gap:9px;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#fff;border:none;border-radius:999px;padding:13px 26px;font:inherit;font-size:16.5px;font-weight:800;cursor:pointer;margin:8px 0 6px}
+#page .sthead{display:flex;gap:16px;align-items:center;margin:6px 0 14px}
+#page .sthead img,#page .sthead .fb{width:84px;height:84px;border-radius:22px;object-fit:cover;background:var(--card);border:1px solid var(--line);flex:0 0 auto}
+#page .sthead .fb{display:flex;align-items:center;justify-content:center;font-size:34px;font-weight:800;color:var(--acc)}
+#page .stmeta{color:var(--mut);font-size:14.5px;line-height:1.7}
+#page .facts{width:100%;border-collapse:collapse;margin:8px 0}
+#page .facts td{padding:8px 10px;border-bottom:1px solid var(--line);font-size:15px}
+#page .facts td:first-child{color:var(--mut);width:34%}
+#page .simgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+#page .sim{display:flex;align-items:center;gap:9px;background:var(--card);border:1px solid var(--line);border-radius:13px;padding:9px 11px;color:var(--txt);font-weight:600;font-size:14px}
+#page .sim img,#page .sim .fb{width:34px;height:34px;border-radius:50%;object-fit:cover;flex:0 0 auto}
+#page .sim .fb{display:flex;align-items:center;justify-content:center;background:var(--card2);color:var(--acc);font-weight:800}
+#page .sim .sm{display:block;font-size:12px;color:var(--mut);font-weight:400}
+#page .sim .rk{font-weight:800;color:var(--acc);font-size:13px}
+#page .qa h3{font-size:16.5px;margin:18px 0 6px}
+#page .qa p{margin:0 0 6px}
 #page .navrow a,.backb{background:var(--cardG);border:1px solid var(--line);color:var(--txt);
   display:inline-flex;align-items:center;justify-content:center;height:38px;padding:0 16px;
   border-radius:999px;font-size:13.5px;font-weight:700;box-shadow:0 1px 3px var(--shadow);
@@ -1688,6 +1706,35 @@ function initTopPage(){
     }).catch(function(){});
 }
 
+/* صفحة محطة داخل الهيكل: نربط زر التشغيل بمشغّل الهيكل ونخفي الصوت الأصلي */
+function initStationPage(uuid){
+  var au=pageEl.querySelector('#stAudio');if(au)au.style.display='none';
+  var b=pageEl.querySelector('#playBtn');if(!b)return;
+  b.disabled=true;
+  api('/json/stations/byuuid/'+encodeURIComponent(uuid)).then(function(d){
+    var s=d&&d[0];
+    if(!s){b.style.display='none';if(au)au.style.display='';return;}
+    b.disabled=false;
+    b.onclick=function(){play(s);};
+  }).catch(function(){b.style.display='none';if(au)au.style.display='';});
+}
+
+/* صفحة نوع/مدينة داخل الهيكل: بلاطات قابلة للتشغيل بدل القائمة الثابتة */
+function initLandingPage(mode,key){
+  var box=pageEl.querySelector('#landTiles'),list=pageEl.querySelector('#landList');
+  if(!box||!key)return;
+  var q=mode==='state'
+    ? '/json/stations/search?state='+encodeURIComponent(key)+'&order=clickcount&reverse=true&limit=36&hidebroken=true'
+    : '/json/stations/bytag/'+encodeURIComponent(key)+'?order=clickcount&reverse=true&limit=36&hidebroken=true';
+  api(q).then(function(d){
+    if(!d||!d.length)return;
+    box.innerHTML='';
+    d.slice(0,36).forEach(function(s){box.appendChild(card(s));});
+    if(list)list.style.display='none';
+    markPlaying();hookPlayButtons();
+  }).catch(function(){});
+}
+
 /* ---------- featured ---------- */
 var featList=[];
 function drawFeatured(){
@@ -2677,7 +2724,7 @@ function initMagazine(){
 }
 
 /* ===== صفحة دولة محقونة: الهيكل يجلب محطاتها ويعرضها ===== */
-var inCC='',inSlug='',inType='',inList=[],inCat='';
+var inCC='',inSlug='',inType='',inList=[],inCat='',inUUID='',inMode='',inKey='';
 function igrp(s){
   var t=((s.tags||'')+' '+(s.name||'')).toLowerCase();
   for(var i=0;i<GROUPS.length;i++)
@@ -2915,6 +2962,9 @@ function loadPage(url,push,sy){
     pageEl.classList.toggle('wide', inType==='magazine'||inType==='country');
     inCC=m.getAttribute('data-cc')||'';
     inSlug=m.getAttribute('data-slug')||'';
+    inUUID=m.getAttribute('data-uuid')||'';
+    inMode=m.getAttribute('data-mode')||'';
+    inKey=m.getAttribute('data-key')||'';
     var as=m.querySelectorAll('a[href]');
     for(var i=0;i<as.length;i++){try{as[i].href=new URL(as[i].getAttribute('href'),url).href;}catch(e){}}
     var imgs=m.querySelectorAll('img[src]');
@@ -2924,7 +2974,7 @@ function loadPage(url,push,sy){
     var nr=pageEl.querySelectorAll('.navrow');
     for(var k=0;k<nr.length;k++)nr[k].parentNode.removeChild(nr[k]);
     /* للمقال زرّ رجوع واحد فقط: المقالات والمحطات موجودتان في الترويسة أصلاً */
-    if(inType==='article'){
+    if(inType==='article'||inType==='station'||inType==='landing'){
       var row=document.createElement('div');row.className='navrow';
       var bk=document.createElement('button');bk.className='backb';bk.setAttribute('data-en','&larr; Back');bk.setAttribute('data-ar','&rarr; رجوع');bk.innerHTML=(lang==='ar')?'&rarr; رجوع':'&larr; Back';
       bk.onclick=function(){history.back();};
@@ -2941,6 +2991,8 @@ function loadPage(url,push,sy){
     if(inType==='article'&&inSlug)initArticlePage(inSlug);
     if(inType==='magazine'){magCat='';magQ='';try{magQ=new URL(url,location.href).searchParams.get('q')||'';}catch(e){}magShown=10;initMagazine();var as2=pageEl.querySelector('#allSec');if(as2)as2.style.visibility='visible';}
     if(inType==='top')initTopPage();
+    if(inType==='station'&&inUUID)initStationPage(inUUID);
+    if(inType==='landing')initLandingPage(inMode,inKey);
     if(window.lrAds)window.lrAds.scan(pageEl);
     if(window.lrSoc)window.lrSoc.scan(pageEl,inType);
     tickerSync();

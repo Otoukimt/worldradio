@@ -253,7 +253,7 @@ function listHtml(dir, rel) {
     const full = path.join(dir, f), r = rel ? rel + '/' + f : f;
     if (f.startsWith('.') || f === 'node_modules') continue;
     if (fs.statSync(full).isDirectory()) { if (['articles', 'countries'].includes(r)) out = out.concat(listHtml(full, r)); }
-    else if (f.endsWith('.html') && f !== 'country-template.html') out.push(r);
+    else if (f.endsWith('.html') && !['country-template.html', 'station-template.html', 'landing-template.html'].includes(f)) out.push(r);
   }
   return out;
 }
@@ -428,6 +428,8 @@ async function generatePages() {
       .replace(/\{\{descAr\}\}/g, () => descAr)
       .replace(/\{\{sources\}\}/g, () => sourcesHtml)
       .replace(/\{\{jsonld\}\}/g, () => countryLd({ slug, en, ar, date, descEn: artEn, descAr: artAr, sources: srcs }))
+      .replace(/\{\{faq\}\}/g, () => countryFaq(en, ar))
+      .replace(/\{\{faqld\}\}/g, () => countryFaqLd(en))
       .replace('id="aboutSec"', 'id="aboutSec"' + hide);
     const tk = tickerData();
     const pageHtml = putTicker(html, tk.countries[cc.toUpperCase()] || tk.global);
@@ -454,7 +456,9 @@ async function generatePages() {
   const nArt = injectArticles(root);
   console.log('البيانات المنظمة: حُدّث ' + nArt + ' مقالاً.');
   const before = OLD;
-  const after = buildSitemap(root, pages, OLD);
+  const stRes = await writeStationPages(root);
+  const ldUrls = await writeLandingPages(root, stRes.pool);
+  const after = buildSitemap(root, pages, OLD, stRes.urls.concat(ldUrls));
   writeNewsSitemap(root);
   await writeTopWeek(root);
   preloadArticlesPage();
@@ -502,7 +506,7 @@ function writeNewsSitemap(root) {
   console.log('خريطة أخبار جوجل: ' + rows.length + ' مقالاً.');
 }
 
-function buildSitemap(root, pages, OLD) {
+function buildSitemap(root, pages, OLD, extra) {
   const SITE = 'https://worldliveradio.com';
   const today = new Date().toISOString().split('T')[0];
   let arts = [];
@@ -528,6 +532,7 @@ function buildSitemap(root, pages, OLD) {
   arts.forEach(a => {
     const u = `${SITE}/articles/${a.slug}.html`; add(u, a.date || OLD[u] || today, '0.7');
   });
+  (extra || []).forEach(e => add(e.loc, e.mod || OLD[e.loc] || today, e.pr));
 
   fs.writeFileSync(path.join(root, 'sitemap.xml'),
     '<?xml version="1.0" encoding="UTF-8"?>\n' +
@@ -643,6 +648,369 @@ async function writeTopWeek(root) {
     fs.writeFileSync(path.join(root, 'top.json'), JSON.stringify({ updated: new Date().toISOString(), stations }, null, 1));
     console.log('top.json: ' + stations.length + ' محطة');
   } catch (e) { console.log('top.json: تعذّر التحديث — ' + e.message); }
+}
+
+/* ================= المرحلة 3: صفحات المحطات والأنواع والمدن + أسئلة الدول ================= */
+
+function blockedSets() {
+  let blocked = {};
+  try { blocked = JSON.parse(fs.readFileSync(path.join(ROOT_DIR, 'blocked-stations.json'), 'utf8')); } catch (e) {}
+  return {
+    bu: new Set((blocked.uuids || []).map(x => String(x).toLowerCase())),
+    bh: (blocked.hosts || []).map(x => String(x).toLowerCase()).filter(Boolean)
+  };
+}
+
+/* رابط بث قابل للتشغيل داخل صفحة https: ترقية http للدومينات، واستبعاد روابط IP الخام */
+function playableStream(s) {
+  let u = s.url_resolved || s.url || '';
+  if (u.startsWith('http://')) {
+    const host = u.slice(7).split(/[:/]/)[0];
+    if (/^\d{1,3}(\.\d{1,3}){3}$/.test(host)) return '';
+    u = 'https://' + u.slice(7);
+  }
+  return u.startsWith('https://') ? u : '';
+}
+
+function cleanPool(list, bu, bh) {
+  const seen = new Set(), out = [];
+  for (const s of (list || [])) {
+    if (!s || !s.stationuuid || seen.has(s.stationuuid)) continue;
+    if (bu.has(String(s.stationuuid).toLowerCase())) continue;
+    const hay = ((s.url || '') + ' ' + (s.url_resolved || '') + ' ' + (s.homepage || '')).toLowerCase();
+    if (bh.some(h => hay.includes(h))) continue;
+    if (!s.name || s.name.trim().length < 2) continue;
+    if (!playableStream(s)) continue;
+    seen.add(s.stationuuid); out.push(s);
+  }
+  return out;
+}
+
+async function rbFetch(pathQ) {
+  for (const m of MIRRORS) {
+    try {
+      const r = await fetch(m + pathQ, { headers: { 'User-Agent': 'LiveRadioBuild/1.0 (worldliveradio.com)' }, signal: AbortSignal.timeout(30000) });
+      if (r.ok) { const d = await r.json(); if (Array.isArray(d)) return d; }
+    } catch (e) { /* المرآة التالية */ }
+  }
+  return null;
+}
+
+function stationFile(s) {
+  const base = String(s.name || 'station').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 50) || 'station';
+  return base + '-' + String(s.stationuuid).slice(0, 8) + '.html';
+}
+
+function flagEmoji(cc) {
+  cc = String(cc || '').toUpperCase();
+  return cc.length === 2 ? String.fromCodePoint(0x1F1E6 + cc.charCodeAt(0) - 65, 0x1F1E6 + cc.charCodeAt(1) - 65) : '🌐';
+}
+
+function stationDesc(s, v) {
+  const name = s.name.trim(), country = s.country || '', cc = (s.countrycode || '').toUpperCase();
+  const countryAr = CN_AR[cc] || country;
+  const tags = String(s.tags || '').split(',').map(t => t.trim()).filter(Boolean);
+  const tagsTxt = tags.slice(0, 3).join(', ');
+  const langRaw = String(s.language || '').split(',')[0].trim();
+  const lang = langRaw ? langRaw.charAt(0).toUpperCase() + langRaw.slice(1) : '';
+  const qual = s.bitrate ? (s.bitrate + ' kbps' + (s.codec ? ' ' + s.codec : '')) : '';
+  const state = (s.state || '').trim();
+  const enOpen = [
+    `<p>${esc(name)} is a radio station from ${esc(country)}${state ? ', based in ' + esc(state) : ''}. It streams live online${tagsTxt ? ', with a mix of ' + esc(tagsTxt) : ''}${lang ? ', broadcasting in ' + esc(lang) : ''}. Listeners tune in throughout the day, and the station has collected ${s.votes || 0} votes from the LiveRadio directory community.</p>`,
+    `<p>Broadcasting from ${esc(country)}${state ? ' (' + esc(state) + ')' : ''}, ${esc(name)} is one of the country's stations you can hear live on the web${tagsTxt ? ' — expect ' + esc(tagsTxt) : ''}${lang ? ', in ' + esc(lang) : ''}. It holds ${s.votes || 0} listener votes in the directory and streams around the clock.</p>`,
+    `<p>${esc(name)} broadcasts live from ${esc(country)}${state ? ', ' + esc(state) : ''}${tagsTxt ? ', playing and covering ' + esc(tagsTxt) : ''}${lang ? ' in ' + esc(lang) : ''}. With ${s.votes || 0} votes from listeners, it is among the stations followed on LiveRadio from ${esc(country)}.</p>`
+  ][v];
+  const enTail = `<p>Press play to listen to ${esc(name)} live, free in your browser — no app and no account needed${qual ? '. The stream runs at ' + esc(qual) : ''}. Below you will find similar stations and the full list of radio stations from ${esc(country)}.</p>`;
+  const arOpen = [
+    `<p>${esc(name)} محطة إذاعية من ${esc(countryAr)}${state ? '، مقرّها ' + esc(state) : ''}، تبث مباشرة عبر الإنترنت${tagsTxt ? '، وتقدّم مزيجاً من: ' + esc(tagsTxt) : ''}${lang ? '، وتبث بـ' + esc(lang) : ''}. يتابعها المستمعون على مدار اليوم، وقد جمعت ${s.votes || 0} صوتاً من مجتمع دليل LiveRadio.</p>`,
+    `<p>من ${esc(countryAr)}${state ? ' (' + esc(state) + ')' : ''} تبث ${esc(name)} مباشرة على الويب${tagsTxt ? ' — توقّع: ' + esc(tagsTxt) : ''}${lang ? '، بـ' + esc(lang) : ''}. تحمل المحطة ${s.votes || 0} صوتاً من المستمعين في الدليل، وبثّها متواصل على مدار الساعة.</p>`,
+    `<p>تبث ${esc(name)} مباشرة من ${esc(countryAr)}${state ? '، ' + esc(state) : ''}${tagsTxt ? '، وتقدّم: ' + esc(tagsTxt) : ''}${lang ? ' بـ' + esc(lang) : ''}. وبـ${s.votes || 0} صوتاً من المستمعين، هي من المحطات المتابَعة على LiveRadio من ${esc(countryAr)}.</p>`
+  ][v];
+  const arTail = `<p>اضغط زر التشغيل للاستماع إلى ${esc(name)} مباشرة، مجاناً من متصفحك — بلا تطبيق وبلا حساب${qual ? '. يعمل البث بجودة ' + esc(qual) : ''}. وفي الأسفل محطات مشابهة والقائمة الكاملة لمحطات ${esc(countryAr)}.</p>`;
+  return { en: enOpen + enTail, ar: arOpen + arTail };
+}
+
+function stationLd(s, file) {
+  const cc = (s.countrycode || '').toUpperCase();
+  const tags = String(s.tags || '').split(',').map(t => t.trim()).filter(Boolean);
+  const ld = {
+    '@context': 'https://schema.org', '@type': 'RadioStation',
+    name: s.name.trim(),
+    url: 'https://worldliveradio.com/stations/' + file,
+    ...(s.favicon && s.favicon.startsWith('https') ? { logo: s.favicon, image: s.favicon } : {}),
+    ...(s.country ? { address: { '@type': 'Country', name: s.country } } : {}),
+    ...(tags.length ? { genre: tags.slice(0, 4) } : {}),
+    ...(s.language ? { inLanguage: String(s.language).split(',')[0].trim() } : {}),
+    ...(s.homepage && /^https?:\/\//.test(s.homepage) ? { sameAs: s.homepage } : {}),
+    parentOrganization: { '@type': 'Organization', name: 'LiveRadio', url: 'https://worldliveradio.com/' }
+  };
+  return '<script type="application/ld+json">' + JSON.stringify(ld).replace(/</g, '\\u003c') + '</script>';
+}
+
+async function writeStationPages(root) {
+  const out = { urls: [], pool: new Map() };
+  try {
+    const data = await rbFetch('/json/stations/topclick/600?hidebroken=true');
+    if (!data || !data.length) { console.log('stations: لا بيانات جديدة، نبقي الموجود'); return out; }
+    const { bu, bh } = blockedSets();
+    const tpl = fs.readFileSync(path.join(root, 'station-template.html'), 'utf8');
+    const dir = path.join(root, 'stations');
+    if (!fs.existsSync(dir)) fs.mkdirSync(dir);
+    const list = cleanPool(data, bu, bh).slice(0, 500);
+    list.forEach(s => out.pool.set(s.stationuuid, s));
+    const today = new Date().toISOString().split('T')[0];
+    const tk = tickerData();
+    const files = new Set();
+    for (const s of list) {
+      const file = stationFile(s); files.add(file);
+      const cc = (s.countrycode || '').toUpperCase();
+      const country = s.country || '';
+      const countryAr = CN_AR[cc] || country;
+      const cslug = slugify(country);
+      const tags = String(s.tags || '').split(',').map(t => t.trim()).filter(Boolean);
+      const tagsline = tags.slice(0, 4).join(' · ') || '—';
+      const langRaw = String(s.language || '').split(',')[0].trim();
+      const langname = langRaw ? langRaw.charAt(0).toUpperCase() + langRaw.slice(1) : '—';
+      const v = (parseInt(String(s.stationuuid).slice(0, 2), 16) || 0) % 3;
+      const desc = stationDesc(s, v);
+      const sims = list.filter(x => x.stationuuid !== s.stationuuid && (x.countrycode || '').toUpperCase() === cc)
+        .sort((a, b) => (b.clickcount || 0) - (a.clickcount || 0)).slice(0, 6);
+      if (sims.length < 6 && tags.length) {
+        const t0 = tags[0].toLowerCase();
+        for (const x of list) {
+          if (sims.length >= 6) break;
+          if (x.stationuuid !== s.stationuuid && !sims.includes(x) &&
+              String(x.tags || '').toLowerCase().split(',').map(t => t.trim()).includes(t0)) sims.push(x);
+        }
+      }
+      const simHtml = sims.map(x => {
+        const ic = x.favicon && x.favicon.startsWith('https')
+          ? '<img loading="lazy" src="' + esc(x.favicon) + '" alt="">'
+          : '<span class="fb">' + esc((x.name || '?').trim().charAt(0)) + '</span>';
+        return '<a class="sim" href="' + stationFile(x) + '">' + ic + '<span>' + esc(x.name) +
+          '<span class="sm">' + flagEmoji(x.countrycode) + ' ' + esc(x.country || '') + '</span></span></a>';
+      }).join('');
+      const logo = s.favicon && s.favicon.startsWith('https')
+        ? '<img src="' + esc(s.favicon) + '" alt="' + esc(s.name) + ' logo" loading="lazy">'
+        : '<div class="fb">' + esc((s.name || '?').trim().charAt(0)) + '</div>';
+      const homerow = s.homepage && /^https?:\/\//.test(s.homepage)
+        ? '<tr><td data-en="Website" data-ar="الموقع الرسمي">Website</td><td><a href="' + esc(s.homepage) + '" target="_blank" rel="noopener nofollow">' + esc(s.homepage.replace(/^https?:\/\//, '').replace(/\/$/, '')) + '</a></td></tr>' : '';
+      let html = tpl
+        .replace(/\{\{jsonld\}\}/g, () => stationLd(s, file))
+        .replace(/\{\{name\}\}/g, esc(s.name.trim()))
+        .replace(/\{\{file\}\}/g, file)
+        .replace(/\{\{country\}\}/g, esc(country))
+        .replace(/\{\{countryAr\}\}/g, esc(countryAr))
+        .replace(/\{\{tagsline\}\}/g, esc(tagsline))
+        .replace(/\{\{ogimg\}\}/g, s.favicon && s.favicon.startsWith('https') ? esc(s.favicon) : 'https://worldliveradio.com/icon-512.png')
+        .replace(/\{\{uuid\}\}/g, s.stationuuid)
+        .replace(/\{\{cc\}\}/g, cc)
+        .replace(/\{\{cslug\}\}/g, cslug)
+        .replace(/\{\{logo\}\}/g, () => logo)
+        .replace(/\{\{flag\}\}/g, flagEmoji(cc))
+        .replace(/\{\{langname\}\}/g, esc(langname))
+        .replace(/\{\{stream\}\}/g, esc(playableStream(s)))
+        .replace(/\{\{descEn\}\}/g, () => desc.en)
+        .replace(/\{\{descAr\}\}/g, () => desc.ar)
+        .replace(/\{\{quality\}\}/g, s.bitrate ? (s.bitrate + ' kbps' + (s.codec ? ' · ' + esc(s.codec) : '')) : '—')
+        .replace(/\{\{votes\}\}/g, String(s.votes || 0))
+        .replace(/\{\{homerow\}\}/g, () => homerow)
+        .replace(/\{\{similar\}\}/g, () => simHtml);
+      html = putTicker(html, tk.countries[cc] || tk.global);
+      fs.writeFileSync(path.join(dir, file), html);
+      out.urls.push({ loc: 'https://worldliveradio.com/stations/' + file, mod: today, pr: '0.5' });
+    }
+    for (const f of fs.readdirSync(dir)) if (f.endsWith('.html') && !files.has(f)) fs.unlinkSync(path.join(dir, f));
+    const idx = {}; list.forEach(s => { idx[s.stationuuid] = stationFile(s); });
+    fs.writeFileSync(path.join(root, 'stations.json'), JSON.stringify(idx));
+    console.log('stations: ' + list.length + ' صفحة محطة');
+  } catch (e) { console.log('stations: تعذّر التوليد — ' + e.message); }
+  return out;
+}
+
+const GENRES = [
+  { tag: 'pop', en: 'Pop', ar: 'بوب' }, { tag: 'rock', en: 'Rock', ar: 'روك' },
+  { tag: 'news', en: 'News', ar: 'أخبار' }, { tag: 'sports', en: 'Sports', ar: 'رياضة' },
+  { tag: 'music', en: 'Music', ar: 'موسيقى' }, { tag: 'talk', en: 'Talk', ar: 'حوار' },
+  { tag: 'jazz', en: 'Jazz', ar: 'جاز' }, { tag: 'classical', en: 'Classical', ar: 'كلاسيكية' },
+  { tag: 'dance', en: 'Dance', ar: 'رقص' }, { tag: 'hip-hop', en: 'Hip-Hop', ar: 'هيب هوب' },
+  { tag: 'latin', en: 'Latin', ar: 'لاتينية' }, { tag: 'oldies', en: 'Oldies', ar: 'قديمة' },
+  { tag: 'folk', en: 'Folk', ar: 'شعبية' }, { tag: 'metal', en: 'Metal', ar: 'ميتال' },
+  { tag: 'alternative', en: 'Alternative', ar: 'بديلة' }, { tag: 'soul', en: 'Soul', ar: 'سول' },
+  { tag: 'country', en: 'Country', ar: 'كانتري' }, { tag: 'electronic', en: 'Electronic', ar: 'إلكترونية' },
+  { tag: 'chillout', en: 'Chillout', ar: 'هادئة' }, { tag: 'religious', en: 'Religious', ar: 'دينية' }
+];
+
+const CITIES = [
+  { state: 'London', en: 'London', ar: 'لندن', cEn: 'the United Kingdom', cAr: 'المملكة المتحدة' },
+  { state: 'New York', en: 'New York', ar: 'نيويورك', cEn: 'the United States', cAr: 'الولايات المتحدة' },
+  { state: 'Los Angeles', en: 'Los Angeles', ar: 'لوس أنجلوس', cEn: 'the United States', cAr: 'الولايات المتحدة' },
+  { state: 'Chicago', en: 'Chicago', ar: 'شيكاغو', cEn: 'the United States', cAr: 'الولايات المتحدة' },
+  { state: 'Miami', en: 'Miami', ar: 'ميامي', cEn: 'the United States', cAr: 'الولايات المتحدة' },
+  { state: 'Houston', en: 'Houston', ar: 'هيوستن', cEn: 'the United States', cAr: 'الولايات المتحدة' },
+  { state: 'Paris', en: 'Paris', ar: 'باريس', cEn: 'France', cAr: 'فرنسا' },
+  { state: 'Madrid', en: 'Madrid', ar: 'مدريد', cEn: 'Spain', cAr: 'إسبانيا' },
+  { state: 'Barcelona', en: 'Barcelona', ar: 'برشلونة', cEn: 'Spain', cAr: 'إسبانيا' },
+  { state: 'Berlin', en: 'Berlin', ar: 'برلين', cEn: 'Germany', cAr: 'ألمانيا' },
+  { state: 'Munich', en: 'Munich', ar: 'ميونخ', cEn: 'Germany', cAr: 'ألمانيا' },
+  { state: 'Rome', en: 'Rome', ar: 'روما', cEn: 'Italy', cAr: 'إيطاليا' },
+  { state: 'Milan', en: 'Milan', ar: 'ميلانو', cEn: 'Italy', cAr: 'إيطاليا' },
+  { state: 'Cairo', en: 'Cairo', ar: 'القاهرة', cEn: 'Egypt', cAr: 'مصر' },
+  { state: 'Dubai', en: 'Dubai', ar: 'دبي', cEn: 'the United Arab Emirates', cAr: 'الإمارات' },
+  { state: 'Riyadh', en: 'Riyadh', ar: 'الرياض', cEn: 'Saudi Arabia', cAr: 'السعودية' },
+  { state: 'Jeddah', en: 'Jeddah', ar: 'جدة', cEn: 'Saudi Arabia', cAr: 'السعودية' },
+  { state: 'Casablanca', en: 'Casablanca', ar: 'الدار البيضاء', cEn: 'Morocco', cAr: 'المغرب' },
+  { state: 'Istanbul', en: 'Istanbul', ar: 'إسطنبول', cEn: 'Türkiye', cAr: 'تركيا' },
+  { state: 'Toronto', en: 'Toronto', ar: 'تورونتو', cEn: 'Canada', cAr: 'كندا' },
+  { state: 'Sydney', en: 'Sydney', ar: 'سيدني', cEn: 'Australia', cAr: 'أستراليا' },
+  { state: 'Melbourne', en: 'Melbourne', ar: 'ملبورن', cEn: 'Australia', cAr: 'أستراليا' },
+  { state: 'Mumbai', en: 'Mumbai', ar: 'مومباي', cEn: 'India', cAr: 'الهند' },
+  { state: 'Delhi', en: 'Delhi', ar: 'دلهي', cEn: 'India', cAr: 'الهند' },
+  { state: 'Tokyo', en: 'Tokyo', ar: 'طوكيو', cEn: 'Japan', cAr: 'اليابان' },
+  { state: 'Seoul', en: 'Seoul', ar: 'سيول', cEn: 'South Korea', cAr: 'كوريا الجنوبية' },
+  { state: 'Mexico City', en: 'Mexico City', ar: 'مكسيكو سيتي', cEn: 'Mexico', cAr: 'المكسيك' },
+  { state: 'Buenos Aires', en: 'Buenos Aires', ar: 'بوينس آيرس', cEn: 'Argentina', cAr: 'الأرجنتين' },
+  { state: 'São Paulo', en: 'São Paulo', ar: 'ساو باولو', cEn: 'Brazil', cAr: 'البرازيل' },
+  { state: 'Amsterdam', en: 'Amsterdam', ar: 'أمستردام', cEn: 'the Netherlands', cAr: 'هولندا' },
+  { state: 'Vienna', en: 'Vienna', ar: 'فيينا', cEn: 'Austria', cAr: 'النمسا' },
+  { state: 'Warsaw', en: 'Warsaw', ar: 'وارسو', cEn: 'Poland', cAr: 'بولندا' },
+  { state: 'Athens', en: 'Athens', ar: 'أثينا', cEn: 'Greece', cAr: 'اليونان' },
+  { state: 'Lisbon', en: 'Lisbon', ar: 'لشبونة', cEn: 'Portugal', cAr: 'البرتغال' },
+  { state: 'Dublin', en: 'Dublin', ar: 'دبلن', cEn: 'Ireland', cAr: 'أيرلندا' },
+  { state: 'Stockholm', en: 'Stockholm', ar: 'ستوكهولم', cEn: 'Sweden', cAr: 'السويد' },
+  { state: 'Copenhagen', en: 'Copenhagen', ar: 'كوبنهاغن', cEn: 'Denmark', cAr: 'الدنمارك' },
+  { state: 'Brussels', en: 'Brussels', ar: 'بروكسل', cEn: 'Belgium', cAr: 'بلجيكا' },
+  { state: 'Zurich', en: 'Zurich', ar: 'زيورخ', cEn: 'Switzerland', cAr: 'سويسرا' }
+];
+
+function landingRow(s, i, pool) {
+  const target = pool && pool.has(s.stationuuid) ? '../stations/' + stationFile(s) : '../countries/' + slugify(s.country || '') + '.html';
+  const ic = s.favicon && s.favicon.startsWith('https')
+    ? '<img loading="lazy" src="' + esc(s.favicon) + '" alt="">'
+    : '<span class="fb">' + esc((s.name || '?').trim().charAt(0)) + '</span>';
+  return '<a class="sim" href="' + target + '"><span class="rk">' + (i + 1) + '</span>' + ic + '<span>' + esc(s.name) +
+    '<span class="sm">' + flagEmoji(s.countrycode) + ' ' + esc(s.country || '') + '</span></span></a>';
+}
+
+async function writeLandingPages(root, pool) {
+  const urls = [];
+  try {
+    const tpl = fs.readFileSync(path.join(root, 'landing-template.html'), 'utf8');
+    const { bu, bh } = blockedSets();
+    const today = new Date().toISOString().split('T')[0];
+    const tk = tickerData();
+
+    const gdir = path.join(root, 'genres');
+    if (!fs.existsSync(gdir)) fs.mkdirSync(gdir);
+    const gOk = [];
+    for (const g of GENRES) {
+      const raw = await rbFetch('/json/stations/bytag/' + encodeURIComponent(g.tag) + '?order=clickcount&reverse=true&limit=40&hidebroken=true');
+      const top = cleanPool(raw, bu, bh).slice(0, 36);
+      if (top.length < 12) continue;
+      gOk.push(g);
+      const file = g.tag + '.html';
+      const cross = '<div class="sec"><h2 data-en="More genres" data-ar="أنواع أخرى">More genres</h2><div class="simgrid">' +
+        GENRES.filter(x => x.tag !== g.tag).slice(0, 8).map(x =>
+          '<a class="sim" href="' + x.tag + '.html"><span>' + esc(x.en) + '<span class="sm">' + esc(x.ar) + '</span></span></a>').join('') + '</div></div>';
+      let html = tpl
+        .replace(/\{\{jsonld\}\}/g, '')
+        .replace(/\{\{titleEn\}\}/g, esc(g.en + ' Radio Stations — Listen Live Online'))
+        .replace(/\{\{titleAr\}\}/g, esc('محطات راديو ' + g.ar + ' — استمع مباشرة أونلاين'))
+        .replace(/\{\{metaDesc\}\}/g, esc('Listen to the best ' + g.en.toLowerCase() + ' radio stations live online, free in your browser. Top ' + g.en.toLowerCase() + ' stations from around the world, ranked by listeners.'))
+        .replace(/\{\{keywords\}\}/g, esc(g.en.toLowerCase() + ' radio, ' + g.en.toLowerCase() + ' radio stations, listen ' + g.en.toLowerCase() + ' radio online, راديو ' + g.ar))
+        .replace(/\{\{dir\}\}/g, 'genres')
+        .replace(/\{\{file\}\}/g, file)
+        .replace(/\{\{mode\}\}/g, 'tag')
+        .replace(/\{\{key\}\}/g, g.tag)
+        .replace(/\{\{crumbEn\}\}/g, 'Genres')
+        .replace(/\{\{crumbAr\}\}/g, 'الأنواع')
+        .replace(/\{\{introEn\}\}/g, esc('The most listened-to ' + g.en.toLowerCase() + ' radio stations in the world right now, ranked by listeners on LiveRadio. Press any station to listen live — free, in your browser, with no app to install. The list refreshes with every site update.'))
+        .replace(/\{\{introAr\}\}/g, esc('أكثر محطات راديو ' + g.ar + ' استماعاً في العالم الآن، مرتبة بحسب مستمعي LiveRadio. اضغط أي محطة للاستماع المباشر — مجاناً من متصفحك وبلا أي تطبيق. تُحدَّث القائمة مع كل تحديث للموقع.'))
+        .replace(/\{\{rows\}\}/g, () => top.map((s, i) => landingRow(s, i, pool)).join(''))
+        .replace(/\{\{crosslinks\}\}/g, () => cross);
+      html = putTicker(html, tk.global);
+      fs.writeFileSync(path.join(gdir, file), html);
+      urls.push({ loc: 'https://worldliveradio.com/genres/' + file, mod: today, pr: '0.6' });
+    }
+    for (const f of fs.readdirSync(gdir)) if (f.endsWith('.html') && !gOk.some(g => g.tag + '.html' === f)) fs.unlinkSync(path.join(gdir, f));
+    console.log('genres: ' + gOk.length + ' صفحة');
+
+    const cdir = path.join(root, 'cities');
+    if (!fs.existsSync(cdir)) fs.mkdirSync(cdir);
+    const cOk = [];
+    for (const c of CITIES) {
+      const raw = await rbFetch('/json/stations/search?state=' + encodeURIComponent(c.state) + '&order=clickcount&reverse=true&limit=40&hidebroken=true');
+      const top = cleanPool(raw, bu, bh).filter(s => (s.state || '').trim().toLowerCase() === c.state.toLowerCase()).slice(0, 36);
+      if (top.length < 12) continue;
+      cOk.push(c);
+      const file = stationFile({ name: c.en, stationuuid: 'city0000' }).replace(/-city0000\.html$/, '.html');
+      const cross = '<div class="sec"><h2 data-en="More cities" data-ar="مدن أخرى">More cities</h2><div class="simgrid">' +
+        CITIES.filter(x => x.state !== c.state).slice(0, 8).map(x => {
+          const f2 = stationFile({ name: x.en, stationuuid: 'city0000' }).replace(/-city0000\.html$/, '.html');
+          return '<a class="sim" href="' + f2 + '"><span>' + esc(x.en) + '<span class="sm">' + esc(x.ar) + '</span></span></a>';
+        }).join('') + '</div></div>';
+      let html = tpl
+        .replace(/\{\{jsonld\}\}/g, '')
+        .replace(/\{\{titleEn\}\}/g, esc(c.en + ' Radio Stations — Listen Live Online'))
+        .replace(/\{\{titleAr\}\}/g, esc('محطات راديو ' + c.ar + ' — استمع مباشرة أونلاين'))
+        .replace(/\{\{metaDesc\}\}/g, esc('Listen to radio stations from ' + c.en + ', ' + c.cEn + ' live online, free in your browser. The top ' + c.en + ' stations ranked by listeners.'))
+        .replace(/\{\{keywords\}\}/g, esc(c.en.toLowerCase() + ' radio, radio stations in ' + c.en.toLowerCase() + ', listen ' + c.en.toLowerCase() + ' radio online, راديو ' + c.ar))
+        .replace(/\{\{dir\}\}/g, 'cities')
+        .replace(/\{\{file\}\}/g, file)
+        .replace(/\{\{mode\}\}/g, 'state')
+        .replace(/\{\{key\}\}/g, c.state)
+        .replace(/\{\{crumbEn\}\}/g, 'Cities')
+        .replace(/\{\{crumbAr\}\}/g, 'المدن')
+        .replace(/\{\{introEn\}\}/g, esc('Radio stations broadcasting from ' + c.en + ', ' + c.cEn + ' — the most listened-to first. Press any station to listen live, free in your browser. The list refreshes with every site update.'))
+        .replace(/\{\{introAr\}\}/g, esc('محطات إذاعية تبث من ' + c.ar + '، ' + c.cAr + ' — الأكثر استماعاً أولاً. اضغط أي محطة للاستماع المباشر مجاناً من متصفحك. تُحدَّث القائمة مع كل تحديث للموقع.'))
+        .replace(/\{\{rows\}\}/g, () => top.map((s, i) => landingRow(s, i, pool)).join(''))
+        .replace(/\{\{crosslinks\}\}/g, () => cross);
+      html = putTicker(html, tk.global);
+      fs.writeFileSync(path.join(cdir, file), html);
+      urls.push({ loc: 'https://worldliveradio.com/cities/' + file, mod: today, pr: '0.6' });
+    }
+    for (const f of fs.readdirSync(cdir)) if (f.endsWith('.html') && !cOk.some(c => stationFile({ name: c.en, stationuuid: 'city0000' }).replace(/-city0000\.html$/, '.html') === f)) fs.unlinkSync(path.join(cdir, f));
+    console.log('cities: ' + cOk.length + ' صفحة');
+  } catch (e) { console.log('landings: تعذّر التوليد — ' + e.message); }
+  return urls;
+}
+
+/* أسئلة شائعة لصفحات الدول + بياناتها المنظمة */
+function countryFaq(en, ar) {
+  const qa = [
+    { q: 'How can I listen to radio stations from ' + en + ' online?',
+      qAr: 'كيف أستمع إلى إذاعات ' + ar + ' عبر الإنترنت؟',
+      a: 'Pick any station from the list on this page and press play — it streams live in your browser, free, with no app and no account. We only list stations whose streams can actually play inside a secure page.',
+      aAr: 'اختر أي محطة من القائمة في هذه الصفحة واضغط زر التشغيل — تعمل مباشرة في متصفحك مجاناً، بلا تطبيق وبلا حساب. ولا نعرض إلا المحطات التي يمكن تشغيل بثّها فعلاً داخل صفحة آمنة.' },
+    { q: 'Is listening to ' + en + ' radio on LiveRadio free?',
+      qAr: 'هل الاستماع إلى إذاعات ' + ar + ' على LiveRadio مجاني؟',
+      a: 'Yes. Every station here is free to listen to, for as long as you like, and you never need to sign up.',
+      aAr: 'نعم. كل محطة هنا مجانية للاستماع بلا أي حدّ، ولن تحتاج إلى التسجيل أبداً.' },
+    { q: 'What kinds of stations broadcast from ' + en + '?',
+      qAr: 'ما أنواع المحطات التي تبث من ' + ar + '؟',
+      a: 'News, music, sport, talk and religious stations — use the category buttons on this page to filter the list, or search by station name.',
+      aAr: 'محطات أخبار وموسيقى ورياضة وحوار وبرامج دينية — استخدم أزرار التصنيفات في هذه الصفحة لتصفية القائمة، أو ابحث باسم المحطة.' },
+    { q: 'Can I listen to ' + en + ' radio on my phone?',
+      qAr: 'هل يمكنني الاستماع إلى إذاعات ' + ar + ' على هاتفي؟',
+      a: 'Yes — LiveRadio works in any modern mobile browser, and you can add it to your home screen so it opens like an app.',
+      aAr: 'نعم — يعمل LiveRadio في أي متصفح هاتف حديث، ويمكنك إضافته إلى شاشتك الرئيسية ليفتح كأنه تطبيق.' }
+  ];
+  return qa.map(x =>
+    '<div class="qa"><h3 data-en="' + esc(x.q) + '" data-ar="' + esc(x.qAr) + '">' + esc(x.q) + '</h3>' +
+    '<p data-en="' + esc(x.a) + '" data-ar="' + esc(x.aAr) + '">' + esc(x.a) + '</p></div>').join('');
+}
+
+function countryFaqLd(en) {
+  const items = [
+    ['How can I listen to radio stations from ' + en + ' online?', 'Pick any station from the list on this page and press play — it streams live in your browser, free, with no app and no account. We only list stations whose streams can actually play inside a secure page.'],
+    ['Is listening to ' + en + ' radio on LiveRadio free?', 'Yes. Every station here is free to listen to, for as long as you like, and you never need to sign up.'],
+    ['What kinds of stations broadcast from ' + en + '?', 'News, music, sport, talk and religious stations — use the category buttons on this page to filter the list, or search by station name.'],
+    ['Can I listen to ' + en + ' radio on my phone?', 'Yes — LiveRadio works in any modern mobile browser, and you can add it to your home screen so it opens like an app.']
+  ];
+  const ld = { '@context': 'https://schema.org', '@type': 'FAQPage',
+    mainEntity: items.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) };
+  return '<script type="application/ld+json">' + JSON.stringify(ld).replace(/</g, '\\u003c') + '</script>';
 }
 
 /* الرئيسية وصفحة المقالات: الشريط العام */
