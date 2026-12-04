@@ -1669,7 +1669,13 @@ $('localMore').onclick=function(){
 function drawRecent(){
   var r=$('recent');r.innerHTML='';
   $('recentSec').style.display=recent.length?'block':'none';
-  recent.filter(function(s){return !isBlocked(s);}).slice(0,3).forEach(function(s){r.appendChild(card(s));});
+  var list=recent.filter(function(s){return !isBlocked(s);}).slice(0,12);
+  /* إن قصر السجلّ نُكمله من مفضّلة الزائر نفسه حتى لا يبدو القسم فارغاً */
+  if(list.length<8){
+    var seen={};list.forEach(function(s){seen[s.stationuuid]=1;});
+    favs.forEach(function(s){if(list.length<8&&!seen[s.stationuuid]&&!isBlocked(s)){list.push(s);seen[s.stationuuid]=1;}});
+  }
+  list.forEach(function(s){r.appendChild(card(s));});
   markPlaying();
 }
 
