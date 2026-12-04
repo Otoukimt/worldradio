@@ -244,6 +244,9 @@ place-items:center;font-size:21px;font-weight:800;color:var(--acc)}
 .st .nm{font-size:12px;font-weight:600;text-align:center;line-height:1.3;max-width:98px;
 display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;height:31px}
 .st .br{font-size:10px;color:var(--mut);height:13px}
+.st .moreb{display:none;margin-top:2px;font-size:10.5px;font-weight:700;color:var(--acc);
+background:var(--card2);border:1px solid var(--line);padding:3px 9px;border-radius:99px;
+white-space:normal;text-align:center;line-height:1.3;max-width:100%;cursor:pointer}
 .grouphead{font-size:15px;font-weight:800;margin:16px 0 10px;color:var(--acc2)}
 .load{text-align:center;color:var(--mut);padding:18px 0;font-size:14px}
 .moreb{display:block;width:100%;margin-top:14px;padding:14px;border-radius:14px;
@@ -497,8 +500,26 @@ function shown(){
 }
 var list=[], cat='', seen={u:{},id:{}}, expanded={};
 
+/* خريطة صفحات المحطات: زر «المزيد حول المحطة» في الصفحة المستقلة كما داخل التطبيق */
+var stMap=null;
+function refreshMore(){
+  if(!stMap)return;
+  var els=document.querySelectorAll('.st');
+  for(var i=0;i<els.length;i++){
+    var mb=els[i].querySelector('.moreb');
+    if(mb)mb.style.display=stMap[els[i].dataset.u]?'block':'none';
+  }
+}
+function loadStMap(){
+  if(stMap)return;
+  fetch('../stations.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null;})
+    .then(function(d){if(d){stMap=d;refreshMore();}})
+    .catch(function(){setTimeout(loadStMap,4000);});
+}
+loadStMap();
+
 function card(s){
-  var b=document.createElement('button');b.className='st';
+  var b=document.createElement('button');b.className='st';b.dataset.u=s.stationuuid;
   var r=document.createElement('div');r.className='ring';
   if(s.favicon&&s.favicon.indexOf('https')===0){
     var im=document.createElement('img');im.loading='lazy';im.decoding='async';
@@ -511,6 +532,12 @@ function card(s){
   var n=document.createElement('div');n.className='nm';n.textContent=(s.name||'').trim();
   b.appendChild(r);b.appendChild(n);
   if(s.bitrate){var br=document.createElement('div');br.className='br';br.textContent=s.bitrate+' kbps';b.appendChild(br);}
+  var mb=document.createElement('span');mb.className='moreb';
+  mb.textContent=(lang==='ar'?'المزيد حول المحطة':'More about this station');
+  mb.onclick=function(e){e.stopPropagation();e.preventDefault();
+    var f=stMap&&stMap[s.stationuuid];if(f)location.href='../stations/'+f;};
+  if(stMap&&stMap[s.stationuuid])mb.style.display='block';
+  b.appendChild(mb);
   if(s.external){
     var xb=document.createElement('div');xb.className='xoff';xb.textContent=(lang==='ar'?'↗ الموقع الرسمي':'↗ Official site');b.appendChild(xb);
     b.onclick=function(){window.open(s.link,'_blank','noopener');};
@@ -546,6 +573,7 @@ function draw(){
   var g=document.createElement('div');g.className='grid';
   sel.slice(0,lim).forEach(function(s){g.appendChild(card(s));});
   body.appendChild(g);
+  refreshMore();
 
   if(sel.length>lim){
     /* ما زال في المخزون: نوسّع المعروض */
