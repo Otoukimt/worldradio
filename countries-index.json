@@ -15,7 +15,7 @@
     "en": "Germany",
     "ar": "ألمانيا",
     "date": "2026-11-11",
-    "n": 6930,
+    "n": 6934,
     "descEn": "German radio is the only major broadcasting system in the world designed, quite deliberately, to be hard to control. To understand why, you have to st",
     "descAr": "الإذاعة الألمانية هي النظام الإذاعي الكبير الوحيد في العالم الذي صُمّم عمداً ليكون صعب السيطرة. ولفهم السبب يجب أن نبدأ من عليّة في برلين ومن جهاز است"
   },
@@ -35,7 +35,7 @@
     "en": "Brazil",
     "ar": "البرازيل",
     "date": "2026-11-11",
-    "n": 2536,
+    "n": 2538,
     "descEn": "Brazilian radio was born as a national show and grew into the country's great storyteller. Long before television, Brazilians followed radio soap oper",
     "descAr": "وُلد الراديو البرازيلي عرضاً وطنياً، ثم صار الراوي الأكبر في البلاد. فقبل التلفزيون بزمن طويل، تابع البرازيليون المسلسلات الإذاعية حلقة بحلقة، واستمر "
   },
@@ -90,6 +90,16 @@
     "descAr": "للإذاعة الصينية تاريخان نادراً ما يلتقيان في مقال واحد. الأول قصة بضع محطات يديرها أجانب في شنغهاي العشرينيات. والثاني قصة مرسل حُمل إلى بلدة كهوف في "
   },
   {
+    "cc": "IT",
+    "slug": "italy",
+    "en": "Italy",
+    "ar": "إيطاليا",
+    "date": "2026-11-11",
+    "n": 1819,
+    "descEn": "Italy has one of the most crowded radio dials in Europe, and the reason is a court ruling and a generation of young people with transmitters in their ",
+    "descAr": "تملك إيطاليا واحداً من أكثر المؤشرات الإذاعية ازدحاماً في أوروبا، والسبب حكم قضائي وجيل من الشباب وضعوا مرسلات في مرائبهم. وما زالت تلك الطاقة تحدّد ش"
+  },
+  {
     "cc": "ES",
     "slug": "spain",
     "en": "Spain",
@@ -98,16 +108,6 @@
     "n": 1818,
     "descEn": "In Spain, radio is where the country goes when something happens — a goal, an election night, or a crisis that stops everyone in their tracks. Spanish",
     "descAr": "في إسبانيا، الراديو هو المكان الذي تذهب إليه البلاد حين يحدث شيء — هدف، أو ليلة انتخابات، أو أزمة توقف الجميع. الإذاعة الإسبانية كثيرة الكلام، مهووسة "
-  },
-  {
-    "cc": "IT",
-    "slug": "italy",
-    "en": "Italy",
-    "ar": "إيطاليا",
-    "date": "2026-11-11",
-    "n": 1817,
-    "descEn": "Italy has one of the most crowded radio dials in Europe, and the reason is a court ruling and a generation of young people with transmitters in their ",
-    "descAr": "تملك إيطاليا واحداً من أكثر المؤشرات الإذاعية ازدحاماً في أوروبا، والسبب حكم قضائي وجيل من الشباب وضعوا مرسلات في مرائبهم. وما زالت تلك الطاقة تحدّد ش"
   },
   {
     "cc": "AU",
@@ -300,6 +300,106 @@
     "descAr": "للنمسا واحدة من أقدم ثقافات الإذاعة في أوروبا. تجمع هذه الصفحة أهم محطات البلاد لتتمكن من الاستماع إلى إذاعات النمسا أونلاين ، من شبكات هيئة ORF الوطن"
   },
   {
+    "cc": "RS",
+    "slug": "serbia",
+    "en": "Serbia",
+    "ar": "صربيا",
+    "date": "2026-12-04",
+    "n": 401,
+    "descEn": "Radio Belgrade began regular programmes on 24 March 1929, which makes it one of Europe's oldest stations, and today anyone looking for Serbia radio li",
+    "descAr": "بدأت إذاعة بلغراد برامجها المنتظمة في 24 مارس 1929، ما يجعلها من أقدم الإذاعات في أوروبا، واليوم يستطيع من يبحث عن إذاعة صربيا مباشر أو يريد الاستماع "
+  },
+  {
+    "cc": "HU",
+    "slug": "hungary",
+    "en": "Hungary",
+    "ar": "المجر",
+    "date": "2026-12-04",
+    "n": 385,
+    "descEn": "Hungary had a broadcasting service three decades before radio existed. Today anyone can hear Hungary radio live , and millions listen to Hungarian rad",
+    "descAr": "عرفت المجر خدمة بثّ قبل ظهور الراديو بثلاثة عقود، ولذلك تحمل موجاتها ذاكرة طويلة على غير العادة. اليوم يستطيع أي شخص سماع إذاعة المجر مباشر خلال ثوانٍ"
+  },
+  {
+    "cc": "BG",
+    "slug": "bulgaria",
+    "en": "Bulgaria",
+    "ar": "بلغاريا",
+    "date": "2026-12-04",
+    "n": 372,
+    "descEn": "Bulgarian radio is almost a century old. The dial runs from BNR Horizont's news bulletins to pop-folk on Radio Veselina and rock on Z-Rock, and Bulgar",
+    "descAr": "يرافق الراديو الحياة اليومية في بلغاريا منذ ما يقرب من قرن. فعلى موجات اليوم تتنافس نشرات أخبار «هوريزونت» التابعة للإذاعة الوطنية مع أغاني البوب-فولك"
+  },
+  {
+    "cc": "UA",
+    "slug": "ukraine",
+    "en": "Ukraine",
+    "ar": "أوكرانيا",
+    "date": "2026-12-04",
+    "n": 348,
+    "descEn": "Ukrainian radio is over a century old and still central to national life. Listeners follow Ukraine radio live on FM, while millions in the diaspora li",
+    "descAr": "تجاوز عمر الإذاعة الأوكرانية قرنًا كاملًا ولم تغادر يومًا قلب الحياة الوطنية. يتابع المستمعون إذاعة أوكرانيا مباشر عبر FM والموجة المتوسطة، بينما يفضّ"
+  },
+  {
+    "cc": "CZ",
+    "slug": "czechia",
+    "en": "Czechia",
+    "ar": "التشيك",
+    "date": "2026-12-04",
+    "n": 325,
+    "descEn": "Czech radio is older than almost any in Europe, and twice in the twentieth century its Prague headquarters became a battleground. Today the country ha",
+    "descAr": "تُعد الإذاعة التشيكية من أقدم إذاعات أوروبا، وقد تحوّل مقرها في براغ مرتين خلال القرن العشرين إلى ساحة معركة. واليوم يضم البلد هيئة بث عامة قوية وسوقا"
+  },
+  {
+    "cc": "HR",
+    "slug": "croatia",
+    "en": "Croatia",
+    "ar": "كرواتيا",
+    "date": "2026-12-04",
+    "n": 311,
+    "descEn": "Croatia has one of the oldest radio traditions in Europe: Radio Zagreb went on air in 1926, and its successor still runs the country's public radio to",
+    "descAr": "تملك كرواتيا واحدة من أقدم التقاليد الإذاعية في أوروبا، فقد انطلق راديو زغرب عام 1926 قبل أن توجد محطات في معظم دول القارة، وما يزال خليفته يدير الإذا"
+  },
+  {
+    "cc": "EC",
+    "slug": "ecuador",
+    "en": "Ecuador",
+    "ar": "الإكوادور",
+    "date": "2026-12-04",
+    "n": 308,
+    "descEn": "Ecuador produced two different radio firsts: a station in a textile factory, and a missionary broadcaster whose shortwave signal circled the planet. T",
+    "descAr": "قلّما جمع بلد واحد بين بدايتين مختلفتين كهاتين: محطة محلية وُلدت داخل مصنع نسيج، ومحطة تبشيرية وصلت موجاتها القصيرة إلى كل قارات العالم. واليوم تحمل م"
+  },
+  {
+    "cc": "DK",
+    "slug": "denmark",
+    "en": "Denmark",
+    "ar": "الدنمارك",
+    "date": "2026-12-04",
+    "n": 271,
+    "descEn": "Denmark was one of Europe's early radio countries. Its first experimental broadcast, on 29 October 1922, sent music from a ship's transmitter in Copen",
+    "descAr": "كانت الدنمارك من أوائل دول أوروبا في مجال الإذاعة، إذ أُجري أول بث تجريبي فيها في 29 أكتوبر 1922، حين أُرسلت الموسيقى من جهاز إرسال على متن سفينة في م"
+  },
+  {
+    "cc": "SE",
+    "slug": "sweden",
+    "en": "Sweden",
+    "ar": "السويد",
+    "date": "2026-12-04",
+    "n": 262,
+    "descEn": "Sweden built one of Europe's most orderly radio systems: a single public broadcaster for nearly seven decades, then a commercial sector that arrived l",
+    "descAr": "بنت السويد واحداً من أكثر أنظمة الإذاعة تنظيماً في أوروبا: هيئة بث عامة واحدة احتكرت الأثير نحو سبعة عقود، ثم قطاع تجاري تأخر وصوله عن معظم دول القارة"
+  },
+  {
+    "cc": "IE",
+    "slug": "ireland",
+    "en": "Ireland",
+    "ar": "أيرلندا",
+    "date": "2026-12-04",
+    "n": 244,
+    "descEn": "Radio has been part of daily life in Ireland for a hundred years. It grew from one state station, on air a few hours a night, into one of Europe's mos",
+    "descAr": "الراديو جزء من الحياة اليومية في أيرلندا منذ مئة عام. بدأت البلاد بمحطة رسمية واحدة تبث ساعات قليلة في المساء، وصارت اليوم من أكثر دول أوروبا ازدحاماً"
+  },
+  {
     "cc": "NZ",
     "slug": "new-zealand",
     "en": "New Zealand",
@@ -380,6 +480,106 @@
     "descAr": "بدأت الإذاعة في البوسنة بشعار نطق به مذيع في مدينة لم يمضِ على تحريرها سوى أربعة أيام. ومن يبحث اليوم عن إذاعة البوسنة والهرسك مباشر أو يريد الاستماع "
   },
   {
+    "cc": "IL",
+    "slug": "israel",
+    "en": "Israel",
+    "ar": "إسرائيل",
+    "date": "2026-12-04",
+    "n": 173,
+    "descEn": "Israeli radio was shaped by a state broadcaster inherited from the British Mandate, an army station staffed by soldiers, and pirate ships off Tel Aviv",
+    "descAr": "شكّلت ثلاثة عناصر مشهد الإذاعة في إسرائيل لعقود طويلة: هيئة رسمية ورثتها الدولة عن الانتداب البريطاني، ومحطة يديرها الجيش ويعمل فيها جنود، وسفن قرصنة "
+  },
+  {
+    "cc": "TW",
+    "slug": "taiwan-republic-of-china",
+    "en": "Taiwan, Republic Of China",
+    "ar": "تايوان",
+    "date": "2026-12-04",
+    "n": 172,
+    "descEn": "Taiwan's airwaves were run by governments for most of the twentieth century, first by Japanese colonial officials, then by the Kuomintang (KMT) under ",
+    "descAr": "ظلت موجات الأثير في تايوان بيد الحكومات طوال معظم القرن العشرين، أولا بيد الإدارة الاستعمارية اليابانية ثم بيد حزب الكومينتانغ في ظل الأحكام العرفية، "
+  },
+  {
+    "cc": "LV",
+    "slug": "latvia",
+    "en": "Latvia",
+    "ar": "لاتفيا",
+    "date": "2026-12-04",
+    "n": 165,
+    "descEn": "Radio came to Latvia with an opera. On 1 November 1925 the Riga Radiophone (Rīgas radiofons) began broadcasting from Radio iela in Riga with Puccini's",
+    "descAr": "وصل الراديو إلى لاتفيا مع الأوبرا. ففي الأول من نوفمبر 1925 أطلق «راديو فون ريغا» (Rīgas radiofons) أول بث له من شارع راديو في العاصمة ريغا، وكان من أ"
+  },
+  {
+    "cc": "NP",
+    "slug": "nepal",
+    "en": "Nepal",
+    "ar": "نيبال",
+    "date": "2026-12-04",
+    "n": 161,
+    "descEn": "Radio reaches homes in Nepal that no other medium can. In a mountainous country of many languages and historically low literacy, radio became the main",
+    "descAr": "تصل الإذاعة في نيبال إلى بيوت لا يصلها أي وسيط آخر. ففي بلد جبلي تتعدد لغاته وعانى طويلاً من ارتفاع الأمية، أصبح جهاز الراديو المصدر الأول للأخبار وال"
+  },
+  {
+    "cc": "DO",
+    "slug": "the-dominican-republic",
+    "en": "The Dominican Republic",
+    "ar": "الدومينيكان",
+    "date": "2026-12-04",
+    "n": 158,
+    "descEn": "Dominican radio is loud, argumentative and woven into daily life, from morning talk shows that grill ministers to all-night merengue and bachata stati",
+    "descAr": "الراديو في جمهورية الدومينيكان صاخب ومشاكس وحاضر في كل تفاصيل الحياة اليومية، من برامج الصباح التي تستجوب الوزراء إلى محطات الميرينغي والباتشاتا التي "
+  },
+  {
+    "cc": "SK",
+    "slug": "slovakia",
+    "en": "Slovakia",
+    "ar": "سلوفاكيا",
+    "date": "2026-12-04",
+    "n": 152,
+    "descEn": "Radio came to Slovakia as part of a shared Czechoslovak service, then spent a century being split, censored and rebuilt. To hear it today, tune in to ",
+    "descAr": "وصلت الإذاعة إلى سلوفاكيا جزءا من خدمة تشيكوسلوفاكية مشتركة، ثم أمضت قرنا بين الانقسام والرقابة وإعادة البناء حتى نالت حريتها. لمتابعة هذه القصة مباشر"
+  },
+  {
+    "cc": "BO",
+    "slug": "bolivia",
+    "en": "Bolivia",
+    "ar": "بوليفيا",
+    "date": "2026-12-04",
+    "n": 151,
+    "descEn": "Bolivia is a mountain country where newspapers arrive late, and radio has filled the gap for almost a century. To listen to Bolivian radio online toda",
+    "descAr": "بوليفيا بلد جبلي تصل إليه الصحف متأخرة وتنقطع فيه الطرق، فملأ الراديو هذا الفراغ منذ نحو قرن. حين تستمع إلى إذاعة بوليفيا مباشر اليوم تسمع الإسبانية إ"
+  },
+  {
+    "cc": "PY",
+    "slug": "paraguay",
+    "en": "Paraguay",
+    "ar": "باراغواي",
+    "date": "2026-12-04",
+    "n": 151,
+    "descEn": "Paraguay is a bilingual country where radio, not print, carries the news. Much of the population speaks Guaraní more readily than Spanish, and the rad",
+    "descAr": "باراغواي بلد ثنائي اللغة تحمل فيه الإذاعة الأخبار لا الصحافة المكتوبة. فجزء كبير من السكان يتحدث الغواراني بطلاقة تفوق الإسبانية، وظلت الصحف محدودة ال"
+  },
+  {
+    "cc": "TH",
+    "slug": "thailand",
+    "en": "Thailand",
+    "ar": "تايلاند",
+    "date": "2026-12-04",
+    "n": 146,
+    "descEn": "Thai radio began with a king's voice. On 25 February 1930, King Prajadhipok's coronation-day speech was relayed from the Grand Palace to a transmitter",
+    "descAr": "بدأت الإذاعة التايلاندية بصوت ملك. ففي 25 فبراير 1930 نُقل خطاب الملك براجاديبوك بمناسبة ذكرى تتويجه من القصر الكبير إلى جهاز إرسال جديد في قصر فايا ت"
+  },
+  {
+    "cc": "HN",
+    "slug": "honduras",
+    "en": "Honduras",
+    "ar": "هندوراس",
+    "date": "2026-12-04",
+    "n": 146,
+    "descEn": "Radio came to Honduras with the banana trade. In 1928 the Tela Railroad Company, a North Coast fruit enterprise, put HRB, La Voz del Trópico , on air ",
+    "descAr": "وصلت الإذاعة إلى هندوراس مع تجارة الموز. ففي عام 1928 أطلقت شركة سكك حديد تيلا، إحدى كبريات شركات الفاكهة على الساحل الشمالي، محطة HRB المعروفة باسم «"
+  },
+  {
     "cc": "KE",
     "slug": "kenya",
     "en": "Kenya",
@@ -388,6 +588,16 @@
     "n": 145,
     "descEn": "Kenyan radio is a story about who gets to speak, and in which language. It began as a service for colonial settlers, became a single state voice after",
     "descAr": "قصة الراديو الكيني قصة من يحقّ له الكلام، وبأي لغة. بدأ خدمةً للمستوطنين الاستعماريين، ثم صار صوت الدولة الوحيد بعد الاستقلال، وبعدها، في سنوات قليلة "
+  },
+  {
+    "cc": "FI",
+    "slug": "finland",
+    "en": "Finland",
+    "ar": "فنلندا",
+    "date": "2026-12-04",
+    "n": 144,
+    "descEn": "Radio came early to Finland, and for most of the twentieth century it meant one voice: the public broadcaster Yle. Today the dial is shared between Yl",
+    "descAr": "وصلت الإذاعة إلى فنلندا مبكراً قياساً بدولة شمالية صغيرة، وظلت طوال معظم القرن العشرين تعني صوتاً واحداً هو هيئة الإذاعة العامة «إيلي» (Yle). أما اليو"
   },
   {
     "cc": "JP",
@@ -400,6 +610,26 @@
     "descAr": "تملك الإذاعة اليابانية لحظة لا يملكها راديو أي بلد آخر: اليوم الذي سمعت فيه أمة كاملة صوت إمبراطورها للمرة الأولى، وهو يعلن نهاية حرب. وتملك أيضاً واح"
   },
   {
+    "cc": "SI",
+    "slug": "slovenia",
+    "en": "Slovenia",
+    "ar": "سلوفينيا",
+    "date": "2026-12-04",
+    "n": 138,
+    "descEn": "Slovenian radio started in Ljubljana in 1928, and for most of the twentieth century one station carried the country's news and music. Its descendant, ",
+    "descAr": "بدأت الإذاعة السلوفينية من ليوبليانا عام 1928، وظلت محطة واحدة تحمل أخبار البلاد ومحاضراتها وموسيقاها طوال معظم القرن العشرين. واليوم ما تزال وريثتها "
+  },
+  {
+    "cc": "EE",
+    "slug": "estonia",
+    "en": "Estonia",
+    "ar": "إستونيا",
+    "date": "2026-12-04",
+    "n": 133,
+    "descEn": "Estonia took to the airwaves early, and radio has carried its story ever since — through independence, two occupations and a revolution conducted larg",
+    "descAr": "دخلت إستونيا عصر البث الإذاعي مبكراً، وظل الراديو منذ ذلك الحين يحمل قصة هذا البلد الصغير: عبر الاستقلال الأول، ثم احتلالين متعاقبين، ثم ثورة جرت وقائ"
+  },
+  {
     "cc": "LB",
     "slug": "lebanon",
     "en": "Lebanon",
@@ -408,6 +638,26 @@
     "n": 127,
     "descEn": "Somewhere in the archives of Radio Liban in Beirut are some of the first recordings ever made by Fairuz, by Wadih El Safi and by other giants of Arab ",
     "descAr": "في مكان ما من أرشيف «إذاعة لبنان» في بيروت تقبع بعض أولى التسجيلات التي صنعتها فيروز ووديع الصافي وعمالقة آخرون من الغناء العربي. وقلّة من الإذاعات في"
+  },
+  {
+    "cc": "LT",
+    "slug": "lithuania",
+    "en": "Lithuania",
+    "ar": "ليتوانيا",
+    "date": "2026-12-04",
+    "n": 121,
+    "descEn": "Lithuanian radio began with a question. On 12 June 1926, in Kaunas, then the temporary capital, the first announcer opened the microphone: \"Alio alio,",
+    "descAr": "بدأ الراديو الليتواني بسؤال. ففي مساء 12 يونيو 1926، في كاوناس التي كانت العاصمة المؤقتة للبلاد، فتح أول مذيع الميكروفون وقال: «أليو أليو – راديو ليتو"
+  },
+  {
+    "cc": "AL",
+    "slug": "albania",
+    "en": "Albania",
+    "ar": "ألبانيا",
+    "date": "2026-12-04",
+    "n": 111,
+    "descEn": "Albania came late to radio, but it made up for lost time with volume. A station launched by a king in 1938 became, under communism, one of Europe's lo",
+    "descAr": "تأخرت ألبانيا في دخول عصر الراديو، لكنها عوّضت ذلك بصوت مرتفع. فالمحطة التي أطلقها ملك عام 1938 تحوّلت في عهد الشيوعية إلى واحدة من أقوى الإذاعات الدو"
   },
   {
     "cc": "NG",
@@ -520,16 +770,6 @@
     "descAr": "وصلت الإذاعة إلى السودان قبل أغلب وسائل الإعلام الأخرى، ولم تغادره فعلياً منذ ذلك الحين. فمن يبحث عن إذاعة السودان مباشر سيجد أن الحكاية بدأت في أم در"
   },
   {
-    "cc": "BW",
-    "slug": "botswana",
-    "en": "Botswana",
-    "ar": "بوتسوانا",
-    "date": "2026-12-04",
-    "n": 8,
-    "descEn": "Radio in Botswana started with a government transmitter in Mafikeng and a station that took the country's name on independence night in 1966. The choi",
-    "descAr": "بدأت الإذاعة في بوتسوانا من جهاز إرسال حكومي في مافيكينغ، ومن محطة حملت اسم البلاد ليلة الاستقلال عام 1966. والخيارات اليوم محدودة لكنها واضحة: قناتان"
-  },
-  {
     "cc": "LR",
     "slug": "liberia",
     "en": "Liberia",
@@ -548,6 +788,16 @@
     "n": 8,
     "descEn": "Radio in Turkmenistan means four national channels, all owned by the state and all broadcasting in Turkmen. If you want Turkmenistan radio live , the ",
     "descAr": "الإذاعة في تركمانستان تعني أربع قنوات وطنية فقط، تملكها الدولة كلها وتبث جميعها باللغة التركمانية. فمن يبحث عن إذاعة تركمانستان مباشر سيختار بين «وطن»"
+  },
+  {
+    "cc": "BW",
+    "slug": "botswana",
+    "en": "Botswana",
+    "ar": "بوتسوانا",
+    "date": "2026-12-04",
+    "n": 8,
+    "descEn": "Radio in Botswana started with a government transmitter in Mafikeng and a station that took the country's name on independence night in 1966. The choi",
+    "descAr": "بدأت الإذاعة في بوتسوانا من جهاز إرسال حكومي في مافيكينغ، ومن محطة حملت اسم البلاد ليلة الاستقلال عام 1966. والخيارات اليوم محدودة لكنها واضحة: قناتان"
   },
   {
     "cc": "MM",
@@ -590,14 +840,14 @@
     "descAr": "الراديو هو الوسيلة الوحيدة التي تصل إلى غينيا كلها. فالتلفزيون بالكاد يتجاوز المدن الكبيرة، والصحف نادراً ما تغادر كوناكري، ولذلك ما زال معظم الغينيين"
   },
   {
-    "cc": "LI",
-    "slug": "liechtenstein",
-    "en": "Liechtenstein",
-    "ar": "Liechtenstein",
+    "cc": "SC",
+    "slug": "seychelles",
+    "en": "Seychelles",
+    "ar": "Seychelles",
     "date": "2026-12-04",
     "n": 6,
-    "descEn": "Liechtenstein is one of the smallest countries in Europe, and for most of its history it had no radio station of its own: listeners in Vaduz, Schaan a",
-    "descAr": "ليختنشتاين من أصغر دول أوروبا، وعلى مدى معظم تاريخها لم تملك محطة إذاعية خاصة بها، فكبر المستمعون في فادوز وشان وتريزن على البرامج السويسرية والنمساوي"
+    "descEn": "Seychelles has one of the smallest radio markets in the world: about 98,000 people, served by just four stations: two run by the public Seychelles Bro",
+    "descAr": "تُعد سيشل من أصغر أسواق الإذاعة في العالم. فهذا الأرخبيل الذي لا يتجاوز عدد سكانه 98 ألف نسمة تخدمه أربع محطات فقط: اثنتان تديرهما هيئة إذاعة سيشل الع"
   },
   {
     "cc": "GL",
@@ -608,16 +858,6 @@
     "n": 6,
     "descEn": "Greenland is the world's largest island, with about 56,000 people spread across an area of more than two million square kilometres. No other country a",
     "descAr": "غرينلاند أكبر جزيرة في العالم، يعيش فيها نحو 56 ألف نسمة موزعين على مساحة تتجاوز مليوني كيلومتر مربع. ولا يوجد بلد يعتمد على الإذاعة كما تعتمد عليها غ"
-  },
-  {
-    "cc": "SC",
-    "slug": "seychelles",
-    "en": "Seychelles",
-    "ar": "Seychelles",
-    "date": "2026-12-04",
-    "n": 6,
-    "descEn": "Seychelles has one of the smallest radio markets in the world: about 98,000 people, served by just four stations: two run by the public Seychelles Bro",
-    "descAr": "تُعد سيشل من أصغر أسواق الإذاعة في العالم. فهذا الأرخبيل الذي لا يتجاوز عدد سكانه 98 ألف نسمة تخدمه أربع محطات فقط: اثنتان تديرهما هيئة إذاعة سيشل الع"
   },
   {
     "cc": "BZ",
@@ -640,6 +880,16 @@
     "descAr": "إريتريا من أقل بلدان منطقتها محطاتٍ إذاعية، ولكل محطة فيها قصة طويلة. فمن يبحث اليوم عن إذاعة إريتريا مباشر لن يجد قائمة طويلة: «دمتسي حافاش» (صوت الج"
   },
   {
+    "cc": "LI",
+    "slug": "liechtenstein",
+    "en": "Liechtenstein",
+    "ar": "Liechtenstein",
+    "date": "2026-12-04",
+    "n": 6,
+    "descEn": "Liechtenstein is one of the smallest countries in Europe, and for most of its history it had no radio station of its own: listeners in Vaduz, Schaan a",
+    "descAr": "ليختنشتاين من أصغر دول أوروبا، وعلى مدى معظم تاريخها لم تملك محطة إذاعية خاصة بها، فكبر المستمعون في فادوز وشان وتريزن على البرامج السويسرية والنمساوي"
+  },
+  {
     "cc": "CG",
     "slug": "the-congo",
     "en": "The Congo",
@@ -658,16 +908,6 @@
     "n": 5,
     "descEn": "Radio came early to Tajikistan. The capital sits in a valley, most of the country is mountain, and many villages are hours from the nearest town, so t",
     "descAr": "وصلت الإذاعة إلى طاجيكستان مبكراً، وكان عليها أن تعمل في ظروف صعبة. فالعاصمة تقع في وادٍ تحيط به الجبال، وأغلب أراضي البلاد جبلية، وكثير من القرى تبعد"
-  },
-  {
-    "cc": "BF",
-    "slug": "burkina-faso",
-    "en": "Burkina Faso",
-    "ar": "بوركينا فاسو",
-    "date": "2026-12-04",
-    "n": 4,
-    "descEn": "Radio is the medium that reaches almost everyone in Burkina Faso, and the dial is far wider than the state network alone. Alongside Radio Burkina, the",
-    "descAr": "تُعدّ الإذاعة الوسيلة التي تصل إلى كل بيت تقريباً في بوركينا فاسو، والمشهد لا يقتصر على الشبكة الرسمية. فإلى جانب «راديو بوركينا»، المحطة الوطنية التا"
   },
   {
     "cc": "KN",
@@ -750,14 +990,14 @@
     "descAr": "في بلد لا يستطيع فيه نحو سبعة من كل عشرة بالغين قراءة صحيفة، ليست الإذاعة في النيجر وسيلة إعلام بين أخرى، بل هي الوسيلة الأولى. أجهزة تعمل بالبطاريات "
   },
   {
-    "cc": "TD",
-    "slug": "chad",
-    "en": "Chad",
-    "ar": "تشاد",
+    "cc": "BF",
+    "slug": "burkina-faso",
+    "en": "Burkina Faso",
+    "ar": "بوركينا فاسو",
     "date": "2026-12-04",
-    "n": 3,
-    "descEn": "Chad is one of Africa's largest countries, and for most of its people radio is still the first source of news. A 2011 survey by Intermedia found that ",
-    "descAr": "تشاد من أكبر بلدان إفريقيا مساحة، وبالنسبة لمعظم سكانها تبقى الإذاعة المصدر الأول للأخبار. فقد أظهر استطلاع أجرته مؤسسة إنترميديا عام 2011 أن 88 في ال"
+    "n": 4,
+    "descEn": "Radio is the medium that reaches almost everyone in Burkina Faso, and the dial is far wider than the state network alone. Alongside Radio Burkina, the",
+    "descAr": "تُعدّ الإذاعة الوسيلة التي تصل إلى كل بيت تقريباً في بوركينا فاسو، والمشهد لا يقتصر على الشبكة الرسمية. فإلى جانب «راديو بوركينا»، المحطة الوطنية التا"
   },
   {
     "cc": "BN",
@@ -770,16 +1010,6 @@
     "descAr": "للإذاعة في بروناي صوت رئيسي واحد منذ البداية: صوت الدولة. فالبث في هذه السلطنة الصغيرة الواقعة على الساحل الشمالي لجزيرة بورنيو تديره الحكومة منذ عام "
   },
   {
-    "cc": "SL",
-    "slug": "sierra-leone",
-    "en": "Sierra Leone",
-    "ar": "Sierra Leone",
-    "date": "2026-12-04",
-    "n": 3,
-    "descEn": "Sierra Leone was one of the first countries in West Africa to get radio, and it is still the medium people trust most. A 2007 BBC survey found 85 per ",
-    "descAr": "سيراليون من أوائل دول غرب أفريقيا التي عرفت الإذاعة، وما تزال الإذاعة حتى اليوم الوسيلة الأكثر ثقة لدى الناس. فقد وجد مسح أجرته هيئة الإذاعة البريطاني"
-  },
-  {
     "cc": "TO",
     "slug": "tonga",
     "en": "Tonga",
@@ -790,14 +1020,14 @@
     "descAr": "تونغا مملكة تضم أكثر من 150 جزيرة متناثرة في مساحة واسعة من جنوب المحيط الهادئ، وظل صوت واحد يجمع بينها طوال معظم تاريخها الحديث. إذاعة تونغا، وهي الم"
   },
   {
-    "cc": "SO",
-    "slug": "somalia",
-    "en": "Somalia",
-    "ar": "الصومال",
+    "cc": "SL",
+    "slug": "sierra-leone",
+    "en": "Sierra Leone",
+    "ar": "Sierra Leone",
     "date": "2026-12-04",
     "n": 3,
-    "descEn": "Radio fits Somali life in a way no other medium does. In a country with a strong oral culture, low incomes and patchy electricity, a cheap battery-pow",
-    "descAr": "تناسب الإذاعة حياة الصوماليين أكثر من أي وسيلة إعلام أخرى. ففي بلد ذي ثقافة شفوية قوية ودخل محدود وكهرباء متقطعة، يصل جهاز راديو رخيص يعمل بالبطاريات "
+    "descEn": "Sierra Leone was one of the first countries in West Africa to get radio, and it is still the medium people trust most. A 2007 BBC survey found 85 per ",
+    "descAr": "سيراليون من أوائل دول غرب أفريقيا التي عرفت الإذاعة، وما تزال الإذاعة حتى اليوم الوسيلة الأكثر ثقة لدى الناس. فقد وجد مسح أجرته هيئة الإذاعة البريطاني"
   },
   {
     "cc": "GA",
@@ -810,6 +1040,16 @@
     "descAr": "بدأت قصة الإذاعة في الغابون بصوت حكومي واحد من ليبرفيل سنة 1959، لكن هذا البلد الصغير احتضن لاحقاً واحدة من أقوى المحطات في القارة الأفريقية. ظل المشه"
   },
   {
+    "cc": "SO",
+    "slug": "somalia",
+    "en": "Somalia",
+    "ar": "الصومال",
+    "date": "2026-12-04",
+    "n": 3,
+    "descEn": "Radio fits Somali life in a way no other medium does. In a country with a strong oral culture, low incomes and patchy electricity, a cheap battery-pow",
+    "descAr": "تناسب الإذاعة حياة الصوماليين أكثر من أي وسيلة إعلام أخرى. ففي بلد ذي ثقافة شفوية قوية ودخل محدود وكهرباء متقطعة، يصل جهاز راديو رخيص يعمل بالبطاريات "
+  },
+  {
     "cc": "YT",
     "slug": "mayotte",
     "en": "Mayotte",
@@ -818,16 +1058,6 @@
     "n": 3,
     "descEn": "Radio came to Mayotte as part of a shared Comoros service, and it took the island's decision to stay French to give it a station of its own. Today you",
     "descAr": "وصلت الإذاعة إلى مايوت في إطار خدمة مشتركة مع جزر القمر، ولم تحصل الجزيرة على محطتها الخاصة إلا بعد قرارها البقاء فرنسية. واليوم يمكنك سماع إذاعة مايو"
-  },
-  {
-    "cc": "CF",
-    "slug": "the-central-african-republic",
-    "en": "The Central African Republic",
-    "ar": "إفريقيا الوسطى",
-    "date": "2026-12-04",
-    "n": 3,
-    "descEn": "In a country of poor roads and scattered towns, radio has linked the Central African Republic's capital to its countryside since the 1950s, and it is ",
-    "descAr": "في بلد تقلّ فيه الطرق الجيدة وتتباعد مدنه، ظلّت الإذاعة منذ الخمسينيات هي الرابط الأساسي بين عاصمة جمهورية أفريقيا الوسطى وأريافها، وما تزال الوسيلة ا"
   },
   {
     "cc": "VG",
@@ -840,254 +1070,24 @@
     "descAr": "بدأت الإذاعة في جزر العذراء البريطانية بمحطة واحدة، وظلت تلك الإشارة الوحيدة لسنوات تقوم بدور الإذاعة الوطنية. انطلقت ZBVI من جزيرة تورتولا عام 1965، "
   },
   {
-    "cc": "RS",
-    "slug": "serbia",
-    "en": "Serbia",
-    "ar": "صربيا",
-    "date": "2026-11-11",
-    "n": 401,
-    "descEn": "",
-    "descAr": ""
+    "cc": "CF",
+    "slug": "the-central-african-republic",
+    "en": "The Central African Republic",
+    "ar": "إفريقيا الوسطى",
+    "date": "2026-12-04",
+    "n": 3,
+    "descEn": "In a country of poor roads and scattered towns, radio has linked the Central African Republic's capital to its countryside since the 1950s, and it is ",
+    "descAr": "في بلد تقلّ فيه الطرق الجيدة وتتباعد مدنه، ظلّت الإذاعة منذ الخمسينيات هي الرابط الأساسي بين عاصمة جمهورية أفريقيا الوسطى وأريافها، وما تزال الوسيلة ا"
   },
   {
-    "cc": "HU",
-    "slug": "hungary",
-    "en": "Hungary",
-    "ar": "المجر",
-    "date": "2026-11-11",
-    "n": 385,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "BG",
-    "slug": "bulgaria",
-    "en": "Bulgaria",
-    "ar": "بلغاريا",
-    "date": "2026-11-11",
-    "n": 372,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "UA",
-    "slug": "ukraine",
-    "en": "Ukraine",
-    "ar": "أوكرانيا",
-    "date": "2026-11-11",
-    "n": 348,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "CZ",
-    "slug": "czechia",
-    "en": "Czechia",
-    "ar": "التشيك",
-    "date": "2026-11-11",
-    "n": 325,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "HR",
-    "slug": "croatia",
-    "en": "Croatia",
-    "ar": "كرواتيا",
-    "date": "2026-11-11",
-    "n": 311,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "EC",
-    "slug": "ecuador",
-    "en": "Ecuador",
-    "ar": "الإكوادور",
-    "date": "2026-11-11",
-    "n": 308,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "DK",
-    "slug": "denmark",
-    "en": "Denmark",
-    "ar": "الدنمارك",
-    "date": "2026-11-11",
-    "n": 271,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "SE",
-    "slug": "sweden",
-    "en": "Sweden",
-    "ar": "السويد",
-    "date": "2026-11-11",
-    "n": 262,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "IE",
-    "slug": "ireland",
-    "en": "Ireland",
-    "ar": "أيرلندا",
-    "date": "2026-11-11",
-    "n": 244,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "IL",
-    "slug": "israel",
-    "en": "Israel",
-    "ar": "إسرائيل",
-    "date": "2026-11-11",
-    "n": 173,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "TW",
-    "slug": "taiwan-republic-of-china",
-    "en": "Taiwan, Republic Of China",
-    "ar": "تايوان",
-    "date": "2026-11-11",
-    "n": 172,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "LV",
-    "slug": "latvia",
-    "en": "Latvia",
-    "ar": "لاتفيا",
-    "date": "2026-11-11",
-    "n": 165,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "NP",
-    "slug": "nepal",
-    "en": "Nepal",
-    "ar": "نيبال",
-    "date": "2026-11-11",
-    "n": 161,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "DO",
-    "slug": "the-dominican-republic",
-    "en": "The Dominican Republic",
-    "ar": "الدومينيكان",
-    "date": "2026-11-11",
-    "n": 158,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "SK",
-    "slug": "slovakia",
-    "en": "Slovakia",
-    "ar": "سلوفاكيا",
-    "date": "2026-11-11",
-    "n": 152,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "BO",
-    "slug": "bolivia",
-    "en": "Bolivia",
-    "ar": "بوليفيا",
-    "date": "2026-11-11",
-    "n": 151,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "PY",
-    "slug": "paraguay",
-    "en": "Paraguay",
-    "ar": "باراغواي",
-    "date": "2026-11-11",
-    "n": 151,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "TH",
-    "slug": "thailand",
-    "en": "Thailand",
-    "ar": "تايلاند",
-    "date": "2026-11-11",
-    "n": 146,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "HN",
-    "slug": "honduras",
-    "en": "Honduras",
-    "ar": "هندوراس",
-    "date": "2026-11-11",
-    "n": 146,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "FI",
-    "slug": "finland",
-    "en": "Finland",
-    "ar": "فنلندا",
-    "date": "2026-11-11",
-    "n": 144,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "SI",
-    "slug": "slovenia",
-    "en": "Slovenia",
-    "ar": "سلوفينيا",
-    "date": "2026-11-11",
-    "n": 138,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "EE",
-    "slug": "estonia",
-    "en": "Estonia",
-    "ar": "إستونيا",
-    "date": "2026-11-11",
-    "n": 133,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "LT",
-    "slug": "lithuania",
-    "en": "Lithuania",
-    "ar": "ليتوانيا",
-    "date": "2026-11-11",
-    "n": 121,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "AL",
-    "slug": "albania",
-    "en": "Albania",
-    "ar": "ألبانيا",
-    "date": "2026-11-11",
-    "n": 111,
-    "descEn": "",
-    "descAr": ""
+    "cc": "TD",
+    "slug": "chad",
+    "en": "Chad",
+    "ar": "تشاد",
+    "date": "2026-12-04",
+    "n": 3,
+    "descEn": "Chad is one of Africa's largest countries, and for most of its people radio is still the first source of news. A 2011 survey by Intermedia found that ",
+    "descAr": "تشاد من أكبر بلدان إفريقيا مساحة، وبالنسبة لمعظم سكانها تبقى الإذاعة المصدر الأول للأخبار. فقد أظهر استطلاع أجرته مؤسسة إنترميديا عام 2011 أن 88 في ال"
   },
   {
     "cc": "SV",
@@ -1430,20 +1430,20 @@
     "descAr": ""
   },
   {
-    "cc": "BD",
-    "slug": "bangladesh",
-    "en": "Bangladesh",
-    "ar": "بنغلاديش",
+    "cc": "MT",
+    "slug": "malta",
+    "en": "Malta",
+    "ar": "مالطا",
     "date": "2026-11-11",
     "n": 32,
     "descEn": "",
     "descAr": ""
   },
   {
-    "cc": "MT",
-    "slug": "malta",
-    "en": "Malta",
-    "ar": "مالطا",
+    "cc": "BD",
+    "slug": "bangladesh",
+    "en": "Bangladesh",
+    "ar": "بنغلاديش",
     "date": "2026-11-11",
     "n": 32,
     "descEn": "",
@@ -1456,16 +1456,6 @@
     "ar": "إثيوبيا",
     "date": "2026-11-11",
     "n": 31,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "GP",
-    "slug": "guadeloupe",
-    "en": "Guadeloupe",
-    "ar": "Guadeloupe",
-    "date": "2026-11-11",
-    "n": 27,
     "descEn": "",
     "descAr": ""
   },
@@ -1484,6 +1474,16 @@
     "slug": "suriname",
     "en": "Suriname",
     "ar": "Suriname",
+    "date": "2026-11-11",
+    "n": 27,
+    "descEn": "",
+    "descAr": ""
+  },
+  {
+    "cc": "GP",
+    "slug": "guadeloupe",
+    "en": "Guadeloupe",
+    "ar": "Guadeloupe",
     "date": "2026-11-11",
     "n": 27,
     "descEn": "",
@@ -1830,16 +1830,6 @@
     "descAr": ""
   },
   {
-    "cc": "GU",
-    "slug": "guam",
-    "en": "Guam",
-    "ar": "Guam",
-    "date": "2026-11-11",
-    "n": 11,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
     "cc": "MN",
     "slug": "mongolia",
     "en": "Mongolia",
@@ -1880,12 +1870,12 @@
     "descAr": ""
   },
   {
-    "cc": "BS",
-    "slug": "the-bahamas",
-    "en": "The Bahamas",
-    "ar": "The Bahamas",
+    "cc": "GU",
+    "slug": "guam",
+    "en": "Guam",
+    "ar": "Guam",
     "date": "2026-11-11",
-    "n": 10,
+    "n": 11,
     "descEn": "",
     "descAr": ""
   },
@@ -1910,12 +1900,12 @@
     "descAr": ""
   },
   {
-    "cc": "AQ",
-    "slug": "antarctica",
-    "en": "Antarctica",
-    "ar": "Antarctica",
+    "cc": "BS",
+    "slug": "the-bahamas",
+    "en": "The Bahamas",
+    "ar": "The Bahamas",
     "date": "2026-11-11",
-    "n": 9,
+    "n": 10,
     "descEn": "",
     "descAr": ""
   },
@@ -1934,6 +1924,16 @@
     "slug": "state-of-palestine",
     "en": "State Of Palestine",
     "ar": "فلسطين",
+    "date": "2026-11-11",
+    "n": 9,
+    "descEn": "",
+    "descAr": ""
+  },
+  {
+    "cc": "AQ",
+    "slug": "antarctica",
+    "en": "Antarctica",
+    "ar": "Antarctica",
     "date": "2026-11-11",
     "n": 9,
     "descEn": "",
