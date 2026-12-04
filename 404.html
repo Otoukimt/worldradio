@@ -32,6 +32,7 @@ button{font-family:inherit}
 header{position:sticky;top:0;z-index:30;background:rgba(11,15,26,.93);backdrop-filter:blur(14px);
 border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
 .hrow{display:flex;align-items:center;gap:10px;padding:12px 16px;max-width:760px;margin:0 auto}
+.hnav{display:flex;align-items:center;gap:7px}
 .logo{display:flex;align-items:center;gap:8px;font-weight:800;font-size:19px;color:var(--txt)}
 .logo-dot{width:11px;height:11px;border-radius:50%;background:var(--acc)}
 .logo span{color:var(--acc)}
@@ -121,8 +122,11 @@ p,ul,ol{color:var(--txt);opacity:.93}
   <div class="hrow">
     <a class="logo" href="./"><span class="logo-dot"></span>Live<span>Radio</span></a>
     <div class="spacer"></div>
-    <a class="btn" href="./" data-en="&larr; Stations" data-ar="&rarr; المحطات">&larr; Stations</a>
-    <button class="btn" id="langBtn">العربية</button>
+    <nav class="hnav">
+      <a class="btn" href="./" data-en="Home" data-ar="الرئيسية">Home</a>
+      <a class="btn" href="./articles.html" data-en="Articles" data-ar="المقالات">Articles</a>
+      <button class="btn" id="langBtn">Arabic</button>
+    </nav>
   </div>
 </header>
 

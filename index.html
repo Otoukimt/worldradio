@@ -1708,11 +1708,11 @@ function drawAllFlags(){
   $('allCnt').textContent=T('found').replace('{n}',fmtNum(list.length));
 }
 $('asearch').oninput=function(){drawAllFlags();};
-function openAll(){showView('all');drawAllFlags();}
+function openAll(){saveSY();try{history.pushState({p:'',v:'all',sy:0},'');}catch(e){}showView('all');drawAllFlags();}
 $('allCountries').onclick=openAll;
 $('allCountries2').onclick=openAll;
-$('allBack').onclick=function(){showView('home');};
-$('ctryBack').onclick=function(){showView('home');};
+$('allBack').onclick=function(){if(history.state&&history.state.v==='all')history.back();else showView('home');};
+$('ctryBack').onclick=function(){if(history.state&&history.state.v==='country')history.back();else showView('home');};
 
 /* ---------- one country, grouped by category ---------- */
 var GROUPS=[
@@ -1770,7 +1770,8 @@ function fetchPage(){
 }
 $('moreStations').onclick=fetchPage;
 
-function openCountry(cc,name){
+function openCountry(cc,name,push){
+  if(push!==false){saveSY();try{history.pushState({p:'',v:'country',cc:cc,name:name||cc,sy:0},'');}catch(e){}}
   curCC=cc;curCName=name||cc;ctryCat='';
   ctryList=[];ctrySeen={u:{},id:{}};ctryOff=0;ctryDone=false;ctryBusy=false;
   showView('country');
@@ -1844,7 +1845,8 @@ function drawFav(){
   for(var i=0;i<ts.length;i++)ts[i].onclick=function(){
     var t=this.dataset.tab;
     if(t==='arts'){loadPage(ROOT+'articles.html',true);return;}
-    if(t==='fav'){showView('fav');drawFav();return;}
+    if(t==='fav'){if(!(history.state&&history.state.v==='fav')){saveSY();try{history.pushState({p:'',v:'fav',sy:0},'');}catch(e){}}showView('fav');drawFav();return;}
+    if(history.state&&history.state.v==='fav'){history.back();return;}
     showView('home');
   };
 })();
@@ -2277,7 +2279,7 @@ function syncQ(){
   var os=document.querySelectorAll('#qOpts .opt');
   for(var i=0;i<os.length;i++)os[i].onclick=function(){
     quality=this.dataset.q;LS.set('lr_q2',quality);syncQ();
-    if(view==='country'&&curCC)openCountry(curCC,curCName);
+    if(view==='country'&&curCC)openCountry(curCC,curCName,false);
     else { localList=capped(localList); drawLocal(); }
     if(inType==='country'&&inList.length){inList=capped(inList);drawInCountry();}
     drawUsage();
@@ -2776,7 +2778,12 @@ function drawRelated(slug){
   sec.style.display=pick.length?'block':'none';
   hookPageLinks();
 }
-function goHome(push){
+/* استعادة موضع التمرير: نحفظه في كل خطوة تنقّل، وزرّ الرجوع يعيدك لمكانك بالضبط */
+if('scrollRestoration' in history)history.scrollRestoration='manual';
+function saveSY(){if(window.__syLock)return;try{var st=history.state||{p:''};st.sy=window.scrollY||0;history.replaceState(st,'');}catch(e){}}
+var syT=0;window.addEventListener('scroll',function(){var n=Date.now();if(n-syT<200)return;syT=n;saveSY();},{passive:true});
+function goHome(push,sy){
+  if(push)saveSY();
   inType='';inCC='';inSlug='';inList=[];
   pageEl.classList.remove('wide');
   pageEl.classList.remove('on');pageEl.innerHTML='';
@@ -2784,8 +2791,8 @@ function goHome(push){
   document.title='LiveRadio — Free Online Radio Stations Worldwide';
   $('prog').style.width='0';
   showView('home');
-  if(push){history.pushState({p:''},'',ROOT);if(window.gtag)gtag('event','page_view',{page_path:'/'});}
-  window.scrollTo(0,0);
+  if(push){history.pushState({p:'',sy:0},'',ROOT);if(window.gtag)gtag('event','page_view',{page_path:'/'});}
+  window.scrollTo(0,push?0:(sy||0));
 }
 $('homeBtn').onclick=function(){goHome(true);};
 
@@ -2808,11 +2815,13 @@ function headerNav(on){
 }
 $('navHome').onclick=function(e){e.preventDefault();goHome(true);};
 $('navArts').onclick=function(e){e.preventDefault();loadPage(ROOT+'articles.html',true);};
-function loadPage(url,push){
+function loadPage(url,push,sy){
+  if(push)saveSY();
+  window.__syLock=true;
   pageEl.innerHTML=navButtons()+'<div id="pLoad">'+T('loading')+'</div>';
   wireNav();
   pageEl.classList.add('on');homeEl.style.display='none';headerNav(true);
-  window.scrollTo(0,0);
+  if(push)window.scrollTo(0,0);
   fetch(url).then(function(r){if(!r.ok)throw 0;return r.text();})
   .then(function(html){
     var doc=new DOMParser().parseFromString(html,'text/html');
@@ -2830,10 +2839,20 @@ function loadPage(url,push){
     /* الهيكل له أزرار تنقله، فنحذف صفّ أزرار الصفحة أياً كان نوعها */
     var nr=pageEl.querySelectorAll('.navrow');
     for(var k=0;k<nr.length;k++)nr[k].parentNode.removeChild(nr[k]);
+    /* للمقال صفّ رجوع خاص: رجوع لما قبله، والمجلة، والمحطات */
+    if(inType==='article'){
+      var row=document.createElement('div');row.className='navrow';
+      var bk=document.createElement('button');bk.className='backb';bk.setAttribute('data-en','&larr; Back');bk.setAttribute('data-ar','&rarr; رجوع');bk.innerHTML=(lang==='ar')?'&rarr; رجوع':'&larr; Back';
+      bk.onclick=function(){history.back();};
+      var ma=document.createElement('a');ma.href=ROOT+'articles.html';ma.setAttribute('data-en','Articles');ma.setAttribute('data-ar','المقالات');ma.textContent=(lang==='ar')?'المقالات':'Articles';
+      var sta=document.createElement('a');sta.href=ROOT;sta.setAttribute('data-en','Stations');sta.setAttribute('data-ar','المحطات');sta.textContent=(lang==='ar')?'المحطات':'Stations';
+      row.appendChild(bk);row.appendChild(ma);row.appendChild(sta);
+      pageEl.insertBefore(row,pageEl.firstChild);
+    }
     wireNav();trans(pageEl);
     var t=doc.querySelector('title');
     document.title=t?t.textContent:'LiveRadio';
-    if(push)history.pushState({p:url},'',url);
+    if(push)history.pushState({p:url,sy:0},'',url);
     if(window.gtag)gtag('event','page_view',{page_path:new URL(url).pathname,page_title:document.title});
     hookPageLinks();hookPlayButtons();
     if(inType==='country'&&inCC)initCountryPage(inCC);
@@ -2842,9 +2861,12 @@ function loadPage(url,push){
     if(window.lrAds)window.lrAds.scan(pageEl);
     if(window.lrSoc)window.lrSoc.scan(pageEl,inType);
     tickerSync();
+    if(!push)window.scrollTo(0,sy||0);
+    setTimeout(function(){window.__syLock=false;},60);
   }).catch(function(){
     pageEl.innerHTML=navButtons()+'<div id="pLoad">'+T('pageErr')+'</div>';
     wireNav();tickerSync();
+    setTimeout(function(){window.__syLock=false;},60);
   });
 }
 /* صفحة المقالات لها محرّكها الخاص: نفتحها كصفحة كاملة لا كحقنة */
@@ -2872,11 +2894,15 @@ function hookPageLinks(){
   var as=document.querySelectorAll('a[href]');
   for(var i=0;i<as.length;i++)hookLink(as[i]);
 }
-window.addEventListener('popstate',function(){
+window.addEventListener('popstate',function(e){
   if(window.fsOnPop&&window.fsOnPop())return;
+  var st=(e&&e.state)||history.state||{};
+  if(st.v==='country'&&st.cc){goHome(false,0);openCountry(st.cc,st.name,false);window.scrollTo(0,st.sy||0);return;}
+  if(st.v==='all'){goHome(false,0);showView('all');drawAllFlags();window.scrollTo(0,st.sy||0);return;}
+  if(st.v==='fav'){goHome(false,0);showView('fav');drawFav();window.scrollTo(0,st.sy||0);return;}
   var h=location.href.split('#')[0];
-  if(h===ROOT||h===ROOT+'index.html')goHome(false);
-  else loadPage(h,false);
+  if(h===ROOT||h===ROOT+'index.html')goHome(false,st.sy);
+  else loadPage(h,false,st.sy);
 });
 
 /* ---------- language ---------- */
