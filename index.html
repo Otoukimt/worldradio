@@ -294,6 +294,9 @@ html[data-theme="dark"] #page .cbanner{opacity:.55;filter:blur(70px) saturate(1.
 #page .topItem{display:flex;flex-direction:column;align-items:center;gap:4px;width:92px;text-align:center}
 #page .topRank{font-size:15px;font-weight:800;color:var(--acc)}
 #page #landTiles{display:flex;flex-wrap:wrap;gap:12px 10px;justify-content:center}
+.gchips{display:flex;flex-wrap:wrap;gap:8px}
+.gchip{background:var(--cardG);border:1px solid var(--line);color:var(--txt);border-radius:999px;padding:8px 15px;font-size:14px;font-weight:600;text-decoration:none}
+.gchip:hover{border-color:var(--acc);color:var(--acc)}
 #page #stAudio{width:100%;margin:10px 0 4px}
 #page .playbig{display:inline-flex;align-items:center;gap:9px;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#fff;border:none;border-radius:999px;padding:13px 26px;font:inherit;font-size:16.5px;font-weight:800;cursor:pointer;margin:8px 0 6px}
 #page .sthead{display:flex;gap:16px;align-items:center;margin:6px 0 14px}
@@ -921,6 +924,13 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
       <div class="row" id="trend"></div>
     </section>
 
+    <section class="sec" id="genreSec">
+      <div class="sechead"><h2 data-i="browseGenres">Browse by genre</h2></div>
+      <div class="gchips">
+        <a class="gchip" href="./genres/pop.html">Pop</a><a class="gchip" href="./genres/rock.html">Rock</a><a class="gchip" href="./genres/news.html">News</a><a class="gchip" href="./genres/sports.html">Sports</a><a class="gchip" href="./genres/music.html">Music</a><a class="gchip" href="./genres/talk.html">Talk</a><a class="gchip" href="./genres/jazz.html">Jazz</a><a class="gchip" href="./genres/classical.html">Classical</a><a class="gchip" href="./genres/dance.html">Dance</a><a class="gchip" href="./genres/hip-hop.html">Hip-Hop</a><a class="gchip" href="./genres/latin.html">Latin</a><a class="gchip" href="./genres/oldies.html">Oldies</a><a class="gchip" href="./genres/folk.html">Folk</a><a class="gchip" href="./genres/metal.html">Metal</a><a class="gchip" href="./genres/alternative.html">Alternative</a><a class="gchip" href="./genres/soul.html">Soul</a><a class="gchip" href="./genres/country.html">Country</a><a class="gchip" href="./genres/electronic.html">Electronic</a><a class="gchip" href="./genres/chillout.html">Chillout</a><a class="gchip" href="./genres/religious.html">Religious</a>
+      </div>
+    </section>
+
     <section class="sec" id="featSec" style="display:none">
       <div class="sechead"><h2 id="featTitle">Featured</h2></div>
       <div class="row" id="feat"></div>
@@ -1180,7 +1190,7 @@ var I={
   sub:'Hundreds of free radio stations from every country. Pick a station, keep browsing — the music never stops.',
   langBtn:'Arabic',
   tAll:'Browse',tFav:'&#9829; Favourites',tArts:'&#128214; Articles',
-  near:'Stations from {c}',worldTop:'Most popular worldwide',official:'Official site',dskT:'The app is showing the desktop layout',dskS:'“Desktop site” is turned on for worldliveradio.com in Chrome, and the installed app follows the same setting. To fix it: open worldliveradio.com in Chrome, tap ⋮, and untick “Desktop site”. The app returns to the phone layout.',dskOk:'Got it',pgTitle:'LiveRadio — Free Online Radio Stations Worldwide',sotd:'Station of the day',sotdWhy:'One of the most played stations on LiveRadio this month — #{n}.',sotdWhy2:'One of the most listened radio stations online today.',sotdPlay:'Listen now',recent:'Recently played',because:'Because you listened to {n}',weekTop:'Most listened this week',featured:'Featured stations',
+  near:'Stations from {c}',worldTop:'Most popular worldwide',official:'Official site',dskT:'The app is showing the desktop layout',dskS:'“Desktop site” is turned on for worldliveradio.com in Chrome, and the installed app follows the same setting. To fix it: open worldliveradio.com in Chrome, tap ⋮, and untick “Desktop site”. The app returns to the phone layout.',dskOk:'Got it',pgTitle:'LiveRadio — Free Online Radio Stations Worldwide',sotd:'Station of the day',sotdWhy:'One of the most played stations on LiveRadio this month — #{n}.',sotdWhy2:'One of the most listened radio stations online today.',sotdPlay:'Listen now',recent:'Recently played',because:'Because you listened to {n}',weekTop:'Most listened this week',browseGenres:'Browse by genre',featured:'Featured stations',
   explore:'Explore by country',cguides:'Country guides',allCountries:'All countries',discover:'Discover more &rarr;',
   allCountriesBtn:'Browse all countries &rarr;',loadMore:'Load more stations',
   favs:'Your favourites',noFav:'No favourites yet. Tap the heart on any station.',
@@ -1219,7 +1229,7 @@ var I={
   sub:'مئات المحطات الإذاعية المجانية من كل دول العالم. اختر محطة وتابع التصفح — الصوت لا يتوقف.',
   langBtn:'إنجليزي',
   tAll:'تصفّح',tFav:'&#9829; المفضلة',tArts:'&#128214; المقالات',
-  near:'محطات من {c}',worldTop:'الأكثر استماعاً حول العالم',official:'الموقع الرسمي',dskT:'التطبيق يظهر بتصميم الحاسوب',dskS:'«إصدار سطح المكتب» مفعّل لموقع worldliveradio.com في Chrome، والتطبيق المثبّت يتبع الإعداد نفسه. للإصلاح: افتح الموقع في Chrome، ثم ⋮، وأزل العلامة عن «إصدار سطح المكتب»، فيعود التطبيق إلى تصميم الهاتف.',dskOk:'فهمت',pgTitle:'LiveRadio — محطات إذاعية مجانية مباشرة من كل العالم',sotd:'محطة اليوم',sotdWhy:'من أكثر المحطات تشغيلاً على LiveRadio هذا الشهر — المرتبة {n}.',sotdWhy2:'من أكثر الإذاعات استماعاً عبر الإنترنت اليوم.',sotdPlay:'استمع الآن',recent:'استمعت مؤخراً',because:'لأنك استمعت إلى {n}',weekTop:'الأكثر استماعاً هذا الأسبوع',featured:'محطات مختارة',
+  near:'محطات من {c}',worldTop:'الأكثر استماعاً حول العالم',official:'الموقع الرسمي',dskT:'التطبيق يظهر بتصميم الحاسوب',dskS:'«إصدار سطح المكتب» مفعّل لموقع worldliveradio.com في Chrome، والتطبيق المثبّت يتبع الإعداد نفسه. للإصلاح: افتح الموقع في Chrome، ثم ⋮، وأزل العلامة عن «إصدار سطح المكتب»، فيعود التطبيق إلى تصميم الهاتف.',dskOk:'فهمت',pgTitle:'LiveRadio — محطات إذاعية مجانية مباشرة من كل العالم',sotd:'محطة اليوم',sotdWhy:'من أكثر المحطات تشغيلاً على LiveRadio هذا الشهر — المرتبة {n}.',sotdWhy2:'من أكثر الإذاعات استماعاً عبر الإنترنت اليوم.',sotdPlay:'استمع الآن',recent:'استمعت مؤخراً',because:'لأنك استمعت إلى {n}',weekTop:'الأكثر استماعاً هذا الأسبوع',browseGenres:'تصفّح حسب النوع',featured:'محطات مختارة',
   explore:'استكشف حسب الدولة',cguides:'أدلة الدول',allCountries:'كل الدول',discover:'اكتشف المزيد &larr;',
   allCountriesBtn:'تصفّح كل الدول &larr;',loadMore:'تحميل مزيد من المحطات',
   favs:'محطاتك المفضلة',noFav:'لا توجد مفضلة بعد. اضغط على القلب في أي محطة.',
