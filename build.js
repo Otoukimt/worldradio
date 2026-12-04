@@ -456,6 +456,7 @@ async function generatePages() {
   const before = OLD;
   const after = buildSitemap(root, pages, OLD);
   writeNewsSitemap(root);
+  await writeTopWeek(root);
   preloadArticlesPage();
   tickerRootPages();
   tickerFiles();
@@ -520,7 +521,7 @@ function buildSitemap(root, pages, OLD) {
 
   add(SITE + '/', newest, '1.0');
   add(SITE + '/articles.html', newest, '0.9');
-  ['about', 'privacy', 'contact', 'broadcasters', 'terms', 'editorial'].forEach(p => {
+  ['about', 'privacy', 'contact', 'broadcasters', 'terms', 'editorial', 'top'].forEach(p => {
     const u = `${SITE}/${p}.html`; add(u, OLD[u] || today, '0.3');
   });
   pages.forEach(p => add(`${SITE}/countries/${p.slug}.html`, p.date, p.hasArticle ? '0.8' : '0.6'));
@@ -620,6 +621,30 @@ function tickerFiles() {
   for (const f of fs.readdirSync(dir)) if (f.endsWith('.json') && !keep.has(f)) fs.unlinkSync(path.join(dir, f));
   console.log('tk/: ' + keep.size + ' ملفاً');
 }
+/* «الأكثر استماعاً هذا الأسبوع» (top.json): أعلى المحطات باتجاه النقرات من Radio Browser.
+   عند أي فشل نبقي الملف القديم كما هو. */
+async function writeTopWeek(root) {
+  try {
+    let data = null;
+    for (const m of MIRRORS) {
+      try {
+        const res = await fetch(m + '/json/stations/topclick/100?hidebroken=true', { headers: { 'User-Agent': 'LiveRadioBuild/1.0 (worldliveradio.com)' } });
+        if (res.ok) { data = await res.json(); break; }
+      } catch (e) { /* جرّب المرآة التالية */ }
+    }
+    if (!Array.isArray(data) || !data.length) { console.log('top.json: لا بيانات جديدة، أبقينا القديم'); return; }
+    const slim = s => ({ stationuuid: s.stationuuid, name: String(s.name || '').trim(), country: s.country || '', countrycode: s.countrycode || '',
+      favicon: s.favicon || '', tags: s.tags || '', bitrate: s.bitrate || 0, codec: s.codec || '', language: s.language || '',
+      votes: s.votes || 0, homepage: s.homepage || '', url: s.url || '', url_resolved: s.url_resolved || s.url || '',
+      clickcount: s.clickcount || 0, clicktrend: s.clicktrend || 0 });
+    const stations = data.filter(s => s && s.name && (s.url_resolved || s.url))
+      .sort((a, b) => ((b.clicktrend || 0) - (a.clicktrend || 0)) || ((b.clickcount || 0) - (a.clickcount || 0)))
+      .slice(0, 24).map(slim);
+    fs.writeFileSync(path.join(root, 'top.json'), JSON.stringify({ updated: new Date().toISOString(), stations }, null, 1));
+    console.log('top.json: ' + stations.length + ' محطة');
+  } catch (e) { console.log('top.json: تعذّر التحديث — ' + e.message); }
+}
+
 /* الرئيسية وصفحة المقالات: الشريط العام */
 function tickerRootPages() {
   for (const f of ['index.html', 'articles.html']) {

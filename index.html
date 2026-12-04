@@ -290,6 +290,9 @@ html[data-theme="dark"] #page .cbanner{opacity:.55;filter:blur(70px) saturate(1.
 #page .art h2{margin:8px 0 6px;font-size:17px;font-weight:700;line-height:1.35}
 .navrow{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
 #page .navrow{justify-content:flex-start;padding-top:6px;margin-bottom:10px}
+#page #topList{display:flex;flex-wrap:wrap;gap:14px 10px}
+#page .topItem{display:flex;flex-direction:column;align-items:center;gap:4px;width:92px}
+#page .topRank{font-size:15px;font-weight:800;color:var(--acc)}
 #page .navrow a,.backb{background:var(--cardG);border:1px solid var(--line);color:var(--txt);
   display:inline-flex;align-items:center;justify-content:center;height:38px;padding:0 16px;
   border-radius:999px;font-size:13.5px;font-weight:700;box-shadow:0 1px 3px var(--shadow);
@@ -890,6 +893,16 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
       <div class="row" id="recent"></div>
     </section>
 
+    <section class="sec" id="becauseSec" style="display:none">
+      <div class="sechead"><h2 id="becauseTitle"></h2></div>
+      <div class="row" id="because"></div>
+    </section>
+
+    <section class="sec" id="trendSec" style="display:none">
+      <div class="sechead"><h2 data-i="weekTop">Most listened this week</h2><a class="more" href="./top.html" data-i="discover">Discover more &rarr;</a></div>
+      <div class="row" id="trend"></div>
+    </section>
+
     <section class="sec" id="featSec" style="display:none">
       <div class="sechead"><h2 id="featTitle">Featured</h2></div>
       <div class="row" id="feat"></div>
@@ -1149,7 +1162,7 @@ var I={
   sub:'Hundreds of free radio stations from every country. Pick a station, keep browsing — the music never stops.',
   langBtn:'Arabic',
   tAll:'Browse',tFav:'&#9829; Favourites',tArts:'&#128214; Articles',
-  near:'Stations from {c}',worldTop:'Most popular worldwide',official:'Official site',dskT:'The app is showing the desktop layout',dskS:'“Desktop site” is turned on for worldliveradio.com in Chrome, and the installed app follows the same setting. To fix it: open worldliveradio.com in Chrome, tap ⋮, and untick “Desktop site”. The app returns to the phone layout.',dskOk:'Got it',pgTitle:'LiveRadio — Free Online Radio Stations Worldwide',sotd:'Station of the day',sotdWhy:'One of the most played stations on LiveRadio this month — #{n}.',sotdWhy2:'One of the most listened radio stations online today.',sotdPlay:'Listen now',recent:'Recently played',featured:'Featured stations',
+  near:'Stations from {c}',worldTop:'Most popular worldwide',official:'Official site',dskT:'The app is showing the desktop layout',dskS:'“Desktop site” is turned on for worldliveradio.com in Chrome, and the installed app follows the same setting. To fix it: open worldliveradio.com in Chrome, tap ⋮, and untick “Desktop site”. The app returns to the phone layout.',dskOk:'Got it',pgTitle:'LiveRadio — Free Online Radio Stations Worldwide',sotd:'Station of the day',sotdWhy:'One of the most played stations on LiveRadio this month — #{n}.',sotdWhy2:'One of the most listened radio stations online today.',sotdPlay:'Listen now',recent:'Recently played',because:'Because you listened to {n}',weekTop:'Most listened this week',featured:'Featured stations',
   explore:'Explore by country',cguides:'Country guides',allCountries:'All countries',discover:'Discover more &rarr;',
   allCountriesBtn:'Browse all countries &rarr;',loadMore:'Load more stations',
   favs:'Your favourites',noFav:'No favourites yet. Tap the heart on any station.',
@@ -1188,7 +1201,7 @@ var I={
   sub:'مئات المحطات الإذاعية المجانية من كل دول العالم. اختر محطة وتابع التصفح — الصوت لا يتوقف.',
   langBtn:'إنجليزي',
   tAll:'تصفّح',tFav:'&#9829; المفضلة',tArts:'&#128214; المقالات',
-  near:'محطات من {c}',worldTop:'الأكثر استماعاً حول العالم',official:'الموقع الرسمي',dskT:'التطبيق يظهر بتصميم الحاسوب',dskS:'«إصدار سطح المكتب» مفعّل لموقع worldliveradio.com في Chrome، والتطبيق المثبّت يتبع الإعداد نفسه. للإصلاح: افتح الموقع في Chrome، ثم ⋮، وأزل العلامة عن «إصدار سطح المكتب»، فيعود التطبيق إلى تصميم الهاتف.',dskOk:'فهمت',pgTitle:'LiveRadio — محطات إذاعية مجانية مباشرة من كل العالم',sotd:'محطة اليوم',sotdWhy:'من أكثر المحطات تشغيلاً على LiveRadio هذا الشهر — المرتبة {n}.',sotdWhy2:'من أكثر الإذاعات استماعاً عبر الإنترنت اليوم.',sotdPlay:'استمع الآن',recent:'استمعت مؤخراً',featured:'محطات مختارة',
+  near:'محطات من {c}',worldTop:'الأكثر استماعاً حول العالم',official:'الموقع الرسمي',dskT:'التطبيق يظهر بتصميم الحاسوب',dskS:'«إصدار سطح المكتب» مفعّل لموقع worldliveradio.com في Chrome، والتطبيق المثبّت يتبع الإعداد نفسه. للإصلاح: افتح الموقع في Chrome، ثم ⋮، وأزل العلامة عن «إصدار سطح المكتب»، فيعود التطبيق إلى تصميم الهاتف.',dskOk:'فهمت',pgTitle:'LiveRadio — محطات إذاعية مجانية مباشرة من كل العالم',sotd:'محطة اليوم',sotdWhy:'من أكثر المحطات تشغيلاً على LiveRadio هذا الشهر — المرتبة {n}.',sotdWhy2:'من أكثر الإذاعات استماعاً عبر الإنترنت اليوم.',sotdPlay:'استمع الآن',recent:'استمعت مؤخراً',because:'لأنك استمعت إلى {n}',weekTop:'الأكثر استماعاً هذا الأسبوع',featured:'محطات مختارة',
   explore:'استكشف حسب الدولة',cguides:'أدلة الدول',allCountries:'كل الدول',discover:'اكتشف المزيد &larr;',
   allCountriesBtn:'تصفّح كل الدول &larr;',loadMore:'تحميل مزيد من المحطات',
   favs:'محطاتك المفضلة',noFav:'لا توجد مفضلة بعد. اضغط على القلب في أي محطة.',
@@ -1435,7 +1448,7 @@ function refreshHearts(){
 }
 function pushRecent(s){
   recent=[slim(s)].concat(recent.filter(function(r){return r.stationuuid!==s.stationuuid})).slice(0,12);
-  LS.set('lr_recent',recent);drawRecent();
+  LS.set('lr_recent',recent);drawRecent();drawBecause();
 }
 
 /* ---------- station card ---------- */
@@ -1612,6 +1625,67 @@ function drawRecent(){
   $('recentSec').style.display=recent.length?'block':'none';
   recent.filter(function(s){return !isBlocked(s);}).slice(0,3).forEach(function(s){r.appendChild(card(s));});
   markPlaying();
+}
+
+/* «لأنك استمعت إلى…»: محطات مشابهة لآخر محطة سمعها الزائر (نفس النوع أولاً، ثم نفس الدولة) */
+var becauseKey='';
+function drawBecause(){
+  var sec=$('becauseSec'),box=$('because');if(!sec||!box)return;
+  var seed=recent[0]||favs[0];
+  if(!seed||!seed.stationuuid){sec.style.display='none';becauseKey='';return;}
+  $('becauseTitle').textContent=T('because').replace('{n}',(seed.name||'').trim());
+  sec.style.display='block';
+  var key=seed.stationuuid+'|'+lang;
+  if(becauseKey===key&&box.children.length)return;
+  becauseKey=key;
+  var seen={};seen[seed.stationuuid]=1;
+  recent.forEach(function(x){seen[x.stationuuid]=1;});
+  favs.forEach(function(x){if(x&&x.stationuuid)seen[x.stationuuid]=1;});
+  function fill(list){
+    var out=clean(list||[]).filter(function(x){return !seen[x.stationuuid];}).slice(0,6);
+    box.innerHTML='';out.forEach(function(x){box.appendChild(card(x));});
+    if(!out.length)sec.style.display='none';
+    markPlaying();
+  }
+  var tag=((seed.tags||'').split(',')[0]||'').trim();
+  var byTag=tag?api('/json/stations/search?hidebroken=true&limit=14&order=clickcount&reverse=true&tag='+encodeURIComponent(tag)):Promise.resolve([]);
+  byTag.then(function(l){
+    var got=clean(l||[]).filter(function(x){return !seen[x.stationuuid];});
+    if(got.length>=4){fill(l);return;}
+    if(!seed.countrycode){fill(l);return;}
+    api('/json/stations/search?hidebroken=true&limit=14&order=clickcount&reverse=true&countrycode='+encodeURIComponent(seed.countrycode))
+      .then(function(l2){fill((l||[]).concat(l2||[]));}).catch(function(){fill(l);});
+  }).catch(function(){sec.style.display='none';});
+}
+
+/* «الأكثر استماعاً هذا الأسبوع»: بيانات top.json التي يولّدها البناء من اتجاه نقرات Radio Browser */
+var trendData=null;
+function drawTrend(){
+  var sec=$('trendSec'),box=$('trend');if(!sec||!box)return;
+  function render(){
+    if(!trendData||!trendData.length){sec.style.display='none';return;}
+    box.innerHTML='';trendData.slice(0,6).forEach(function(s){box.appendChild(card(s));});
+    sec.style.display='block';markPlaying();
+  }
+  if(trendData){render();return;}
+  fetch('top.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null;})
+    .then(function(d){trendData=(d&&d.stations)?clean(d.stations):[];render();})
+    .catch(function(){sec.style.display='none';});
+}
+function initTopPage(){
+  var box=pageEl.querySelector('#topList');if(!box)return;
+  fetch(ROOT+'top.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null;})
+    .then(function(d){
+      var list=clean((d&&d.stations)||[]);
+      box.innerHTML='';
+      list.forEach(function(s,i){
+        var wrap=document.createElement('div');wrap.className='topItem';
+        var rk=document.createElement('div');rk.className='topRank';rk.textContent=(i+1);
+        wrap.appendChild(rk);wrap.appendChild(card(s));box.appendChild(wrap);
+      });
+      if(!list.length)box.innerHTML='<p>'+T('empty')+'</p>';
+      markPlaying();hookPlayButtons();
+    }).catch(function(){});
 }
 
 /* ---------- featured ---------- */
@@ -2866,6 +2940,7 @@ function loadPage(url,push,sy){
     if(inType==='country'&&inCC)initCountryPage(inCC);
     if(inType==='article'&&inSlug)initArticlePage(inSlug);
     if(inType==='magazine'){magCat='';magQ='';try{magQ=new URL(url,location.href).searchParams.get('q')||'';}catch(e){}magShown=10;initMagazine();var as2=pageEl.querySelector('#allSec');if(as2)as2.style.visibility='visible';}
+    if(inType==='top')initTopPage();
     if(window.lrAds)window.lrAds.scan(pageEl);
     if(window.lrSoc)window.lrSoc.scan(pageEl,inType);
     tickerSync();
@@ -2926,7 +3001,7 @@ function applyLang(){
   $('gq').placeholder=d.gsPh;$('gq').setAttribute('aria-label',d.gsPh);
   $('langBtn').textContent=d.langBtn;
   headerNav(!isHome());
-  drawLocal();drawRecent();drawFeatured();drawArticles();drawStats();drawUsage();syncQ();drawFooter();drawGuides();
+  drawLocal();drawRecent();drawBecause();drawTrend();drawFeatured();drawArticles();drawStats();drawUsage();syncQ();drawFooter();drawGuides();
   if(window.__redrawSotd)window.__redrawSotd();
   if(isHome()&&d.pgTitle)document.title=d.pgTitle;
   if(countries.length){drawFlags();if(view==='all')drawAllFlags();}
