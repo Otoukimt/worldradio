@@ -623,7 +623,7 @@ function apply(){
   $('inAr').style.display=showAr?'block':'none';
   var ab=$('aboutSec');
   if(ab)ab.style.display=(showEn||showAr)?'block':'none';
-  $('langBtn').textContent=(lang==='en')?'Arabic':'إنجليزي';
+  $('langBtn').textContent=(lang==='en')?'Arabic':'الإنجليزية';
   bar();draw();drawRelated();
   try{localStorage.setItem('lr_lang',lang);}catch(e){}
 }
