@@ -5,7 +5,7 @@
     "en": "The United States Of America",
     "ar": "الولايات المتحدة",
     "date": "2026-11-11",
-    "n": 13028,
+    "n": 13029,
     "descEn": "American radio began as a hobby in a garage and became the most commercial broadcasting system on earth. It never had a national public broadcaster fu",
     "descAr": "بدأ الراديو الأمريكي هوايةً في مرآب، وصار أكثر أنظمة البثّ تجارية في العالم. لم تكن له قطّ هيئة عمومية وطنية تموّلها الرسوم؛ كان له سوق، وهذه السوق اخ"
   },
@@ -15,7 +15,7 @@
     "en": "Germany",
     "ar": "ألمانيا",
     "date": "2026-11-11",
-    "n": 6862,
+    "n": 6863,
     "descEn": "German radio is the only major broadcasting system in the world designed, quite deliberately, to be hard to control. To understand why, you have to st",
     "descAr": "الإذاعة الألمانية هي النظام الإذاعي الكبير الوحيد في العالم الذي صُمّم عمداً ليكون صعب السيطرة. ولفهم السبب يجب أن نبدأ من عليّة في برلين ومن جهاز است"
   },
@@ -25,7 +25,7 @@
     "en": "France",
     "ar": "فرنسا",
     "date": "2026-11-11",
-    "n": 3098,
+    "n": 3099,
     "descEn": "French radio is a story of listeners who kept finding ways around the state. For decades the government held a monopoly, and for decades the French tu",
     "descAr": "قصة الإذاعة الفرنسية قصة مستمعين ظلّوا يجدون طرقاً للالتفاف على الدولة. فلعقود احتكرت الحكومة البثّ، ولعقود ضبط الفرنسيون أجهزتهم على محطات تبثّ من خا"
   },
@@ -165,7 +165,7 @@
     "en": "India",
     "ar": "الهند",
     "date": "2026-11-11",
-    "n": 792,
+    "n": 793,
     "descEn": "In India, the national broadcaster has a poetic name: Akashvani , \"the voice from the sky.\" Few countries have depended on radio as heavily to reach p",
     "descAr": "في الهند، للهيئة الإذاعية الوطنية اسم شاعري: «أكاشفاني»، أي «الصوت الآتي من السماء». وقليلة هي الدول التي اعتمدت على الراديو بهذا القدر للوصول إلى الن"
   },
@@ -400,16 +400,6 @@
     "descAr": "الراديو هو الوسيلة التي تخاطب بها ليبيريا نفسها. فمعدلات الإلمام بالقراءة منخفضة، والصحف لا تصل إلا إلى جزء من البلاد، والتلفزيون لم يحقق يوماً انتشار"
   },
   {
-    "cc": "MM",
-    "slug": "myanmar",
-    "en": "Myanmar",
-    "ar": "ميانمار",
-    "date": "2026-12-04",
-    "n": 7,
-    "descEn": "Radio has spent most of its life in Myanmar under state control, and that history explains the listening habits you still see today. Battery-powered s",
-    "descAr": "قضت الإذاعة في ميانمار معظم عمرها تحت سيطرة الدولة، وهذا التاريخ يفسّر عادات الاستماع حتى اليوم. فأجهزة الراديو الصغيرة التي تعمل بالبطاريات تصل إلى ق"
-  },
-  {
     "cc": "BI",
     "slug": "burundi",
     "en": "Burundi",
@@ -440,14 +430,14 @@
     "descAr": "الراديو هو الوسيلة الوحيدة التي تصل إلى غينيا كلها. فالتلفزيون بالكاد يتجاوز المدن الكبيرة، والصحف نادراً ما تغادر كوناكري، ولذلك ما زال معظم الغينيين"
   },
   {
-    "cc": "SC",
-    "slug": "seychelles",
-    "en": "Seychelles",
-    "ar": "Seychelles",
+    "cc": "MM",
+    "slug": "myanmar",
+    "en": "Myanmar",
+    "ar": "ميانمار",
     "date": "2026-12-04",
-    "n": 6,
-    "descEn": "Seychelles has one of the smallest radio markets in the world: about 98,000 people, served by just four stations: two run by the public Seychelles Bro",
-    "descAr": "تُعد سيشل من أصغر أسواق الإذاعة في العالم. فهذا الأرخبيل الذي لا يتجاوز عدد سكانه 98 ألف نسمة تخدمه أربع محطات فقط: اثنتان تديرهما هيئة إذاعة سيشل الع"
+    "n": 7,
+    "descEn": "Radio has spent most of its life in Myanmar under state control, and that history explains the listening habits you still see today. Battery-powered s",
+    "descAr": "قضت الإذاعة في ميانمار معظم عمرها تحت سيطرة الدولة، وهذا التاريخ يفسّر عادات الاستماع حتى اليوم. فأجهزة الراديو الصغيرة التي تعمل بالبطاريات تصل إلى ق"
   },
   {
     "cc": "GL",
@@ -458,6 +448,16 @@
     "n": 6,
     "descEn": "Greenland is the world's largest island, with about 56,000 people spread across an area of more than two million square kilometres. No other country a",
     "descAr": "غرينلاند أكبر جزيرة في العالم، يعيش فيها نحو 56 ألف نسمة موزعين على مساحة تتجاوز مليوني كيلومتر مربع. ولا يوجد بلد يعتمد على الإذاعة كما تعتمد عليها غ"
+  },
+  {
+    "cc": "SC",
+    "slug": "seychelles",
+    "en": "Seychelles",
+    "ar": "Seychelles",
+    "date": "2026-12-04",
+    "n": 6,
+    "descEn": "Seychelles has one of the smallest radio markets in the world: about 98,000 people, served by just four stations: two run by the public Seychelles Bro",
+    "descAr": "تُعد سيشل من أصغر أسواق الإذاعة في العالم. فهذا الأرخبيل الذي لا يتجاوز عدد سكانه 98 ألف نسمة تخدمه أربع محطات فقط: اثنتان تديرهما هيئة إذاعة سيشل الع"
   },
   {
     "cc": "AU",
@@ -760,16 +760,6 @@
     "descAr": ""
   },
   {
-    "cc": "PY",
-    "slug": "paraguay",
-    "en": "Paraguay",
-    "ar": "باراغواي",
-    "date": "2026-11-11",
-    "n": 151,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
     "cc": "SK",
     "slug": "slovakia",
     "en": "Slovakia",
@@ -784,6 +774,16 @@
     "slug": "bolivia",
     "en": "Bolivia",
     "ar": "بوليفيا",
+    "date": "2026-11-11",
+    "n": 151,
+    "descEn": "",
+    "descAr": ""
+  },
+  {
+    "cc": "PY",
+    "slug": "paraguay",
+    "en": "Paraguay",
+    "ar": "باراغواي",
     "date": "2026-11-11",
     "n": 151,
     "descEn": "",
@@ -1260,6 +1260,16 @@
     "descAr": ""
   },
   {
+    "cc": "CD",
+    "slug": "the-democratic-republic-of-the-congo",
+    "en": "The Democratic Republic Of The Congo",
+    "ar": "الكونغو الديمقراطية",
+    "date": "2026-11-11",
+    "n": 26,
+    "descEn": "",
+    "descAr": ""
+  },
+  {
     "cc": "IR",
     "slug": "islamic-republic-of-iran",
     "en": "Islamic Republic Of Iran",
@@ -1274,16 +1284,6 @@
     "slug": "martinique",
     "en": "Martinique",
     "ar": "Martinique",
-    "date": "2026-11-11",
-    "n": 26,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "CD",
-    "slug": "the-democratic-republic-of-the-congo",
-    "en": "The Democratic Republic Of The Congo",
-    "ar": "الكونغو الديمقراطية",
     "date": "2026-11-11",
     "n": 26,
     "descEn": "",
@@ -1320,20 +1320,20 @@
     "descAr": ""
   },
   {
-    "cc": "CW",
-    "slug": "curacao",
-    "en": "Curacao",
-    "ar": "Curacao",
+    "cc": "ML",
+    "slug": "mali",
+    "en": "Mali",
+    "ar": "مالي",
     "date": "2026-11-11",
     "n": 24,
     "descEn": "",
     "descAr": ""
   },
   {
-    "cc": "ML",
-    "slug": "mali",
-    "en": "Mali",
-    "ar": "مالي",
+    "cc": "CW",
+    "slug": "curacao",
+    "en": "Curacao",
+    "ar": "Curacao",
     "date": "2026-11-11",
     "n": 24,
     "descEn": "",
@@ -1350,20 +1350,20 @@
     "descAr": ""
   },
   {
-    "cc": "NA",
-    "slug": "namibia",
-    "en": "Namibia",
-    "ar": "ناميبيا",
+    "cc": "MO",
+    "slug": "macao",
+    "en": "Macao",
+    "ar": "Macao",
     "date": "2026-11-11",
     "n": 20,
     "descEn": "",
     "descAr": ""
   },
   {
-    "cc": "MO",
-    "slug": "macao",
-    "en": "Macao",
-    "ar": "Macao",
+    "cc": "NA",
+    "slug": "namibia",
+    "en": "Namibia",
+    "ar": "ناميبيا",
     "date": "2026-11-11",
     "n": 20,
     "descEn": "",
@@ -1440,6 +1440,26 @@
     "descAr": ""
   },
   {
+    "cc": "UZ",
+    "slug": "uzbekistan",
+    "en": "Uzbekistan",
+    "ar": "أوزبكستان",
+    "date": "2026-11-11",
+    "n": 16,
+    "descEn": "",
+    "descAr": ""
+  },
+  {
+    "cc": "BH",
+    "slug": "bahrain",
+    "en": "Bahrain",
+    "ar": "البحرين",
+    "date": "2026-11-11",
+    "n": 16,
+    "descEn": "",
+    "descAr": ""
+  },
+  {
     "cc": "XK",
     "slug": "kosovo",
     "en": "Kosovo",
@@ -1460,22 +1480,22 @@
     "descAr": ""
   },
   {
-    "cc": "UZ",
-    "slug": "uzbekistan",
-    "en": "Uzbekistan",
-    "ar": "أوزبكستان",
+    "cc": "TG",
+    "slug": "togo",
+    "en": "Togo",
+    "ar": "توغو",
     "date": "2026-11-11",
-    "n": 16,
+    "n": 15,
     "descEn": "",
     "descAr": ""
   },
   {
-    "cc": "BH",
-    "slug": "bahrain",
-    "en": "Bahrain",
-    "ar": "البحرين",
+    "cc": "GY",
+    "slug": "guyana",
+    "en": "Guyana",
+    "ar": "Guyana",
     "date": "2026-11-11",
-    "n": 16,
+    "n": 15,
     "descEn": "",
     "descAr": ""
   },
@@ -1510,36 +1530,6 @@
     "descAr": ""
   },
   {
-    "cc": "TG",
-    "slug": "togo",
-    "en": "Togo",
-    "ar": "توغو",
-    "date": "2026-11-11",
-    "n": 15,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "GY",
-    "slug": "guyana",
-    "en": "Guyana",
-    "ar": "Guyana",
-    "date": "2026-11-11",
-    "n": 15,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "OM",
-    "slug": "oman",
-    "en": "Oman",
-    "ar": "عُمان",
-    "date": "2026-11-11",
-    "n": 14,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
     "cc": "GD",
     "slug": "grenada",
     "en": "Grenada",
@@ -1556,6 +1546,26 @@
     "ar": "Dominica",
     "date": "2026-11-11",
     "n": 14,
+    "descEn": "",
+    "descAr": ""
+  },
+  {
+    "cc": "OM",
+    "slug": "oman",
+    "en": "Oman",
+    "ar": "عُمان",
+    "date": "2026-11-11",
+    "n": 14,
+    "descEn": "",
+    "descAr": ""
+  },
+  {
+    "cc": "VA",
+    "slug": "the-holy-see",
+    "en": "The Holy See",
+    "ar": "The Holy See",
+    "date": "2026-11-11",
+    "n": 13,
     "descEn": "",
     "descAr": ""
   },
@@ -1580,42 +1590,12 @@
     "descAr": ""
   },
   {
-    "cc": "VA",
-    "slug": "the-holy-see",
-    "en": "The Holy See",
-    "ar": "The Holy See",
-    "date": "2026-11-11",
-    "n": 13,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
     "cc": "AS",
     "slug": "american-samoa",
     "en": "American Samoa",
     "ar": "American Samoa",
     "date": "2026-11-11",
     "n": 12,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "KH",
-    "slug": "cambodia",
-    "en": "Cambodia",
-    "ar": "كمبوديا",
-    "date": "2026-11-11",
-    "n": 11,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "GU",
-    "slug": "guam",
-    "en": "Guam",
-    "ar": "Guam",
-    "date": "2026-11-11",
-    "n": 11,
     "descEn": "",
     "descAr": ""
   },
@@ -1644,6 +1624,26 @@
     "slug": "bermuda",
     "en": "Bermuda",
     "ar": "Bermuda",
+    "date": "2026-11-11",
+    "n": 11,
+    "descEn": "",
+    "descAr": ""
+  },
+  {
+    "cc": "KH",
+    "slug": "cambodia",
+    "en": "Cambodia",
+    "ar": "كمبوديا",
+    "date": "2026-11-11",
+    "n": 11,
+    "descEn": "",
+    "descAr": ""
+  },
+  {
+    "cc": "GU",
+    "slug": "guam",
+    "en": "Guam",
+    "ar": "Guam",
     "date": "2026-11-11",
     "n": 11,
     "descEn": "",
@@ -1680,6 +1680,16 @@
     "descAr": ""
   },
   {
+    "cc": "PS",
+    "slug": "state-of-palestine",
+    "en": "State Of Palestine",
+    "ar": "فلسطين",
+    "date": "2026-11-11",
+    "n": 9,
+    "descEn": "",
+    "descAr": ""
+  },
+  {
     "cc": "AQ",
     "slug": "antarctica",
     "en": "Antarctica",
@@ -1700,12 +1710,12 @@
     "descAr": ""
   },
   {
-    "cc": "PS",
-    "slug": "state-of-palestine",
-    "en": "State Of Palestine",
-    "ar": "فلسطين",
+    "cc": "VI",
+    "slug": "us-virgin-islands",
+    "en": "US Virgin Islands",
+    "ar": "US Virgin Islands",
     "date": "2026-11-11",
-    "n": 9,
+    "n": 8,
     "descEn": "",
     "descAr": ""
   },
@@ -1730,12 +1740,12 @@
     "descAr": ""
   },
   {
-    "cc": "VI",
-    "slug": "us-virgin-islands",
-    "en": "US Virgin Islands",
-    "ar": "US Virgin Islands",
+    "cc": "PF",
+    "slug": "french-polynesia",
+    "en": "French Polynesia",
+    "ar": "French Polynesia",
     "date": "2026-11-11",
-    "n": 8,
+    "n": 7,
     "descEn": "",
     "descAr": ""
   },
@@ -1756,46 +1766,6 @@
     "ar": "Gibraltar",
     "date": "2026-11-11",
     "n": 7,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "PF",
-    "slug": "french-polynesia",
-    "en": "French Polynesia",
-    "ar": "French Polynesia",
-    "date": "2026-11-11",
-    "n": 7,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "LY",
-    "slug": "libya",
-    "en": "Libya",
-    "ar": "ليبيا",
-    "date": "2026-11-11",
-    "n": 6,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "ER",
-    "slug": "eritrea",
-    "en": "Eritrea",
-    "ar": "Eritrea",
-    "date": "2026-12-04",
-    "n": 6,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "LI",
-    "slug": "liechtenstein",
-    "en": "Liechtenstein",
-    "ar": "Liechtenstein",
-    "date": "2026-12-04",
-    "n": 6,
     "descEn": "",
     "descAr": ""
   },
@@ -1830,12 +1800,32 @@
     "descAr": ""
   },
   {
-    "cc": "CG",
-    "slug": "the-congo",
-    "en": "The Congo",
-    "ar": "الكونغو",
+    "cc": "LY",
+    "slug": "libya",
+    "en": "Libya",
+    "ar": "ليبيا",
+    "date": "2026-11-11",
+    "n": 6,
+    "descEn": "",
+    "descAr": ""
+  },
+  {
+    "cc": "ER",
+    "slug": "eritrea",
+    "en": "Eritrea",
+    "ar": "Eritrea",
     "date": "2026-12-04",
-    "n": 5,
+    "n": 6,
+    "descEn": "",
+    "descAr": ""
+  },
+  {
+    "cc": "LI",
+    "slug": "liechtenstein",
+    "en": "Liechtenstein",
+    "ar": "Liechtenstein",
+    "date": "2026-12-04",
+    "n": 6,
     "descEn": "",
     "descAr": ""
   },
@@ -1870,10 +1860,40 @@
     "descAr": ""
   },
   {
-    "cc": "LA",
-    "slug": "the-lao-peoples-democratic-republic",
-    "en": "The Lao Peoples Democratic Republic",
-    "ar": "لاوس",
+    "cc": "CG",
+    "slug": "the-congo",
+    "en": "The Congo",
+    "ar": "الكونغو",
+    "date": "2026-12-04",
+    "n": 5,
+    "descEn": "",
+    "descAr": ""
+  },
+  {
+    "cc": "FK",
+    "slug": "the-falkland-islands-malvinas",
+    "en": "The Falkland Islands Malvinas",
+    "ar": "The Falkland Islands Malvinas",
+    "date": "2026-12-04",
+    "n": 4,
+    "descEn": "",
+    "descAr": ""
+  },
+  {
+    "cc": "LS",
+    "slug": "lesotho",
+    "en": "Lesotho",
+    "ar": "Lesotho",
+    "date": "2026-12-04",
+    "n": 4,
+    "descEn": "",
+    "descAr": ""
+  },
+  {
+    "cc": "VU",
+    "slug": "vanuatu",
+    "en": "Vanuatu",
+    "ar": "Vanuatu",
     "date": "2026-12-04",
     "n": 4,
     "descEn": "",
@@ -1884,6 +1904,16 @@
     "slug": "the-niger",
     "en": "The Niger",
     "ar": "النيجر",
+    "date": "2026-12-04",
+    "n": 4,
+    "descEn": "",
+    "descAr": ""
+  },
+  {
+    "cc": "LA",
+    "slug": "the-lao-peoples-democratic-republic",
+    "en": "The Lao Peoples Democratic Republic",
+    "ar": "لاوس",
     "date": "2026-12-04",
     "n": 4,
     "descEn": "",
@@ -1930,40 +1960,20 @@
     "descAr": ""
   },
   {
-    "cc": "FK",
-    "slug": "the-falkland-islands-malvinas",
-    "en": "The Falkland Islands Malvinas",
-    "ar": "The Falkland Islands Malvinas",
+    "cc": "GA",
+    "slug": "gabon",
+    "en": "Gabon",
+    "ar": "الغابون",
     "date": "2026-12-04",
-    "n": 4,
+    "n": 3,
     "descEn": "",
     "descAr": ""
   },
   {
-    "cc": "LS",
-    "slug": "lesotho",
-    "en": "Lesotho",
-    "ar": "Lesotho",
-    "date": "2026-12-04",
-    "n": 4,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "VU",
-    "slug": "vanuatu",
-    "en": "Vanuatu",
-    "ar": "Vanuatu",
-    "date": "2026-12-04",
-    "n": 4,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "YT",
-    "slug": "mayotte",
-    "en": "Mayotte",
-    "ar": "Mayotte",
+    "cc": "SO",
+    "slug": "somalia",
+    "en": "Somalia",
+    "ar": "الصومال",
     "date": "2026-12-04",
     "n": 3,
     "descEn": "",
@@ -1974,6 +1984,16 @@
     "slug": "british-virgin-islands",
     "en": "British Virgin Islands",
     "ar": "British Virgin Islands",
+    "date": "2026-12-04",
+    "n": 3,
+    "descEn": "",
+    "descAr": ""
+  },
+  {
+    "cc": "YT",
+    "slug": "mayotte",
+    "en": "Mayotte",
+    "ar": "Mayotte",
     "date": "2026-12-04",
     "n": 3,
     "descEn": "",
@@ -2000,16 +2020,6 @@
     "descAr": ""
   },
   {
-    "cc": "BN",
-    "slug": "brunei-darussalam",
-    "en": "Brunei Darussalam",
-    "ar": "Brunei Darussalam",
-    "date": "2026-12-04",
-    "n": 3,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
     "cc": "TO",
     "slug": "tonga",
     "en": "Tonga",
@@ -2020,30 +2030,20 @@
     "descAr": ""
   },
   {
+    "cc": "BN",
+    "slug": "brunei-darussalam",
+    "en": "Brunei Darussalam",
+    "ar": "Brunei Darussalam",
+    "date": "2026-12-04",
+    "n": 3,
+    "descEn": "",
+    "descAr": ""
+  },
+  {
     "cc": "SL",
     "slug": "sierra-leone",
     "en": "Sierra Leone",
     "ar": "Sierra Leone",
-    "date": "2026-12-04",
-    "n": 3,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "GA",
-    "slug": "gabon",
-    "en": "Gabon",
-    "ar": "الغابون",
-    "date": "2026-12-04",
-    "n": 3,
-    "descEn": "",
-    "descAr": ""
-  },
-  {
-    "cc": "SO",
-    "slug": "somalia",
-    "en": "Somalia",
-    "ar": "الصومال",
     "date": "2026-12-04",
     "n": 3,
     "descEn": "",
