@@ -455,6 +455,7 @@ async function generatePages() {
   console.log('البيانات المنظمة: حُدّث ' + nArt + ' مقالاً.');
   const before = OLD;
   const after = buildSitemap(root, pages, OLD);
+  writeNewsSitemap(root);
   preloadArticlesPage();
   tickerRootPages();
   tickerFiles();
@@ -476,6 +477,30 @@ function readOldSitemap(root) {
   return map;
 }
 
+/* خريطة أخبار جوجل: مقالات آخر 48 ساعة فقط، بصيغة Google News Sitemap.
+   تُفتح بها أبواب «أهم الأخبار» وDiscover للمجلة اليومية. */
+function writeNewsSitemap(root) {
+  let arts = [];
+  try { arts = JSON.parse(fs.readFileSync(path.join(root, 'articles.json'), 'utf8')); } catch (e) {}
+  const now = Date.now();
+  const escX = t => String(t || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  const rows = arts.filter(a => {
+    const t = Date.parse(a.pub || a.date || '');
+    return t && (now - t) < 48 * 3600 * 1000 && (now - t) > -3600 * 1000;
+  }).map(a => {
+    const d = new Date(Date.parse(a.pub || a.date)).toISOString();
+    return '  <url>\n    <loc>https://worldliveradio.com/articles/' + a.slug + '.html</loc>\n' +
+      '    <news:news>\n      <news:publication>\n        <news:name>LiveRadio</news:name>\n        <news:language>en</news:language>\n      </news:publication>\n' +
+      '      <news:publication_date>' + d + '</news:publication_date>\n' +
+      '      <news:title>' + escX(a.title && a.title.en) + '</news:title>\n    </news:news>\n  </url>';
+  });
+  fs.writeFileSync(path.join(root, 'news-sitemap.xml'),
+    '<?xml version="1.0" encoding="UTF-8"?>\n' +
+    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">\n' +
+    rows.join('\n') + (rows.length ? '\n' : '') + '</urlset>\n');
+  console.log('خريطة أخبار جوجل: ' + rows.length + ' مقالاً.');
+}
+
 function buildSitemap(root, pages, OLD) {
   const SITE = 'https://worldliveradio.com';
   const today = new Date().toISOString().split('T')[0];
@@ -495,7 +520,7 @@ function buildSitemap(root, pages, OLD) {
 
   add(SITE + '/', newest, '1.0');
   add(SITE + '/articles.html', newest, '0.9');
-  ['about', 'privacy', 'contact', 'broadcasters', 'terms'].forEach(p => {
+  ['about', 'privacy', 'contact', 'broadcasters', 'terms', 'editorial'].forEach(p => {
     const u = `${SITE}/${p}.html`; add(u, OLD[u] || today, '0.3');
   });
   pages.forEach(p => add(`${SITE}/countries/${p.slug}.html`, p.date, p.hasArticle ? '0.8' : '0.6'));

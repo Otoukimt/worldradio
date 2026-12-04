@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="google-site-verification" content="yX25szfjBSoo35hZI9DG4jLp4pah3fZ07GVtTvfX_qk" />
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LKJTP0YVEN"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('consent', 'default', {ad_storage:'denied',analytics_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
+  gtag('config', 'G-LKJTP0YVEN');
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>How We Choose and Verify Stations — LiveRadio Editorial Standards</title>
+<meta name="description" content="How LiveRadio builds its station directory: where the list comes from, how every stream is checked, why the counts we show are the stations that can actually play, and how our news articles are researched and corrected.">
+<link rel="canonical" href="https://worldliveradio.com/editorial.html">
+<meta name="theme-color" content="#eef3fb">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0f1a;--card:#161d31;--line:#232c45;--txt:#eef2ff;--mut:#93a0c0;
+--acc:#22d3a6;--acc2:#6366f1;--font:'Outfit','Cairo',system-ui,sans-serif;box-sizing:border-box}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;height:100%}
+body{margin:0;min-height:100%;background:var(--bg);color:var(--txt);font-family:var(--font);
+padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);-webkit-font-smoothing:antialiased}
+html[dir="rtl"] body{font-family:'Cairo',var(--font)}
+a{color:var(--acc);text-decoration:none}
+button{font-family:inherit}
+header{position:sticky;top:0;z-index:30;background:rgba(11,15,26,.93);backdrop-filter:blur(14px);
+border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+.hrow{display:flex;align-items:center;gap:10px;padding:12px 16px;max-width:760px;margin:0 auto}
+.logo{display:flex;align-items:center;gap:8px;font-weight:800;font-size:19px;color:var(--txt)}
+.logo-dot{width:11px;height:11px;border-radius:50%;background:var(--acc)}
+.logo span{color:var(--acc)}
+.spacer{flex:1}
+.btn{background:var(--card);border:1px solid var(--line);color:var(--txt);padding:8px 14px;
+border-radius:999px;font-size:14px;font-weight:600;cursor:pointer;white-space:nowrap}
+main{max-width:760px;margin:0 auto;padding:26px 18px 60px}
+h1{font-size:clamp(26px,6vw,36px);line-height:1.25;margin:0 0 20px;font-weight:800}
+h2{font-size:21px;margin:32px 0 10px;font-weight:800}
+p{line-height:1.8;color:#dbe2f7;margin:0 0 16px;font-size:16.5px}
+ul{line-height:1.85;color:#dbe2f7;padding-inline-start:22px;margin:0 0 18px;font-size:16.5px}
+li{margin-bottom:8px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin:26px 0}
+.box h2{margin-top:0;font-size:18px}
+footer{border-top:1px solid var(--line);padding:26px 18px;text-align:center;color:var(--mut);font-size:14px}
+footer nav{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin-bottom:12px}
+footer nav a{color:var(--mut)}
+footer nav a:hover{color:var(--acc)}
+</style>
+
+<style>
+/* light theme is the default; dark is opt-in */
+:root{
+  --bg:#f3f6fc; --card:#ffffff; --card2:#eef3fc; --line:#dde5f2;
+  --txt:#111a2e; --mut:#5a6880; --acc:#0d9488; --acc2:#5b53e0; --red:#e11d48;
+  --shadow:rgba(23,38,74,.09);
+  --headG:linear-gradient(120deg,#e8f1ff 0%,#eeeafd 48%,#fdeef4 100%);
+  --footG:linear-gradient(120deg,#fdeef4 0%,#eeeafd 52%,#e8f1ff 100%);
+  --cardG:linear-gradient(170deg,#ffffff 0%,#f6f9ff 100%);
+}
+html[data-theme="dark"]{
+  --bg:#0b0f1a; --card:#161d31; --card2:#1c2440; --line:#232c45;
+  --txt:#eef2ff; --mut:#93a0c0; --acc:#22d3a6; --acc2:#6366f1; --red:#f43f5e;
+  --shadow:rgba(0,0,0,.35);
+  --headG:linear-gradient(120deg,#0e1526,#121a2e 60%,#17132a);
+  --footG:linear-gradient(120deg,#17132a,#121a2e 48%,#0e1526);
+  --cardG:linear-gradient(170deg,#161d31,#141b2d);
+}
+body{background:var(--bg)}
+header{background:var(--headG);backdrop-filter:blur(10px)}
+footer{background:var(--footG)}
+.btn{background:var(--cardG);box-shadow:0 1px 2px var(--shadow)}
+.box,.art,.mail{background:var(--cardG);box-shadow:0 2px 8px var(--shadow)}
+.chip{background:var(--cardG)}
+.chip.on{background:linear-gradient(135deg,var(--acc),var(--acc2));border-color:transparent;color:#fff}
+th{background:var(--card2)}
+code{background:var(--card2)}
+p,ul,ol{color:var(--txt);opacity:.93}
+.cta{color:#fff;box-shadow:0 6px 18px var(--shadow)}
+</style>
+
+<script>
+(function(){
+  var t='light';
+  try{var v=JSON.parse(localStorage.getItem('lr_theme'));if(v==='dark'||v==='light')t=v;}catch(e){}
+  document.documentElement.setAttribute('data-theme',t);
+  var m=document.querySelector('meta[name=theme-color]');
+  if(m)m.setAttribute('content',t==='dark'?'#0e1526':'#eef3fb');
+})();
+</script>
+</head>
+<body>
+
+<header>
+  <div class="hrow">
+    <a class="logo" href="./"><span class="logo-dot"></span>Live<span>Radio</span></a>
+    <div class="spacer"></div>
+    <a class="btn" href="./" data-en="&larr; Stations" data-ar="&rarr; المحطات">&larr; Stations</a>
+    <button class="btn" id="langBtn">العربية</button>
+  </div>
+</header>
+
+<main>
+  <h1 data-en="How we choose and verify stations" data-ar="كيف نختار المحطات ونتحقق منها">How we choose and verify stations</h1>
+
+  <p data-en="A radio directory is only worth using if pressing play actually plays something. This page explains, in plain terms, where our station list comes from, what we check before a station is shown, why the numbers on this site mean what they say, and how the articles in our magazine are researched and written." data-ar="لا قيمة لدليل إذاعي إن لم يؤدِّ الضغط على زر التشغيل إلى سماع شيء فعلاً. تشرح هذه الصفحة بعبارات واضحة من أين تأتي قائمة محطاتنا، وما الذي نتحقق منه قبل عرض أي محطة، ولماذا تعني الأرقام في هذا الموقع ما تقوله فعلاً، وكيف تُبحث مقالات مجلتنا وتُكتب.">A radio directory is only worth using if pressing play actually plays something.</p>
+
+  <h2 data-en="Where the list comes from" data-ar="من أين تأتي القائمة">Where the list comes from</h2>
+  <p data-en="Our starting point is Radio Browser, an open database of public radio streams maintained by volunteers around the world. On top of that raw catalogue we apply our own editorial layer: we remove duplicates that point at the same stream, drop stations whose owners asked not to be listed, and add a small number of hand-picked stations that the open database misses, for example streams restricted to their home country that automated checkers abroad cannot reach." data-ar="نقطة انطلاقنا هي Radio Browser، قاعدة بيانات مفتوحة لروابط البث الإذاعي العامة يصونها متطوعون من مختلف أنحاء العالم. وفوق هذا الكتالوغ الخام نطبّق طبقتنا التحريرية الخاصة: نحذف المكرّرات التي تشير إلى البث نفسه، ونُسقط المحطات التي طلب أصحابها عدم إدراجها، ونضيف عدداً صغيراً من المحطات المختارة يدوياً التي تفوت قاعدة البيانات المفتوحة، مثل البثوث المقصورة على بلدها التي لا تصلها أدوات الفحص الآلية من الخارج.">Our starting point is Radio Browser, an open database of public radio streams.</p>
+
+  <h2 data-en="What we check before a station is shown" data-ar="ما الذي نتحقق منه قبل عرض المحطة">What we check before a station is shown</h2>
+  <ul>
+    <li data-en="The stream must be alive. Stations that the database's own health checks find broken are filtered out of our lists." data-ar="يجب أن يكون البث حياً. فالمحطات التي تجدها فحوص السلامة في قاعدة البيانات معطّلة تُستبعد من قوائمنا.">The stream must be alive.</li>
+    <li data-en="The stream must be playable inside a secure web page. Browsers block plain http audio inside an https site, so when a broadcaster's server also answers on a secure connection we connect that way automatically — on the same port, or on the standard secure port. Streams that can only ever be reached over an unencrypted connection on a raw IP address cannot play in any modern browser; we do not list them and we do not count them." data-ar="يجب أن يكون البث قابلاً للتشغيل داخل صفحة ويب آمنة. فالمتصفحات تحجب الصوت عبر http العادي داخل موقع https، فحين يستجيب خادم الجهة الباثة أيضاً عبر اتصال آمن نتصل به تلقائياً — على المنفذ نفسه أو على المنفذ الآمن القياسي. أما البثوث التي لا يمكن الوصول إليها إلا عبر اتصال غير مشفّر على عنوان IP مباشر فلا يمكن تشغيلها في أي متصفح حديث؛ فلا ندرجها ولا نعدّها.">The stream must be playable inside a secure web page.</li>
+    <li data-en="One station, one entry. The same stream submitted under several names appears once." data-ar="محطة واحدة، إدراج واحد. فالبث نفسه المقدَّم تحت أسماء عدة يظهر مرة واحدة.">One station, one entry.</li>
+  </ul>
+  <p data-en="That is why the station count we show for a country is the number of stations you can actually listen to here — not the larger raw number in the source database. When a stream fails during listening, the player tries its alternative secure addresses before giving up, and repeated failures are reported to us automatically so the listing can be fixed or removed." data-ar="ولهذا فعدد المحطات الذي نعرضه لكل دولة هو عدد المحطات التي يمكنك الاستماع إليها هنا فعلاً — لا الرقم الخام الأكبر في قاعدة البيانات المصدر. وحين يفشل بث أثناء الاستماع، يجرّب المشغّل عناوينه الآمنة البديلة قبل أن يستسلم، وتُبلَّغنا الإخفاقات المتكررة تلقائياً حتى نصلح الإدراج أو نزيله.">The count we show is the number of stations you can actually listen to.</p>
+
+  <h2 data-en="How the order is decided" data-ar="كيف يُقرَّر الترتيب">How the order is decided</h2>
+  <p data-en="Stations are ordered by what listeners actually play and vote for, combined with the checks above. No broadcaster can pay to be listed, ranked higher, or kept in the directory, and advertising on this site has no influence on listings or order. Stations owned by or affiliated with this site receive no preference." data-ar="تُرتَّب المحطات بحسب ما يستمع إليه الناس فعلاً وما يصوّتون له، مقترناً بالفحوص أعلاه. ولا تستطيع أي جهة باثة أن تدفع لتُدرج أو لتتقدّم في الترتيب أو لتبقى في الدليل، وليس للإعلانات في هذا الموقع أي تأثير على الإدراج أو الترتيب. ولا تحظى المحطات المملوكة لهذا الموقع أو المرتبطة به بأي أفضلية.">Stations are ordered by what listeners actually play and vote for.</p>
+
+  <h2 data-en="How our articles are written" data-ar="كيف تُكتب مقالاتنا">How our articles are written</h2>
+  <p data-en="Every country in the directory carries a researched article about its radio landscape, and our magazine publishes news throughout the day. Articles are written from named, reliable sources — broadcasters, regulators, established news organisations and reference works — and every article lists the sources it is based on. We write in plain, professional language, we do not copy other publications' text, and we never publish the same story twice under a different headline. If we get something wrong, we correct the article; factual corrections are made in the text itself, and you can always reach us about an error through the contact page." data-ar="تحمل كل دولة في الدليل مقالاً مدروساً عن مشهدها الإذاعي، وتنشر مجلتنا الأخبار على مدار اليوم. تُكتب المقالات اعتماداً على مصادر موثوقة ومسمّاة — جهات باثة وهيئات تنظيمية ومؤسسات إخبارية راسخة وأعمال مرجعية — وكل مقال يذكر المصادر التي بُني عليها. نكتب بلغة مهنية واضحة، ولا ننسخ نصوص منشورات أخرى، ولا ننشر القصة نفسها مرتين تحت عنوان مختلف أبداً. وإن أخطأنا في شيء صحّحنا المقال؛ فالتصحيحات الواقعية تُجرى في النص نفسه، ويمكنك دائماً مراسلتنا بشأن أي خطأ عبر صفحة الاتصال.">Articles are written from named, reliable sources, and every article lists them.</p>
+
+  <div class="box">
+    <h2 data-en="Corrections and removals" data-ar="التصحيحات والإزالة">Corrections and removals</h2>
+    <p data-en="If a station is broken or mislabelled, if an article contains an error, or if you represent a broadcaster and want your station removed, write to &lt;a href=&quot;mailto:contact@worldliveradio.com&quot;&gt;contact@worldliveradio.com&lt;/a&gt;. Removal requests from broadcasters are honoured promptly and permanently." data-ar="إن كانت محطة معطّلة أو مسمّاة خطأً، أو احتوى مقال على خطأ، أو كنت تمثّل جهة باثة وتريد إزالة محطتك، راسلنا على &lt;a href=&quot;mailto:contact@worldliveradio.com&quot;&gt;contact@worldliveradio.com&lt;/a&gt;. وتُلبّى طلبات الإزالة من الجهات الباثة بسرعة وبشكل دائم.">Write to us about errors, broken stations or removals.</p>
+  </div>
+</main>
+
+<footer>
+  <nav>
+    <a href="./" data-en="Home" data-ar="الرئيسية">Home</a>
+    <a href="./about.html" data-en="About" data-ar="من نحن">About</a>
+    <a href="./editorial.html" data-en="Editorial standards" data-ar="معايير التحرير">Editorial standards</a>
+    <a href="./privacy.html" data-en="Privacy Policy" data-ar="سياسة الخصوصية">Privacy Policy</a>
+    <a href="./contact.html" data-en="Contact" data-ar="اتصل بنا">Contact</a>
+    <a href="./terms.html" data-en="Terms of use" data-ar="شروط الاستخدام">Terms of use</a>
+    <a href="./broadcasters.html" data-en="For broadcasters" data-ar="للمذيعين">For broadcasters</a>
+  </nav>
+  <div>© <span id="yr"></span> LiveRadio</div>
+</footer>
+
+<script>
+var lang=(function(){
+  var s=null;try{s=localStorage.getItem('lr_lang');}catch(e){}
+  if(s==='ar'||s==='en')return s;
+  var ls=[];try{ls=[navigator.language||''].concat(navigator.languages||[]);}catch(e){}
+  for(var i=0;i<ls.length;i++){if((ls[i]||'').toLowerCase().indexOf('ar')===0)return 'ar';}
+  return 'en';
+})();
+function apply(){
+  document.documentElement.lang=lang;
+  document.documentElement.dir=lang==='ar'?'rtl':'ltr';
+  var els=document.querySelectorAll('[data-en]');
+  for(var i=0;i<els.length;i++){var v=els[i].getAttribute('data-'+lang);if(v)els[i].innerHTML=v;}
+  document.getElementById('langBtn').textContent=lang==='en'?'العربية':'English';
+  try{localStorage.setItem('lr_lang',lang);}catch(e){}
+}
+document.getElementById('langBtn').onclick=function(){lang=lang==='en'?'ar':'en';apply();};
+document.getElementById('yr').textContent=new Date().getFullYear();
+apply();
+</script>
+<script src="/social.js" defer></script>
+<script src="/consent.js" defer></script>
+</body>
+</html>

@@ -9,6 +9,7 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
+  gtag('consent', 'default', {ad_storage:'denied',analytics_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
   gtag('config', 'G-LKJTP0YVEN');
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -132,6 +133,7 @@ p,ul,ol{color:var(--txt);opacity:.93}
   <nav>
     <a href="./" data-en="Home" data-ar="الرئيسية">Home</a>
     <a href="./about.html" data-en="About" data-ar="من نحن">About</a>
+    <a href="./editorial.html" data-en="Editorial standards" data-ar="معايير التحرير">Editorial standards</a>
     <a href="./privacy.html" data-en="Privacy Policy" data-ar="سياسة الخصوصية">Privacy Policy</a>
     <a href="./contact.html" data-en="Contact" data-ar="اتصل بنا">Contact</a>
     <a href="./terms.html" data-en="Terms of use" data-ar="شروط الاستخدام">Terms of use</a>
@@ -161,5 +163,6 @@ document.getElementById('yr').textContent=new Date().getFullYear();
 apply();
 </script>
 <script src="/social.js" defer></script>
+<script src="/consent.js" defer></script>
 </body>
 </html>

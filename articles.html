@@ -8,6 +8,7 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
+  gtag('consent', 'default', {ad_storage:'denied',analytics_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
   gtag('config', 'G-LKJTP0YVEN');
   addEventListener('load', function(){
     var s=document.createElement('script');
@@ -645,5 +646,6 @@ Promise.all([
 </script>
 <script src="/social.js" defer></script>
 <script src="/ticker.js" defer></script>
+<script src="/consent.js" defer></script>
 </body>
 </html>

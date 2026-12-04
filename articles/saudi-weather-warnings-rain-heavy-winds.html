@@ -8,6 +8,7 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
+  gtag('consent', 'default', {ad_storage:'denied',analytics_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
   gtag('config', 'G-LKJTP0YVEN');
   addEventListener('load', function(){
     var s=document.createElement('script');
@@ -271,6 +272,7 @@ document.getElementById('langBtn').onclick=function(){lang=lang==='en'?'ar':'en'
 document.getElementById('yr').textContent=new Date().getFullYear();
 apply();
 </script>
+<script src="/consent.js" defer></script>
 <script src="/ads.js" defer></script>
 <script src="/art.js" defer></script>
 <script src="/social.js" defer></script>

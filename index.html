@@ -10,6 +10,7 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
+  gtag('consent', 'default', {ad_storage:'denied',analytics_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
   gtag('config', 'G-LKJTP0YVEN');
   /* يُحمَّل بعد رسم الصفحة حتى لا يزاحم المحتوى على الموارد */
   addEventListener('load', function(){
@@ -3518,6 +3519,7 @@ Promise.race([loadBlock(),new Promise(function(r){setTimeout(r,2500);})]).then(f
   openHash();
 });
 </script>
+<script src="/consent.js" defer></script>
 <script src="/ads.js" defer></script>
 <script src="/art.js" defer></script>
 <script src="/social.js" defer></script>
