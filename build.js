@@ -493,6 +493,12 @@ function tickerData() {
   const live = l => (Array.isArray(l) ? l : []).filter(x => x && (x.ar || x.en) && (!x.exp || Date.parse(x.exp) > now)).slice(0, 15);
   TICKER.global = live(TICKER.global);
   const c = {}; for (const k of Object.keys(TICKER.countries || {})) { const l = live(TICKER.countries[k]); if (l.length) c[k.toUpperCase()] = l; }
+  /* إكمال أشرطة الدول الناقصة من الشريط العام حتى 15 خبراً، بوسم «أخبار دولية» */
+  for (const k of Object.keys(c)) {
+    if (c[k].length >= 15) continue;
+    const have = new Set(c[k].map(x => x.en));
+    for (const g of TICKER.global) { if (c[k].length >= 15) break; if (!have.has(g.en)) { c[k].push(Object.assign({}, g, { intl: true })); have.add(g.en); } }
+  }
   TICKER.countries = c;
   return TICKER;
 }
@@ -507,7 +513,7 @@ function tickerHtml(list) {
   const e = t => String(t || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
   const ul = lang => '<ul lang="' + lang + '">' + list.map(x => {
     const href = x.link ? (/^https?:/.test(x.link) ? x.link : '/' + String(x.link).replace(/^\/+/, '')) : '';
-    const inner = '<span class="t">' + e(x[lang] || x.en || x.ar) + '</span>' + (x.at ? '<span class="tm" data-at="' + e(x.at) + '"></span>' : '');
+    const inner = '<span class="t">' + e(x[lang] || x.en || x.ar) + '</span>' + (x.intl ? '<span class="wn">' + (lang === 'ar' ? 'أخبار دولية' : 'World news') + '</span>' : '') + (x.at ? '<span class="tm" data-at="' + e(x.at) + '"></span>' : '');
     return '<li data-c="' + e(x.cat || 'general') + '"' + (x.exp ? ' data-exp="' + e(x.exp) + '"' : '') + '>' +
       (href ? '<a href="' + e(href) + '">' + inner + '</a>' : inner) + '</li>';
   }).join('') + '</ul>';
@@ -525,7 +531,7 @@ function tickerFiles() {
   const dir = path.join(ROOT_DIR, 'tk');
   if (!fs.existsSync(dir)) fs.mkdirSync(dir);
   const d = tickerData(), keep = new Set();
-  const slim = l => l.map(x => ({ cat: x.cat, ar: x.ar, en: x.en, at: x.at, exp: x.exp, link: x.link }));
+  const slim = l => l.map(x => ({ cat: x.cat, ar: x.ar, en: x.en, at: x.at, exp: x.exp, link: x.link, intl: x.intl }));
   const put = (name, l) => { if (!l.length) return; keep.add(name + '.json'); fs.writeFileSync(path.join(dir, name + '.json'), JSON.stringify(slim(l))); };
   put('global', d.global);
   for (const k of Object.keys(d.countries)) put(k, d.countries[k]);

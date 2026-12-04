@@ -49,6 +49,8 @@
       'color:#92400e;background:rgba(245,158,11,.16)}'+
     'html[data-theme="dark"] .lrTk .tm{color:#fcd34d;background:rgba(251,191,36,.12)}'+
     '.lrTk .tm:empty{display:none}'+
+    '.lrTk .wn{margin-inline-start:10px;padding:2px 8px;border-radius:999px;font-size:11px;font-weight:700;line-height:1.5;color:#1d4ed8;background:rgba(59,130,246,.14);flex:none}'+
+    'html[data-theme="dark"] .lrTk .wn{color:#93c5fd;background:rgba(147,197,253,.14)}'+
     '@media (prefers-reduced-motion:reduce){.lrTk .tr,.lrTk .lb i:before,.lrTk .lb i:after{animation:none}.lrTk .vp{overflow-x:auto;-webkit-mask:none;mask:none}}';
   /* التنسيق يأتي عادةً مكتوباً داخل الصفحة مع الشريط (ticker.css عبر البناء)؛ وإلا نضيفه هنا */
   if(!document.getElementById('lrTkCss')){var st=document.createElement('style');st.textContent=css;document.head.appendChild(st);}
@@ -67,6 +69,7 @@
       return '<ul lang="'+lang+'">'+list.map(function(x){
         var t=esc(x[lang]||x.en||x.ar);var href=x.link?(/^https?:/.test(x.link)?x.link:root+x.link):'';
         var inner='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+(I[x.cat]||I.general)+'"/></svg><span class="t">'+t+'</span>'+
+          (x.intl?'<span class="wn">'+(lang==='ar'?'أخبار دولية':'World news')+'</span>':'')+
           (x.at?'<span class="tm" data-at="'+esc(x.at)+'"></span>':'');
         return '<li data-c="'+esc(x.cat||'general')+'"'+(x.exp?' data-exp="'+esc(x.exp)+'"':'')+'>'+(href?'<a href="'+esc(href)+'">'+inner+'</a>':inner)+'</li>';
       }).join('')+'</ul>';
