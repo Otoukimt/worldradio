@@ -1195,9 +1195,11 @@ function writeArabicArticles(root) {
       const arUrl = 'https://worldliveradio.com/ar/articles/' + a.slug + '.html';
       const trio = '\n<link rel="alternate" hreflang="en" href="' + enUrl + '">\n<link rel="alternate" hreflang="ar" href="' + arUrl + '">\n<link rel="alternate" hreflang="x-default" href="' + enUrl + '">';
       let en = fs.readFileSync(srcPath, 'utf8');
-      /* زر الرجوع: history.back فقط عند القدوم من داخل الموقع (إصلاح 2026-12-04) */
-      if (en.includes('if(window.history.length>1){history.back();return false;}')) {
-        en = en.split('if(window.history.length>1){history.back();return false;}').join('if(document.referrer&&document.referrer.indexOf(location.origin)===0&&history.length>1){history.back();return false;}');
+      /* زر الرجوع: رابط ثابت بلا history.back إطلاقاً (إصلاح 2026-12-04): الزائر القادم من
+         غوغل أو عبر صفحة تحويل يجب أن يبقى داخل الموقع؛ الهيكل يضيف زره الخاص داخل الموقع */
+      if (en.includes('history.back()')) {
+        en = en.replace(/ onclick="if\(window\.history\.length>1\)\{history\.back\(\);return false;\}"/g, '')
+               .replace(/ onclick="if\(document\.referrer[^"]*"/g, '');
         fs.writeFileSync(srcPath, en);
       }
       if (!en.includes('hreflang="ar"')) {
