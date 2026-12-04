@@ -789,8 +789,8 @@ function stationFaq(s, c) {
     ['ماذا تبث ' + name + '؟', name + ' محطة إذاعية من ' + c.countryAr + (c.tagsTxt ? '، معروفة بـ: ' + c.tagsTxt : '') + (c.langname && c.langname !== '—' ? '، وتبث بـ' + c.langname : '') + '. وبثّها متواصل على مدار الساعة.'],
     ['هل الاستماع إلى ' + name + ' عبر الإنترنت مجاني؟', 'نعم — الاستماع إلى ' + name + ' مباشرة على LiveRadio مجاني بالكامل. يعمل البث بجودة ' + (s.bitrate ? s.bitrate + ' kbps' : 'قياسية') + (s.codec ? ' (' + s.codec + ')' : '') + '، فيعمل جيداً حتى على اتصالات الهاتف.']
   ];
-  const item = q => '<div class="faqitem"><h3>' + esc(q[0]) + '</h3><p>' + esc(q[1]) + '</p></div>';
-  const html = '<div class="lang-en">' + qsEn.map(item).join('') + '</div><div class="lang-ar">' + qsAr.map(item).join('') + '</div>';
+  const item = (qe, qa) => '<div class="faqitem"><h3 data-en="' + esc(qe[0]) + '" data-ar="' + esc(qa[0]) + '">' + esc(qe[0]) + '</h3><p data-en="' + esc(qe[1]) + '" data-ar="' + esc(qa[1]) + '">' + esc(qe[1]) + '</p></div>';
+  const html = qsEn.map((q, i) => item(q, qsAr[i])).join('');
   const ld = '<script type="application/ld+json">' + JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: qsEn.map(q => ({ '@type': 'Question', name: q[0], acceptedAnswer: { '@type': 'Answer', text: q[1] } })) }).replace(/</g, '\\u003c') + '</script>';
   return { html, ld };
 }
@@ -889,17 +889,19 @@ async function writeStationPages(root) {
         (gLinksAr.length ? ' · ' + gLinksAr.slice(0, 3).join(' · ') : '') +
         (cityHit ? ' · <a href="../cities/' + slugify(cityHit.state) + '.html">محطات راديو في ' + esc(cityHit.en) + '</a>' : '') +
         (s.homepage && /^https?:\/\//.test(s.homepage) ? ' · <a href="' + esc(s.homepage) + '" target="_blank" rel="noopener nofollow">الموقع الرسمي لـ' + esc(s.name.trim()) + '</a>' : '') + '.</p>';
+      /* فقرة كلمات بحث قوية باسم المحطة (طلب رشيد 2026-12-04) */
+      desc.en += '<p>Looking for ' + esc(s.name.trim()) + ' live? You are in the right place: ' + esc(s.name.trim()) + ' radio streams online around the clock, and this page carries its live broadcast, station facts and similar stations — one of the voices of ' + esc(country) + ' radio, free to hear anywhere.</p>';
+      desc.ar += '<p>تبحث عن ' + esc(s.name.trim()) + ' مباشر؟ وصلت إلى المكان الصحيح: راديو ' + esc(s.name.trim()) + ' يبث مباشرة عبر الإنترنت على مدار الساعة، وهذه الصفحة تحمل بثّه المباشر وبياناته ومحطات مشابهة — من أبرز أصوات راديو ' + esc(countryAr) + '، والاستماع مجاني من أي مكان.</p>';
       const faq = stationFaq(s, { country, countryAr, tagsTxt: tags.slice(0, 3).join(', '), langname });
       const simHtml = sims.map(x => {
-        const ic = x.favicon && x.favicon.startsWith('https')
-          ? '<img loading="lazy" src="' + esc(x.favicon) + '" alt="">'
-          : '<span class="fb">' + esc((x.name || '?').trim().charAt(0)) + '</span>';
+        const letter = esc((x.name || '?').trim().charAt(0).toUpperCase());
+        const ic = '<span class="sic"><span class="fb" style="background:' + stColor(x.name) + ';color:#fff">' + letter + '</span>' +
+          (x.favicon && x.favicon.startsWith('https') ? '<img loading="lazy" src="' + esc(x.favicon) + '" alt="" onerror="this.remove()">' : '') + '</span>';
         return '<a class="sim" href="' + stationFile(x) + '" title="' + esc(x.name) + '">' + ic + '<span class="snm">' + esc(shortName(x.name)) +
           '<span class="sm">' + flagEmoji(x.countrycode) + ' ' + esc(x.country || '') + '</span></span></a>';
       }).join('');
-      const logo = s.favicon && s.favicon.startsWith('https')
-        ? '<img src="' + esc(s.favicon) + '" alt="' + esc(s.name) + ' logo" loading="lazy">'
-        : '<div class="fb">' + esc((s.name || '?').trim().charAt(0)) + '</div>';
+      const logo = '<span class="lgwrap"><span class="fb" style="background:' + stColor(s.name) + ';color:#fff">' + esc((s.name || '?').trim().charAt(0).toUpperCase()) + '</span>' +
+        (s.favicon && s.favicon.startsWith('https') ? '<img src="' + esc(s.favicon) + '" alt="' + esc(s.name) + ' logo" loading="lazy" onerror="this.remove()">' : '') + '</span>';
       const homerow = s.homepage && /^https?:\/\//.test(s.homepage)
         ? '<tr><td data-en="Website" data-ar="الموقع الرسمي">Website</td><td><a href="' + esc(s.homepage) + '" target="_blank" rel="noopener nofollow">' + esc(s.homepage.replace(/^https?:\/\//, '').replace(/\/$/, '')) + '</a></td></tr>' : '';
       let html = tpl
@@ -914,8 +916,14 @@ async function writeStationPages(root) {
         .replace(/\{\{cc\}\}/g, cc)
         .replace(/\{\{cslug\}\}/g, cslug)
         .replace(/\{\{logo\}\}/g, () => logo)
+        .replace(/\{\{stcolor\}\}/g, stColor(s.name))
+        .replace(/\{\{initial\}\}/g, esc((s.name || '?').trim().charAt(0).toUpperCase()))
         .replace(/\{\{flag\}\}/g, flagEmoji(cc))
         .replace(/\{\{langname\}\}/g, esc(langname))
+        .replace(/\{\{metasuffix\}\}/g, () => (langname !== '—' ? ' · ' + esc(langname) : '') + (tagsline !== '—' ? '<br>' + esc(tagsline) : ''))
+        .replace(/\{\{langrow\}\}/g, () => langname !== '—' ? '<tr><td data-en="Language" data-ar="اللغة">Language</td><td>' + esc(langname) + '</td></tr>' : '')
+        .replace(/\{\{tagsrow\}\}/g, () => tagsline !== '—' ? '<tr><td data-en="Genres" data-ar="الأنواع">Genres</td><td>' + esc(tagsline) + '</td></tr>' : '')
+        .replace(/\{\{qualityrow\}\}/g, () => s.bitrate ? '<tr><td data-en="Quality" data-ar="الجودة">Quality</td><td>' + s.bitrate + ' kbps' + (s.codec ? ' · ' + esc(s.codec) : '') + '</td></tr>' : '')
         .replace(/\{\{stream\}\}/g, esc(playableStream(s)))
         .replace(/\{\{descEn\}\}/g, () => desc.en)
         .replace(/\{\{descAr\}\}/g, () => desc.ar)
@@ -1049,11 +1057,12 @@ function shortName(n) {
   const sp = cut.lastIndexOf(' ');
   return (sp > 18 ? cut.slice(0, sp) : cut) + '…';
 }
+const ST_PALETTE = ['#0f766e', '#1d4ed8', '#b45309', '#be123c', '#6d28d9', '#15803d', '#0e7490', '#a21caf'];
+function stColor(nm) { let h = 0; const t = String(nm || '?'); for (let i = 0; i < t.length; i++) h = (h * 31 + t.charCodeAt(i)) >>> 0; return ST_PALETTE[h % ST_PALETTE.length]; }
 function landingRow(s, i, pool) {
   const target = pool && pool.has(s.stationuuid) ? '../stations/' + stationFile(s) : '../countries/' + slugify(s.country || '') + '.html';
-  const ic = s.favicon && s.favicon.startsWith('https')
-    ? '<img loading="lazy" src="' + esc(s.favicon) + '" alt="">'
-    : '<span class="fb">' + esc((s.name || '?').trim().charAt(0)) + '</span>';
+  const ic = '<span class="sic"><span class="fb" style="background:' + stColor(s.name) + ';color:#fff">' + esc((s.name || '?').trim().charAt(0).toUpperCase()) + '</span>' +
+    (s.favicon && s.favicon.startsWith('https') ? '<img loading="lazy" src="' + esc(s.favicon) + '" alt="" onerror="this.remove()">' : '') + '</span>';
   return '<a class="sim" href="' + target + '" title="' + esc(s.name) + '"><span class="rk">' + (i + 1) + '</span>' + ic + '<span class="snm">' + esc(shortName(s.name)) +
     '<span class="sm">' + flagEmoji(s.countrycode) + ' ' + esc(s.country || '') + '</span></span></a>';
 }
