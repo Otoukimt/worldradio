@@ -29,7 +29,7 @@
 <meta property="og:image" content="https://worldliveradio.com/icon-512.png">
 <meta name="twitter:card" content="summary">
 <link rel="alternate" hreflang="en" href="https://worldliveradio.com/countries/maldives.html">
-<link rel="alternate" hreflang="ar" href="https://worldliveradio.com/countries/maldives.html">
+<link rel="alternate" hreflang="ar" href="https://worldliveradio.com/ar/countries/maldives.html">
 <link rel="alternate" hreflang="x-default" href="https://worldliveradio.com/countries/maldives.html">
 
 <script type="application/ld+json">
@@ -358,6 +358,7 @@ var CC='MV', SLUG='maldives', CEN='Maldives', CAR='Maldives';
 var lang=(function(){
   var s=null;try{s=localStorage.getItem('lr_lang');}catch(e){}
   if(s==='ar'||s==='en')return s;
+  if(window.__AR)return 'ar';
   var ls=[];try{ls=[navigator.language||''].concat(navigator.languages||[]);}catch(e){}
   for(var i=0;i<ls.length;i++){if((ls[i]||'').toLowerCase().indexOf('ar')===0)return 'ar';}
   return 'en';
