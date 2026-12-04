@@ -272,6 +272,7 @@ html[data-theme="dark"] .dt.fresh,html[data-theme="dark"] .d.fresh{color:#fbbf24
     <div class="searchbox">
       <input id="q" type="search" placeholder="Search articles...">
     </div>
+    <div class="cats" id="worlds"></div>
     <div class="cats" id="cats"></div>
     <div class="arts" id="list"></div>
     <div class="empty" id="empty" style="display:none" data-en="Nothing found." data-ar="لا نتائج.">Nothing found.</div>
@@ -318,7 +319,9 @@ var L={
 };
 function T(k){var v=L[lang][k];return (v===undefined)?(L.en[k]||''):v;}
 
-var posts=[],cats=[],stats=null,cfg=null,cat='',q='';
+var posts=[],cats=[],stats=null,cfg=null,cat='',q='',world='';
+var NEWS_CATS=['breaking','politics','sport','culture','tech'],RADIO_CATS=['stations','countries','guides'];
+function inWorld(p){if(!world)return true;var list=(world==='news')?NEWS_CATS:RADIO_CATS;return list.indexOf(p.cat)>=0;}
 
 /* «منذ ساعتين» في أول 24 ساعة من النشر، ثم التاريخ وحده. pub: لحظة النشر (ISO) */
 function relAgo(pub,L){
@@ -444,6 +447,22 @@ function drawMarquee(){
   runMarquee(m,box,lang==='ar');
 }
 
+function drawWorlds(){
+  var box=$('worlds');if(!box)return;box.innerHTML='';
+  function wchip(k,en,ar,n){
+    var b=document.createElement('button');
+    b.className='chip'+(world===k?' on':'');
+    b.innerHTML=(lang==='ar'?ar:en)+' <span class="n">'+n+'</span>';
+    b.onclick=function(){world=k;cat='';shown=10;drawWorlds();drawCats();drawList();};
+    box.appendChild(b);
+  }
+  var nn=posts.filter(function(p){return NEWS_CATS.indexOf(p.cat)>=0;}).length;
+  var nr=posts.filter(function(p){return RADIO_CATS.indexOf(p.cat)>=0;}).length;
+  wchip('','All','الكل',posts.length);
+  wchip('news','News & magazine','الأخبار والمجلة',nn);
+  wchip('radio','Radio & guides','الإذاعات والأدلة',nr);
+}
+
 function drawCats(){
   var box=$('cats');box.innerHTML='';
   function chip(k,label,n){
@@ -455,6 +474,7 @@ function drawCats(){
   }
   chip('',T('all'),posts.length);
   cats.forEach(function(c){
+    if(world&&((world==='news'?NEWS_CATS:RADIO_CATS).indexOf(c.k)<0))return;
     var n=posts.filter(function(p){return p.cat===c.k;}).length;
     if(!n&&cat!==c.k)return;          /* تصنيف بلا مقالات لا يُعرض */
     chip(c.k,(lang==='ar'?c.ar:c.en),n);
@@ -464,6 +484,7 @@ function drawCats(){
 function filtered(){
   var s=q.trim().toLowerCase();
   return posts.filter(function(p){
+    if(!inWorld(p))return false;
     if(cat&&p.cat!==cat)return false;
     if(!s)return true;
     var hay=((p.title.en||'')+' '+(p.title.ar||'')+' '+(p.desc.en||'')+' '+
@@ -569,7 +590,7 @@ function applyLang(){
   }
   $('q').placeholder=T('searchP');
   $('langBtn').textContent=T('langBtn');
-  drawBrandFooter();drawMarquee();drawCats();drawList();drawFeatured();drawPopular();drawContinue();
+  drawBrandFooter();drawMarquee();drawWorlds();drawCats();drawList();drawFeatured();drawPopular();drawContinue();
   try{localStorage.setItem('lr_lang',lang);}catch(e){}
 }
 $('langBtn').onclick=function(){lang=lang==='en'?'ar':'en';applyLang();};
