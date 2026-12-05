@@ -54,6 +54,10 @@ footer nav a{color:var(--mut)}
 footer nav a:hover{color:var(--acc)}
 .mail .lbl{font-size:13px;color:var(--mut);font-weight:600;margin-bottom:8px}
 .mail .ad{font-size:18px;font-weight:800;color:var(--acc);direction:ltr;word-break:break-all}
+
+/*lrNavFit: الهيدر لا يفيض أبداً عن عرض الشاشة (إصلاح تمدد الهيدر 2026-12-05)*/
+.hrow{min-width:0}.hnav{min-width:0}.hnav .btn{white-space:nowrap}
+@media(max-width:560px){.hrow{gap:5px;padding:10px}.hnav{gap:5px}.hnav .btn{padding:0 9px;font-size:12px}#langBtn{padding:0 9px}.logo{font-size:16px;gap:6px}.logo img{max-width:84px}}
 </style>
 
 <style>

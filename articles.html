@@ -211,6 +211,10 @@ html[data-theme="dark"] .dt.fresh,html[data-theme="dark"] .d.fresh{color:#fbbf24
 .chip .n{opacity:1}
 html[data-theme="dark"] .chip{color:#a7b2cf}
 .chip.on{background:linear-gradient(135deg,#087064,#4f46e5);color:#fff}
+
+/*lrNavFit: الهيدر لا يفيض أبداً عن عرض الشاشة (إصلاح تمدد الهيدر 2026-12-05)*/
+.hrow{min-width:0}.hnav{min-width:0}.hnav .btn{white-space:nowrap}
+@media(max-width:560px){.hrow{gap:5px;padding:10px}.hnav{gap:5px}.hnav .btn{padding:0 9px;font-size:12px}#langBtn{padding:0 9px}.logo{font-size:16px;gap:6px}.logo img{max-width:84px}}
 </style>
 <script>
 (function(){

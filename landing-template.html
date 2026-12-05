@@ -172,6 +172,10 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
 .sim .rk{font-weight:800;color:var(--acc);font-size:13px}
 .sim .snm{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.3;min-width:0}
 #landTiles{display:flex;flex-wrap:wrap;gap:12px 10px}
+
+/*lrNavFit: الهيدر لا يفيض أبداً عن عرض الشاشة (إصلاح تمدد الهيدر 2026-12-05)*/
+.hrow{min-width:0}.hnav{min-width:0}.hnav .btn{white-space:nowrap}
+@media(max-width:560px){.hrow{gap:5px;padding:10px}.hnav{gap:5px}.hnav .btn{padding:0 9px;font-size:12px}#langBtn{padding:0 9px}.logo{font-size:16px;gap:6px}.logo img{max-width:84px}}
 </style>
 <script>
 (function(){
