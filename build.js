@@ -914,14 +914,25 @@ async function writeStationPages(root) {
       /* فقرة كلمات بحث قوية باسم المحطة (طلب رشيد 2026-12-04) */
       desc.en += '<p>Looking for ' + esc(s.name.trim()) + ' live? You are in the right place: ' + esc(s.name.trim()) + ' radio streams online around the clock, and this page carries its live broadcast, station facts and similar stations — one of the voices of ' + esc(country) + ' radio, free to hear anywhere.</p>';
       desc.ar += '<p>تبحث عن ' + esc(s.name.trim()) + ' مباشر؟ وصلت إلى المكان الصحيح: راديو ' + esc(s.name.trim()) + ' يبث مباشرة عبر الإنترنت على مدار الساعة، وهذه الصفحة تحمل بثّه المباشر وبياناته ومحطات مشابهة — من أبرز أصوات راديو ' + esc(countryAr) + '، والاستماع مجاني من أي مكان.</p>';
-      /* معلومات حقيقية موثّقة (ويكيبيديا) عند توفرها: تاريخ ونشأة وقصة المحطة */
+      /* معلومات حقيقية موثّقة (ويكيبيديا) عند توفرها — تُوضع مباشرة بعد أول فقرة
+         بعنوان واضح حتى يراها الزائر فوراً (طلب رشيد 2026-12-05: كانت في آخر
+         الصفحة فلم يلاحظها أحد) */
       const info = INFO[s.stationuuid];
       if (info) {
-        if (info.en) desc.en += '<p>' + esc(info.en) + '</p>';
-        if (info.ar) desc.ar += '<p>' + esc(info.ar) + '</p>';
-        else if (info.f) desc.ar += '<p>تأسست ' + esc(s.name.trim()) + ' عام ' + esc(info.f) + '، وما زالت تبث حتى اليوم — وفي هذه الصفحة بثّها المباشر وبياناتها الكاملة ومحطات مشابهة لاكتشافها.</p>';
-        if (info.w) desc.en += '<p>Read more about ' + esc(s.name.trim()) + ' on <a href="' + esc(info.w) + '" target="_blank" rel="noopener">Wikipedia</a>.</p>';
-        if (info.wa || info.w) desc.ar += '<p>اقرأ المزيد عن ' + esc(s.name.trim()) + ' على <a href="' + esc(info.wa || info.w) + '" target="_blank" rel="noopener">ويكيبيديا</a>.</p>';
+        if (info.en) {
+          const src = info.w ? ' <a href="' + esc(info.w) + '" target="_blank" rel="noopener">Source: Wikipedia</a>.' : '';
+          const hist = '<p><strong>History and background.</strong> ' + esc(info.en) + src + '</p>';
+          const i = desc.en.indexOf('</p>');
+          desc.en = i >= 0 ? desc.en.slice(0, i + 4) + hist + desc.en.slice(i + 4) : desc.en + hist;
+        }
+        const arTxt = info.ar ? esc(info.ar)
+          : (info.f ? 'تأسست ' + esc(s.name.trim()) + ' عام ' + esc(info.f) + '، وما زالت تبث حتى اليوم — وفي هذه الصفحة بثّها المباشر وبياناتها الكاملة ومحطات مشابهة لاكتشافها.' : '');
+        if (arTxt) {
+          const srcA = (info.wa || info.w) ? ' <a href="' + esc(info.wa || info.w) + '" target="_blank" rel="noopener">المصدر: ويكيبيديا</a>.' : '';
+          const histA = '<p><strong>نبذة تاريخية.</strong> ' + arTxt + srcA + '</p>';
+          const j = desc.ar.indexOf('</p>');
+          desc.ar = j >= 0 ? desc.ar.slice(0, j + 4) + histA + desc.ar.slice(j + 4) : desc.ar + histA;
+        }
       }
       const faq = stationFaq(s, { country, countryAr, tagsTxt: tags.slice(0, 3).join(', '), langname });
       const simHtml = sims.map(x => {

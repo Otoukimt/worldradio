@@ -1763,17 +1763,27 @@ function loadStMap(cb){
   if(cb)stMapWait.push(cb);
   if(stMapLoading)return;
   stMapLoading=true;
-  fetch(ROOT+'stations.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null;})
-    .then(function(d){
-      if(!d)throw 0;
-      stMap=d;stMapLoading=false;var w=stMapWait;stMapWait=[];w.forEach(function(f){f(stMap);});refreshMoreBtns();
-    })
-    .catch(function(){
+  var finish=function(d){
+    if(!d){
       /* فشل الجلب لا يُخزَّن: نبقي stMap فارغة (null) لتنجح إعادة المحاولة لاحقاً،
          بدل خريطة فارغة تُخفي الأزرار نهائياً حتى تحديث الصفحة */
       stMapLoading=false;
       setTimeout(function(){if(!stMap&&!stMapLoading)loadStMap();},4000);
-    });
+      return;
+    }
+    stMap=d;stMapLoading=false;
+    try{localStorage.setItem('lr_stmap',JSON.stringify({t:Date.now(),d:d}));}catch(e){}
+    var w=stMapWait;stMapWait=[];w.forEach(function(f){f(stMap);});refreshMoreBtns();
+  };
+  /* كاش محلي 24 ساعة (مشترك مع صفحات الدول): يلغي تحميل 350KB في كل زيارة —
+     إصلاح بطء فتح الدول الذي لاحظه رشيد 2026-12-05 */
+  try{
+    var c=JSON.parse(localStorage.getItem('lr_stmap')||'null');
+    if(c&&c.d&&(Date.now()-c.t)<86400000){setTimeout(function(){finish(c.d);},0);return;}
+  }catch(e){}
+  fetch(ROOT+'stations.json').then(function(r){return r.ok?r.json():null;})
+    .then(finish)
+    .catch(function(){finish(null);});
 }
 /* أي بطاقة تُرسم لاحقاً (قوائم تُجلب بعد خريطة المحطات) تحصل على زرّها تلقائياً */
 if(window.MutationObserver){
@@ -3137,7 +3147,7 @@ function applyLang(){
   $('gq').placeholder=d.gsPh;$('gq').setAttribute('aria-label',d.gsPh);
   $('langBtn').textContent=d.langBtn;
   headerNav(!isHome());
-  drawLocal();drawRecent();drawBecause();drawTrend();drawFeatured();drawArticles();drawStats();drawUsage();syncQ();drawFooter();drawGuides();loadStMap();
+  drawLocal();drawRecent();drawBecause();drawTrend();drawFeatured();drawArticles();drawStats();drawUsage();syncQ();drawFooter();drawGuides();
   if(window.__redrawSotd)window.__redrawSotd();
   if(isHome()&&d.pgTitle)document.title=d.pgTitle;
   if(countries.length){drawFlags();if(view==='all')drawAllFlags();}
