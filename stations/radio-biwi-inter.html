@@ -185,6 +185,10 @@ html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
 .faqitem{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:12px 14px;margin:0 0 10px}
 .faqitem h3{margin:0 0 5px;font-size:15px}
 .faqitem p{margin:0;color:var(--mut);font-size:14px;line-height:1.65}
+
+/*lrNavFit: الهيدر لا يفيض أبداً عن عرض الشاشة (إصلاح تمدد الهيدر 2026-12-05)*/
+.hrow{min-width:0}.hnav{min-width:0}.hnav .btn{white-space:nowrap}
+@media(max-width:560px){.hrow{gap:5px;padding:10px}.hnav{gap:5px}.hnav .btn{padding:0 9px;font-size:12px}#langBtn{padding:0 9px}.logo{font-size:16px;gap:6px}.logo img{max-width:84px}}
 </style>
 <script>
 (function(){
@@ -256,7 +260,7 @@ setTimeout(function(){d.classList.remove('preAr');},1500);}
 
   <div class="sec" id="simSec">
     <h2 data-en="Similar stations" data-ar="محطات مشابهة">Similar stations</h2>
-    <div class="simgrid"><a class="sim" href="horizon-fm-koudougou.html" title="Horizon FM Koudougou"><span class="sic"><span class="fb" style="background:#0f766e;color:#fff">H</span><img loading="lazy" src="https://zeno.fm/favicon.ico" alt="" onerror="this.remove()"></span><span class="snm">Horizon FM Koudougou<span class="sm">🇧🇫 Burkina Faso</span></span></a><a class="sim" href="radio-balafon-102-7-bobo.html" title="Radio Balafon 102.7 Bobo-Dioulasso"><span class="sic"><span class="fb" style="background:#6d28d9;color:#fff">R</span><img loading="lazy" src="https://www.facebook.com/favicon.ico" alt="" onerror="this.remove()"></span><span class="snm">Radio Balafon 102.7 Bobo-Dioulasso<span class="sm">🇧🇫 Burkina Faso</span></span></a><a class="sim" href="horizon-fm-104-4-ouagadougou.html" title="Horizon FM 104.4 Ouagadougou"><span class="sic"><span class="fb" style="background:#a21caf;color:#fff">H</span><img loading="lazy" src="https://www.facebook.com/favicon.ico" alt="" onerror="this.remove()"></span><span class="snm">Horizon FM 104.4 Ouagadougou<span class="sm">🇧🇫 Burkina Faso</span></span></a></div>
+    <div class="simgrid"><a class="sim" href="horizon-fm-104-4-ouagadougou.html" title="Horizon FM 104.4 Ouagadougou"><span class="sic"><span class="fb" style="background:#a21caf;color:#fff">H</span><img loading="lazy" src="https://www.facebook.com/favicon.ico" alt="" onerror="this.remove()"></span><span class="snm">Horizon FM 104.4 Ouagadougou<span class="sm">🇧🇫 Burkina Faso</span></span></a><a class="sim" href="horizon-fm-koudougou.html" title="Horizon FM Koudougou"><span class="sic"><span class="fb" style="background:#0f766e;color:#fff">H</span><img loading="lazy" src="https://zeno.fm/favicon.ico" alt="" onerror="this.remove()"></span><span class="snm">Horizon FM Koudougou<span class="sm">🇧🇫 Burkina Faso</span></span></a><a class="sim" href="radio-balafon-102-7-bobo.html" title="Radio Balafon 102.7 Bobo-Dioulasso"><span class="sic"><span class="fb" style="background:#6d28d9;color:#fff">R</span><img loading="lazy" src="https://www.facebook.com/favicon.ico" alt="" onerror="this.remove()"></span><span class="snm">Radio Balafon 102.7 Bobo-Dioulasso<span class="sm">🇧🇫 Burkina Faso</span></span></a></div>
     <p style="margin-top:14px"><a href="../countries/burkina-faso.html" data-en="All radio stations from Burkina Faso →" data-ar="كل محطات بوركينا فاسو ←">All radio stations from Burkina Faso →</a></p>
   </div>
 
