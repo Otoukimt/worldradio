@@ -5,7 +5,7 @@
     "en": "The United States Of America",
     "ar": "الولايات المتحدة",
     "date": "2026-11-11",
-    "n": 13075,
+    "n": 11451,
     "descEn": "American radio began as a hobby in a garage and became the most commercial broadcasting system on earth. It never had a national public broadcaster fu",
     "descAr": "بدأ الراديو الأمريكي هوايةً في مرآب، وصار أكثر أنظمة البثّ تجارية في العالم. لم تكن له قطّ هيئة عمومية وطنية تموّلها الرسوم؛ كان له سوق، وهذه السوق اخ"
   },
@@ -180,16 +180,6 @@
     "descAr": "في الخامسة مساء 18 أبريل 1926، نطق صوت امرأة في وارسو بكلمات سيتذكرها كل بولندي من ذلك الجيل: «ألو، ألو، هنا الإذاعة البولندية وارسو، الموجة 480» . وج"
   },
   {
-    "cc": "CL",
-    "slug": "chile",
-    "en": "Chile",
-    "ar": "تشيلي",
-    "date": "2026-12-04",
-    "n": 781,
-    "descEn": "Chile was one of the first countries in the world to hear a radio broadcast, and radio has stayed close to the centre of public life ever since. Today",
-    "descAr": "كانت تشيلي من أوائل دول العالم التي سمعت بثاً إذاعياً، ومنذ ذلك الحين بقيت الإذاعة قريبة من قلب الحياة العامة. اليوم يمكنك متابعة إذاعة تشيلي مباشر من"
-  },
-  {
     "cc": "TR",
     "slug": "turkiye",
     "en": "Türkiye",
@@ -198,6 +188,16 @@
     "n": 733,
     "descEn": "Turkish radio began with a loudspeaker fixed above the door of a post office in Istanbul, so that people in the street could hear what the new machine",
     "descAr": "بدأ الراديو التركي بمكبّر صوت ثُبّت فوق باب مكتب بريد في إسطنبول، ليسمع المارّة في الشارع ما تستطيع الآلة الجديدة فعله. وبعد سبعة عقود، انتقل البلد نف"
+  },
+  {
+    "cc": "CL",
+    "slug": "chile",
+    "en": "Chile",
+    "ar": "تشيلي",
+    "date": "2026-12-04",
+    "n": 720,
+    "descEn": "Chile was one of the first countries in the world to hear a radio broadcast, and radio has stayed close to the centre of public life ever since. Today",
+    "descAr": "كانت تشيلي من أوائل دول العالم التي سمعت بثاً إذاعياً، ومنذ ذلك الحين بقيت الإذاعة قريبة من قلب الحياة العامة. اليوم يمكنك متابعة إذاعة تشيلي مباشر من"
   },
   {
     "cc": "IN",
@@ -320,16 +320,6 @@
     "descAr": "عرفت المجر خدمة بثّ قبل ظهور الراديو بثلاثة عقود، ولذلك تحمل موجاتها ذاكرة طويلة على غير العادة. اليوم يستطيع أي شخص سماع إذاعة المجر مباشر خلال ثوانٍ"
   },
   {
-    "cc": "EC",
-    "slug": "ecuador",
-    "en": "Ecuador",
-    "ar": "الإكوادور",
-    "date": "2026-12-04",
-    "n": 308,
-    "descEn": "Ecuador produced two different radio firsts: a station in a textile factory, and a missionary broadcaster whose shortwave signal circled the planet. T",
-    "descAr": "قلّما جمع بلد واحد بين بدايتين مختلفتين كهاتين: محطة محلية وُلدت داخل مصنع نسيج، ومحطة تبشيرية وصلت موجاتها القصيرة إلى كل قارات العالم. واليوم تحمل م"
-  },
-  {
     "cc": "CZ",
     "slug": "czechia",
     "en": "Czechia",
@@ -348,6 +338,16 @@
     "n": 295,
     "descEn": "Ukrainian radio is over a century old and still central to national life. Listeners follow Ukraine radio live on FM, while millions in the diaspora li",
     "descAr": "تجاوز عمر الإذاعة الأوكرانية قرنًا كاملًا ولم تغادر يومًا قلب الحياة الوطنية. يتابع المستمعون إذاعة أوكرانيا مباشر عبر FM والموجة المتوسطة، بينما يفضّ"
+  },
+  {
+    "cc": "EC",
+    "slug": "ecuador",
+    "en": "Ecuador",
+    "ar": "الإكوادور",
+    "date": "2026-12-04",
+    "n": 290,
+    "descEn": "Ecuador produced two different radio firsts: a station in a textile factory, and a missionary broadcaster whose shortwave signal circled the planet. T",
+    "descAr": "قلّما جمع بلد واحد بين بدايتين مختلفتين كهاتين: محطة محلية وُلدت داخل مصنع نسيج، ومحطة تبشيرية وصلت موجاتها القصيرة إلى كل قارات العالم. واليوم تحمل م"
   },
   {
     "cc": "BG",
@@ -1390,16 +1390,6 @@
     "descAr": "بالنسبة إلى مستمعي اليمن، ما زال إذاعة اليمن مباشر يعني صوتين قديمين — إذاعة صنعاء في الشمال وإذاعة عدن في الجنوب — ومن يريد الاستماع إلى إذاعات اليمن"
   },
   {
-    "cc": "OM",
-    "slug": "oman",
-    "en": "Oman",
-    "ar": "عُمان",
-    "date": "2026-12-04",
-    "n": 14,
-    "descEn": "Oman radio live is only a little over fifty years old, which makes it one of the youngest national radio stories in the Arab world. Before 1970 Oman h",
-    "descAr": "إذاعة عمان مباشر قصة حديثة نسبياً، فهي لا تتجاوز خمسين عاماً بقليل، ما يجعلها من أصغر قصص الإذاعة الوطنية في العالم العربي. فقبل عام 1970 لم تكن في عم"
-  },
-  {
     "cc": "DM",
     "slug": "dominica",
     "en": "Dominica",
@@ -1408,6 +1398,16 @@
     "n": 14,
     "descEn": "Dominica is a small Eastern Caribbean island of about 65,000 people, and for most of its modern history radio has been the medium that holds it togeth",
     "descAr": "دومينيكا جزيرة صغيرة يسكنها نحو 65 ألف نسمة في شرق الكاريبي، وكان الراديو طوال تاريخها الحديث الوسيلة التي تجمع شملها. الطرق الجبلية بطيئة والقرى متنا"
+  },
+  {
+    "cc": "OM",
+    "slug": "oman",
+    "en": "Oman",
+    "ar": "عُمان",
+    "date": "2026-12-04",
+    "n": 14,
+    "descEn": "Oman radio live is only a little over fifty years old, which makes it one of the youngest national radio stories in the Arab world. Before 1970 Oman h",
+    "descAr": "إذاعة عمان مباشر قصة حديثة نسبياً، فهي لا تتجاوز خمسين عاماً بقليل، ما يجعلها من أصغر قصص الإذاعة الوطنية في العالم العربي. فقبل عام 1970 لم تكن في عم"
   },
   {
     "cc": "AM",
@@ -1530,16 +1530,6 @@
     "descAr": "في بلد شاسع يتنقل فيه الرعاة عبر السهوب، ما تزال الإذاعة أهم وسيلة إعلامية، ومن يبحث عن إذاعة منغوليا مباشر أو يريد الاستماع إلى إذاعات منغوليا أونلاي"
   },
   {
-    "cc": "VC",
-    "slug": "saint-vincent-and-the-grenadines",
-    "en": "Saint Vincent And The Grenadines",
-    "ar": "Saint Vincent And The Grenadines",
-    "date": "2026-12-04",
-    "n": 10,
-    "descEn": "Radio has been the everyday voice of Saint Vincent and the Grenadines for seventy years, through colonial rule, independence, volcanic eruptions and p",
-    "descAr": "ظلّت الإذاعة الصوت اليومي لسانت فنسنت والغرينادين طوال سبعين عاماً، رافقت البلاد من الحكم الاستعماري إلى الاستقلال، ومن ثورات البراكين إلى وصول محطات "
-  },
-  {
     "cc": "BS",
     "slug": "the-bahamas",
     "en": "The Bahamas",
@@ -1558,6 +1548,16 @@
     "n": 10,
     "descEn": "Anyone looking for Cayman Islands radio live , or wanting to listen to Cayman Islands radio online , starts with one station. Radio Cayman, the govern",
     "descAr": "من يبحث عن إذاعة جزر كايمان مباشر أو يريد الاستماع إلى إذاعات جزر كايمان أونلاين يبدأ من محطة واحدة. إذاعة كايمان الحكومية هي الصوت المشترك للجزر منذ "
+  },
+  {
+    "cc": "VC",
+    "slug": "saint-vincent-and-the-grenadines",
+    "en": "Saint Vincent And The Grenadines",
+    "ar": "Saint Vincent And The Grenadines",
+    "date": "2026-12-04",
+    "n": 10,
+    "descEn": "Radio has been the everyday voice of Saint Vincent and the Grenadines for seventy years, through colonial rule, independence, volcanic eruptions and p",
+    "descAr": "ظلّت الإذاعة الصوت اليومي لسانت فنسنت والغرينادين طوال سبعين عاماً، رافقت البلاد من الحكم الاستعماري إلى الاستقلال، ومن ثورات البراكين إلى وصول محطات "
   },
   {
     "cc": "BQ",
@@ -1720,16 +1720,6 @@
     "descAr": "في بوروندي، الإذاعة هي الوسيلة التي تصل إلى الناس فعلاً. فقد أظهر استطلاع أجرته شركة IMMAR سنة 2014 أن الراديو كان مصدر الأخبار الرئيسي لما لا يقل عن "
   },
   {
-    "cc": "LI",
-    "slug": "liechtenstein",
-    "en": "Liechtenstein",
-    "ar": "Liechtenstein",
-    "date": "2026-12-04",
-    "n": 6,
-    "descEn": "Liechtenstein is one of the smallest countries in Europe, and for most of its history it had no radio station of its own: listeners in Vaduz, Schaan a",
-    "descAr": "ليختنشتاين من أصغر دول أوروبا، وعلى مدى معظم تاريخها لم تملك محطة إذاعية خاصة بها، فكبر المستمعون في فادوز وشان وتريزن على البرامج السويسرية والنمساوي"
-  },
-  {
     "cc": "SC",
     "slug": "seychelles",
     "en": "Seychelles",
@@ -1778,6 +1768,16 @@
     "n": 6,
     "descEn": "Eritrea has fewer radio stations than almost any country of its size. Anyone looking for Eritrea radio live today finds a short list: Dimtsi Hafash, A",
     "descAr": "إريتريا من أقل بلدان منطقتها محطاتٍ إذاعية، ولكل محطة فيها قصة طويلة. فمن يبحث اليوم عن إذاعة إريتريا مباشر لن يجد قائمة طويلة: «دمتسي حافاش» (صوت الج"
+  },
+  {
+    "cc": "LI",
+    "slug": "liechtenstein",
+    "en": "Liechtenstein",
+    "ar": "Liechtenstein",
+    "date": "2026-12-04",
+    "n": 6,
+    "descEn": "Liechtenstein is one of the smallest countries in Europe, and for most of its history it had no radio station of its own: listeners in Vaduz, Schaan a",
+    "descAr": "ليختنشتاين من أصغر دول أوروبا، وعلى مدى معظم تاريخها لم تملك محطة إذاعية خاصة بها، فكبر المستمعون في فادوز وشان وتريزن على البرامج السويسرية والنمساوي"
   },
   {
     "cc": "NC",
@@ -1880,16 +1880,6 @@
     "descAr": "تُعدّ الإذاعة الوسيلة التي تصل إلى كل بيت تقريباً في بوركينا فاسو، والمشهد لا يقتصر على الشبكة الرسمية. فإلى جانب «راديو بوركينا»، المحطة الوطنية التا"
   },
   {
-    "cc": "KN",
-    "slug": "saint-kitts-and-nevis",
-    "en": "Saint Kitts And Nevis",
-    "ar": "Saint Kitts And Nevis",
-    "date": "2026-12-04",
-    "n": 4,
-    "descEn": "For a federation of two small islands, Saint Kitts and Nevis has a lot of radio. Anyone looking for Saint Kitts radio live can choose between the stat",
-    "descAr": "لاتحاد صغير من جزيرتين، تملك سانت كيتس ونيفيس مشهدًا إذاعيًا واسعًا. فمن يبحث عن إذاعة سانت كيتس ونيفيس مباشر يجد أمامه إذاعة ZIZ الحكومية، وإذاعة VON"
-  },
-  {
     "cc": "MV",
     "slug": "maldives",
     "en": "Maldives",
@@ -1938,6 +1928,16 @@
     "n": 3,
     "descEn": "For an island of 15,000 people, Anguilla's radio history is out of proportion to its size. Anyone searching for Anguilla radio live finds a government",
     "descAr": "لا يتجاوز عدد سكان أنغويلا 15 ألف نسمة، لكن تاريخها الإذاعي أكبر بكثير من حجمها. فمن يبحث اليوم عن إذاعة أنغويلا مباشر سيجد محطة حكومية وُلدت على متن "
+  },
+  {
+    "cc": "KN",
+    "slug": "saint-kitts-and-nevis",
+    "en": "Saint Kitts And Nevis",
+    "ar": "Saint Kitts And Nevis",
+    "date": "2026-12-04",
+    "n": 3,
+    "descEn": "For a federation of two small islands, Saint Kitts and Nevis has a lot of radio. Anyone looking for Saint Kitts radio live can choose between the stat",
+    "descAr": "لاتحاد صغير من جزيرتين، تملك سانت كيتس ونيفيس مشهدًا إذاعيًا واسعًا. فمن يبحث عن إذاعة سانت كيتس ونيفيس مباشر يجد أمامه إذاعة ZIZ الحكومية، وإذاعة VON"
   },
   {
     "cc": "FK",
