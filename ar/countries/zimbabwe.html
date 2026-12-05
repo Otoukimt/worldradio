@@ -504,11 +504,18 @@ function refreshMore(){
 }
 function loadStMap(){
   if(stMap)return;
-  fetch('../../stations.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null;})
-    .then(function(d){if(d){stMap=d;refreshMore();}})
+  /* كاش محلي مشترك مع الهيكل (نفس المفتاح): لا إعادة تحميل لخريطة 350KB
+     في كل زيارة — تُحدَّث مرة كل 24 ساعة (إصلاح بطء فتح الدول 2026-12-05) */
+  try{
+    var c=JSON.parse(localStorage.getItem('lr_stmap')||'null');
+    if(c&&c.d&&(Date.now()-c.t)<86400000){stMap=c.d;refreshMore();return;}
+  }catch(e){}
+  fetch('../../stations.json').then(function(r){return r.ok?r.json():null;})
+    .then(function(d){if(d){stMap=d;try{localStorage.setItem('lr_stmap',JSON.stringify({t:Date.now(),d:d}));}catch(e){}refreshMore();}})
     .catch(function(){setTimeout(loadStMap,4000);});
 }
-loadStMap();
+/* لا نداء فورياً هنا: تُستدعى من draw() بعد رسم القائمة حتى لا تزاحم
+   جلب محطات الدولة على الشبكة */
 
 function card(s){
   var b=document.createElement('button');b.className='st';b.dataset.u=s.stationuuid;
@@ -566,6 +573,7 @@ function draw(){
   sel.slice(0,lim).forEach(function(s){g.appendChild(card(s));});
   body.appendChild(g);
   refreshMore();
+  loadStMap();
 
   if(sel.length>lim){
     /* ما زال في المخزون: نوسّع المعروض */
