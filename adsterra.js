@@ -82,7 +82,8 @@
     if(type==='article'){
       var hero=null,kids=root.children;
       for(var ci=0;ci<kids.length;ci++){
-        if((kids[ci].className||'').indexOf('heroimg')>=0){hero=kids[ci];break;}
+        var cn=(kids[ci].className||'');
+        if(cn.indexOf('hero')>=0||kids[ci].querySelector('img.heroimg')){hero=kids[ci];break;}
       }
       if(!hero)for(var cj=0;cj<kids.length;cj++){
         if(kids[cj].tagName==='IMG'||kids[cj].tagName==='FIGURE'){hero=kids[cj];break;}
@@ -94,7 +95,7 @@
       else root.insertBefore(tb,root.firstChild);
       watch(tb);
       var ps=root.querySelectorAll(':scope > p');
-      if(ps.length>=6){var r=makeSlot('rect');ps[2].parentNode.insertBefore(r,ps[2].nextSibling);watch(r);}
+      if(ps.length>=6){var mid=Math.min(ps.length-1,Math.max(2,Math.floor(ps.length/2)));var r=makeSlot('rect');ps[mid].parentNode.insertBefore(r,ps[mid].nextSibling);watch(r);}
       var n=makeSlot('native');
       var sr=root.querySelector('.sharerow');
       var h2s=root.querySelectorAll(':scope > h2');
