@@ -55,6 +55,18 @@
     s.src='https://bauval.org/21/'+key;
     var d=document.createElement('div');d.id='container-'+key;
     box.appendChild(s);box.appendChild(d);
+    /* If Adsterra serves no native creative, fall back to the square banner
+       instead of leaving a labelled empty space. */
+    setTimeout(function(){
+      if(!document.body.contains(box))return;
+      var filled=d.children.length>0||d.offsetHeight>4;
+      if(filled)return;
+      while(box.firstChild)box.removeChild(box.firstChild);
+      var l=document.createElement('div');l.className='adxl';
+      l.textContent=lang()==='ar'?(CFG.labelAr||'إعلان'):(CFG.labelEn||'Advertisement');
+      box.appendChild(l);box.style.minHeight='250px';
+      banner(box,CFG.units.b300,300,250);
+    },6000);
   }
   function fill(slot){
     if(slot.dataset.adxDone)return;slot.dataset.adxDone='1';
