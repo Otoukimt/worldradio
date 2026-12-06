@@ -80,10 +80,16 @@
   function scanContent(root,type){
     if(!root||root.querySelector('[data-adx]'))return;
     if(type==='article'){
-      var fig=root.querySelector(':scope > figure');
+      var hero=null,kids=root.children;
+      for(var ci=0;ci<kids.length;ci++){
+        if((kids[ci].className||'').indexOf('heroimg')>=0){hero=kids[ci];break;}
+      }
+      if(!hero)for(var cj=0;cj<kids.length;cj++){
+        if(kids[cj].tagName==='IMG'||kids[cj].tagName==='FIGURE'){hero=kids[cj];break;}
+      }
       var fp=root.querySelector(':scope > p');
       var tb=makeSlot('leaderboard');
-      if(fig&&fig.nextSibling)root.insertBefore(tb,fig.nextSibling);
+      if(hero&&hero.nextSibling)root.insertBefore(tb,hero.nextSibling);
       else if(fp&&fp.nextSibling)root.insertBefore(tb,fp.nextSibling);
       else root.insertBefore(tb,root.firstChild);
       watch(tb);
@@ -91,7 +97,10 @@
       if(ps.length>=6){var r=makeSlot('rect');ps[2].parentNode.insertBefore(r,ps[2].nextSibling);watch(r);}
       var n=makeSlot('native');
       var sr=root.querySelector('.sharerow');
-      if(sr)sr.parentNode.insertBefore(n,sr);else root.appendChild(n);
+      var h2s=root.querySelectorAll(':scope > h2');
+      if(sr)sr.parentNode.insertBefore(n,sr);
+      else if(h2s.length)h2s[h2s.length-1].parentNode.insertBefore(n,h2s[h2s.length-1]);
+      else root.appendChild(n);
       watch(n);
     }else if(type==='country'){
       topBanner(root);
