@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T07:09:08.697Z",
+ "updated": "2026-12-06T07:16:21.261Z",
  "stations": [
   {
    "stationuuid": "d1a54d2e-623e-4970-ab11-35f7b56c5ec3",
@@ -28,7 +28,7 @@
    "bitrate": 128,
    "codec": "AAC",
    "language": "italian",
-   "votes": 48083,
+   "votes": 48089,
    "homepage": "https://armisa.it/natale",
    "url": "https://xmas-node1.zip.wf/live.aac",
    "url_resolved": "https://xmas-node1.zip.wf/live.aac",
@@ -45,7 +45,7 @@
    "bitrate": 0,
    "codec": "MP3",
    "language": "english,italian",
-   "votes": 44639,
+   "votes": 44645,
    "homepage": "https://armisa.it/",
    "url": "https://onair.armisa.it/listen/armisa/radio.mp3",
    "url_resolved": "https://onair.armisa.it/listen/armisa/radio.mp3",
@@ -113,7 +113,7 @@
    "bitrate": 64,
    "codec": "AAC",
    "language": "",
-   "votes": 3393,
+   "votes": 3394,
    "homepage": "https://www.rtl.fr/",
    "url": "https://live.m6radio.quortex.io/webM89Hc99XApzgfhXNX8ASN5/grouprtl/national/short/audio-64000/index.m3u8",
    "url_resolved": "https://live.m6radio.quortex.io/webM89Hc99XApzgfhXNX8ASN5/grouprtl/national/short/audio-64000/index.m3u8",
@@ -181,7 +181,7 @@
    "bitrate": 192,
    "codec": "MP3",
    "language": "english,russian,ukrainian",
-   "votes": 45476,
+   "votes": 45477,
    "homepage": "https://anon.radio.fm/",
    "url": "https://icecast.anon.fm/radio",
    "url_resolved": "https://icecast.anon.fm/radio",
