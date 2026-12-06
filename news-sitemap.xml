@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://worldliveradio.com/articles/eisenkot-forms-new-government-ousting-netanyahu.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LiveRadio</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T20:13:00.000Z</news:publication_date>
+      <news:title>Eisenkot Forms New Government in Israel, Paving the Way to Oust Netanyahu</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://worldliveradio.com/articles/chuck-schumer-wont-seek-reelection-2028-retire.html</loc>
     <news:news>
       <news:publication>
@@ -438,17 +449,6 @@
       </news:publication>
       <news:publication_date>2026-12-04T22:17:51.000Z</news:publication_date>
       <news:title>China-Linked Hackers Breached CIA, FBI and US Agriculture Systems With AI Tool Artex, NYT Reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldliveradio.com/articles/bitcoin-below-50000-ai-encryption-fears.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LiveRadio</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T20:05:54.000Z</news:publication_date>
-      <news:title>Bitcoin Falls Below $50,000 for the First Time Since 2024 as AI Encryption Fears Rattle Crypto</news:title>
     </news:news>
   </url>
 </urlset>
