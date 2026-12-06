@@ -2454,11 +2454,26 @@
    "ar": "DAB مقابل FM مقابل راديو الإنترنت: أيّها أفضل صوتاً؟"
   },
   "desc": {
-   "en": "DAB vs FM compared side by side — sound quality, coverage, data cost, delay and weak-signal behaviour — plus when internet radio beats both.",
-   "ar": "مقارنة DAB وFM جنباً إلى جنب — جودة الصوت والتغطية وكلفة البيانات والتأخير وسلوك الإشارة الضعيفة — ومتى يتفوق راديو الإنترنت عليهما."
+   "en": "DAB vs FM vs internet radio compared — sound quality, coverage, data cost, delay and weak-signal behaviour, plus which one to use in the car, at home and for live sport.",
+   "ar": "مقارنة بين DAB وFM وراديو الإنترنت — جودة الصوت والتغطية وكلفة البيانات والتأخير وسلوك الإشارة الضعيفة، وأيّها تستعمل في السيارة والبيت وللرياضة المباشرة."
   },
   "cat": "guides",
-  "thumb": "https://worldliveradio.com/assets/fm-dab-internet-radio-thumb.webp"
+  "thumb": "https://worldliveradio.com/assets/fm-dab-internet-radio-thumb.webp",
+  "kw": {
+   "en": [
+    "DAB vs FM",
+    "internet radio vs FM sound quality",
+    "DAB radio explained",
+    "best radio for car",
+    "radio bitrate quality"
+   ],
+   "ar": [
+    "DAB مقابل FM",
+    "راديو الإنترنت مقابل FM",
+    "جودة صوت الراديو",
+    "الراديو الرقمي DAB"
+   ]
+  }
  },
  {
   "slug": "egyptian-radio-guide",
@@ -2468,16 +2483,34 @@
    "ar": "أدلة الدول"
   },
   "title": {
-   "en": "Egyptian radio: a guide to the oldest dial in the Arab world",
-   "ar": "الراديو المصري: دليل أقدم مؤشر في العالم العربي"
+   "en": "Egyptian Radio Stations: A Listener's Guide to Cairo's Historic Dial",
+   "ar": "المحطات الإذاعية المصرية: دليل المستمع إلى مؤشر القاهرة التاريخي"
   },
   "desc": {
-   "en": "Sawt al-Arab, Middle East Radio, Nogoum FM, Nile FM and the Quran channels — the history and how to listen.",
-   "ar": "صوت العرب، الشرق الأوسط، نجوم إف إم، نايل إف إم وقنوات القرآن — التاريخ وكيف تستمع."
+   "en": "A guide to Egyptian radio stations — Sawt al-Arab, Middle East Radio, Nogoum FM, Nile FM and the Quran channels — their history, frequencies and how to listen live online.",
+   "ar": "دليل المحطات الإذاعية المصرية — صوت العرب، الشرق الأوسط، نجوم إف إم، نايل إف إم وقنوات القرآن الكريم — تاريخها وتردداتها وكيفية الاستماع إليها مباشرة عبر الإنترنت."
   },
   "cat": "countries",
   "cc": "EG",
-  "thumb": "https://worldliveradio.com/assets/egyptian-radio-guide-thumb.webp"
+  "thumb": "https://worldliveradio.com/assets/egyptian-radio-guide-thumb.webp",
+  "kw": {
+   "en": [
+    "Egyptian radio stations",
+    "Nogoum FM live",
+    "Nile FM Egypt",
+    "Voice of the Arabs radio",
+    "Egypt radio online",
+    "Middle East Radio 89.5"
+   ],
+   "ar": [
+    "المحطات الإذاعية المصرية",
+    "نجوم إف إم مباشر",
+    "نايل إف إم",
+    "صوت العرب",
+    "إذاعة الشرق الأوسط",
+    "الراديو المصري أونلاين"
+   ]
+  }
  },
  {
   "slug": "moroccan-radio-stations-guide",
