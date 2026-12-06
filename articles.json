@@ -2381,15 +2381,32 @@
    "ar": "فن وثقافة"
   },
   "title": {
-   "en": "The history of radio in ten stations",
-   "ar": "تاريخ الراديو في عشر محطات"
+   "en": "History of Radio in 10 Stations: From KDKA to Internet Radio",
+   "ar": "تاريخ الراديو في 10 محطات: من KDKA إلى راديو الإنترنت"
   },
   "desc": {
-   "en": "From KDKA in 1920 to the first internet streams — ten stations that each changed what radio could do.",
-   "ar": "من KDKA سنة 1920 إلى أولى محطات الإنترنت — عشر محطات غيّرت كلٌّ منها ما يستطيع الراديو فعله."
+   "en": "The history of radio through ten landmark stations — KDKA in 1920, the BBC, Radio Luxembourg, Voice of the Arabs, Radio Caroline and the first internet radio stations.",
+   "ar": "تاريخ الراديو عبر عشر محطات فارقة — KDKA سنة 1920، وBBC، وراديو لوكسمبورغ، وصوت العرب، وراديو كارولين، وأولى محطات راديو الإنترنت."
   },
   "cat": "culture",
-  "thumb": "https://worldliveradio.com/assets/history-of-radio-ten-stations-thumb.webp"
+  "thumb": "https://worldliveradio.com/assets/history-of-radio-ten-stations-thumb.webp",
+  "kw": {
+   "en": [
+    "history of radio",
+    "KDKA 1920 first radio station",
+    "Radio Caroline pirate radio",
+    "Voice of the Arabs",
+    "BBC Radio 1 history",
+    "history of broadcasting"
+   ],
+   "ar": [
+    "تاريخ الراديو",
+    "أول محطة إذاعية في العالم",
+    "راديو كارولين",
+    "صوت العرب",
+    "تاريخ البث الإذاعي"
+   ]
+  }
  },
  {
   "slug": "radio-for-focus-and-work",
@@ -2399,15 +2416,31 @@
    "ar": "نصائح وشروحات"
   },
   "title": {
-   "en": "Radio for focus: why it beats a playlist every time",
-   "ar": "الراديو للتركيز: لماذا يتفوّق على قوائم التشغيل دائماً"
+   "en": "Radio for Focus and Deep Work: Why Live Radio Beats Playlists",
+   "ar": "الراديو للتركيز والعمل العميق: لماذا يتفوّق البثّ المباشر على قوائم التشغيل"
   },
   "desc": {
-   "en": "What makes a station usable as background for deep work, and the two kinds you should avoid.",
-   "ar": "ما الذي يجعل محطة صالحة كخلفية للعمل العميق، والنوعان اللذان ينبغي تجنّبهما."
+   "en": "Why live radio beats playlists for focus and deep work — no skip button, no decisions — plus the station types that work (ambient, baroque, jazz) and the two to avoid.",
+   "ar": "لماذا يتفوّق الراديو المباشر على قوائم التشغيل في التركيز والعمل العميق — بلا زر تخطٍّ وبلا قرارات — وأنواع المحطات الناجحة (المحيطية والباروك والجاز) والنوعان الواجب تجنّبهما."
   },
   "cat": "guides",
-  "thumb": "https://worldliveradio.com/assets/radio-for-focus-and-work-thumb.webp"
+  "thumb": "https://worldliveradio.com/assets/radio-for-focus-and-work-thumb.webp",
+  "kw": {
+   "en": [
+    "radio for focus",
+    "music for deep work",
+    "focus music radio stations",
+    "ambient radio for studying",
+    "SomaFM Groove Salad",
+    "background music for work"
+   ],
+   "ar": [
+    "راديو للتركيز",
+    "موسيقى للعمل العميق",
+    "محطات للدراسة والعمل",
+    "موسيقى للتركيز"
+   ]
+  }
  },
  {
   "slug": "fm-dab-internet-radio",
