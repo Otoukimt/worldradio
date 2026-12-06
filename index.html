@@ -3090,6 +3090,7 @@ function loadPage(url,push,sy){
     if(inType==='station'&&inUUID)initStationPage(inUUID);
     if(inType==='landing')initLandingPage(inMode,inKey);
     if(window.lrAds)window.lrAds.scan(pageEl);
+    if(window.lrAdx)window.lrAdx.scan(pageEl,inType);
     if(window.lrSoc)window.lrSoc.scan(pageEl,inType);
     tickerSync();
     if(!push)jumpTo(sy||0);

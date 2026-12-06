@@ -2,7 +2,10 @@
    Kill switch: set "enabled": false in adsterra.json and every unit disappears.
    Full removal before any AdSense application = delete this file, adsterra.json,
    the <script src="/adsterra.js"> tags (index.html, templates, article files)
-   and the data-adx markers in index.html. */
+   and the data-adx markers in index.html.
+   NOTE: the app shell strips a loaded page's <main> tag and injects only its
+   innerHTML into #page, so in-shell content is scanned structurally and via
+   the explicit lrAdx.scan(pageEl, inType) hook in loadPage(). */
 (function(){
   if(window.lrAdx)return;
   var CFG=null,io=null;
@@ -63,36 +66,46 @@
   function makeSlot(kind){
     var d=document.createElement('div');d.setAttribute('data-adx',kind);return d;
   }
-  function scanMain(main){
-    if(!main||main.dataset.adxDone)return;
-    var type=main.getAttribute('data-type')||'';
+  /* Works on a real <main> (standalone page) or on #page (shell: main stripped). */
+  function scanContent(root,type){
+    if(!root||root.querySelector('[data-adx]'))return;
     if(type==='article'){
-      main.dataset.adxDone='1';
-      var ps=main.querySelectorAll(':scope > p');
+      var ps=root.querySelectorAll(':scope > p');
       if(ps.length>=6){var r=makeSlot('rect');ps[2].parentNode.insertBefore(r,ps[2].nextSibling);watch(r);}
       var n=makeSlot('native');
-      var sr=main.querySelector('.sharerow');
-      if(sr)sr.parentNode.insertBefore(n,sr);else main.appendChild(n);
+      var sr=root.querySelector('.sharerow');
+      if(sr)sr.parentNode.insertBefore(n,sr);else root.appendChild(n);
       watch(n);
     }else if(type==='country'){
-      main.dataset.adxDone='1';
-      var ab=main.querySelector('#aboutSec');
+      var ab=root.querySelector('#aboutSec');
       if(ab){var r2=makeSlot('rect');ab.parentNode.insertBefore(r2,ab);watch(r2);}
     }else if(type==='station'){
-      main.dataset.adxDone='1';
-      var fq=main.querySelector('#faqSec');
+      var fq=root.querySelector('#faqSec');
       var r3=makeSlot('rect');
-      if(fq)fq.parentNode.insertBefore(r3,fq);else main.appendChild(r3);
+      if(fq)fq.parentNode.insertBefore(r3,fq);else root.appendChild(r3);
       watch(r3);
     }else if(type==='landing'||type==='magazine'){
-      main.dataset.adxDone='1';
-      var n2=makeSlot('native');main.appendChild(n2);watch(n2);
+      var n2=makeSlot('native');root.appendChild(n2);watch(n2);
     }
   }
   function scanRoot(root){
     if(!root||!root.querySelectorAll)return;
     var mains=root.querySelectorAll('main');
-    for(var i=0;i<mains.length;i++)scanMain(mains[i]);
+    if(mains.length){
+      for(var i=0;i<mains.length;i++){
+        if(mains[i].dataset.adxDone)continue;
+        mains[i].dataset.adxDone='1';
+        scanContent(mains[i],mains[i].getAttribute('data-type')||'');
+      }
+      return;
+    }
+    /* shell #page: no <main> inside — detect the page kind by its landmarks */
+    var type='';
+    if(root.querySelector('#aboutSec'))type='country';
+    else if(root.querySelector('.sharerow'))type='article';
+    else if(root.querySelector('#faqSec'))type='station';
+    else if(root.querySelector('#allSec'))type='magazine';
+    if(type)scanContent(root,type);
   }
   function start(){
     css();
@@ -105,7 +118,6 @@
     for(var i=0;i<marks.length;i++)watch(marks[i]);
     var page=document.getElementById('page');
     if(page){
-      /* shell mode: pages arrive inside #page */
       scanRoot(page);
       var t=null;
       new MutationObserver(function(){
@@ -113,11 +125,13 @@
         t=setTimeout(function(){t=null;scanRoot(page);},350);
       }).observe(page,{childList:true});
     }else{
-      /* standalone page (direct visit): content is already rendered */
       scanRoot(document);
     }
   }
-  window.lrAdx={scan:function(){scanRoot(document);}};
+  window.lrAdx={scan:function(root,type){
+    if(!CFG)return;
+    if(type)scanContent(root,type);else scanRoot(root||document);
+  }};
   fetch(ROOT+'adsterra.json',{cache:'no-cache'})
     .then(function(r){return r.ok?r.json():null;})
     .then(function(d){
