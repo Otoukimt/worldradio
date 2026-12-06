@@ -1,7 +1,8 @@
 /* LiveRadio — Adsterra trial loader (banner + native ONLY; no popunder/smartlink/social bar).
    Kill switch: set "enabled": false in adsterra.json and every unit disappears.
    Full removal before any AdSense application = delete this file, adsterra.json,
-   the <script src="/adsterra.js"> tag and the data-adx markers in index.html. */
+   the <script src="/adsterra.js"> tags (index.html, templates, article files)
+   and the data-adx markers in index.html. */
 (function(){
   if(window.lrAdx)return;
   var CFG=null,io=null;
@@ -62,25 +63,36 @@
   function makeSlot(kind){
     var d=document.createElement('div');d.setAttribute('data-adx',kind);return d;
   }
-  function scanPage(page){
-    if(!page||page.dataset.adxScanned)return;
-    var art=page.querySelector('main[data-type="article"]');
-    if(art){
-      page.dataset.adxScanned='1';
-      var ps=art.querySelectorAll(':scope > p');
+  function scanMain(main){
+    if(!main||main.dataset.adxDone)return;
+    var type=main.getAttribute('data-type')||'';
+    if(type==='article'){
+      main.dataset.adxDone='1';
+      var ps=main.querySelectorAll(':scope > p');
       if(ps.length>=6){var r=makeSlot('rect');ps[2].parentNode.insertBefore(r,ps[2].nextSibling);watch(r);}
       var n=makeSlot('native');
-      var sr=art.querySelector('.sharerow');
-      if(sr)sr.parentNode.insertBefore(n,sr);else art.appendChild(n);
+      var sr=main.querySelector('.sharerow');
+      if(sr)sr.parentNode.insertBefore(n,sr);else main.appendChild(n);
       watch(n);
-      return;
-    }
-    var c=page.querySelector('main[data-type="country"]');
-    if(c){
-      page.dataset.adxScanned='1';
-      var ab=c.querySelector('#aboutSec');
+    }else if(type==='country'){
+      main.dataset.adxDone='1';
+      var ab=main.querySelector('#aboutSec');
       if(ab){var r2=makeSlot('rect');ab.parentNode.insertBefore(r2,ab);watch(r2);}
+    }else if(type==='station'){
+      main.dataset.adxDone='1';
+      var fq=main.querySelector('#faqSec');
+      var r3=makeSlot('rect');
+      if(fq)fq.parentNode.insertBefore(r3,fq);else main.appendChild(r3);
+      watch(r3);
+    }else if(type==='landing'||type==='magazine'){
+      main.dataset.adxDone='1';
+      var n2=makeSlot('native');main.appendChild(n2);watch(n2);
     }
+  }
+  function scanRoot(root){
+    if(!root||!root.querySelectorAll)return;
+    var mains=root.querySelectorAll('main');
+    for(var i=0;i<mains.length;i++)scanMain(mains[i]);
   }
   function start(){
     css();
@@ -93,15 +105,19 @@
     for(var i=0;i<marks.length;i++)watch(marks[i]);
     var page=document.getElementById('page');
     if(page){
-      scanPage(page);
+      /* shell mode: pages arrive inside #page */
+      scanRoot(page);
       var t=null;
       new MutationObserver(function(){
         if(t)return;
-        t=setTimeout(function(){t=null;scanPage(page);},350);
+        t=setTimeout(function(){t=null;scanRoot(page);},350);
       }).observe(page,{childList:true});
+    }else{
+      /* standalone page (direct visit): content is already rendered */
+      scanRoot(document);
     }
   }
-  window.lrAdx={scan:function(){var p=document.getElementById('page');if(p)scanPage(p);}};
+  window.lrAdx={scan:function(){scanRoot(document);}};
   fetch(ROOT+'adsterra.json',{cache:'no-cache'})
     .then(function(r){return r.ok?r.json():null;})
     .then(function(d){
