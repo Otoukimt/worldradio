@@ -2158,15 +2158,31 @@
    "ar": "نصائح وشروحات"
   },
   "title": {
-   "en": "Why a radio stream stops working, and what you can actually do",
-   "ar": "لماذا يتوقف بثّ الراديو، وما الذي تستطيع فعله فعلاً"
+   "ar": "بث الراديو لا يعمل؟ لماذا يتوقف راديو الإنترنت وكيف تصلحه",
+   "en": "Radio Stream Not Working? Why Online Radio Won't Play and How to Fix It"
   },
   "desc": {
-   "en": "Six causes, how to tell them apart in thirty seconds, and which ones are not your problem.",
-   "ar": "ستة أسباب، وكيف تميّز بينها في ثلاثين ثانية، وأيّها ليس مشكلتك."
+   "ar": "بث الراديو لا يعمل أو يتقطع أو يتوقف؟ الأسباب الستة الأكثر شيوعاً — البثوث http المحجوبة والتخزين المؤقت وحدود المستمعين والترميزات والمحطات المتوقفة — وكيف تميّز بينها في 30 ثانية، والحلول التي تنفع فعلاً.",
+   "en": "Radio stream not working, buffering or cutting out? The 6 most common causes — blocked http streams, buffering, listener limits, codecs and dead stations — how to tell them apart in 30 seconds, and the fixes that actually work."
   },
   "cat": "guides",
-  "thumb": "https://worldliveradio.com/assets/radio-stream-not-working-thumb.webp"
+  "thumb": "https://worldliveradio.com/assets/radio-stream-not-working-thumb.webp",
+  "kw": {
+   "ar": [
+    "بث الراديو لا يعمل",
+    "الراديو لا يعمل",
+    "إصلاح بث الراديو",
+    "تقطع بث الراديو"
+   ],
+   "en": [
+    "radio stream not working",
+    "online radio won't play",
+    "radio buffering fix",
+    "internet radio keeps stopping",
+    "radio stream no sound",
+    "fix radio streaming problems"
+   ]
+  }
  },
  {
   "slug": "gulf-radio-stations-guide",
@@ -2176,16 +2192,36 @@
    "ar": "أدلة الدول"
   },
   "title": {
-   "en": "Gulf radio: a listener's guide to Saudi, UAE and the wider region",
-   "ar": "الراديو الخليجي: دليل المستمع إلى السعودية والإمارات والمنطقة"
+   "ar": "محطات راديو الخليج: إذاعات السعودية والإمارات والموسيقى الخليجية مباشرة",
+   "en": "Gulf Radio Stations: Saudi Radio Live, UAE Radio and Khaleeji Music Explained"
   },
   "desc": {
-   "en": "A young dial that skipped several eras — dialect on air, Khaleeji music, and a multilingual UAE.",
-   "ar": "مؤشر حديث تخطّى عدة عصور — اللهجة على الهواء، والموسيقى الخليجية، وإمارات متعددة اللغات."
+   "ar": "استمع إلى محطات راديو الخليج مباشرة: إذاعات السعودية والإمارات في دبي وأبوظبي والكويت وقطر والبحرين وعُمان، مع الموسيقى الخليجية والبرامج الحوارية العربية والمحطات الإنجليزية.",
+   "en": "Listen to Gulf radio stations live: Saudi radio, UAE radio in Dubai and Abu Dhabi, Kuwait, Qatar, Bahrain and Oman, with Khaleeji music, Arabic talk and English stations explained."
   },
   "cat": "countries",
   "cc": "SA",
-  "thumb": "https://worldliveradio.com/assets/gulf-radio-stations-guide-thumb.webp"
+  "thumb": "https://worldliveradio.com/assets/gulf-radio-stations-guide-thumb.webp",
+  "kw": {
+   "ar": [
+    "محطات راديو الخليج",
+    "إذاعة السعودية مباشر",
+    "راديو الإمارات مباشر",
+    "محطات راديو دبي",
+    "موسيقى خليجية",
+    "راديو الكويت",
+    "راديو قطر"
+   ],
+   "en": [
+    "Gulf radio stations",
+    "Saudi radio live",
+    "UAE radio live",
+    "Dubai radio stations",
+    "Khaleeji music radio",
+    "Kuwait radio",
+    "Qatar radio"
+   ]
+  }
  },
  {
   "slug": "start-your-own-internet-radio",
@@ -2195,15 +2231,31 @@
    "ar": "نصائح وشروحات"
   },
   "title": {
-   "en": "How to start your own internet radio station",
-   "ar": "كيف تطلق محطتك الإذاعية على الإنترنت"
+   "ar": "كيف تطلق محطتك الإذاعية على الإنترنت: الإعداد والتكاليف والترخيص",
+   "en": "How to Start Your Own Internet Radio Station: Setup, Costs and Licensing"
   },
   "desc": {
-   "en": "The four technical pieces, the real bandwidth bill, licensing, and how to actually get heard.",
-   "ar": "القطع التقنية الأربع، وفاتورة النطاق الحقيقية، والترخيص، وكيف تُسمَع فعلاً."
+   "ar": "أطلق محطتك الإذاعية على الإنترنت بحاسوب محمول وخادم بث: الإعداد من أربع قطع (المصدر والمرمّز وخادم Icecast أو SHOUTcast والمشغّل)، وكلفة النطاق الحقيقية لكل مستمع، وترخيص الموسيقى، وكيف تُدرج محطتك وتُسمَع.",
+   "en": "Start your own internet radio station with a laptop and a streaming server: the 4-part setup (source, encoder, Icecast or SHOUTcast server, player), the real bandwidth cost per listener, music licensing, and how to get listed and heard."
   },
   "cat": "guides",
-  "thumb": "https://worldliveradio.com/assets/start-your-own-internet-radio-thumb.webp"
+  "thumb": "https://worldliveradio.com/assets/start-your-own-internet-radio-thumb.webp",
+  "kw": {
+   "ar": [
+    "كيف تطلق محطة إذاعية على الإنترنت",
+    "إنشاء راديو إنترنت",
+    "خادم بث إذاعي",
+    "ترخيص محطة إذاعية"
+   ],
+   "en": [
+    "how to start an internet radio station",
+    "start your own online radio",
+    "internet radio setup",
+    "Icecast SHOUTcast server",
+    "internet radio costs",
+    "radio station licensing"
+   ]
+  }
  },
  {
   "slug": "radio-vs-streaming-services",
@@ -2213,15 +2265,30 @@
    "ar": "نصائح وشروحات"
   },
   "title": {
-   "en": "Radio vs streaming: which one should you actually be using",
-   "ar": "الراديو مقابل خدمات البثّ: أيّهما ينبغي أن تستعمل فعلاً"
+   "ar": "الراديو مقابل خدمات البث: مقارنة الاكتشاف والكلفة والبيانات والجودة",
+   "en": "Radio vs Streaming Services: Discovery, Cost, Data and Quality Compared"
   },
   "desc": {
-   "en": "Discovery, cost, data and offline listening compared — and why both belong in the same setup.",
-   "ar": "مقارنة في الاكتشاف والكلفة والبيانات والاستماع دون اتصال — ولماذا يستحق كلاهما مكاناً."
+   "ar": "مقارنة الراديو بخدمات البث: الاكتشاف والكلفة واستهلاك البيانات والاستماع دون اتصال وجودة الصوت. سبوتيفاي يقدّم أكثر من 100 مليون مقطوعة عند الطلب، ومع ذلك يستمع 86% من البالغين في بريطانيا إلى الراديو أسبوعياً — وإليك لماذا يستحق كلاهما مكاناً في إعدادك.",
+   "en": "Radio vs streaming services compared: discovery, cost, data use, offline listening and audio quality. Spotify offers 100M+ tracks on demand, yet 86% of UK adults still listen to radio every week — here is why both belong in your setup."
   },
   "cat": "guides",
-  "thumb": "https://worldliveradio.com/assets/radio-vs-streaming-services-thumb.webp"
+  "thumb": "https://worldliveradio.com/assets/radio-vs-streaming-services-thumb.webp",
+  "kw": {
+   "ar": [
+    "الراديو مقابل خدمات البث",
+    "الراديو أم سبوتيفاي",
+    "مقارنة الراديو والبث"
+   ],
+   "en": [
+    "radio vs streaming services",
+    "radio vs Spotify",
+    "is radio better than streaming",
+    "music streaming vs radio",
+    "radio discovery vs playlists",
+    "why listen to radio"
+   ]
+  }
  },
  {
   "slug": "uk-radio-stations-guide",
@@ -2231,16 +2298,33 @@
    "ar": "أدلة الدول"
   },
   "title": {
-   "en": "UK radio stations: a complete guide to the British dial",
-   "ar": "المحطات الإذاعية البريطانية: دليل كامل للمؤشر البريطاني"
+   "ar": "محطات راديو بريطانيا: استمع مباشرة إلى BBC والراديو البريطاني أونلاين",
+   "en": "UK Radio Stations: Listen Live to BBC and British Radio Online"
   },
   "desc": {
-   "en": "From Radio 4 to Kiss: the BBC networks, the commercial brands, and what to hear from abroad.",
-   "ar": "من راديو 4 إلى Kiss: شبكات BBC والعلامات التجارية وما تسمعه من الخارج."
+   "ar": "استمع إلى محطات الراديو البريطانية مباشرة أونلاين: BBC Radio 1 وRadio 2 وRadio 3 وRadio 4 و5 Live، إضافة إلى Capital وHeart وKiss وClassic FM وtalkSPORT — دليل واضح للراديو البريطاني وكيفية سماعه من أي مكان.",
+   "en": "Listen to UK radio stations live online: BBC Radio 1, Radio 2, Radio 3, Radio 4 and 5 Live, plus Capital, Heart, Kiss, Classic FM and talkSPORT — a clear guide to British radio and how to hear it from anywhere."
   },
   "cat": "countries",
   "cc": "GB",
-  "thumb": "https://worldliveradio.com/assets/uk-radio-stations-guide-thumb.webp"
+  "thumb": "https://worldliveradio.com/assets/uk-radio-stations-guide-thumb.webp",
+  "kw": {
+   "ar": [
+    "محطات راديو بريطانيا",
+    "الاستماع إلى الراديو البريطاني مباشرة",
+    "محطات BBC مباشرة",
+    "إذاعات بريطانية أونلاين",
+    "راديو لندن مباشر"
+   ],
+   "en": [
+    "UK radio stations",
+    "listen to UK radio online",
+    "BBC radio stations live",
+    "British radio stations",
+    "BBC Radio 2 listen live",
+    "Capital Heart Kiss Classic FM"
+   ]
+  }
  },
  {
   "slug": "quran-radio-stations-guide",
@@ -2250,15 +2334,33 @@
    "ar": "محطات"
   },
   "title": {
-   "en": "Quran radio stations: a complete listening guide",
-   "ar": "المحطات الإذاعية القرآنية: دليل استماع كامل"
+   "ar": "إذاعة القرآن الكريم أونلاين: استمع إلى تلاوة مباشرة من مكة والقاهرة والمغرب",
+   "en": "Quran Radio Online: Listen to Quran Radio Live From Mecca, Cairo and Morocco"
   },
   "desc": {
-   "en": "Mecca, Cairo and Rabat compared, the Hafs and Warsh readings, and what changes in Ramadan.",
-   "ar": "مقارنة بين مكة والقاهرة والرباط، وروايتا حفص وورش، وما يتغير في رمضان."
+   "ar": "استمع إلى إذاعة القرآن الكريم أونلاين مباشرة: محطات القرآن من مكة والقاهرة والمغرب، وشرح روايتي حفص وورش، والاستماع في رمضان ونصائح توفير البيانات.",
+   "en": "Listen to Quran radio online live: Holy Quran stations from Mecca, Cairo and Morocco, Hafs and Warsh recitation explained, Ramadan listening and low-data tips."
   },
   "cat": "stations",
-  "thumb": "https://worldliveradio.com/assets/quran-radio-stations-guide-thumb.webp"
+  "thumb": "https://worldliveradio.com/assets/quran-radio-stations-guide-thumb.webp",
+  "kw": {
+   "ar": [
+    "إذاعة القرآن الكريم أونلاين",
+    "الاستماع إلى إذاعة القرآن مباشرة",
+    "إذاعة القرآن من مكة",
+    "إذاعة القرآن القاهرة",
+    "إذاعة محمد السادس للقرآن",
+    "رواية حفص وورش"
+   ],
+   "en": [
+    "Quran radio online",
+    "listen to Quran radio live",
+    "Holy Quran radio Mecca",
+    "Quran radio Cairo",
+    "Radio Mohammed VI Quran",
+    "Hafs Warsh recitation"
+   ]
+  }
  },
  {
   "slug": "jovem-pan-brazil-guide",
@@ -2268,16 +2370,33 @@
    "ar": "محطات"
   },
   "title": {
-   "en": "Jovem Pan: the network that unified Brazilian pop radio",
-   "ar": "جوفم بان: الشبكة التي وحّدت راديو البوب البرازيلي"
+   "ar": "جوفم بان FM: الاستماع المباشر إلى أكبر شبكة إذاعية في البرازيل",
+   "en": "Jovem Pan FM Listen Live Online: Brazil's Biggest Radio Network"
   },
   "desc": {
-   "en": "How a 1994 satellite decision gave a continent-sized country one shared pop culture.",
-   "ar": "كيف منح قرارٌ ساتليّ سنة 1994 بلداً بحجم قارة ثقافةَ بوب واحدة مشتركة."
+   "ar": "استمع إلى جوفم بان FM مباشرة عبر الإنترنت: كيف أصبحت شبكة ساو باولو، التي تبث منذ 1976 بأكثر من 100 محطة منتسبة، أكبر شبكة إذاعية في البرازيل ونصف الكرة الجنوبي — إضافة إلى خدمة جوفم بان نيوز المنفصلة.",
+   "en": "Listen to Jovem Pan FM live online: how the São Paulo network, on air since 1976 with more than 100 affiliated stations, became the largest radio network in Brazil and the southern hemisphere — plus the separate Jovem Pan News service."
   },
   "cat": "stations",
   "cc": "BR",
-  "thumb": "https://worldliveradio.com/assets/jovem-pan-brazil-guide-thumb.webp"
+  "thumb": "https://worldliveradio.com/assets/jovem-pan-brazil-guide-thumb.webp",
+  "kw": {
+   "ar": [
+    "جوفم بان بث مباشر",
+    "راديو البرازيل مباشر",
+    "إذاعات ساو باولو",
+    "جوفم بان نيوز",
+    "محطات راديو برازيلية"
+   ],
+   "en": [
+    "Jovem Pan listen live",
+    "Jovem Pan FM online",
+    "Jovem Pan ao vivo",
+    "Brazil radio stations live",
+    "Jovem Pan News",
+    "São Paulo radio"
+   ]
+  }
  },
  {
   "slug": "radio-mirchi-india-guide",
@@ -2287,16 +2406,33 @@
    "ar": "محطات"
   },
   "title": {
-   "en": "Radio Mirchi 98.3: inside India's biggest FM network",
-   "ar": "راديو مرتشي 98.3: داخل أكبر شبكة FM في الهند"
+   "ar": "راديو مرتشي 98.3 FM: الاستماع المباشر إلى أكبر شبكة FM في الهند",
+   "en": "Radio Mirchi 98.3 FM Listen Live Online: India's Biggest FM Network"
   },
   "desc": {
-   "en": "Why a ban on broadcasting news produced the most personality-driven radio in the world.",
-   "ar": "لماذا أنتج منعُ بثّ الأخبار أكثر راديو في العالم اعتماداً على الشخصية."
+   "ar": "استمع إلى راديو مرتشي 98.3 FM مباشرة عبر الإنترنت: كيف أصبحت المحطة التي بدأت في إندور سنة 1993 أكبر شبكة FM خاصة في الهند — أغاني بوليوود ومقدّمون نجوم وبثوث محلية بحسب المدن في 63 مدينة، من مومباي إلى تشيناي.",
+   "en": "Listen to Radio Mirchi 98.3 FM live online: how the station that began in Indore in 1993 became India's largest private FM network — Bollywood hits, star RJs and local city feeds across 63 cities, from Mumbai to Chennai."
   },
   "cat": "stations",
   "cc": "IN",
-  "thumb": "https://worldliveradio.com/assets/radio-mirchi-india-guide-thumb.webp"
+  "thumb": "https://worldliveradio.com/assets/radio-mirchi-india-guide-thumb.webp",
+  "kw": {
+   "ar": [
+    "راديو مرتشي بث مباشر",
+    "راديو مرتشي 98.3 أونلاين",
+    "إذاعات الهند مباشرة",
+    "راديو بوليوود مباشر",
+    "إذاعة مومباي FM"
+   ],
+   "en": [
+    "Radio Mirchi 98.3 listen live",
+    "Radio Mirchi online",
+    "98.3 FM Mumbai live",
+    "Mirchi Top 20",
+    "India FM radio online",
+    "Bollywood radio live"
+   ]
+  }
  },
  {
   "slug": "nrj-radio-france-guide",
@@ -2306,16 +2442,33 @@
    "ar": "محطات"
   },
   "title": {
-   "en": "NRJ: the Paris pirate that became Europe's biggest pop network",
-   "ar": "NRJ: قرصان باريس الذي صار أكبر شبكة بوب في أوروبا"
+   "ar": "راديو NRJ فرنسا: استمع مباشرة — التاريخ والموسيقى الناجحة",
+   "en": "NRJ Radio France: Listen Live, History and Hit Music"
   },
   "desc": {
-   "en": "From an illegal frequency in 1981 to stations across a dozen countries — and why French quotas made it better.",
-   "ar": "من تردد غير قانوني سنة 1981 إلى محطات في عشرات الدول — ولماذا جعلتها الحصص الفرنسية أفضل."
+   "ar": "استمع إلى راديو NRJ مباشرة من فرنسا: تأسست في باريس سنة 1981 على يد جان بول بودكرو وماكس غوازيني، وأنقذتها داليدا سنة 1984، وتسمعها اليوم أكثر من 30 مليون مستمع أسبوعياً في أكثر من 15 دولة.",
+   "en": "Listen to NRJ radio live from France: founded in Paris in 1981 by Jean-Paul Baudecroux and Max Guazzini, saved by Dalida in 1984, and now heard by over 30 million listeners a week in more than 15 countries."
   },
   "cat": "stations",
   "cc": "FR",
-  "thumb": "https://worldliveradio.com/assets/nrj-radio-france-guide-thumb.webp"
+  "thumb": "https://worldliveradio.com/assets/nrj-radio-france-guide-thumb.webp",
+  "kw": {
+   "ar": [
+    "راديو NRJ فرنسا مباشر",
+    "الاستماع إلى NRJ أونلاين",
+    "تاريخ راديو NRJ",
+    "إذاعات فرنسية مباشرة",
+    "راديو فرنسا موسيقى"
+   ],
+   "en": [
+    "NRJ radio France listen live",
+    "NRJ live stream",
+    "NRJ radio history 1981",
+    "French hit music radio",
+    "NRJ Music Awards",
+    "listen to French radio online"
+   ]
+  }
  },
  {
   "slug": "npr-public-radio-guide",
@@ -2325,16 +2478,33 @@
    "ar": "محطات"
   },
   "title": {
-   "en": "NPR: how American public radio holds an audience without shouting",
-   "ar": "NPR: كيف يُمسك الراديو العام الأمريكي بجمهوره دون صراخ"
+   "ar": "راديو NPR مباشرة عبر الإنترنت: مورنينغ إديشن وأول ثينغز كونسيدرد وأكثر من 1,000 محطة",
+   "en": "NPR Radio Listen Online: Morning Edition, All Things Considered and 1,000+ Stations"
   },
   "desc": {
-   "en": "A thousand member stations, two defining programmes, and an economic model unlike the rest of the dial.",
-   "ar": "ألف محطة عضو، وبرنامجان يحدّدانها، ونموذج اقتصادي يختلف عن بقية المؤشر."
+   "ar": "استمع إلى راديو NPR مباشرة عبر الإنترنت: كيف تصل الإذاعة العامة الوطنية، التي تأسست سنة 1970 وتبث منذ 1971، إلى عشرات الملايين عبر أكثر من 1,000 محطة عضو — مع «مورنينغ إديشن» و«أول ثينغز كونسيدرد» وبدون إعلانات.",
+   "en": "Listen to NPR radio live online: how National Public Radio, founded in 1970 and on air since 1971, reaches tens of millions through more than 1,000 member stations — with Morning Edition, All Things Considered and no commercials."
   },
   "cat": "stations",
   "cc": "US",
-  "thumb": "https://worldliveradio.com/assets/npr-public-radio-guide-thumb.webp"
+  "thumb": "https://worldliveradio.com/assets/npr-public-radio-guide-thumb.webp",
+  "kw": {
+   "ar": [
+    "راديو NPR بث مباشر",
+    "NPR أونلاين",
+    "الإذاعة العامة الأمريكية",
+    "مورنينغ إديشن مباشر",
+    "إذاعات أمريكا مباشرة"
+   ],
+   "en": [
+    "NPR radio listen online",
+    "NPR live stream",
+    "Morning Edition live",
+    "All Things Considered",
+    "NPR member stations",
+    "US public radio online"
+   ]
+  }
  },
  {
   "slug": "bbc-radio-1-guide",
@@ -2344,16 +2514,33 @@
    "ar": "محطات"
   },
   "title": {
-   "en": "BBC Radio 1: the station that invented modern pop radio",
-   "ar": "BBC Radio 1: المحطة التي اخترعت راديو البوب الحديث"
+   "ar": "BBC Radio 1: استمع مباشرة أونلاين — المذيعون وقائمة التشغيل والتاريخ",
+   "en": "BBC Radio 1: Listen Live Online, Presenters, Playlist and History"
   },
   "desc": {
-   "en": "Born from the 1967 pirate radio ban, still the station labels watch. What to hear and when.",
-   "ar": "وُلدت من حظر راديو القراصنة سنة 1967، وما زالت المحطة التي تراقبها شركات الإنتاج. بمَ تستمع ومتى."
+   "ar": "استمع إلى BBC Radio 1 مباشرة أونلاين: بيت الموسيقى الجديدة في بريطانيا منذ 1967 — غريغ جيمس في الإفطار وFuture Sounds والترتيب الرسمي وEssential Mix، مع نحو سبعة ملايين مستمع أسبوعياً.",
+   "en": "Listen to BBC Radio 1 live online: the UK's home of new music since 1967 — Greg James at breakfast, Future Sounds, the Official Chart and the Essential Mix, with around seven million listeners a week."
   },
   "cat": "stations",
   "cc": "GB",
-  "thumb": "https://worldliveradio.com/assets/bbc-radio-1-guide-thumb.webp"
+  "thumb": "https://worldliveradio.com/assets/bbc-radio-1-guide-thumb.webp",
+  "kw": {
+   "ar": [
+    "الاستماع إلى BBC Radio 1 مباشرة",
+    "راديو BBC 1 أونلاين",
+    "قائمة تشغيل BBC Radio 1",
+    "تاريخ BBC Radio 1",
+    "راديو 1 البريطاني"
+   ],
+   "en": [
+    "listen to BBC Radio 1 online",
+    "BBC Radio 1 live",
+    "BBC Radio 1 playlist",
+    "Radio 1 Breakfast Greg James",
+    "BBC Radio 1 history 1967",
+    "Radio 1 Official Chart"
+   ]
+  }
  },
  {
   "slug": "radio-in-the-car",
@@ -2363,15 +2550,33 @@
    "ar": "نصائح وشروحات"
   },
   "title": {
-   "en": "Radio in the car: why it refuses to die",
-   "ar": "الراديو في السيارة: لماذا يرفض أن يموت"
+   "ar": "راديو السيارة: لماذا ما زال راديو FM في السيارة يتفوق على البث عبر الإنترنت",
+   "en": "Car Radio: Why FM Radio in the Car Still Beats Streaming"
   },
   "desc": {
-   "en": "Why FM still beats streaming on the road — data, tunnels, traffic reports and RDS settings worth knowing.",
-   "ar": "لماذا ما زال FM يتفوّق على البثّ في الطريق — البيانات والأنفاق ونشرات السير وإعدادات RDS التي تستحق المعرفة."
+   "ar": "لماذا ما زال راديو السيارة متفوقاً: راديو FM في السيارة لا يستهلك بيانات، ويعود في الأنفاق، ويقدم أخبار المرور المحلية، وكيف تستخدم RDS وAF والمحفوظات والبث بأمان على الطريق.",
+   "en": "Why car radio still wins: FM radio in the car uses no data, recovers in tunnels, gives local traffic news, and how to use RDS, AF presets and streaming safely on the road."
   },
   "cat": "guides",
-  "thumb": "https://worldliveradio.com/assets/radio-in-the-car-thumb.webp"
+  "thumb": "https://worldliveradio.com/assets/radio-in-the-car-thumb.webp",
+  "kw": {
+   "ar": [
+    "راديو السيارة",
+    "راديو FM في السيارة",
+    "الاستماع إلى الراديو في السيارة",
+    "إعدادات RDS",
+    "راديو السيارة والبث",
+    "راديو المرور"
+   ],
+   "en": [
+    "car radio",
+    "FM radio in car",
+    "listen to radio in car",
+    "RDS AF settings",
+    "car radio vs streaming",
+    "traffic radio"
+   ]
+  }
  },
  {
   "slug": "history-of-radio-ten-stations",
