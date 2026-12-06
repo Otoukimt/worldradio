@@ -66,10 +66,27 @@
   function makeSlot(kind){
     var d=document.createElement('div');d.setAttribute('data-adx',kind);return d;
   }
+  /* Responsive leaderboard at the top of a page's content (after a back row if present). */
+  function topBanner(root){
+    var b=makeSlot('leaderboard');
+    var first=root.firstElementChild;
+    if(first&&(first.className||'').indexOf('navrow')>=0&&first.nextSibling)
+      root.insertBefore(b,first.nextSibling);
+    else if(first)root.insertBefore(b,first.nextSibling||null);
+    else root.appendChild(b);
+    watch(b);
+  }
   /* Works on a real <main> (standalone page) or on #page (shell: main stripped). */
   function scanContent(root,type){
     if(!root||root.querySelector('[data-adx]'))return;
     if(type==='article'){
+      var fig=root.querySelector(':scope > figure');
+      var fp=root.querySelector(':scope > p');
+      var tb=makeSlot('leaderboard');
+      if(fig&&fig.nextSibling)root.insertBefore(tb,fig.nextSibling);
+      else if(fp&&fp.nextSibling)root.insertBefore(tb,fp.nextSibling);
+      else root.insertBefore(tb,root.firstChild);
+      watch(tb);
       var ps=root.querySelectorAll(':scope > p');
       if(ps.length>=6){var r=makeSlot('rect');ps[2].parentNode.insertBefore(r,ps[2].nextSibling);watch(r);}
       var n=makeSlot('native');
@@ -77,14 +94,17 @@
       if(sr)sr.parentNode.insertBefore(n,sr);else root.appendChild(n);
       watch(n);
     }else if(type==='country'){
+      topBanner(root);
       var ab=root.querySelector('#aboutSec');
       if(ab){var r2=makeSlot('rect');ab.parentNode.insertBefore(r2,ab);watch(r2);}
     }else if(type==='station'){
+      topBanner(root);
       var fq=root.querySelector('#faqSec');
       var r3=makeSlot('rect');
       if(fq)fq.parentNode.insertBefore(r3,fq);else root.appendChild(r3);
       watch(r3);
     }else if(type==='landing'||type==='magazine'){
+      topBanner(root);
       var n2=makeSlot('native');root.appendChild(n2);watch(n2);
     }
   }
