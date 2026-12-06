@@ -2725,16 +2725,34 @@
    "ar": "أدلة الدول"
   },
   "title": {
-   "en": "Moroccan radio stations: a complete listening guide",
-   "ar": "المحطات الإذاعية المغربية: دليل استماع كامل"
+   "en": "Moroccan Radio Stations: The Complete Guide to Listening Live",
+   "ar": "المحطات الإذاعية المغربية: الدليل الكامل للاستماع المباشر"
   },
   "desc": {
-   "en": "Medi1, Hit Radio, Chada FM, Radio Mars, the SNRT channels and Amazigh radio — who broadcasts what, and how to listen.",
-   "ar": "مدي1، هيت راديو، شدى إف إم، راديو مارس، قنوات SNRT والإذاعة الأمازيغية — من يبثّ ماذا، وكيف تستمع."
+   "en": "Moroccan radio stations explained — Medi1, Hit Radio, Chada FM, Radio Mars, SNRT national channels and Amazigh radio — who broadcasts what, and how to listen live from anywhere.",
+   "ar": "شرح المحطات الإذاعية المغربية — مدي1، هيت راديو، شدى إف إم، راديو مارس، قنوات SNRT الوطنية والإذاعة الأمازيغية — من يبثّ ماذا، وكيف تستمع مباشرة من أي مكان."
   },
   "cat": "countries",
   "cc": "MA",
-  "thumb": "https://worldliveradio.com/assets/moroccan-radio-stations-guide-thumb.webp"
+  "thumb": "https://worldliveradio.com/assets/moroccan-radio-stations-guide-thumb.webp",
+  "kw": {
+   "en": [
+    "Moroccan radio stations",
+    "Hit Radio Morocco live",
+    "Medi1 Radio",
+    "Radio Mars live",
+    "Chada FM",
+    "Morocco radio online"
+   ],
+   "ar": [
+    "المحطات الإذاعية المغربية",
+    "هيت راديو مباشر",
+    "إذاعة مدي1",
+    "راديو مارس مباشر",
+    "شدى إف إم",
+    "الراديو المغربي أونلاين"
+   ]
+  }
  },
  {
   "slug": "best-radio-stations-world",
@@ -2744,15 +2762,30 @@
    "ar": "محطات"
   },
   "title": {
-   "en": "The best radio stations in the world",
-   "ar": "أفضل المحطات الإذاعية في العالم"
+   "en": "Best Radio Stations in the World to Listen to Online",
+   "ar": "أفضل المحطات الإذاعية في العالم للاستماع عبر الإنترنت"
   },
   "desc": {
-   "en": "A handpicked tour of the stations worth your evening, from BBC to Radio Nova.",
-   "ar": "جولة مختارة في المحطات التي تستحق سهرتك، من BBC إلى راديو نوفا."
+   "en": "The best radio stations in the world, handpicked — BBC 6 Music, NTS, Radio Nova, BBC World Service, SomaFM and the Arab world's finest — for music discovery, news, focus and background listening.",
+   "ar": "أفضل المحطات الإذاعية في العالم مختارة بعناية — BBC 6 Music وNTS وراديو نوفا وBBC World Service وSomaFM وأفضل محطات العالم العربي — لاكتشاف الموسيقى والأخبار والتركيز والاستماع الخلفي."
   },
   "cat": "stations",
-  "thumb": "https://worldliveradio.com/assets/best-radio-stations-world-thumb.webp"
+  "thumb": "https://worldliveradio.com/assets/best-radio-stations-world-thumb.webp",
+  "kw": {
+   "en": [
+    "best radio stations in the world",
+    "best online radio stations",
+    "BBC 6 Music",
+    "NTS Radio",
+    "Radio Nova",
+    "top radio stations to listen online"
+   ],
+   "ar": [
+    "أفضل المحطات الإذاعية في العالم",
+    "أفضل إذاعات أونلاين",
+    "أفضل محطات راديو للاستماع"
+   ]
+  }
  },
  {
   "slug": "how-online-radio-works",
