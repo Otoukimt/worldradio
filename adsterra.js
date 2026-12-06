@@ -1,0 +1,112 @@
+/* LiveRadio — Adsterra trial loader (banner + native ONLY; no popunder/smartlink/social bar).
+   Kill switch: set "enabled": false in adsterra.json and every unit disappears.
+   Full removal before any AdSense application = delete this file, adsterra.json,
+   the <script src="/adsterra.js"> tag and the data-adx markers in index.html. */
+(function(){
+  if(window.lrAdx)return;
+  var CFG=null,io=null;
+  var base=document.querySelector('base');
+  var ROOT=base?base.href:(location.origin+'/');
+
+  function lang(){return (document.documentElement.lang||'').indexOf('ar')===0?'ar':'en';}
+
+  function css(){
+    var st=document.createElement('style');
+    st.textContent=
+      '.adx{display:block;margin:22px auto;text-align:center;max-width:100%}' +
+      '.adx .adxl{font-size:11px;color:#8a94a8;margin-bottom:6px;letter-spacing:.02em}' +
+      '.adx iframe{display:block;margin:0 auto;max-width:100%}';
+    document.head.appendChild(st);
+  }
+  function wrap(minH){
+    var w=document.createElement('div');w.className='adx';
+    if(minH)w.style.minHeight=minH+'px';
+    var l=document.createElement('div');l.className='adxl';
+    l.textContent=lang()==='ar'?(CFG.labelAr||'إعلان'):(CFG.labelEn||'Advertisement');
+    w.appendChild(l);
+    return w;
+  }
+  function banner(holder,key,w,h){
+    window.atOptions={'key':key,'format':'iframe','height':h,'width':w,'params':{}};
+    var s=document.createElement('script');
+    s.setAttribute('data-cfasync','false');s.async=false;
+    s.src='https://bauval.org/22/'+key;
+    holder.appendChild(s);
+  }
+  function fillBanner(slot){
+    var kind=slot.getAttribute('data-adx');
+    var key,w,h;
+    if(kind==='leaderboard'){
+      if(window.innerWidth>=768){key=CFG.units.b728;w=728;h=90;}
+      else{key=CFG.units.b320;w=320;h=50;}
+    }else{key=CFG.units.b300;w=300;h=250;}
+    if(!key)return;
+    var box=wrap(h);slot.appendChild(box);banner(box,key,w,h);
+  }
+  function fillNative(slot){
+    var key=CFG.units.native;if(!key)return;
+    var box=wrap(120);slot.appendChild(box);
+    var s=document.createElement('script');
+    s.async=true;s.setAttribute('data-cfasync','false');s.setAttribute('fetchpriority','high');
+    s.src='https://bauval.org/21/'+key;
+    var d=document.createElement('div');d.id='container-'+key;
+    box.appendChild(s);box.appendChild(d);
+  }
+  function fill(slot){
+    if(slot.dataset.adxDone)return;slot.dataset.adxDone='1';
+    if(slot.getAttribute('data-adx')==='native')fillNative(slot);else fillBanner(slot);
+  }
+  function watch(slot){
+    if(io)io.observe(slot);else fill(slot);
+  }
+  function makeSlot(kind){
+    var d=document.createElement('div');d.setAttribute('data-adx',kind);return d;
+  }
+  function scanPage(page){
+    if(!page||page.dataset.adxScanned)return;
+    var art=page.querySelector('main[data-type="article"]');
+    if(art){
+      page.dataset.adxScanned='1';
+      var ps=art.querySelectorAll(':scope > p');
+      if(ps.length>=6){var r=makeSlot('rect');ps[2].parentNode.insertBefore(r,ps[2].nextSibling);watch(r);}
+      var n=makeSlot('native');
+      var sr=art.querySelector('.sharerow');
+      if(sr)sr.parentNode.insertBefore(n,sr);else art.appendChild(n);
+      watch(n);
+      return;
+    }
+    var c=page.querySelector('main[data-type="country"]');
+    if(c){
+      page.dataset.adxScanned='1';
+      var ab=c.querySelector('#aboutSec');
+      if(ab){var r2=makeSlot('rect');ab.parentNode.insertBefore(r2,ab);watch(r2);}
+    }
+  }
+  function start(){
+    css();
+    if('IntersectionObserver' in window){
+      io=new IntersectionObserver(function(es){
+        es.forEach(function(e){if(e.isIntersecting){io.unobserve(e.target);fill(e.target);}});
+      },{rootMargin:'400px 0px'});
+    }
+    var marks=document.querySelectorAll('[data-adx]');
+    for(var i=0;i<marks.length;i++)watch(marks[i]);
+    var page=document.getElementById('page');
+    if(page){
+      scanPage(page);
+      var t=null;
+      new MutationObserver(function(){
+        if(t)return;
+        t=setTimeout(function(){t=null;scanPage(page);},350);
+      }).observe(page,{childList:true});
+    }
+  }
+  window.lrAdx={scan:function(){var p=document.getElementById('page');if(p)scanPage(p);}};
+  fetch(ROOT+'adsterra.json',{cache:'no-cache'})
+    .then(function(r){return r.ok?r.json():null;})
+    .then(function(d){
+      if(!d||d.enabled!==true||!d.units)return;
+      CFG=d;
+      if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
+    }).catch(function(){});
+})();
