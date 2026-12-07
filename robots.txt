@@ -3,6 +3,8 @@ Allow: /
 Disallow: /link-report.txt
 Disallow: /link-report.json
 Disallow: /insights.json
+Disallow: /json/
+Disallow: /status-json.xsl
 
 Sitemap: https://worldliveradio.com/sitemap.xml
 Sitemap: https://worldliveradio.com/news-sitemap.xml
