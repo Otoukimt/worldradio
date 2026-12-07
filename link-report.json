@@ -1,5 +1,5 @@
 {
- "built": "2026-12-07 10:19 UTC",
+ "built": "2026-12-07 12:24 UTC",
  "pages": 323,
  "internal": [
   {
@@ -44,15 +44,191 @@
   }
  ],
  "external": {
-  "checked": "2026-11-30 12:37 UTC",
-  "total": 296,
-  "broken": [],
+  "checked": "2026-12-07 12:24 UTC",
+  "total": 1309,
+  "broken": [
+   {
+    "url": "https://www.aljazeera.net/arts/2026/12/5/%d8%af%d8%b9%d9%88%d8%a7%d8%aa-%d8%a7%d9%84%d8%b4%d9%81%d8%a7%d8%a1-%d9%88%d8%b0%d9%83%d8%b1%d9%8a%d8%a7%d8%aa-%d9%84%d8%a7-%d8%aa%d8%ba%d9%8a%d8%a8-%d9%81%d9%86%d9%88%d9%86",
+    "why": "404",
+    "pages": [
+     "articles/mohamed-mounir-health-icu-egypt.html"
+    ]
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0_%D0%B8%D0%B7%D0%BE%D0%BC%D0%B5%D1%80%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8_%22%D0%98%D0%B7%D0%BE%D0%BC%D0%B0%D0%BB%D0%BA-2%22_%D0%9E%D0%90%D0%9E_%22%D0%93%D0%B0%D0%B7%D0%BF%D1%80%D0%BE%D0%BC%D0%BD%D0%B5%D1%84%D1%82%D1%8C-%D0%9E%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%9D%D0%9F%D0%B7%22.jpg",
+    "why": "404",
+    "pages": [
+     "articles/russian-refineries-ukraine-attacks-radio.html"
+    ]
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:Tawalker",
+    "why": "404",
+    "pages": [
+     "articles/start-your-own-internet-radio.html"
+    ]
+   },
+   {
+    "url": "https://dailynews.gov.bw/news-detail/93581",
+    "why": "ECONNREFUSED",
+    "pages": [
+     "countries/botswana.html"
+    ]
+   },
+   {
+    "url": "https://www.entremundos.org/revista/pagetwo-en/community-radios/?lang=en",
+    "why": "404",
+    "pages": [
+     "countries/guatemala.html"
+    ]
+   },
+   {
+    "url": "http://seymediacom.sc/about/media-in-seychelles",
+    "why": "ECONNREFUSED",
+    "pages": [
+     "countries/seychelles.html"
+    ]
+   },
+   {
+    "url": "https://ecrea2024ljubljana.eu/tours/",
+    "why": "CERT_HAS_EXPIRED",
+    "pages": [
+     "countries/slovenia.html"
+    ]
+   }
+  ],
   "blocked": [
+   {
+    "url": "https://www.reuters.com/technology/openai-anthropic-speed-up-efforts-prevent-cryptography-attacks-2026-12-05/",
+    "why": "401",
+    "pages": [
+     "articles/ai-safety-london-march-openai-anthropic-safeguards.html"
+    ]
+   },
+   {
+    "url": "https://www.memesita.com/protesters-march-in-london-demanding-ai-regulation/",
+    "why": "403",
+    "pages": [
+     "articles/ai-safety-london-march-openai-anthropic-safeguards.html"
+    ]
+   },
+   {
+    "url": "https://www.ndtvprofit.com/sports/al-nassr-vs-al-qadsiah-live-telecast-where-to-watch-cristiano-ronaldos-match-on-tv-online-12414714",
+    "why": "403",
+    "pages": [
+     "articles/al-nassr-vs-al-qadsiah-ronaldo-saudi-pro-league.html"
+    ]
+   },
+   {
+    "url": "https://www.reuters.com/sports/soccer/ezzalzouli-grabs-late-winner-betis-beat-atletico-6-5-thriller-2026-12-06/",
+    "why": "401",
+    "pages": [
+     "articles/atletico-madrid-5-6-real-betis-ezzalzouli-99th-minute-winner.html"
+    ]
+   },
+   {
+    "url": "https://www.besoccer.com/new/atletico-de-madrid-5-6-real-betis-an-all-time-classic-for-the-laliga-history-books-1445910",
+    "why": "403",
+    "pages": [
+     "articles/atletico-madrid-5-6-real-betis-ezzalzouli-99th-minute-winner.html"
+    ]
+   },
+   {
+    "url": "https://www.elbotola.com/en/article/2026-12-06-22-14-355.html",
+    "why": "403",
+    "pages": [
+     "articles/atletico-madrid-5-6-real-betis-ezzalzouli-99th-minute-winner.html"
+    ]
+   },
    {
     "url": "https://www.dazn.com/de-DE/news/fussball/belgien-gegen-italien-nations-league-heute-im-tv-und-live-stream-sehen/19pwx4yj0jnpw1sdq9cyzp8wgg",
     "why": "403",
     "pages": [
      "articles/belgium-italy-nations-league-match-analysis.html"
+    ]
+   },
+   {
+    "url": "https://www.investopedia.com/the-latest-cybersecurity-news-may-have-been-the-last-straw-for-crypto-investors-btc-12323411",
+    "why": "403",
+    "pages": [
+     "articles/bitcoin-below-50000-ai-encryption-fears.html"
+    ]
+   },
+   {
+    "url": "https://www.reuters.com/business/bitcoin-down-138-41399-2026-12-05/",
+    "why": "401",
+    "pages": [
+     "articles/bitcoin-crashes-below-42000-lowest-since-january-2024.html"
+    ]
+   },
+   {
+    "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
+    "why": "429",
+    "pages": [
+     "articles/bitcoin-crashes-below-42000-lowest-since-january-2024.html"
+    ]
+   },
+   {
+    "url": "https://www.reuters.com/sports/soccer/manchester-city-held-1-1-draw-brentford-2026-12-05/",
+    "why": "401",
+    "pages": [
+     "articles/brentford-hold-man-city-1-1-thiago-late-equaliser.html"
+    ]
+   },
+   {
+    "url": "https://www.reuters.com/sports/soccer/chelsea-outclass-liverpool-3-0-lift-gloom-2026-12-05/",
+    "why": "401",
+    "pages": [
+     "articles/chelsea-beat-liverpool-3-0-caicedo-emegha-estevao.html"
+    ]
+   },
+   {
+    "url": "https://www.chelseafc.com/en/news/article/match-report-chelsea-3-0-liverpool",
+    "why": "500",
+    "pages": [
+     "articles/chelsea-beat-liverpool-3-0-caicedo-emegha-estevao.html"
+    ]
+   },
+   {
+    "url": "https://www.reuters.com/legal/government/chinese-linked-hackers-said-have-hacked-several-us-agencies-nyt-reports-2026-12-04/",
+    "why": "401",
+    "pages": [
+     "articles/china-ai-hack-us-agencies-artex-cia-fbi.html"
+    ]
+   },
+   {
+    "url": "https://www.reuters.com/business/media-telecom/china-tested-new-space-weapon-orbit-october-sources-say-2026-12-01/",
+    "why": "401",
+    "pages": [
+     "articles/china-space-weapon-intercepted-missile-test-paparo.html"
+    ]
+   },
+   {
+    "url": "https://www.usatoday.com/story/news/politics/2026/12/06/chuck-schumer-retiring-reelection-2028--live/93113689007/",
+    "why": "402",
+    "pages": [
+     "articles/chuck-schumer-wont-seek-reelection-2028-retire.html"
+    ]
+   },
+   {
+    "url": "https://www.arabnews.com/saudi-arabia/coalition-launches-military-operation-against-houthis-amid-escalating-hostilities-3015302",
+    "why": "403",
+    "pages": [
+     "articles/coalition-decisive-military-response-houthis-sanaa.html"
+    ]
+   },
+   {
+    "url": "https://www.reuters.com/world/middle-east/israels-eisenkot-announces-new-government-set-unseat-netanyahu-2026-12-06/",
+    "why": "401",
+    "pages": [
+     "articles/eisenkot-forms-new-government-ousting-netanyahu.html"
+    ]
+   },
+   {
+    "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-tells-herzog-he-has-formed-a-government-paving-way-for-netanyahus-ouster/",
+    "why": "403",
+    "pages": [
+     "articles/eisenkot-forms-new-government-ousting-netanyahu.html"
     ]
    },
    {
@@ -63,17 +239,361 @@
     ]
    },
    {
-    "url": "https://www.theguardian.com/artanddesign/2026/nov/14/legendary-collection-sothebys-van-gogh-cezanne-blaquier-arrieta",
-    "why": "403",
+    "url": "https://www.reuters.com/world/middle-east/f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-wsj-reports-2026-12-04/",
+    "why": "401",
     "pages": [
-     "articles/van-gogh-sothebys-auction-dispute-paris-radio.html"
+     "articles/f-16-down-strait-of-hormuz-pilot-rescued-drone-boat.html"
     ]
    },
    {
-    "url": "https://www.al.sp.gov.br/noticia/?id=270030",
+    "url": "https://www.arabnews.com/middle-east/f-16-fighter-jet-goes-down-over-the-strait-of-hormuz-and-a-drone-boat-helps-rescue-the-pilot-3015288",
+    "why": "403",
+    "pages": [
+     "articles/f-16-down-strait-of-hormuz-pilot-rescued-drone-boat.html"
+    ]
+   },
+   {
+    "url": "https://www.dazn.com/en-US/news/boxing/tyson-fury-vs-anthony-joshua-how-to-watch-fight-time-ringwalks-prediction-undercard-news-odds/1t01l3ixg4iym1a9oql06fxhev",
+    "why": "403",
+    "pages": [
+     "articles/fury-vs-joshua-finally-cardiff-december-11-2026.html"
+    ]
+   },
+   {
+    "url": "https://mmajunkie.usatoday.com/story/sports/boxing/2026/12/01/netflix-tyson-fury-vs-anthony-joshua-broadcast-lineup-announced-heavyweight-boxing-trailer-preview/93034823007/",
+    "why": "402",
+    "pages": [
+     "articles/fury-vs-joshua-finally-cardiff-december-11-2026.html"
+    ]
+   },
+   {
+    "url": "https://www.sba.sa/en",
+    "why": "ETIMEDOUT",
+    "pages": [
+     "articles/gulf-radio-stations-guide.html",
+     "articles/quran-radio-stations-guide.html"
+    ]
+   },
+   {
+    "url": "https://www.arabnews.com/saudi-arabia/muslim-world-league-gulf-bloc-condemn-houthi-strike-on-riyadh-tower-3015476",
+    "why": "403",
+    "pages": [
+     "articles/houthi-drone-strikes-al-faisaliah-tower-riyadh.html"
+    ]
+   },
+   {
+    "url": "https://www.arabnews.com/saudi-arabia/air-defenses-down-houthi-missile-drone-targeting-riyadh-3015302",
+    "why": "403",
+    "pages": [
+     "articles/houthi-missile-drone-intercepted-riyadh-farasan-port.html"
+    ]
+   },
+   {
+    "url": "https://english.alarabiya.net/News/middle-east/2026/12/05/saudiled-coalition-says-downed-missile-drone-headed-for-riyadh",
+    "why": "403",
+    "pages": [
+     "articles/houthi-missile-drone-intercepted-riyadh-farasan-port.html"
+    ]
+   },
+   {
+    "url": "https://www.reuters.com/world/middle-east/tanker-struck-by-unidentified-projectile-off-uaes-fujairah-ukmto-says-2026-12-05/",
+    "why": "401",
+    "pages": [
+     "articles/indian-tanker-desh-viraat-attacked-fujairah-uae.html"
+    ]
+   },
+   {
+    "url": "https://www.reuters.com/world/middle-east/israeli-military-says-chief-hamas-armed-wing-killed-gaza-strike-2026-12-06/",
+    "why": "401",
+    "pages": [
+     "articles/israel-kills-hamas-military-chief-nafez-sabih-gaza-strike.html"
+    ]
+   },
+   {
+    "url": "https://www.timesofisrael.com/liveblog_entry/latest-chief-of-hamass-military-wing-killed-in-overnight-gaza-city-strike-idf-confirms/",
+    "why": "403",
+    "pages": [
+     "articles/israel-kills-hamas-military-chief-nafez-sabih-gaza-strike.html"
+    ]
+   },
+   {
+    "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/05/ufc-saudi-arabia-results-roman-kopylov-shocks-israel-adesanya-three-days-notice/93104107007/",
+    "why": "402",
+    "pages": [
+     "articles/kopylov-beats-adesanya-ufc-saudi-arabia-riyadh.html"
+    ]
+   },
+   {
+    "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/05/roman-kopylov-ufc-saudi-arabia-post-fight-israel-adesanya-title-shot/93107077007/",
+    "why": "402",
+    "pages": [
+     "articles/kopylov-beats-adesanya-ufc-saudi-arabia-riyadh.html"
+    ]
+   },
+   {
+    "url": "https://www.reuters.com/sports/soccer/man-utd-v-coventry-delayed-after-protesters-stop-united-team-bus-training-ground-2026-12-05/",
+    "why": "401",
+    "pages": [
+     "articles/man-utd-coventry-delayed-fans-block-team-bus-carrington.html"
+    ]
+   },
+   {
+    "url": "https://english.ahram.org.eg/NewsContent/5/33/585142/Arts--Culture/Music/Egyptian-artists-rally-around-Mohamed-Mounir-amid-.aspx",
+    "why": "403",
+    "pages": [
+     "articles/mohamed-mounir-health-icu-egypt.html"
+    ]
+   },
+   {
+    "url": "https://www.reuters.com/world/us/us-army-prepares-execute-fort-hood-shooter-nidal-hasan-2026-12-05/",
+    "why": "401",
+    "pages": [
+     "articles/nidal-hasan-fort-hood-execution-firing-squad.html"
+    ]
+   },
+   {
+    "url": "https://www.usatoday.com/story/news/crime/2026/12/04/fort-hood-shooter-nidal-hasan-execution/93082245007/",
+    "why": "402",
+    "pages": [
+     "articles/nidal-hasan-fort-hood-execution-firing-squad.html"
+    ]
+   },
+   {
+    "url": "https://www.radiomirchi.com/",
+    "why": "403",
+    "pages": [
+     "articles/radio-mirchi-india-guide.html"
+    ]
+   },
+   {
+    "url": "https://www.reuters.com/sports/soccer/raphinha-scores-his-100th-barca-goal-4-1-victory-over-celta-vigo-2026-12-05/",
+    "why": "401",
+    "pages": [
+     "articles/raphinha-100th-goal-barcelona-beat-celta-vigo-4-1.html"
+    ]
+   },
+   {
+    "url": "https://www.reuters.com/world/asia-pacific/militants-attack-barricks-reko-diq-project-pakistan-take-hostages-2026-12-04/",
+    "why": "401",
+    "pages": [
+     "articles/reko-diq-mine-attack-hostages-balochistan-pakistan.html"
+    ]
+   },
+   {
+    "url": "https://www.arabnews.com/world/militants-take-hostages-in-pakistan-mining-camp-attack-3015292",
+    "why": "403",
+    "pages": [
+     "articles/reko-diq-mine-attack-hostages-balochistan-pakistan.html"
+    ]
+   },
+   {
+    "url": "https://www.theguardian.com/film",
+    "why": "403",
+    "pages": [
+     "articles/robert-pattinson-james-bond-casting-news-radio.html"
+    ]
+   },
+   {
+    "url": "https://www.reuters.com/world/china/taiwan-working-with-us-investigate-transshipment-ai-servers-china-2026-12-06/",
+    "why": "401",
+    "pages": [
+     "articles/taiwan-stocks-tumble-nvidia-chip-shipment-review.html"
+    ]
+   },
+   {
+    "url": "https://www.moneycontrol.com/news/business/markets/taiwan-stocks-tumble-5-as-nvidia-reviews-chip-shipments-14097352.html/amp",
+    "why": "403",
+    "pages": [
+     "articles/taiwan-stocks-tumble-nvidia-chip-shipment-review.html"
+    ]
+   },
+   {
+    "url": "https://www.reuters.com/sports/soccer/gabriel-equaliser-earns-arsenal-derby-draw-tottenham-2026-12-06/",
+    "why": "401",
+    "pages": [
+     "articles/tottenham-1-1-arsenal-kudus-gabriel-north-london-derby.html"
+    ]
+   },
+   {
+    "url": "https://www.reuters.com/world/us/trump-appoints-michael-waltz-white-house-press-secretary-2026-12-05/",
+    "why": "401",
+    "pages": [
+     "articles/trump-names-mike-waltz-white-house-press-secretary.html"
+    ]
+   },
+   {
+    "url": "https://www.reuters.com/legal/transactional/warren-buffett-investing-titan-who-appealed-masses-dies-96-2026-12-01/",
+    "why": "401",
+    "pages": [
+     "articles/warren-buffett-dies-96-oracle-of-omaha-berkshire-hathaway.html"
+    ]
+   },
+   {
+    "url": "https://www.reuters.com/legal/transactional/greg-abel-his-own-berkshire-following-warren-buffetts-death-2026-12-02/",
+    "why": "401",
+    "pages": [
+     "articles/warren-buffett-dies-96-oracle-of-omaha-berkshire-hathaway.html"
+    ]
+   },
+   {
+    "url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=585192",
+    "why": "403",
+    "pages": [
+     "articles/winter-storm-qasim-egypt-morocco-orange-alert.html"
+    ]
+   },
+   {
+    "url": "https://mt-shortwave.blogspot.com/2026/08/a-classic-look-at-broadcasting-from.html",
+    "why": "429",
+    "pages": [
+     "countries/angola.html"
+    ]
+   },
+   {
+    "url": "https://magic965.com/about/",
+    "why": "403",
+    "pages": [
+     "countries/aruba.html"
+    ]
+   },
+   {
+    "url": "https://www.nfsa.gov.au/stories/articles/radio-100-chapter-1-new-waves-birth-radio-australia-1923",
+    "why": "403",
+    "pages": [
+     "countries/australia.html"
+    ]
+   },
+   {
+    "url": "https://www.nfsa.gov.au/stories/articles/talkback-radio-australia",
+    "why": "403",
+    "pages": [
+     "countries/australia.html"
+    ]
+   },
+   {
+    "url": "https://radioinfo.com.au/news/celebrating-50-years-of-community-radio-in-australia/",
+    "why": "403",
+    "pages": [
+     "countries/australia.html"
+    ]
+   },
+   {
+    "url": "https://www.thefreelibrary.com/Ruling+Bahrain%27s+air+waves.-a0312983193",
+    "why": "403",
+    "pages": [
+     "countries/bahrain.html"
+    ]
+   },
+   {
+    "url": "https://www.nlb.by/en/news/the-fine-arts-reading-room-presents-/the-art-documents-room-presents-persons-dates-events/",
     "why": "UND_ERR_CONNECT_TIMEOUT",
     "pages": [
-     "countries/brazil.html"
+     "countries/belarus.html"
+    ]
+   },
+   {
+    "url": "https://ifex.org/belarus-radio-host-and-musician-aleh-khamenka-sentenced-to-3-years-in-prison/",
+    "why": "403",
+    "pages": [
+     "countries/belarus.html"
+    ]
+   },
+   {
+    "url": "https://medialandscapes.org/country/belgium/media/radio",
+    "why": "500",
+    "pages": [
+     "countries/belgium.html"
+    ]
+   },
+   {
+    "url": "https://ifex.org/es/presidente-promulga-ley-de-telecomunicaciones/",
+    "why": "403",
+    "pages": [
+     "countries/bolivia.html"
+    ]
+   },
+   {
+    "url": "https://www.bvibeacon.com/in-their-words-dwight-pickering/",
+    "why": "403",
+    "pages": [
+     "countries/british-virgin-islands.html"
+    ]
+   },
+   {
+    "url": "https://www.bvibeacon.com/ddm-releases-full-irma-report-detailing-damage-by-island/",
+    "why": "403",
+    "pages": [
+     "countries/british-virgin-islands.html"
+    ]
+   },
+   {
+    "url": "https://www.refworld.org/reference/annualreport/cpj/2005/en/56338",
+    "why": "403",
+    "pages": [
+     "countries/burundi.html"
+    ]
+   },
+   {
+    "url": "https://ifex.org/further-arrests-follow-radio-stations-closure/",
+    "why": "403",
+    "pages": [
+     "countries/chad.html"
+    ]
+   },
+   {
+    "url": "https://www.gob.cl/en/news/100-years-first-radio-broadcast-chile-interesting-facts-about-historic-moment/",
+    "why": "403",
+    "pages": [
+     "countries/chile.html"
+    ]
+   },
+   {
+    "url": "http://socialsciences.scielo.org/scielo.php?script=sci_arttext&amp;pid=S0717-71942008000100002&amp;lng=es&amp;nrm=iso&amp;tlng=en",
+    "why": "502",
+    "pages": [
+     "countries/chile.html"
+    ]
+   },
+   {
+    "url": "https://thecostaricanews.com/amando-cespedes-marin-father-of-costa-rican-radio/",
+    "why": "403",
+    "pages": [
+     "countries/costa-rica.html"
+    ]
+   },
+   {
+    "url": "https://www.academia.edu/49161368/C%C3%B4te_dIvoire",
+    "why": "403",
+    "pages": [
+     "countries/coted-ivoire.html"
+    ]
+   },
+   {
+    "url": "https://kolaking.substack.com/p/curacao-profile-2c6",
+    "why": "403",
+    "pages": [
+     "countries/curacao.html"
+    ]
+   },
+   {
+    "url": "https://ifex.org/martial-law-declared-newspapers-delayed-radio-stations-operate-as-normal/",
+    "why": "403",
+    "pages": [
+     "countries/fiji.html"
+    ]
+   },
+   {
+    "url": "https://medialandscapes.org/country/finland/media/radio",
+    "why": "500",
+    "pages": [
+     "countries/finland.html"
+    ]
+   },
+   {
+    "url": "https://1tv.ge/lang/en/news/georgian-radio-turns-100/",
+    "why": "403",
+    "pages": [
+     "countries/georgia.html"
     ]
    },
    {
@@ -81,6 +601,41 @@
     "why": "403",
     "pages": [
      "countries/germany.html"
+    ]
+   },
+   {
+    "url": "https://shs.cairn.info/journal-l-homme-2024-1-page-79?lang=en",
+    "why": "403",
+    "pages": [
+     "countries/guadeloupe.html"
+    ]
+   },
+   {
+    "url": "https://www.congress.gov/congressional-record/volume-150/issue-33/extensions-of-remarks-section/article/E367-3",
+    "why": "403",
+    "pages": [
+     "countries/guam.html"
+    ]
+   },
+   {
+    "url": "https://ifex.org/government-to-allow-private-broadcasting/",
+    "why": "403",
+    "pages": [
+     "countries/guinea.html"
+    ]
+   },
+   {
+    "url": "https://medialandscapes.org/country/honduras/media/radio",
+    "why": "500",
+    "pages": [
+     "countries/honduras.html"
+    ]
+   },
+   {
+    "url": "https://english.nmhh.hu/article/196004/Retro_Radio_neven_indulhat_majd_az_uj_orszagos_kereskedelmi_radio",
+    "why": "UND_ERR_CONNECT_TIMEOUT",
+    "pages": [
+     "countries/hungary.html"
     ]
    },
    {
@@ -98,17 +653,94 @@
     ]
    },
    {
-    "url": "https://www.confindustriaradiotv.it/wp-content/uploads/2024/09/un-secolo-di-storie.pdf",
-    "why": "UND_ERR_CONNECT_TIMEOUT",
+    "url": "https://www.zoomjapan.info/?p=9776",
+    "why": "AbortError",
     "pages": [
-     "countries/italy.html"
+     "countries/japan.html"
     ]
    },
    {
-    "url": "https://www.zoomjapan.info/?p=9776",
+    "url": "https://ifex.org/albanian-language-radio-station-broadcasts-anew-from-pristina/",
+    "why": "403",
+    "pages": [
+     "countries/kosovo.html"
+    ]
+   },
+   {
+    "url": "https://www.thenewhumanitarian.org/news/2004/11/23/un-sponsored-radio-targets-youth",
+    "why": "403",
+    "pages": [
+     "countries/kyrgyzstan.html"
+    ]
+   },
+   {
+    "url": "https://medialandscapes.org/country/latvia/media/radio",
+    "why": "500",
+    "pages": [
+     "countries/latvia.html"
+    ]
+   },
+   {
+    "url": "https://www.refworld.org/reference/annualreport/freehou/2015/en/108035?prevPage=/node/108035",
+    "why": "403",
+    "pages": [
+     "countries/lesotho.html"
+    ]
+   },
+   {
+    "url": "http://www.policy.hu/myagmar/research_paper.PDF",
     "why": "UND_ERR_CONNECT_TIMEOUT",
     "pages": [
-     "countries/japan.html"
+     "countries/mongolia.html"
+    ]
+   },
+   {
+    "url": "https://www2.irrawaddy.com/article.php?art_id=17264&amp;page=1",
+    "why": "403",
+    "pages": [
+     "countries/myanmar.html"
+    ]
+   },
+   {
+    "url": "https://teara.govt.nz/en/radio/print",
+    "why": "403",
+    "pages": [
+     "countries/new-zealand.html"
+    ]
+   },
+   {
+    "url": "https://teara.govt.nz/en/radio/page-5",
+    "why": "403",
+    "pages": [
+     "countries/new-zealand.html"
+    ]
+   },
+   {
+    "url": "https://teara.govt.nz/en/maori-radio-reo-irirangi",
+    "why": "403",
+    "pages": [
+     "countries/new-zealand.html"
+    ]
+   },
+   {
+    "url": "https://medialandscapes.org/country/norway/media/radio",
+    "why": "500",
+    "pages": [
+     "countries/norway.html"
+    ]
+   },
+   {
+    "url": "https://www.omaninfo.om/en/omanrd/10",
+    "why": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "pages": [
+     "countries/oman.html"
+    ]
+   },
+   {
+    "url": "https://medialandscapes.org/country/pakistan/media/radio",
+    "why": "500",
+    "pages": [
+     "countries/pakistan.html"
     ]
    },
    {
@@ -119,11 +751,115 @@
     ]
    },
    {
-    "url": "https://www.prlib.ru/en/events/666685",
-    "why": "429",
+    "url": "https://www.thefreelibrary.com/Speaking+radio+Skopje!-a0199070832",
+    "why": "403",
     "pages": [
-     "countries/the-russian-federation.html",
-     "countries/russia.html"
+     "countries/republic-of-north-macedonia.html"
+    ]
+   },
+   {
+    "url": "https://shs.cairn.info/journal-hermes-la-revue-2002-1-page-101?lang=en",
+    "why": "403",
+    "pages": [
+     "countries/reunion.html"
+    ]
+   },
+   {
+    "url": "http://ltnr.ca/morty/?mortyurl=https%3A%2F%2Fweb.archive.org%2Fweb%2F20100210180655%2Fhttp%3A%2F%2Fwww.idrc.ca%2Frwandagenocide%2Fev-108178-201-1-DO_TOPIC.html",
+    "why": "503",
+    "pages": [
+     "countries/rwanda.html"
+    ]
+   },
+   {
+    "url": "https://medialandscapes.org/country/serbia/media/radio",
+    "why": "500",
+    "pages": [
+     "countries/serbia.html"
+    ]
+   },
+   {
+    "url": "https://moin.govsomaliland.org/article/department-culture",
+    "why": "AbortError",
+    "pages": [
+     "countries/somalia.html"
+    ]
+   },
+   {
+    "url": "https://vukuzenzele.gov.za/month-history-14",
+    "why": "AbortError",
+    "pages": [
+     "countries/south-africa.html"
+    ]
+   },
+   {
+    "url": "https://www.enciclopedia.cat/EC-GEC-0053893",
+    "why": "403",
+    "pages": [
+     "countries/spain.html"
+    ]
+   },
+   {
+    "url": "https://www.sundayobserver.lk/2025/12/14/news-features/68104/the-centenary-of-broadcasting-in-sri-lanka-1925-2025/",
+    "why": "403",
+    "pages": [
+     "countries/sri-lanka.html"
+    ]
+   },
+   {
+    "url": "https://www.ericsson.com/en/about-us/history/changing-the-world/small-steps-great-advances/pioneering-sra",
+    "why": "403",
+    "pages": [
+     "countries/sweden.html"
+    ]
+   },
+   {
+    "url": "https://www.srgssr.ch/en/who-we-are/the-history-of-srg",
+    "why": "403",
+    "pages": [
+     "countries/switzerland.html"
+    ]
+   },
+   {
+    "url": "https://iwpr.net/global-voices/tajikistan-badakhshan-media-dire-state",
+    "why": "403",
+    "pages": [
+     "countries/tajikistan.html"
+    ]
+   },
+   {
+    "url": "https://www.caymancompass.com/2004/12/30/heaven-finds-its-place-with-sisters/",
+    "why": "403",
+    "pages": [
+     "countries/the-cayman-islands.html"
+    ]
+   },
+   {
+    "url": "https://www.thenewhumanitarian.org/report/95689/congo-community-radio-promotes-bantu-pygmy-understanding",
+    "why": "403",
+    "pages": [
+     "countries/the-congo.html"
+    ]
+   },
+   {
+    "url": "https://www.researchgate.net/publication/298724038_A_High-Intimacy_Language_in_the_Atlantic_Radio_and_Purism_in_the_Faroe_Islands",
+    "why": "403",
+    "pages": [
+     "countries/the-faroe-islands.html"
+    ]
+   },
+   {
+    "url": "https://www.article19.org/resources/niger-lift-the-ban-on-international-media-and-protect-freedom-expression/",
+    "why": "403",
+    "pages": [
+     "countries/the-niger.html"
+    ]
+   },
+   {
+    "url": "https://wiki-gateway.eudic.net/wikipedia_en/DZRH.html",
+    "why": "403",
+    "pages": [
+     "countries/the-philippines.html"
     ]
    },
    {
@@ -140,6 +876,118 @@
     "pages": [
      "countries/the-united-states-of-america.html",
      "countries/united-states.html"
+    ]
+   },
+   {
+    "url": "https://www.20-ans-resafad.net/adea/Contrib/TOGO_AWOKOU.htm",
+    "why": "503",
+    "pages": [
+     "countries/togo.html"
+    ]
+   },
+   {
+    "url": "https://www.academia.edu/32589794/Radio_in_Central_Asia",
+    "why": "403",
+    "pages": [
+     "countries/turkmenistan.html"
+    ]
+   },
+   {
+    "url": "https://acme-ug.org/2013/12/31/20-years-of-fm-radio-stations-in-uganda/",
+    "why": "UND_ERR_SOCKET",
+    "pages": [
+     "countries/uganda.html"
+    ]
+   },
+   {
+    "url": "https://acme-ug.org/2024/08/12/report-on-the-state-of-ugandas-media-landscape-2023/",
+    "why": "UND_ERR_SOCKET",
+    "pages": [
+     "countries/uganda.html"
+    ]
+   },
+   {
+    "url": "https://www.researchgate.net/publication/339181153_First_Commercial_Private_Radio_Stations_in_Ukraine_From_Experiments_to_Business",
+    "why": "403",
+    "pages": [
+     "countries/ukraine.html"
+    ]
+   },
+   {
+    "url": "https://imi.org.ua/en/news/natsrada-rosiya-pid-chas-okupatsiyi-zahopyla-ponad-570-ukrayinskyh-chastot-i68869",
+    "why": "AbortError",
+    "pages": [
+     "countries/ukraine.html"
+    ]
+   },
+   {
+    "url": "https://tcra.go.tz/news/tcra-and-six-decades-of-the-revolution-of-radio-broadcasting-communication-in-ta",
+    "why": "ETIMEDOUT",
+    "pages": [
+     "countries/united-republic-of-tanzania.html"
+    ]
+   },
+   {
+    "url": "https://ifex.org/senate-approves-community-broadcasting-bill/",
+    "why": "403",
+    "pages": [
+     "countries/uruguay.html"
+    ]
+   },
+   {
+    "url": "https://visourcearchives.com/content/2012/08/06/wsta-counts-more-62-years-good-ting/",
+    "why": "403",
+    "pages": [
+     "countries/us-virgin-islands.html"
+    ]
+   },
+   {
+    "url": "https://www.cpr.org/2018/02/01/so-many-people-depend-on-us-the-virgin-islands-rebuild/",
+    "why": "403",
+    "pages": [
+     "countries/us-virgin-islands.html"
+    ]
+   },
+   {
+    "url": "http://medxr.blogspot.com/2020/06/focus-on-radio-vanuatu.html",
+    "why": "429",
+    "pages": [
+     "countries/vanuatu.html"
+    ]
+   },
+   {
+    "url": "https://english.vov.vn/en/politics/liberation-radio-station-a-sharp-weapon-in-the-war-against-us-invaders-382805.vov",
+    "why": "403",
+    "pages": [
+     "countries/vietnam.html"
+    ]
+   },
+   {
+    "url": "https://www.heraldonline.co.zw/14-community-radio-stations-licensed/",
+    "why": "403",
+    "pages": [
+     "countries/zimbabwe.html"
+    ]
+   },
+   {
+    "url": "https://www2.irrawaddy.com/article.php?art_id=17264&page=1",
+    "why": "403",
+    "pages": [
+     "countries/myanmar.html"
+    ]
+   },
+   {
+    "url": "https://MOIN.govsomaliland.org/article/department-culture",
+    "why": "AbortError",
+    "pages": [
+     "countries/somalia.html"
+    ]
+   },
+   {
+    "url": "http://socialsciences.scielo.org/scielo.php?script=sci_arttext&pid=S0717-71942008000100002&lng=es&nrm=iso&tlng=en",
+    "why": "502",
+    "pages": [
+     "countries/chile.html"
     ]
    }
   ]
