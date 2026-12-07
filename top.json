@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T22:32:15.237Z",
+ "updated": "2026-12-07T00:08:04.821Z",
  "stations": [
   {
    "stationuuid": "d1a54d2e-623e-4970-ab11-35f7b56c5ec3",
@@ -11,29 +11,12 @@
    "bitrate": 320,
    "codec": "MP3",
    "language": "english",
-   "votes": 314813,
+   "votes": 314820,
    "homepage": "https://walmradio.com/classic",
    "url": "https://icecast.walmradio.com:8443/classic",
    "url_resolved": "https://icecast.walmradio.com:8443/classic",
-   "clickcount": 3146,
-   "clicktrend": 3146
-  },
-  {
-   "stationuuid": "595687e1-9fa0-49d7-8cb7-d6ed63f6d8b3",
-   "name": "Christmas FM Non-stop!",
-   "country": "Finland",
-   "countrycode": "FI",
-   "favicon": "https://zip.wf/chfm.jpg",
-   "tags": "advent,canti natalizi,canzoni di natale,carols,chansons de noël,christmas,christmas carols,christmas choir,christmas classics,christmas hits,christmas instrumental,christmas jazz,christmas lounge,christmas music,christmas piano,christmas pop,christmas radio,christmas rock,christmas songs,festive music,happy holidays,holiday music,holiday radio,jingle bells,joulumusiikki,jul,kerstmis,lapland,laponia,lappi,lappland,last christmas,merry christmas,musica di natale,musica natalizia,musique de noël,música navideña,natal,natale,navidad,new year,noël,pop christmas,rovaniemi,santa claus,santa radio,seasonal music,silent night,traditional christmas,villancicos,weihnachten,weihnachtslieder,weihnachtsmusik,winter holidays,winter music,xmas,xmas music,xmas songs",
-   "bitrate": 128,
-   "codec": "AAC",
-   "language": "italian",
-   "votes": 48829,
-   "homepage": "https://armisa.it/natale",
-   "url": "https://xmas-node1.zip.wf/live.aac",
-   "url_resolved": "https://xmas-node1.zip.wf/live.aac",
-   "clickcount": 2074,
-   "clicktrend": 2074
+   "clickcount": 3660,
+   "clicktrend": 3660
   },
   {
    "stationuuid": "bceb7e71-3564-4cf6-aec6-3ba8adbe7e8a",
@@ -49,8 +32,25 @@
    "homepage": "https://radiosuitenetwork.torontocast.stream/reggae-chill-cafe/",
    "url": "https://maggie.torontocast.com:2020/stream/reggaechillcafe",
    "url_resolved": "https://maggie.torontocast.com:2020/stream/reggaechillcafe",
-   "clickcount": 1736,
-   "clicktrend": 1736
+   "clickcount": 2476,
+   "clicktrend": 2476
+  },
+  {
+   "stationuuid": "595687e1-9fa0-49d7-8cb7-d6ed63f6d8b3",
+   "name": "Christmas FM Non-stop!",
+   "country": "Finland",
+   "countrycode": "FI",
+   "favicon": "https://zip.wf/chfm.jpg",
+   "tags": "advent,canti natalizi,canzoni di natale,carols,chansons de noël,christmas,christmas carols,christmas choir,christmas classics,christmas hits,christmas instrumental,christmas jazz,christmas lounge,christmas music,christmas piano,christmas pop,christmas radio,christmas rock,christmas songs,festive music,happy holidays,holiday music,holiday radio,jingle bells,joulumusiikki,jul,kerstmis,lapland,laponia,lappi,lappland,last christmas,merry christmas,musica di natale,musica natalizia,musique de noël,música navideña,natal,natale,navidad,new year,noël,pop christmas,rovaniemi,santa claus,santa radio,seasonal music,silent night,traditional christmas,villancicos,weihnachten,weihnachtslieder,weihnachtsmusik,winter holidays,winter music,xmas,xmas music,xmas songs",
+   "bitrate": 128,
+   "codec": "AAC",
+   "language": "italian",
+   "votes": 48878,
+   "homepage": "https://armisa.it/natale",
+   "url": "https://xmas-node1.zip.wf/live.aac",
+   "url_resolved": "https://xmas-node1.zip.wf/live.aac",
+   "clickcount": 2061,
+   "clicktrend": 2061
   },
   {
    "stationuuid": "d28420a4-eccf-47a2-ace1-088c7e7cb7e0",
@@ -62,12 +62,12 @@
    "bitrate": 192,
    "codec": "MP3",
    "language": "english",
-   "votes": 92827,
+   "votes": 92832,
    "homepage": "http://101smoothjazz.com/",
    "url": "http://www.101smoothjazz.com/101-smoothjazz.m3u",
    "url_resolved": "http://jking.cdnstream1.com/b22139_128mp3",
-   "clickcount": 1621,
-   "clicktrend": 1621
+   "clickcount": 2007,
+   "clicktrend": 2007
   },
   {
    "stationuuid": "b1201e74-2979-44d8-866e-02f74347a8d0",
@@ -79,12 +79,29 @@
    "bitrate": 0,
    "codec": "MP3",
    "language": "english,italian",
-   "votes": 45357,
+   "votes": 45404,
    "homepage": "https://armisa.it/",
    "url": "https://onair.armisa.it/listen/armisa/radio.mp3",
    "url_resolved": "https://onair.armisa.it/listen/armisa/radio.mp3",
-   "clickcount": 1432,
-   "clicktrend": 1432
+   "clickcount": 1424,
+   "clicktrend": 1424
+  },
+  {
+   "stationuuid": "9617a958-0601-11e8-ae97-52543be04c81",
+   "name": "Radio Paradise Main Mix (EU) 320k AAC",
+   "country": "The United States Of America",
+   "countrycode": "US",
+   "favicon": "https://radioparadise.com/apple-touch-icon.png",
+   "tags": "california,eclectic,free,internet,non-commercial,paradise,radio",
+   "bitrate": 320,
+   "codec": "AAC",
+   "language": "english",
+   "votes": 325823,
+   "homepage": "https://radioparadise.com/",
+   "url": "http://stream-uk1.radioparadise.com/aac-320",
+   "url_resolved": "http://stream-uk1.radioparadise.com/aac-320",
+   "clickcount": 1365,
+   "clicktrend": 1365
   },
   {
    "stationuuid": "bd561f63-26fa-4bd1-b986-aa5025d7870b",
@@ -100,25 +117,8 @@
    "homepage": "https://www.christmashits.net/",
    "url": "https://stream06.dotpoint.nl:8006/stream",
    "url_resolved": "https://stream06.dotpoint.nl:8006/stream",
-   "clickcount": 1359,
-   "clicktrend": 1359
-  },
-  {
-   "stationuuid": "9617a958-0601-11e8-ae97-52543be04c81",
-   "name": "Radio Paradise Main Mix (EU) 320k AAC",
-   "country": "The United States Of America",
-   "countrycode": "US",
-   "favicon": "https://radioparadise.com/apple-touch-icon.png",
-   "tags": "california,eclectic,free,internet,non-commercial,paradise,radio",
-   "bitrate": 320,
-   "codec": "AAC",
-   "language": "english",
-   "votes": 325816,
-   "homepage": "https://radioparadise.com/",
-   "url": "http://stream-uk1.radioparadise.com/aac-320",
-   "url_resolved": "http://stream-uk1.radioparadise.com/aac-320",
-   "clickcount": 1122,
-   "clicktrend": 1122
+   "clickcount": 1307,
+   "clicktrend": 1307
   },
   {
    "stationuuid": "042d3140-227c-4fac-9387-4903b692d5f2",
@@ -130,12 +130,12 @@
    "bitrate": 64,
    "codec": "AAC",
    "language": "",
-   "votes": 3399,
+   "votes": 3402,
    "homepage": "https://www.rtl.fr/",
    "url": "https://live.m6radio.quortex.io/webM89Hc99XApzgfhXNX8ASN5/grouprtl/national/short/audio-64000/index.m3u8",
    "url_resolved": "https://live.m6radio.quortex.io/webM89Hc99XApzgfhXNX8ASN5/grouprtl/national/short/audio-64000/index.m3u8",
-   "clickcount": 1012,
-   "clicktrend": 1012
+   "clickcount": 1018,
+   "clicktrend": 1018
   },
   {
    "stationuuid": "31074f8a-e6f4-11e9-a96c-52543be04c81",
@@ -147,12 +147,12 @@
    "bitrate": 192,
    "codec": "AAC",
    "language": "french",
-   "votes": 63059,
+   "votes": 63064,
    "homepage": "https://www.franceinfo.fr/",
    "url": "http://icecast.radiofrance.fr/franceinfo-hifi.aac",
    "url_resolved": "http://icecast.radiofrance.fr/franceinfo-hifi.aac",
-   "clickcount": 981,
-   "clicktrend": 981
+   "clickcount": 984,
+   "clicktrend": 984
   },
   {
    "stationuuid": "78012206-1aa1-11e9-a80b-52543be04c81",
@@ -164,12 +164,12 @@
    "bitrate": 128,
    "codec": "MP3",
    "language": "english,german",
-   "votes": 833382,
+   "votes": 833384,
    "homepage": "https://mangoradio.de/",
    "url": "https://mangoradio.stream.laut.fm/mangoradio",
    "url_resolved": "https://mangoradio.stream.laut.fm/mangoradio",
-   "clickcount": 911,
-   "clicktrend": 911
+   "clickcount": 910,
+   "clicktrend": 910
   },
   {
    "stationuuid": "b6fa9d93-97bf-48b0-8624-e8f84b817823",
@@ -181,12 +181,46 @@
    "bitrate": 192,
    "codec": "MP3",
    "language": "english,russian,ukrainian",
-   "votes": 45818,
+   "votes": 45862,
    "homepage": "https://anon.radio.fm/",
    "url": "https://icecast.anon.fm/radio",
    "url_resolved": "https://icecast.anon.fm/radio",
-   "clickcount": 865,
-   "clicktrend": 863
+   "clickcount": 890,
+   "clicktrend": 890
+  },
+  {
+   "stationuuid": "960ac54b-0601-11e8-ae97-52543be04c81",
+   "name": "Your Classical - Relax",
+   "country": "The United States Of America",
+   "countrycode": "US",
+   "favicon": "http://www.yourclassical.org/apple-touch-icon.png",
+   "tags": "classical,relax",
+   "bitrate": 128,
+   "codec": "MP3",
+   "language": "english",
+   "votes": 57193,
+   "homepage": "http://www.yourclassical.org/",
+   "url": "http://relax.stream.publicradio.org/relax.mp3",
+   "url_resolved": "http://relax.stream.publicradio.org/relax.mp3",
+   "clickcount": 786,
+   "clicktrend": 786
+  },
+  {
+   "stationuuid": "64bb1467-2585-4454-a96f-34cfbc864d41",
+   "name": "WALM 2 HD",
+   "country": "The United States Of America",
+   "countrycode": "US",
+   "favicon": "https://icecast.walmradio.com:8443/walm.jpg",
+   "tags": "choral,christian,christian music,classical music,hymns,orchestral,talk,talk radio,traditional christian",
+   "bitrate": 320,
+   "codec": "MP3",
+   "language": "english",
+   "votes": 107374,
+   "homepage": "https://walmradio.com/walm2",
+   "url": "https://icecast.walmradio.com:8443/walm2",
+   "url_resolved": "https://icecast.walmradio.com:8443/walm2",
+   "clickcount": 783,
+   "clicktrend": 783
   },
   {
    "stationuuid": "240d28b9-7858-48d2-a816-9cf8e1875fe8",
@@ -198,12 +232,12 @@
    "bitrate": 128,
    "codec": "MP3",
    "language": "german",
-   "votes": 20664,
+   "votes": 20665,
    "homepage": "https://swr3.de/",
    "url": "https://liveradio.swr.de/sw282p3/swr3/play.mp3",
    "url_resolved": "https://liveradio.swr.de/sw282p3/swr3/play.mp3",
-   "clickcount": 680,
-   "clicktrend": 680
+   "clickcount": 679,
+   "clicktrend": 679
   },
   {
    "stationuuid": "51775b57-e11a-40ef-8894-38b07d80bb73",
@@ -215,12 +249,29 @@
    "bitrate": 128,
    "codec": "MP3",
    "language": "french",
-   "votes": 1433,
+   "votes": 1435,
    "homepage": "https://www.europe1.fr/",
    "url": "https://europe1.lmn.fm/europe1.mp3",
    "url_resolved": "https://europe1.lmn.fm/europe1.mp3",
-   "clickcount": 670,
-   "clicktrend": 670
+   "clickcount": 675,
+   "clicktrend": 675
+  },
+  {
+   "stationuuid": "960cf833-0601-11e8-ae97-52543be04c81",
+   "name": "SomaFM Groove Salad (128k MP3)",
+   "country": "The United States Of America",
+   "countrycode": "US",
+   "favicon": "https://somafm.com/img3/groovesalad-400.jpg",
+   "tags": "ambient,chillout,downtempo,groove,lounge,sleep",
+   "bitrate": 128,
+   "codec": "MP3",
+   "language": "english",
+   "votes": 47966,
+   "homepage": "https://somafm.com/groovesalad/",
+   "url": "https://somafm.com/groovesalad.pls",
+   "url_resolved": "https://ice4.somafm.com/groovesalad-128-mp3",
+   "clickcount": 662,
+   "clicktrend": 662
   },
   {
    "stationuuid": "e928bf7b-7de2-4447-87ec-369d1be1b9f5",
@@ -236,8 +287,8 @@
    "homepage": "https://gaanepurane.my-free.website/",
    "url": "https://stream.zeno.fm/6n6ewddtad0uv",
    "url_resolved": "https://stream.zeno.fm/6n6ewddtad0uv",
-   "clickcount": 608,
-   "clicktrend": 608
+   "clickcount": 610,
+   "clicktrend": 610
   },
   {
    "stationuuid": "96185693-0601-11e8-ae97-52543be04c81",
@@ -253,8 +304,8 @@
    "homepage": "http://www.radio1.rai.it",
    "url": "http://icestreaming.rai.it/1.mp3",
    "url_resolved": "http://icestreaming.rai.it/1.mp3",
-   "clickcount": 602,
-   "clicktrend": 602
+   "clickcount": 609,
+   "clicktrend": 609
   },
   {
    "stationuuid": "fb1fd397-78fd-11ea-8a3b-52543be04c81",
@@ -270,8 +321,8 @@
    "homepage": "https://www.powerapp.com.tr/powerpop/",
    "url": "https://listen.powerapp.com.tr/powerpop/128/chunks.m3u8",
    "url_resolved": "https://listen.powerapp.com.tr/powerpop/128/chunks.m3u8",
-   "clickcount": 594,
-   "clicktrend": 594
+   "clickcount": 597,
+   "clicktrend": 597
   },
   {
    "stationuuid": "7dd71b85-139b-4362-81b1-4206133a517c",
@@ -287,76 +338,25 @@
    "homepage": "",
    "url": "https://azuracast.vibesounds.in:8010/radio.mp3",
    "url_resolved": "https://azuracast.vibesounds.in:8010/radio.mp3",
-   "clickcount": 584,
-   "clicktrend": 584
+   "clickcount": 586,
+   "clicktrend": 586
   },
   {
-   "stationuuid": "c4077677-dc2f-11e9-a8ba-52543be04c81",
-   "name": "Heart 80s",
-   "country": "The United Kingdom Of Great Britain And Northern Ireland",
-   "countrycode": "GB",
-   "favicon": "https://www.heart.co.uk/assets_v4r/heart/img/favicon-196x196.png",
-   "tags": "80s,national,pop,public radio,variety",
-   "bitrate": 128,
-   "codec": "MP3",
-   "language": "english",
-   "votes": 37336,
-   "homepage": "https://www.heart.co.uk/80s",
-   "url": "https://media-ssl.musicradio.com/Heart80sMP3",
-   "url_resolved": "https://media-ssl.musicradio.com/Heart80sMP3",
-   "clickcount": 579,
-   "clicktrend": 579
-  },
-  {
-   "stationuuid": "64bb1467-2585-4454-a96f-34cfbc864d41",
-   "name": "WALM 2 HD",
+   "stationuuid": "510aeeac-e7a0-41c2-aea2-e572e811ffe7",
+   "name": "Fox News Radio",
    "country": "The United States Of America",
    "countrycode": "US",
-   "favicon": "https://icecast.walmradio.com:8443/walm.jpg",
-   "tags": "choral,christian,christian music,classical music,hymns,orchestral,talk,talk radio,traditional christian",
-   "bitrate": 320,
-   "codec": "MP3",
-   "language": "english",
-   "votes": 107370,
-   "homepage": "https://walmradio.com/walm2",
-   "url": "https://icecast.walmradio.com:8443/walm2",
-   "url_resolved": "https://icecast.walmradio.com:8443/walm2",
-   "clickcount": 575,
-   "clicktrend": 575
-  },
-  {
-   "stationuuid": "1b762b21-2ec6-412a-a231-fa34a96f4f99",
-   "name": "80s80s Radio",
-   "country": "Germany",
-   "countrycode": "DE",
-   "favicon": "https://upload.80s80s.de/production/static/1697296555757/icons/icon_512.ewwAEi8A30w.png",
-   "tags": "80s,new wave,pop,rock",
-   "bitrate": 0,
-   "codec": "MP3",
-   "language": "",
-   "votes": 7574,
-   "homepage": "https://www.80s80s.de/streams/80s80s",
-   "url": "http://streams.80s80s.de/web/mp3-192/play.m3u",
-   "url_resolved": "http://regiocast.streamabc.net/regc-80s80smweb2517500-mp3-192-1672667?sABC=6o0sp43n%230%236q8s7o7o3p7411o9n0871834qs5r90so%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1796195386",
-   "clickcount": 563,
-   "clicktrend": 563
-  },
-  {
-   "stationuuid": "960ac54b-0601-11e8-ae97-52543be04c81",
-   "name": "Your Classical - Relax",
-   "country": "The United States Of America",
-   "countrycode": "US",
-   "favicon": "http://www.yourclassical.org/apple-touch-icon.png",
-   "tags": "classical,relax",
-   "bitrate": 128,
-   "codec": "MP3",
-   "language": "english",
-   "votes": 57190,
-   "homepage": "http://www.yourclassical.org/",
-   "url": "http://relax.stream.publicradio.org/relax.mp3",
-   "url_resolved": "http://relax.stream.publicradio.org/relax.mp3",
-   "clickcount": 559,
-   "clicktrend": 559
+   "favicon": "https://static.foxnews.com/radio.foxnews.com/content/uploads/2017/10/default_logo-150x150.png",
+   "tags": "news",
+   "bitrate": 64,
+   "codec": "AAC+",
+   "language": "american english",
+   "votes": 9473,
+   "homepage": "https://radio.foxnews.com/",
+   "url": "https://live.amperwave.net/direct/foxnewsradio-foxnewsradioaac-imc?source=fnr.web",
+   "url_resolved": "https://live.amperwave.net/direct/foxnewsradio-foxnewsradioaac-imc?source=fnr.web",
+   "clickcount": 585,
+   "clicktrend": 585
   },
   {
    "stationuuid": "12e68964-5928-4623-b82e-4bf9a4963780",
@@ -368,46 +368,46 @@
    "bitrate": 128,
    "codec": "MP3",
    "language": "french",
-   "votes": 7087,
+   "votes": 7089,
    "homepage": "https://rmc.bfmtv.com/",
    "url": "https://audio.bfmtv.com/rmcradio_128.mp3?aw_0_1st.playerId=RMC_audio_web&aggregator=RMC_audio_web",
    "url_resolved": "https://audio.bfmtv.com/rmcradio_128.mp3?aw_0_1st.playerId=RMC_audio_web&aggregator=RMC_audio_web",
-   "clickcount": 553,
-   "clicktrend": 553
+   "clickcount": 574,
+   "clicktrend": 574
   },
   {
-   "stationuuid": "d39ab442-6c34-4097-afd0-e298ac21e50c",
-   "name": "Nostalgie HQ",
-   "country": "France",
-   "countrycode": "FR",
-   "favicon": "https://img.nrj.fr/J6jlakQsQ2siRzCzCI_2IDCQj1E=/80x80/https%3A%2F%2Fplayers.nrjaudio.fm%2Flive-metadata%2Fplayer%2Fimg%2Fplayer-files%2Fnosta%2Flogos%2F640x640%2FP_Nostalgie_Premium_Logo_2023.png",
-   "tags": "",
-   "bitrate": 320,
-   "codec": "AAC",
-   "language": "",
-   "votes": 952,
-   "homepage": "https://www.nostalgie.fr/",
-   "url": "https://streaming.nrjaudio.fm/oua8a3w2dqao?origine=playernostalgie&aw_0_req.userConsentV2=&aw_0_1st.station=",
-   "url_resolved": "https://streaming.nrjaudio.fm/oua8a3w2dqao?origine=playernostalgie&aw_0_req.userConsentV2=&aw_0_1st.station=",
-   "clickcount": 527,
-   "clicktrend": 527
-  },
-  {
-   "stationuuid": "1ca0c477-cdb5-4e7e-a6b2-db854e6b311d",
-   "name": "DamarTurk FM",
-   "country": "Türkiye",
-   "countrycode": "TR",
-   "favicon": "https://www.damarturkfm.com/favicon.ico",
-   "tags": "",
+   "stationuuid": "c4077677-dc2f-11e9-a8ba-52543be04c81",
+   "name": "Heart 80s",
+   "country": "The United Kingdom Of Great Britain And Northern Ireland",
+   "countrycode": "GB",
+   "favicon": "https://www.heart.co.uk/assets_v4r/heart/img/favicon-196x196.png",
+   "tags": "80s,national,pop,public radio,variety",
    "bitrate": 128,
    "codec": "MP3",
+   "language": "english",
+   "votes": 37337,
+   "homepage": "https://www.heart.co.uk/80s",
+   "url": "https://media-ssl.musicradio.com/Heart80sMP3",
+   "url_resolved": "https://media-ssl.musicradio.com/Heart80sMP3",
+   "clickcount": 573,
+   "clicktrend": 573
+  },
+  {
+   "stationuuid": "1b762b21-2ec6-412a-a231-fa34a96f4f99",
+   "name": "80s80s Radio",
+   "country": "Germany",
+   "countrycode": "DE",
+   "favicon": "https://upload.80s80s.de/production/static/1697296555757/icons/icon_512.ewwAEi8A30w.png",
+   "tags": "80s,new wave,pop,rock",
+   "bitrate": 0,
+   "codec": "MP3",
    "language": "",
-   "votes": 5450,
-   "homepage": "https://www.damarturkfm.com/",
-   "url": "https://live.radyositesihazir.com:10997/stream?type=http&nocache=99881",
-   "url_resolved": "https://live.radyositesihazir.com:10997/stream?type=http&nocache=99881",
-   "clickcount": 518,
-   "clicktrend": 518
+   "votes": 7576,
+   "homepage": "https://www.80s80s.de/streams/80s80s",
+   "url": "http://streams.80s80s.de/web/mp3-192/play.m3u",
+   "url_resolved": "http://regiocast.streamabc.net/regc-80s80smweb2517500-mp3-192-1672667?sABC=6o0sp43n%230%236q8s7o7o3p7411o9n0871834qs5r90so%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1796195386",
+   "clickcount": 566,
+   "clicktrend": 566
   }
  ]
 }
