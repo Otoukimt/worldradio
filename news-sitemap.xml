@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://worldliveradio.com/articles/sam-altman-eve-of-the-singularity-openai.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LiveRadio</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T09:20:00.000Z</news:publication_date>
+      <news:title>Sam Altman Says Humanity Is “on the Eve of the Singularity” as AI Nears Self-Improvement</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://worldliveradio.com/articles/ef3-tornado-siloam-springs-arkansas-36-injured-state-of-emergency.html</loc>
     <news:news>
       <news:publication>
@@ -394,28 +405,6 @@
       </news:publication>
       <news:publication_date>2026-12-05T09:40:00.000Z</news:publication_date>
       <news:title>Houthi Missile and Drone Intercepted Over Riyadh as Farasan Port Pier Is Hit</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldliveradio.com/articles/trump-names-mike-waltz-white-house-press-secretary.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LiveRadio</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T08:44:35.000Z</news:publication_date>
-      <news:title>Trump Names Mike Waltz as White House Press Secretary — Starting January 1</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldliveradio.com/articles/judd-trump-beats-ronnie-osullivan-uk-championship-2026.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LiveRadio</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T08:22:14.000Z</news:publication_date>
-      <news:title>Judd Trump Beats Ronnie O'Sullivan 6-4 to Reach UK Championship Semi-Finals</news:title>
     </news:news>
   </url>
 </urlset>
