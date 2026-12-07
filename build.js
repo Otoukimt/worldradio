@@ -843,6 +843,10 @@ async function writeStationPages(root) {
     const tpl = fs.readFileSync(path.join(root, 'station-template.html'), 'utf8');
     const dir = path.join(root, 'stations');
     if (!fs.existsSync(dir)) fs.mkdirSync(dir);
+    /* المحطات المميّزة (site.json) لا تُقطع أبداً بسقف الدولة: راديو أطبير مثلاً
+       كان ترتيبه 43 في المغرب فسقط تحت سقف 40 وحُذفت صفحته في آخر توليد. */
+    let FEATURED = new Set();
+    try { const sj = JSON.parse(fs.readFileSync(path.join(root, 'site.json'), 'utf8')); (sj.featured || []).forEach(n => FEATURED.add(n)); } catch (e) {}
     const chart = cleanPool(chartData, bu, bh).slice(0, 500);
     /* توسيع التغطية (رشيد 2026-12-04): من كل دولة 10-20 محطة مختارة، والدول الغنية
        بالمحطات أكثر — حتى 120. تُجلب قوائم الدول بستة عمال متوازية */
@@ -856,7 +860,11 @@ async function writeStationPages(root) {
         if (!d || !d.length) continue;
         const cl = cleanPool(d, bu, bh);
         const cap = cl.length >= 130 ? 120 : cl.length >= 60 ? 40 : cl.length >= 30 ? 24 : 20;
-        if (cl.length) perCountry.set(cc, cl.slice(0, cap));
+        if (cl.length) {
+          const kept = cl.slice(0, cap);
+          if (cc === 'MA') for (const s of cl.slice(cap)) if (FEATURED.has(s.name)) kept.push(s);
+          perCountry.set(cc, kept);
+        }
       }
     }
     await Promise.all([cworker(), cworker(), cworker(), cworker(), cworker(), cworker()]);
