@@ -15,7 +15,7 @@
     "en": "Germany",
     "ar": "ألمانيا",
     "date": "2026-11-11",
-    "n": 6064,
+    "n": 6066,
     "descEn": "German radio is the only major broadcasting system in the world designed, quite deliberately, to be hard to control. To understand why, you have to st",
     "descAr": "الإذاعة الألمانية هي النظام الإذاعي الكبير الوحيد في العالم الذي صُمّم عمداً ليكون صعب السيطرة. ولفهم السبب يجب أن نبدأ من عليّة في برلين ومن جهاز است"
   },
@@ -65,7 +65,7 @@
     "en": "The United Kingdom Of Great Britain And Northern Ireland",
     "ar": "المملكة المتحدة",
     "date": "2026-11-11",
-    "n": 1834,
+    "n": 1835,
     "descEn": "Britain gave the world a model of public broadcasting, and then watched a group of pirates on ships in the North Sea force that model to change. Both ",
     "descAr": "قدّمت بريطانيا للعالم نموذج البثّ العمومي، ثم شاهدت مجموعة من القراصنة على سفن في بحر الشمال يجبرون هذا النموذج على التغيّر. ونصفا القصة يفسّران التنو"
   },
@@ -95,7 +95,7 @@
     "en": "The Russian Federation",
     "ar": "روسيا",
     "date": "2026-11-11",
-    "n": 1640,
+    "n": 1641,
     "descEn": "Few countries have asked as much of radio as Russia. It had to reach villages across eleven time zones, speak to dozens of nations in their own langua",
     "descAr": "قلّما طلب بلد من الراديو ما طلبته روسيا. فقد كان عليه أن يصل إلى قرى موزّعة على إحدى عشرة منطقة زمنية، وأن يخاطب عشرات الشعوب بلغاتها، وأن يحمل صوت ال"
   },
@@ -105,7 +105,7 @@
     "en": "Italy",
     "ar": "إيطاليا",
     "date": "2026-11-11",
-    "n": 1610,
+    "n": 1611,
     "descEn": "Italy has one of the most crowded radio dials in Europe, and the reason is a court ruling and a generation of young people with transmitters in their ",
     "descAr": "تملك إيطاليا واحداً من أكثر المؤشرات الإذاعية ازدحاماً في أوروبا، والسبب حكم قضائي وجيل من الشباب وضعوا مرسلات في مرائبهم. وما زالت تلك الطاقة تحدّد ش"
   },
@@ -480,6 +480,16 @@
     "descAr": "شكّلت ثلاثة عناصر مشهد الإذاعة في إسرائيل لعقود طويلة: هيئة رسمية ورثتها الدولة عن الانتداب البريطاني، ومحطة يديرها الجيش ويعمل فيها جنود، وسفن قرصنة "
   },
   {
+    "cc": "DO",
+    "slug": "the-dominican-republic",
+    "en": "The Dominican Republic",
+    "ar": "الدومينيكان",
+    "date": "2026-12-04",
+    "n": 154,
+    "descEn": "Dominican radio is loud, argumentative and woven into daily life, from morning talk shows that grill ministers to all-night merengue and bachata stati",
+    "descAr": "الراديو في جمهورية الدومينيكان صاخب ومشاكس وحاضر في كل تفاصيل الحياة اليومية، من برامج الصباح التي تستجوب الوزراء إلى محطات الميرينغي والباتشاتا التي "
+  },
+  {
     "cc": "LV",
     "slug": "latvia",
     "en": "Latvia",
@@ -498,16 +508,6 @@
     "n": 154,
     "descEn": "Radio reaches homes in Nepal that no other medium can. In a mountainous country of many languages and historically low literacy, radio became the main",
     "descAr": "تصل الإذاعة في نيبال إلى بيوت لا يصلها أي وسيط آخر. ففي بلد جبلي تتعدد لغاته وعانى طويلاً من ارتفاع الأمية، أصبح جهاز الراديو المصدر الأول للأخبار وال"
-  },
-  {
-    "cc": "DO",
-    "slug": "the-dominican-republic",
-    "en": "The Dominican Republic",
-    "ar": "الدومينيكان",
-    "date": "2026-12-04",
-    "n": 153,
-    "descEn": "Dominican radio is loud, argumentative and woven into daily life, from morning talk shows that grill ministers to all-night merengue and bachata stati",
-    "descAr": "الراديو في جمهورية الدومينيكان صاخب ومشاكس وحاضر في كل تفاصيل الحياة اليومية، من برامج الصباح التي تستجوب الوزراء إلى محطات الميرينغي والباتشاتا التي "
   },
   {
     "cc": "BO",
@@ -1390,16 +1390,6 @@
     "descAr": "بالنسبة إلى مستمعي اليمن، ما زال إذاعة اليمن مباشر يعني صوتين قديمين — إذاعة صنعاء في الشمال وإذاعة عدن في الجنوب — ومن يريد الاستماع إلى إذاعات اليمن"
   },
   {
-    "cc": "OM",
-    "slug": "oman",
-    "en": "Oman",
-    "ar": "عُمان",
-    "date": "2026-12-04",
-    "n": 14,
-    "descEn": "Oman radio live is only a little over fifty years old, which makes it one of the youngest national radio stories in the Arab world. Before 1970 Oman h",
-    "descAr": "إذاعة عمان مباشر قصة حديثة نسبياً، فهي لا تتجاوز خمسين عاماً بقليل، ما يجعلها من أصغر قصص الإذاعة الوطنية في العالم العربي. فقبل عام 1970 لم تكن في عم"
-  },
-  {
     "cc": "DM",
     "slug": "dominica",
     "en": "Dominica",
@@ -1408,6 +1398,16 @@
     "n": 14,
     "descEn": "Dominica is a small Eastern Caribbean island of about 65,000 people, and for most of its modern history radio has been the medium that holds it togeth",
     "descAr": "دومينيكا جزيرة صغيرة يسكنها نحو 65 ألف نسمة في شرق الكاريبي، وكان الراديو طوال تاريخها الحديث الوسيلة التي تجمع شملها. الطرق الجبلية بطيئة والقرى متنا"
+  },
+  {
+    "cc": "OM",
+    "slug": "oman",
+    "en": "Oman",
+    "ar": "عُمان",
+    "date": "2026-12-04",
+    "n": 14,
+    "descEn": "Oman radio live is only a little over fifty years old, which makes it one of the youngest national radio stories in the Arab world. Before 1970 Oman h",
+    "descAr": "إذاعة عمان مباشر قصة حديثة نسبياً، فهي لا تتجاوز خمسين عاماً بقليل، ما يجعلها من أصغر قصص الإذاعة الوطنية في العالم العربي. فقبل عام 1970 لم تكن في عم"
   },
   {
     "cc": "AM",
@@ -1560,16 +1560,6 @@
     "descAr": "من يبحث عن إذاعة جزر البهاما مباشر أو يريد الاستماع إلى إذاعات جزر البهاما أونلاين يجد اليوم موجة مزدحمة بالمحطات، لكنّ الوضع لم يكن كذلك دائماً؛ فأكث"
   },
   {
-    "cc": "KH",
-    "slug": "cambodia",
-    "en": "Cambodia",
-    "ar": "كمبوديا",
-    "date": "2026-12-04",
-    "n": 9,
-    "descEn": "To listen to Cambodian radio online today is to hear a dial built out of a hard history. The state broadcaster, National Radio of Cambodia (RNK), stil",
-    "descAr": "من يبحث عن إذاعة كمبوديا مباشر اليوم سيجد موجاتٍ صنعتها عقود صعبة من تاريخ البلاد. فالإذاعة الوطنية الكمبودية (RNK) ما زالت تبثّ بإشارة قوية على الموج"
-  },
-  {
     "cc": "BQ",
     "slug": "bonaire",
     "en": "Bonaire",
@@ -1588,6 +1578,16 @@
     "n": 9,
     "descEn": "Bermuda has about 60,000 residents, yet its radio dial has carried local news, phone-ins, cricket, church services and hurricane warnings for over sev",
     "descAr": "يبلغ عدد سكان برمودا نحو 60 ألف نسمة فقط، ومع ذلك تحمل موجاتها منذ أكثر من سبعين عاما الأخبار المحلية وبرامج الاتصالات الهاتفية والكريكت والبرامج الدي"
+  },
+  {
+    "cc": "KH",
+    "slug": "cambodia",
+    "en": "Cambodia",
+    "ar": "كمبوديا",
+    "date": "2026-12-04",
+    "n": 9,
+    "descEn": "To listen to Cambodian radio online today is to hear a dial built out of a hard history. The state broadcaster, National Radio of Cambodia (RNK), stil",
+    "descAr": "من يبحث عن إذاعة كمبوديا مباشر اليوم سيجد موجاتٍ صنعتها عقود صعبة من تاريخ البلاد. فالإذاعة الوطنية الكمبودية (RNK) ما زالت تبثّ بإشارة قوية على الموج"
   },
   {
     "cc": "AQ",
@@ -1670,16 +1670,6 @@
     "descAr": "لأخبار الجزر وأغانيها وتحذيرات الأعاصير في سانت توماس وسانت كروا وسانت جون، يعتمد السكان على إذاعة جزر العذراء الأمريكية مباشر ، ويمكن لأبناء الجزر في"
   },
   {
-    "cc": "MM",
-    "slug": "myanmar",
-    "en": "Myanmar",
-    "ar": "ميانمار",
-    "date": "2026-12-04",
-    "n": 7,
-    "descEn": "Radio has spent most of its life in Myanmar under state control, and that history explains the listening habits you still see today. Battery-powered s",
-    "descAr": "قضت الإذاعة في ميانمار معظم عمرها تحت سيطرة الدولة، وهذا التاريخ يفسّر عادات الاستماع حتى اليوم. فأجهزة الراديو الصغيرة التي تعمل بالبطاريات تصل إلى ق"
-  },
-  {
     "cc": "GN",
     "slug": "guinea",
     "en": "Guinea",
@@ -1688,6 +1678,16 @@
     "n": 7,
     "descEn": "Radio is the only medium that reaches all of Guinea. Television barely gets beyond the big towns and newspapers rarely leave Conakry, so most Guineans",
     "descAr": "الراديو هو الوسيلة الوحيدة التي تصل إلى غينيا كلها. فالتلفزيون بالكاد يتجاوز المدن الكبيرة، والصحف نادراً ما تغادر كوناكري، ولذلك ما زال معظم الغينيين"
+  },
+  {
+    "cc": "MM",
+    "slug": "myanmar",
+    "en": "Myanmar",
+    "ar": "ميانمار",
+    "date": "2026-12-04",
+    "n": 7,
+    "descEn": "Radio has spent most of its life in Myanmar under state control, and that history explains the listening habits you still see today. Battery-powered s",
+    "descAr": "قضت الإذاعة في ميانمار معظم عمرها تحت سيطرة الدولة، وهذا التاريخ يفسّر عادات الاستماع حتى اليوم. فأجهزة الراديو الصغيرة التي تعمل بالبطاريات تصل إلى ق"
   },
   {
     "cc": "GI",
@@ -1780,16 +1780,6 @@
     "descAr": "جزيرة مان صغيرة بعدد سكانها الذي لا يتجاوز تسعين ألف نسمة، لكن مكانها في تاريخ الإذاعة البريطانية أكبر من حجمها بكثير. من يبحث عن إذاعة جزيرة مان مباش"
   },
   {
-    "cc": "NC",
-    "slug": "new-caledonia",
-    "en": "New Caledonia",
-    "ar": "New Caledonia",
-    "date": "2026-12-04",
-    "n": 5,
-    "descEn": "To listen to New Caledonian radio online is to hear a Pacific territory argue about its future. Anyone searching for New Caledonia radio live finds a ",
-    "descAr": "من يبحث عن إذاعة كاليدونيا الجديدة مباشر يجد اليوم موجة قصيرة لكنها حادة الانقسام، تختصر نقاش الإقليم كله حول مستقبله. فحين تقرر الاستماع إلى إذاعات ك"
-  },
-  {
     "cc": "KM",
     "slug": "the-comoros",
     "en": "The Comoros",
@@ -1798,6 +1788,16 @@
     "n": 5,
     "descEn": "Radio in the Comoros has always had geography working against it. The country is three separate islands in the Indian Ocean — Grande Comore, Anjouan a",
     "descAr": "واجهت الإذاعة في جزر القمر منذ بدايتها مشكلة جغرافية بسيطة: فالبلد ثلاث جزر منفصلة في المحيط الهندي — القمر الكبرى وأنجوان وموهيلي — وكان التحدي الأصع"
+  },
+  {
+    "cc": "NC",
+    "slug": "new-caledonia",
+    "en": "New Caledonia",
+    "ar": "New Caledonia",
+    "date": "2026-12-04",
+    "n": 5,
+    "descEn": "To listen to New Caledonian radio online is to hear a Pacific territory argue about its future. Anyone searching for New Caledonia radio live finds a ",
+    "descAr": "من يبحث عن إذاعة كاليدونيا الجديدة مباشر يجد اليوم موجة قصيرة لكنها حادة الانقسام، تختصر نقاش الإقليم كله حول مستقبله. فحين تقرر الاستماع إلى إذاعات ك"
   },
   {
     "cc": "CG",
