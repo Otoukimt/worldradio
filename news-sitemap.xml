@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://worldliveradio.com/articles/us-senate-clears-trump-saudi-nuclear-deal-50-49.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>LiveRadio</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T06:17:44.000Z</news:publication_date>
+      <news:title>Senate Clears Trump's Saudi Nuclear Deal by One Vote, 50-49</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://worldliveradio.com/articles/amy-klobuchar-farewell-senate-speech-minnesota-governor.html</loc>
     <news:news>
       <news:publication>
@@ -240,17 +251,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T06:29:11.000Z</news:publication_date>
       <news:title>China Tested a Space Weapon That Intercepted a Missile, Top US Admiral Says</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://worldliveradio.com/articles/taiwan-stocks-tumble-nvidia-chip-shipment-review.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>LiveRadio</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T06:15:26.000Z</news:publication_date>
-      <news:title>Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments in Transshipment Probe</news:title>
     </news:news>
   </url>
 </urlset>

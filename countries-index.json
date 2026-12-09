@@ -5,7 +5,7 @@
     "en": "The United States Of America",
     "ar": "الولايات المتحدة",
     "date": "2026-11-11",
-    "n": 11560,
+    "n": 11561,
     "descEn": "American radio began as a hobby in a garage and became the most commercial broadcasting system on earth. It never had a national public broadcaster fu",
     "descAr": "بدأ الراديو الأمريكي هوايةً في مرآب، وصار أكثر أنظمة البثّ تجارية في العالم. لم تكن له قطّ هيئة عمومية وطنية تموّلها الرسوم؛ كان له سوق، وهذه السوق اخ"
   },
@@ -65,7 +65,7 @@
     "en": "The United Kingdom Of Great Britain And Northern Ireland",
     "ar": "المملكة المتحدة",
     "date": "2026-11-11",
-    "n": 1837,
+    "n": 1838,
     "descEn": "Britain gave the world a model of public broadcasting, and then watched a group of pirates on ships in the North Sea force that model to change. Both ",
     "descAr": "قدّمت بريطانيا للعالم نموذج البثّ العمومي، ثم شاهدت مجموعة من القراصنة على سفن في بحر الشمال يجبرون هذا النموذج على التغيّر. ونصفا القصة يفسّران التنو"
   },
@@ -95,7 +95,7 @@
     "en": "The Russian Federation",
     "ar": "روسيا",
     "date": "2026-11-11",
-    "n": 1641,
+    "n": 1642,
     "descEn": "Few countries have asked as much of radio as Russia. It had to reach villages across eleven time zones, speak to dozens of nations in their own langua",
     "descAr": "قلّما طلب بلد من الراديو ما طلبته روسيا. فقد كان عليه أن يصل إلى قرى موزّعة على إحدى عشرة منطقة زمنية، وأن يخاطب عشرات الشعوب بلغاتها، وأن يحمل صوت ال"
   },
@@ -125,7 +125,7 @@
     "en": "Canada",
     "ar": "كندا",
     "date": "2026-11-11",
-    "n": 1568,
+    "n": 1571,
     "descEn": "Canada has a strong claim to one of the very first scheduled radio broadcasts in the world, and it built a radio system shaped by two languages and a ",
     "descAr": "لكندا ادّعاء قوي بأنها قدّمت واحداً من أول البرامج الإذاعية المجدولة في العالم، وقد بنت نظاماً إذاعياً شكّلته لغتان وجار قوي. والأمران معاً يفسّران ما"
   },
@@ -1370,16 +1370,6 @@
     "descAr": "تصل إذاعة موزمبيق مباشر إلى المستمعين من نهر روفوما شمالاً حتى مابوتو جنوباً، وأصبح الاستماع إلى إذاعات موزمبيق أونلاين أسهل وسيلة للجالية الموزمبيقية"
   },
   {
-    "cc": "MC",
-    "slug": "monaco",
-    "en": "Monaco",
-    "ar": "Monaco",
-    "date": "2026-12-04",
-    "n": 14,
-    "descEn": "Monaco covers barely two square kilometres, yet its voice has carried far beyond the Riviera for more than eighty years. To listen to Monegasque radio",
-    "descAr": "لا تتجاوز مساحة موناكو كيلومترين مربعين، لكن صوتها على الموجات تجاوز الريفييرا الفرنسية منذ أكثر من ثمانين عاماً. فمن يريد الاستماع إلى إذاعات موناكو "
-  },
-  {
     "cc": "YE",
     "slug": "yemen",
     "en": "Yemen",
@@ -1388,6 +1378,16 @@
     "n": 14,
     "descEn": "For listeners in Yemen, Yemen radio live still means two old voices — Sana'a Radio in the north and Aden Radio in the south — and to listen to Yemeni ",
     "descAr": "بالنسبة إلى مستمعي اليمن، ما زال إذاعة اليمن مباشر يعني صوتين قديمين — إذاعة صنعاء في الشمال وإذاعة عدن في الجنوب — ومن يريد الاستماع إلى إذاعات اليمن"
+  },
+  {
+    "cc": "MC",
+    "slug": "monaco",
+    "en": "Monaco",
+    "ar": "Monaco",
+    "date": "2026-12-04",
+    "n": 14,
+    "descEn": "Monaco covers barely two square kilometres, yet its voice has carried far beyond the Riviera for more than eighty years. To listen to Monegasque radio",
+    "descAr": "لا تتجاوز مساحة موناكو كيلومترين مربعين، لكن صوتها على الموجات تجاوز الريفييرا الفرنسية منذ أكثر من ثمانين عاماً. فمن يريد الاستماع إلى إذاعات موناكو "
   },
   {
     "cc": "DM",
@@ -1610,16 +1610,6 @@
     "descAr": "لا مدن في القارة القطبية الجنوبية ولا محطات تجارية، وعدد من يقضون الشتاء فيها لا يتجاوز ألف شخص تقريباً، لكن تاريخها الإذاعي يمتد من شفرة مورس تُبث من"
   },
   {
-    "cc": "AD",
-    "slug": "andorra",
-    "en": "Andorra",
-    "ar": "أندورا",
-    "date": "2026-12-04",
-    "n": 8,
-    "descEn": "For a country of fewer than 80,000 people, Andorra once had one of the loudest voices in European radio. Today you can hear Andorra radio live from th",
-    "descAr": "رغم أن عدد سكان أندورا لا يتجاوز ثمانين ألف نسمة، فقد كان لهذا البلد الصغير في يوم من الأيام أحد أقوى الأصوات الإذاعية في أوروبا. واليوم يمكنك سماع إذ"
-  },
-  {
     "cc": "LR",
     "slug": "liberia",
     "en": "Liberia",
@@ -1648,6 +1638,16 @@
     "n": 8,
     "descEn": "Radio in Botswana started with a government transmitter in Mafikeng and a station that took the country's name on independence night in 1966. The choi",
     "descAr": "بدأت الإذاعة في بوتسوانا من جهاز إرسال حكومي في مافيكينغ، ومن محطة حملت اسم البلاد ليلة الاستقلال عام 1966. والخيارات اليوم محدودة لكنها واضحة: قناتان"
+  },
+  {
+    "cc": "AD",
+    "slug": "andorra",
+    "en": "Andorra",
+    "ar": "أندورا",
+    "date": "2026-12-04",
+    "n": 8,
+    "descEn": "For a country of fewer than 80,000 people, Andorra once had one of the loudest voices in European radio. Today you can hear Andorra radio live from th",
+    "descAr": "رغم أن عدد سكان أندورا لا يتجاوز ثمانين ألف نسمة، فقد كان لهذا البلد الصغير في يوم من الأيام أحد أقوى الأصوات الإذاعية في أوروبا. واليوم يمكنك سماع إذ"
   },
   {
     "cc": "PS",
@@ -1720,16 +1720,6 @@
     "descAr": "في بوروندي، الإذاعة هي الوسيلة التي تصل إلى الناس فعلاً. فقد أظهر استطلاع أجرته شركة IMMAR سنة 2014 أن الراديو كان مصدر الأخبار الرئيسي لما لا يقل عن "
   },
   {
-    "cc": "SC",
-    "slug": "seychelles",
-    "en": "Seychelles",
-    "ar": "Seychelles",
-    "date": "2026-12-04",
-    "n": 6,
-    "descEn": "Seychelles has one of the smallest radio markets in the world: about 98,000 people, served by just four stations: two run by the public Seychelles Bro",
-    "descAr": "تُعد سيشل من أصغر أسواق الإذاعة في العالم. فهذا الأرخبيل الذي لا يتجاوز عدد سكانه 98 ألف نسمة تخدمه أربع محطات فقط: اثنتان تديرهما هيئة إذاعة سيشل الع"
-  },
-  {
     "cc": "GL",
     "slug": "greenland",
     "en": "Greenland",
@@ -1738,6 +1728,16 @@
     "n": 6,
     "descEn": "Greenland is the world's largest island, with about 56,000 people spread across an area of more than two million square kilometres. No other country a",
     "descAr": "غرينلاند أكبر جزيرة في العالم، يعيش فيها نحو 56 ألف نسمة موزعين على مساحة تتجاوز مليوني كيلومتر مربع. ولا يوجد بلد يعتمد على الإذاعة كما تعتمد عليها غ"
+  },
+  {
+    "cc": "SC",
+    "slug": "seychelles",
+    "en": "Seychelles",
+    "ar": "Seychelles",
+    "date": "2026-12-04",
+    "n": 6,
+    "descEn": "Seychelles has one of the smallest radio markets in the world: about 98,000 people, served by just four stations: two run by the public Seychelles Bro",
+    "descAr": "تُعد سيشل من أصغر أسواق الإذاعة في العالم. فهذا الأرخبيل الذي لا يتجاوز عدد سكانه 98 ألف نسمة تخدمه أربع محطات فقط: اثنتان تديرهما هيئة إذاعة سيشل الع"
   },
   {
     "cc": "IM",
@@ -1820,14 +1820,14 @@
     "descAr": "وصلت الإذاعة إلى طاجيكستان مبكراً، وكان عليها أن تعمل في ظروف صعبة. فالعاصمة تقع في وادٍ تحيط به الجبال، وأغلب أراضي البلاد جبلية، وكثير من القرى تبعد"
   },
   {
-    "cc": "BZ",
-    "slug": "belize",
-    "en": "Belize",
-    "ar": "Belize",
+    "cc": "TM",
+    "slug": "turkmenistan",
+    "en": "Turkmenistan",
+    "ar": "تركمانستان",
     "date": "2026-12-04",
     "n": 4,
-    "descEn": "For most of the twentieth century, Belize had one radio station, and everybody listened to it. That monopoly ended only in 1989. Today you can hear Be",
-    "descAr": "طوال معظم القرن العشرين لم يكن في بليز سوى محطة إذاعية واحدة يستمع إليها الجميع، ولم ينكسر هذا الاحتكار إلا عام 1989، وبعدها امتلأ مؤشر الراديو بسرعة."
+    "descEn": "Radio in Turkmenistan means four national channels, all owned by the state and all broadcasting in Turkmen. If you want Turkmenistan radio live , the ",
+    "descAr": "الإذاعة في تركمانستان تعني أربع قنوات وطنية فقط، تملكها الدولة كلها وتبث جميعها باللغة التركمانية. فمن يبحث عن إذاعة تركمانستان مباشر سيختار بين «وطن»"
   },
   {
     "cc": "AG",
@@ -1838,6 +1838,16 @@
     "n": 4,
     "descEn": "For two small islands with barely 100,000 people, Antigua and Barbuda have a crowded, argumentative radio dial: the state broadcaster ABS, the Bird fa",
     "descAr": "رغم أن أنتيغوا وبربودا بلد صغير لا يتجاوز سكانه مئة ألف نسمة، فإن موجاته الإذاعية مزدحمة وصاخبة بالنقاش. يمكن اليوم سماع إذاعة أنتيغوا وبربودا مباشر ع"
+  },
+  {
+    "cc": "BZ",
+    "slug": "belize",
+    "en": "Belize",
+    "ar": "Belize",
+    "date": "2026-12-04",
+    "n": 4,
+    "descEn": "For most of the twentieth century, Belize had one radio station, and everybody listened to it. That monopoly ended only in 1989. Today you can hear Be",
+    "descAr": "طوال معظم القرن العشرين لم يكن في بليز سوى محطة إذاعية واحدة يستمع إليها الجميع، ولم ينكسر هذا الاحتكار إلا عام 1989، وبعدها امتلأ مؤشر الراديو بسرعة."
   },
   {
     "cc": "SM",
@@ -1920,16 +1930,6 @@
     "descAr": "تُعدّ الإذاعة الوسيلة التي تصل إلى كل بيت تقريباً في بوركينا فاسو، والمشهد لا يقتصر على الشبكة الرسمية. فإلى جانب «راديو بوركينا»، المحطة الوطنية التا"
   },
   {
-    "cc": "TM",
-    "slug": "turkmenistan",
-    "en": "Turkmenistan",
-    "ar": "تركمانستان",
-    "date": "2026-12-04",
-    "n": 3,
-    "descEn": "Radio in Turkmenistan means four national channels, all owned by the state and all broadcasting in Turkmen. If you want Turkmenistan radio live , the ",
-    "descAr": "الإذاعة في تركمانستان تعني أربع قنوات وطنية فقط، تملكها الدولة كلها وتبث جميعها باللغة التركمانية. فمن يبحث عن إذاعة تركمانستان مباشر سيختار بين «وطن»"
-  },
-  {
     "cc": "AI",
     "slug": "anguilla",
     "en": "Anguilla",
@@ -1938,16 +1938,6 @@
     "n": 3,
     "descEn": "For an island of 15,000 people, Anguilla's radio history is out of proportion to its size. Anyone searching for Anguilla radio live finds a government",
     "descAr": "لا يتجاوز عدد سكان أنغويلا 15 ألف نسمة، لكن تاريخها الإذاعي أكبر بكثير من حجمها. فمن يبحث اليوم عن إذاعة أنغويلا مباشر سيجد محطة حكومية وُلدت على متن "
-  },
-  {
-    "cc": "KN",
-    "slug": "saint-kitts-and-nevis",
-    "en": "Saint Kitts And Nevis",
-    "ar": "Saint Kitts And Nevis",
-    "date": "2026-12-04",
-    "n": 3,
-    "descEn": "For a federation of two small islands, Saint Kitts and Nevis has a lot of radio. Anyone looking for Saint Kitts radio live can choose between the stat",
-    "descAr": "لاتحاد صغير من جزيرتين، تملك سانت كيتس ونيفيس مشهدًا إذاعيًا واسعًا. فمن يبحث عن إذاعة سانت كيتس ونيفيس مباشر يجد أمامه إذاعة ZIZ الحكومية، وإذاعة VON"
   },
   {
     "cc": "FK",
@@ -1970,14 +1960,14 @@
     "descAr": "ليسوتو مملكة جبلية تحيط بها جنوب أفريقيا من كل الجهات، وعلى مدى أكثر من ثلاثة عقود كانت محطة واحدة تخاطب البلاد بأكملها. تلك المحطة هي راديو ليسوتو، و"
   },
   {
-    "cc": "BN",
-    "slug": "brunei-darussalam",
-    "en": "Brunei Darussalam",
-    "ar": "Brunei Darussalam",
+    "cc": "KN",
+    "slug": "saint-kitts-and-nevis",
+    "en": "Saint Kitts And Nevis",
+    "ar": "Saint Kitts And Nevis",
     "date": "2026-12-04",
     "n": 3,
-    "descEn": "Radio in Brunei has always spoken with one main voice: the state's. Broadcasting in this small sultanate on the north coast of Borneo has been governm",
-    "descAr": "للإذاعة في بروناي صوت رئيسي واحد منذ البداية: صوت الدولة. فالبث في هذه السلطنة الصغيرة الواقعة على الساحل الشمالي لجزيرة بورنيو تديره الحكومة منذ عام "
+    "descEn": "For a federation of two small islands, Saint Kitts and Nevis has a lot of radio. Anyone looking for Saint Kitts radio live can choose between the stat",
+    "descAr": "لاتحاد صغير من جزيرتين، تملك سانت كيتس ونيفيس مشهدًا إذاعيًا واسعًا. فمن يبحث عن إذاعة سانت كيتس ونيفيس مباشر يجد أمامه إذاعة ZIZ الحكومية، وإذاعة VON"
   },
   {
     "cc": "TO",
@@ -2018,6 +2008,16 @@
     "n": 3,
     "descEn": "Chad is one of Africa's largest countries, and for most of its people radio is still the first source of news. A 2011 survey by Intermedia found that ",
     "descAr": "تشاد من أكبر بلدان إفريقيا مساحة، وبالنسبة لمعظم سكانها تبقى الإذاعة المصدر الأول للأخبار. فقد أظهر استطلاع أجرته مؤسسة إنترميديا عام 2011 أن 88 في ال"
+  },
+  {
+    "cc": "BN",
+    "slug": "brunei-darussalam",
+    "en": "Brunei Darussalam",
+    "ar": "Brunei Darussalam",
+    "date": "2026-12-04",
+    "n": 3,
+    "descEn": "Radio in Brunei has always spoken with one main voice: the state's. Broadcasting in this small sultanate on the north coast of Borneo has been governm",
+    "descAr": "للإذاعة في بروناي صوت رئيسي واحد منذ البداية: صوت الدولة. فالبث في هذه السلطنة الصغيرة الواقعة على الساحل الشمالي لجزيرة بورنيو تديره الحكومة منذ عام "
   },
   {
     "cc": "SL",
