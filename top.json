@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T17:38:16.705Z",
+ "updated": "2026-12-10T17:46:07.391Z",
  "stations": [
   {
    "stationuuid": "d1a54d2e-623e-4970-ab11-35f7b56c5ec3",
@@ -45,7 +45,7 @@
    "bitrate": 192,
    "codec": "MP3",
    "language": "english",
-   "votes": 93078,
+   "votes": 93079,
    "homepage": "http://101smoothjazz.com/",
    "url": "http://www.101smoothjazz.com/101-smoothjazz.m3u",
    "url_resolved": "http://jking.cdnstream1.com/b22139_128mp3",
@@ -62,7 +62,7 @@
    "bitrate": 128,
    "codec": "AAC",
    "language": "italian",
-   "votes": 52895,
+   "votes": 52900,
    "homepage": "https://armisa.it/natale",
    "url": "https://xmas-node1.zip.wf/live.aac",
    "url_resolved": "https://xmas-node1.zip.wf/live.aac",
@@ -113,7 +113,7 @@
    "bitrate": 0,
    "codec": "MP3",
    "language": "english,italian",
-   "votes": 49298,
+   "votes": 49303,
    "homepage": "https://armisa.it/",
    "url": "https://onair.armisa.it/listen/armisa/radio.mp3",
    "url_resolved": "https://onair.armisa.it/listen/armisa/radio.mp3",
@@ -130,7 +130,7 @@
    "bitrate": 192,
    "codec": "AAC",
    "language": "french",
-   "votes": 63245,
+   "votes": 63248,
    "homepage": "https://www.franceinfo.fr/",
    "url": "http://icecast.radiofrance.fr/franceinfo-hifi.aac",
    "url_resolved": "http://icecast.radiofrance.fr/franceinfo-hifi.aac",
