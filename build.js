@@ -728,10 +728,21 @@ function stationSlug(s) {
   if (out.length < 3) out = String(s.countrycode || 'radio').toLowerCase() + '-' + String(s.stationuuid).slice(0, 8);
   return out;
 }
-function resolveStationFiles(list) {
+function resolveStationFiles(list, prevFiles) {
   ST_FILES.clear();
   const used = new Map();
+  /* أسماء ثابتة (2026-12-10): المحطة تحتفظ باسم ملفها السابق ما دام متاحاً.
+     قبل هذا كانت لواحق التصادم (-2، -3) تُوزَّع بترتيب القائمة المتغيّر كل
+     توليد، فتتبدّل روابط المحطات باستمرار وتتراكم صفحات 404 وتحويلات. */
+  if (prevFiles) for (const s of list) {
+    const prev = prevFiles[s.stationuuid];
+    if (prev && prev.endsWith('.html')) {
+      const base = prev.slice(0, -5);
+      if (!used.has(base)) { used.set(base, s.stationuuid); ST_FILES.set(s.stationuuid, prev); }
+    }
+  }
   for (const s of list) {
+    if (ST_FILES.has(s.stationuuid)) continue;
     let base = stationSlug(s);
     if (used.has(base) && used.get(base) !== s.stationuuid) { let n = 2; while (used.has(base + '-' + n)) n++; base = base + '-' + n; }
     used.set(base, s.stationuuid);
@@ -872,7 +883,9 @@ async function writeStationPages(root) {
     chart.forEach(s => merged.set(s.stationuuid, s));
     perCountry.forEach(l => l.forEach(s => { if (!merged.has(s.stationuuid)) merged.set(s.stationuuid, s); }));
     const list = [...merged.values()];
-    resolveStationFiles(list);
+    let prevFiles = {};
+    try { prevFiles = JSON.parse(fs.readFileSync(path.join(root, 'stations-url-map.json'), 'utf8')).files || {}; } catch (e) {}
+    resolveStationFiles(list, prevFiles);
     list.forEach(s => out.pool.set(s.stationuuid, s));
     const byCountry = new Map();
     list.forEach(s => { const k = (s.countrycode || '').toUpperCase(); if (!byCountry.has(k)) byCountry.set(k, []); byCountry.get(k).push(s); });
@@ -1027,22 +1040,37 @@ async function writeStationPages(root) {
       out.urls.push({ loc: 'https://worldliveradio.com/stations.html', mod: today, pr: '0.7' });
       console.log('stations.html: فهرس كامل — ' + totalN + ' محطة');
     } catch (e) { console.log('stations.html: تعذّر — ' + e.message); }
-    /* صفحات تحويل للروابط القديمة التي تغيّر اسمها (أسماء بدل أرقام) حتى لا تنكسر أي روابط منشورة */
+    /* صفحات تحويل للروابط القديمة: محطة تغيّر اسم ملفها، أو سقطت تحت سقف
+       دولتها فحُذفت صفحتها — في الحالتين لا يجد من يفتح الرابط القديم
+       (أو جوجل) صفحة 404: نحوّله لصفحة المحطة الجديدة أو لصفحة دولتها.
+       (إصلاح 2026-12-10: تراكمت 431 صفحة 404 في Search Console من هذا السبب) */
     try {
       const mapPath = path.join(root, 'stations-url-map.json');
-      let urlMap = { files: {}, stubs: {} };
+      let urlMap = { files: {}, stubs: {}, cc: {} };
       if (fs.existsSync(mapPath)) urlMap = JSON.parse(fs.readFileSync(mapPath, 'utf8'));
+      urlMap.stubs = urlMap.stubs || {}; urlMap.cc = urlMap.cc || {};
       const newFiles = {}; list.forEach(s => { newFiles[s.stationuuid] = stationFile(s); });
+      /* اسم ملف صفحة الدولة = slugify(اسم الدولة في Radio Browser) كما تُولَّد
+         صفحات الدول نفسها (The Netherlands ← the-netherlands)؛ لا نأخذه من
+         countries.json فبعض أسمائه مختلفة (netherlands) ولا توجد صفحتها. */
+      list.forEach(s => { const cs = slugify(s.country || ''); if (cs) urlMap.cc[s.stationuuid] = cs; });
+      const oldFileToUuid = {}; for (const [uuid, f] of Object.entries(urlMap.files || {})) oldFileToUuid[f] = uuid;
+      const countryTarget = uuid => { const cs = uuid && urlMap.cc[uuid]; return cs ? '/countries/' + cs + '.html' : '/stations.html'; };
       for (const [uuid, oldF] of Object.entries(urlMap.files || {})) {
         const nf = newFiles[uuid];
         if (nf && nf !== oldF) urlMap.stubs[oldF] = nf;
+        else if (!nf && !files.has(oldF)) urlMap.stubs[oldF] = countryTarget(uuid);
       }
       const liveSet = new Set(Object.values(newFiles));
-      for (const oldF of Object.keys(urlMap.stubs || {})) {
-        if (!liveSet.has(urlMap.stubs[oldF]) || files.has(oldF)) delete urlMap.stubs[oldF];
+      for (const oldF of Object.keys(urlMap.stubs)) {
+        const tgt = urlMap.stubs[oldF];
+        if (files.has(oldF)) { delete urlMap.stubs[oldF]; continue; }
+        if (tgt.startsWith('/')) continue;
+        if (!liveSet.has(tgt)) urlMap.stubs[oldF] = countryTarget(oldFileToUuid[tgt]);
       }
-      for (const [oldF, nf] of Object.entries(urlMap.stubs || {})) {
-        const stub = '<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Redirecting…</title><link rel="canonical" href="https://worldliveradio.com/stations/' + nf + '"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=' + nf + '"></head><body><p>This station page has moved: <a href="' + nf + '">' + nf + '</a></p></body></html>';
+      for (const [oldF, nf] of Object.entries(urlMap.stubs)) {
+        const abs = nf.startsWith('/') ? 'https://worldliveradio.com' + nf : 'https://worldliveradio.com/stations/' + nf;
+        const stub = '<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Redirecting…</title><link rel="canonical" href="' + abs + '"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=' + nf + '"></head><body><p>This station page has moved: <a href="' + nf + '">' + abs + '</a></p></body></html>';
         fs.writeFileSync(path.join(dir, oldF), stub);
         files.add(oldF);
       }
