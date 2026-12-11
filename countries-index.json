@@ -15,7 +15,7 @@
     "en": "Germany",
     "ar": "ألمانيا",
     "date": "2026-11-11",
-    "n": 6676,
+    "n": 6079,
     "descEn": "German radio is the only major broadcasting system in the world designed, quite deliberately, to be hard to control. To understand why, you have to st",
     "descAr": "الإذاعة الألمانية هي النظام الإذاعي الكبير الوحيد في العالم الذي صُمّم عمداً ليكون صعب السيطرة. ولفهم السبب يجب أن نبدأ من عليّة في برلين ومن جهاز است"
   },
@@ -185,7 +185,7 @@
     "en": "Türkiye",
     "ar": "تركيا",
     "date": "2026-11-11",
-    "n": 782,
+    "n": 737,
     "descEn": "Turkish radio began with a loudspeaker fixed above the door of a post office in Istanbul, so that people in the street could hear what the new machine",
     "descAr": "بدأ الراديو التركي بمكبّر صوت ثُبّت فوق باب مكتب بريد في إسطنبول، ليسمع المارّة في الشارع ما تستطيع الآلة الجديدة فعله. وبعد سبعة عقود، انتقل البلد نف"
   },
@@ -195,7 +195,7 @@
     "en": "Chile",
     "ar": "تشيلي",
     "date": "2026-12-04",
-    "n": 744,
+    "n": 724,
     "descEn": "Chile was one of the first countries in the world to hear a radio broadcast, and radio has stayed close to the centre of public life ever since. Today",
     "descAr": "كانت تشيلي من أوائل دول العالم التي سمعت بثاً إذاعياً، ومنذ ذلك الحين بقيت الإذاعة قريبة من قلب الحياة العامة. اليوم يمكنك متابعة إذاعة تشيلي مباشر من"
   },
@@ -205,19 +205,9 @@
     "en": "India",
     "ar": "الهند",
     "date": "2026-11-11",
-    "n": 744,
+    "n": 691,
     "descEn": "In India, the national broadcaster has a poetic name: Akashvani , \"the voice from the sky.\" Few countries have depended on radio as heavily to reach p",
     "descAr": "في الهند، للهيئة الإذاعية الوطنية اسم شاعري: «أكاشفاني»، أي «الصوت الآتي من السماء». وقليلة هي الدول التي اعتمدت على الراديو بهذا القدر للوصول إلى الن"
-  },
-  {
-    "cc": "PH",
-    "slug": "the-philippines",
-    "en": "The Philippines",
-    "ar": "الفلبين",
-    "date": "2026-12-04",
-    "n": 698,
-    "descEn": "Radio in the Philippines is over a century old, and it still reaches places television and mobile data do not. To hear Philippines radio live today is",
-    "descAr": "يزيد عمر الإذاعة في الفلبين على قرن كامل، وما زالت تصل إلى أماكن لا يبلغها التلفزيون ولا بيانات الهاتف. حين تستمع إلى إذاعة الفلبين مباشر اليوم، فأنت "
   },
   {
     "cc": "CH",
@@ -260,12 +250,22 @@
     "descAr": "كانت بلجيكا من أوائل دول أوروبا التي عرفت خدمة إذاعية منتظمة، ففي 24 نوفمبر 1923 بدأت إذاعة «راديو بلجيك» البث بالفرنسية من بروكسل على موجة 732 كيلوهر"
   },
   {
+    "cc": "PH",
+    "slug": "the-philippines",
+    "en": "The Philippines",
+    "ar": "الفلبين",
+    "date": "2026-12-04",
+    "n": 502,
+    "descEn": "Radio in the Philippines is over a century old, and it still reaches places television and mobile data do not. To hear Philippines radio live today is",
+    "descAr": "يزيد عمر الإذاعة في الفلبين على قرن كامل، وما زالت تصل إلى أماكن لا يبلغها التلفزيون ولا بيانات الهاتف. حين تستمع إلى إذاعة الفلبين مباشر اليوم، فأنت "
+  },
+  {
     "cc": "VE",
     "slug": "bolivarian-republic-of-venezuela",
     "en": "Bolivarian Republic Of Venezuela",
     "ar": "فنزويلا",
     "date": "2026-12-04",
-    "n": 488,
+    "n": 485,
     "descEn": "Venezuelan radio is a century old, and political from its first night. Here you can find Venezuela radio live from Caracas, Maracaibo, Valencia and ev",
     "descAr": "يبلغ عمر الإذاعة في فنزويلا قرناً كاملاً، وكانت سياسية منذ ليلتها الأولى. في هذه الصفحة تجد إذاعة فنزويلا مباشر من كراكاس وماراكايبو وفالنسيا وكل ولاي"
   },
