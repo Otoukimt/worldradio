@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T13:23:40.352Z",
+ "updated": "2026-12-12T13:41:02.578Z",
  "stations": [
   {
    "stationuuid": "595687e1-9fa0-49d7-8cb7-d6ed63f6d8b3",
@@ -11,12 +11,12 @@
    "bitrate": 128,
    "codec": "AAC",
    "language": "italian",
-   "votes": 54740,
+   "votes": 54748,
    "homepage": "https://armisa.it/natale",
    "url": "https://xmas-node1.zip.wf/live.aac",
    "url_resolved": "https://xmas-node1.zip.wf/live.aac",
-   "clickcount": 3165,
-   "clicktrend": 943
+   "clickcount": 3256,
+   "clicktrend": 834
   },
   {
    "stationuuid": "b1201e74-2979-44d8-866e-02f74347a8d0",
@@ -28,12 +28,12 @@
    "bitrate": 0,
    "codec": "MP3",
    "language": "english,italian",
-   "votes": 51065,
+   "votes": 51072,
    "homepage": "https://armisa.it/",
    "url": "https://onair.armisa.it/listen/armisa/radio.mp3",
    "url_resolved": "https://onair.armisa.it/listen/armisa/radio.mp3",
-   "clickcount": 2294,
-   "clicktrend": 610
+   "clickcount": 2358,
+   "clicktrend": 528
   },
   {
    "stationuuid": "bd561f63-26fa-4bd1-b986-aa5025d7870b",
@@ -49,8 +49,8 @@
    "homepage": "https://www.christmashits.net/",
    "url": "https://stream06.dotpoint.nl:8006/stream",
    "url_resolved": "https://stream06.dotpoint.nl:8006/stream",
-   "clickcount": 1911,
-   "clicktrend": 421
+   "clickcount": 1964,
+   "clicktrend": 346
   },
   {
    "stationuuid": "78012206-1aa1-11e9-a80b-52543be04c81",
@@ -62,12 +62,12 @@
    "bitrate": 128,
    "codec": "MP3",
    "language": "english,german",
-   "votes": 833931,
+   "votes": 833932,
    "homepage": "https://mangoradio.de/",
    "url": "https://mangoradio.stream.laut.fm/mangoradio",
    "url_resolved": "https://mangoradio.stream.laut.fm/mangoradio",
-   "clickcount": 1433,
-   "clicktrend": 391
+   "clickcount": 1480,
+   "clicktrend": 344
   },
   {
    "stationuuid": "1b762b21-2ec6-412a-a231-fa34a96f4f99",
@@ -83,8 +83,8 @@
    "homepage": "https://www.80s80s.de/streams/80s80s",
    "url": "http://streams.80s80s.de/web/mp3-192/play.m3u",
    "url_resolved": "http://regiocast.streamabc.net/regc-80s80smweb2517500-mp3-192-1672667?sABC=6o1p1057%230%236q8s7o7o3p7411o9n0871834qs5r90so%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1797001303",
-   "clickcount": 906,
-   "clicktrend": 302
+   "clickcount": 943,
+   "clicktrend": 279
   },
   {
    "stationuuid": "962cc6df-0601-11e8-ae97-52543be04c81",
@@ -96,12 +96,12 @@
    "bitrate": 128,
    "codec": "MP3",
    "language": "english",
-   "votes": 579357,
+   "votes": 579358,
    "homepage": "https://dancewave.online/",
    "url": "https://dancewave.online/dance.mp3",
    "url_resolved": "https://dancewave.online/dance.mp3",
-   "clickcount": 951,
-   "clicktrend": 281
+   "clickcount": 992,
+   "clicktrend": 254
   },
   {
    "stationuuid": "c4077677-dc2f-11e9-a8ba-52543be04c81",
@@ -113,29 +113,12 @@
    "bitrate": 128,
    "codec": "MP3",
    "language": "english",
-   "votes": 37507,
+   "votes": 37508,
    "homepage": "https://www.heart.co.uk/80s",
    "url": "https://media-ssl.musicradio.com/Heart80sMP3",
    "url_resolved": "https://media-ssl.musicradio.com/Heart80sMP3",
-   "clickcount": 965,
-   "clicktrend": 279
-  },
-  {
-   "stationuuid": "1ca0c477-cdb5-4e7e-a6b2-db854e6b311d",
-   "name": "DamarTurk FM",
-   "country": "Türkiye",
-   "countrycode": "TR",
-   "favicon": "https://www.damarturkfm.com/favicon.ico",
-   "tags": "",
-   "bitrate": 128,
-   "codec": "MP3",
-   "language": "",
-   "votes": 5471,
-   "homepage": "https://www.damarturkfm.com/",
-   "url": "https://live.radyositesihazir.com:10997/stream?type=http&nocache=99881",
-   "url_resolved": "https://live.radyositesihazir.com:10997/stream?type=http&nocache=99881",
-   "clickcount": 812,
-   "clicktrend": 262
+   "clickcount": 994,
+   "clicktrend": 240
   },
   {
    "stationuuid": "7dd71b85-139b-4362-81b1-4206133a517c",
@@ -151,8 +134,25 @@
    "homepage": "",
    "url": "https://azuracast.vibesounds.in:8010/radio.mp3",
    "url_resolved": "https://azuracast.vibesounds.in:8010/radio.mp3",
-   "clickcount": 1039,
-   "clicktrend": 245
+   "clickcount": 1078,
+   "clicktrend": 236
+  },
+  {
+   "stationuuid": "1ca0c477-cdb5-4e7e-a6b2-db854e6b311d",
+   "name": "DamarTurk FM",
+   "country": "Türkiye",
+   "countrycode": "TR",
+   "favicon": "https://www.damarturkfm.com/favicon.ico",
+   "tags": "",
+   "bitrate": 128,
+   "codec": "MP3",
+   "language": "",
+   "votes": 5471,
+   "homepage": "https://www.damarturkfm.com/",
+   "url": "https://live.radyositesihazir.com:10997/stream?type=http&nocache=99881",
+   "url_resolved": "https://live.radyositesihazir.com:10997/stream?type=http&nocache=99881",
+   "clickcount": 846,
+   "clicktrend": 230
   },
   {
    "stationuuid": "fb1fd397-78fd-11ea-8a3b-52543be04c81",
@@ -168,25 +168,8 @@
    "homepage": "https://www.powerapp.com.tr/powerpop/",
    "url": "https://listen.powerapp.com.tr/powerpop/128/chunks.m3u8",
    "url_resolved": "https://listen.powerapp.com.tr/powerpop/128/chunks.m3u8",
-   "clickcount": 949,
-   "clicktrend": 245
-  },
-  {
-   "stationuuid": "d39ab442-6c34-4097-afd0-e298ac21e50c",
-   "name": "Nostalgie HQ",
-   "country": "France",
-   "countrycode": "FR",
-   "favicon": "https://img.nrj.fr/J6jlakQsQ2siRzCzCI_2IDCQj1E=/80x80/https%3A%2F%2Fplayers.nrjaudio.fm%2Flive-metadata%2Fplayer%2Fimg%2Fplayer-files%2Fnosta%2Flogos%2F640x640%2FP_Nostalgie_Premium_Logo_2023.png",
-   "tags": "",
-   "bitrate": 320,
-   "codec": "AAC",
-   "language": "",
-   "votes": 980,
-   "homepage": "https://www.nostalgie.fr/",
-   "url": "https://streaming.nrjaudio.fm/oua8a3w2dqao?origine=playernostalgie&aw_0_req.userConsentV2=&aw_0_1st.station=",
-   "url_resolved": "https://streaming.nrjaudio.fm/oua8a3w2dqao?origine=playernostalgie&aw_0_req.userConsentV2=&aw_0_1st.station=",
-   "clickcount": 982,
-   "clicktrend": 234
+   "clickcount": 1005,
+   "clicktrend": 223
   },
   {
    "stationuuid": "240d28b9-7858-48d2-a816-9cf8e1875fe8",
@@ -198,63 +181,12 @@
    "bitrate": 128,
    "codec": "MP3",
    "language": "german",
-   "votes": 20817,
+   "votes": 20819,
    "homepage": "https://swr3.de/",
    "url": "https://liveradio.swr.de/sw282p3/swr3/play.mp3",
    "url_resolved": "https://liveradio.swr.de/sw282p3/swr3/play.mp3",
-   "clickcount": 1182,
-   "clicktrend": 224
-  },
-  {
-   "stationuuid": "c6a3534f-d974-4990-a53b-609614066163",
-   "name": "kishorekumarradio",
-   "country": "India",
-   "countrycode": "IN",
-   "favicon": "https://radiosindia.com/images/kishorekumarradio.jpg",
-   "tags": "",
-   "bitrate": 128,
-   "codec": "MP3",
-   "language": "hindi",
-   "votes": 3535,
-   "homepage": "",
-   "url": "https://stream.zeno.fm/0ghtfp8ztm0uv",
-   "url_resolved": "https://stream.zeno.fm/0ghtfp8ztm0uv",
-   "clickcount": 577,
-   "clicktrend": 201
-  },
-  {
-   "stationuuid": "5b7687b7-7bef-40ac-b854-81a89c011610",
-   "name": "Diverse FM",
-   "country": "India",
-   "countrycode": "IN",
-   "favicon": "https://onlineradiohub.com/wp-content/uploads/2023/05/diverse-fm-hindi.jpg",
-   "tags": "",
-   "bitrate": 64,
-   "codec": "AAC+",
-   "language": "hindi",
-   "votes": 5648,
-   "homepage": "",
-   "url": "https://carol.epichosts.co.uk:8570/;",
-   "url_resolved": "https://carol.epichosts.co.uk:8570/;",
-   "clickcount": 633,
-   "clicktrend": 199
-  },
-  {
-   "stationuuid": "3bf95cf7-69fd-4ae6-b30a-d833ab3ae77c",
-   "name": "BIG 92.7 FM",
-   "country": "India",
-   "countrycode": "IN",
-   "favicon": "https://bigfmindia.com/wp-content/themes/big-fm/assets/images/favicon.png",
-   "tags": "",
-   "bitrate": 128,
-   "codec": "MP3",
-   "language": "hindi,kashmiri,urdu",
-   "votes": 1615,
-   "homepage": "https://bigfmindia.com/",
-   "url": "https://stream.zeno.fm/dbstwo3dvhhtv",
-   "url_resolved": "https://stream.zeno.fm/dbstwo3dvhhtv",
-   "clickcount": 694,
-   "clicktrend": 188
+   "clickcount": 1211,
+   "clicktrend": 195
   },
   {
    "stationuuid": "2a372113-4b74-41aa-a1e8-3dcb5d66de61",
@@ -270,24 +202,58 @@
    "homepage": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK_SC?/",
    "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK_SC?/",
    "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK_SC?/",
-   "clickcount": 528,
-   "clicktrend": 184
+   "clickcount": 572,
+   "clicktrend": 194
   },
   {
-   "stationuuid": "02b19b6c-e106-47ac-9628-39c5c5b591ac",
-   "name": "KRAL FM",
-   "country": "Türkiye",
-   "countrycode": "TR",
-   "favicon": "https://www.kralmuzik.com.tr/app/themes/kral/assets/images/kralmuzik_logo.png?v=2",
+   "stationuuid": "c6a3534f-d974-4990-a53b-609614066163",
+   "name": "kishorekumarradio",
+   "country": "India",
+   "countrycode": "IN",
+   "favicon": "https://radiosindia.com/images/kishorekumarradio.jpg",
    "tags": "",
    "bitrate": 128,
+   "codec": "MP3",
+   "language": "hindi",
+   "votes": 3535,
+   "homepage": "",
+   "url": "https://stream.zeno.fm/0ghtfp8ztm0uv",
+   "url_resolved": "https://stream.zeno.fm/0ghtfp8ztm0uv",
+   "clickcount": 599,
+   "clicktrend": 193
+  },
+  {
+   "stationuuid": "d39ab442-6c34-4097-afd0-e298ac21e50c",
+   "name": "Nostalgie HQ",
+   "country": "France",
+   "countrycode": "FR",
+   "favicon": "https://img.nrj.fr/J6jlakQsQ2siRzCzCI_2IDCQj1E=/80x80/https%3A%2F%2Fplayers.nrjaudio.fm%2Flive-metadata%2Fplayer%2Fimg%2Fplayer-files%2Fnosta%2Flogos%2F640x640%2FP_Nostalgie_Premium_Logo_2023.png",
+   "tags": "",
+   "bitrate": 320,
    "codec": "AAC",
    "language": "",
-   "votes": 569,
-   "homepage": "https://www.kralmuzik.com.tr/",
-   "url": "https://dygedge2.radyotvonline.net/kralfm/playlist.m3u8",
-   "url_resolved": "https://dygedge2.radyotvonline.net/kralfm/playlist.m3u8",
-   "clickcount": 697,
+   "votes": 980,
+   "homepage": "https://www.nostalgie.fr/",
+   "url": "https://streaming.nrjaudio.fm/oua8a3w2dqao?origine=playernostalgie&aw_0_req.userConsentV2=&aw_0_1st.station=",
+   "url_resolved": "https://streaming.nrjaudio.fm/oua8a3w2dqao?origine=playernostalgie&aw_0_req.userConsentV2=&aw_0_1st.station=",
+   "clickcount": 1016,
+   "clicktrend": 192
+  },
+  {
+   "stationuuid": "5b7687b7-7bef-40ac-b854-81a89c011610",
+   "name": "Diverse FM",
+   "country": "India",
+   "countrycode": "IN",
+   "favicon": "https://onlineradiohub.com/wp-content/uploads/2023/05/diverse-fm-hindi.jpg",
+   "tags": "",
+   "bitrate": 64,
+   "codec": "AAC+",
+   "language": "hindi",
+   "votes": 5648,
+   "homepage": "",
+   "url": "https://carol.epichosts.co.uk:8570/;",
+   "url_resolved": "https://carol.epichosts.co.uk:8570/;",
+   "clickcount": 649,
    "clicktrend": 183
   },
   {
@@ -304,8 +270,25 @@
    "homepage": "http://zeno.fm/myradiodj",
    "url": "http://stream.zeno.fm/84h97t3ewg0uv",
    "url_resolved": "http://stream.zeno.fm/84h97t3ewg0uv",
-   "clickcount": 550,
-   "clicktrend": 180
+   "clickcount": 573,
+   "clicktrend": 179
+  },
+  {
+   "stationuuid": "3bf95cf7-69fd-4ae6-b30a-d833ab3ae77c",
+   "name": "BIG 92.7 FM",
+   "country": "India",
+   "countrycode": "IN",
+   "favicon": "https://bigfmindia.com/wp-content/themes/big-fm/assets/images/favicon.png",
+   "tags": "",
+   "bitrate": 128,
+   "codec": "MP3",
+   "language": "hindi,kashmiri,urdu",
+   "votes": 1615,
+   "homepage": "https://bigfmindia.com/",
+   "url": "https://stream.zeno.fm/dbstwo3dvhhtv",
+   "url_resolved": "https://stream.zeno.fm/dbstwo3dvhhtv",
+   "clickcount": 711,
+   "clicktrend": 167
   },
   {
    "stationuuid": "e928bf7b-7de2-4447-87ec-369d1be1b9f5",
@@ -321,8 +304,8 @@
    "homepage": "https://gaanepurane.my-free.website/",
    "url": "https://stream.zeno.fm/6n6ewddtad0uv",
    "url_resolved": "https://stream.zeno.fm/6n6ewddtad0uv",
-   "clickcount": 858,
-   "clicktrend": 178
+   "clickcount": 894,
+   "clicktrend": 162
   },
   {
    "stationuuid": "33128b7d-e1b9-46e3-be4d-8515b186a9a2",
@@ -338,8 +321,25 @@
    "homepage": "https://radyohome.com/radyolar/90lar",
    "url": "http://37.247.98.8/stream/166/",
    "url_resolved": "http://37.247.98.8/stream/166/",
-   "clickcount": 502,
-   "clicktrend": 170
+   "clickcount": 534,
+   "clicktrend": 162
+  },
+  {
+   "stationuuid": "02b19b6c-e106-47ac-9628-39c5c5b591ac",
+   "name": "KRAL FM",
+   "country": "Türkiye",
+   "countrycode": "TR",
+   "favicon": "https://www.kralmuzik.com.tr/app/themes/kral/assets/images/kralmuzik_logo.png?v=2",
+   "tags": "",
+   "bitrate": 128,
+   "codec": "AAC",
+   "language": "",
+   "votes": 569,
+   "homepage": "https://www.kralmuzik.com.tr/",
+   "url": "https://dygedge2.radyotvonline.net/kralfm/playlist.m3u8",
+   "url_resolved": "https://dygedge2.radyotvonline.net/kralfm/playlist.m3u8",
+   "clickcount": 730,
+   "clicktrend": 160
   },
   {
    "stationuuid": "159e4625-43d8-4cda-b98c-819edfad8667",
@@ -355,42 +355,8 @@
    "homepage": "",
    "url": "http://provisioning.streamtheworld.com/pls/SUPER_FMAAC.pls",
    "url_resolved": "http://28993.live.streamtheworld.com:3690/SUPER_FMAAC_SC",
-   "clickcount": 598,
-   "clicktrend": 166
-  },
-  {
-   "stationuuid": "97f4ca7a-7571-4aeb-b325-d98166a76153",
-   "name": "Kumar Sanu Radio",
-   "country": "India",
-   "countrycode": "IN",
-   "favicon": "https://vividhbharati.in/uploads/kumar-sanu-songs.jpg",
-   "tags": "hindi bollywood",
-   "bitrate": 128,
-   "codec": "MP3",
-   "language": "",
-   "votes": 106,
-   "homepage": "",
-   "url": "https://stream-164.zeno.fm/shxt7qxapy8uv",
-   "url_resolved": "https://stream-164.zeno.fm/shxt7qxapy8uv",
-   "clickcount": 469,
-   "clicktrend": 155
-  },
-  {
-   "stationuuid": "273c4a22-5a4a-11e8-b0ce-52543be04c81",
-   "name": "Fnf.Fm Hindi",
-   "country": "India",
-   "countrycode": "IN",
-   "favicon": "",
-   "tags": "bollywood",
-   "bitrate": 64,
-   "codec": "MP3",
-   "language": "hindi",
-   "votes": 42609,
-   "homepage": "http://hi.fnf.fm/?m=1",
-   "url": "http://192.99.8.192:5032/;stream",
-   "url_resolved": "http://192.99.8.192:5032/;stream",
-   "clickcount": 410,
-   "clicktrend": 150
+   "clickcount": 627,
+   "clicktrend": 151
   },
   {
    "stationuuid": "a96f83d1-d225-4eda-91cd-1a99dc230032",
@@ -406,8 +372,42 @@
    "homepage": "https://www.alemfm.com/",
    "url": "https://turkmedya.radyotvonline.net/alemfmaac",
    "url_resolved": "https://turkmedya.radyotvonline.net/alemfmaac",
-   "clickcount": 404,
-   "clicktrend": 150
+   "clickcount": 429,
+   "clicktrend": 149
+  },
+  {
+   "stationuuid": "97f4ca7a-7571-4aeb-b325-d98166a76153",
+   "name": "Kumar Sanu Radio",
+   "country": "India",
+   "countrycode": "IN",
+   "favicon": "https://vividhbharati.in/uploads/kumar-sanu-songs.jpg",
+   "tags": "hindi bollywood",
+   "bitrate": 128,
+   "codec": "MP3",
+   "language": "",
+   "votes": 106,
+   "homepage": "",
+   "url": "https://stream-164.zeno.fm/shxt7qxapy8uv",
+   "url_resolved": "https://stream-164.zeno.fm/shxt7qxapy8uv",
+   "clickcount": 484,
+   "clicktrend": 148
+  },
+  {
+   "stationuuid": "8a76a0d5-8d10-400a-b6eb-a7725646d314",
+   "name": "MY CLUB REMIX",
+   "country": "India",
+   "countrycode": "IN",
+   "favicon": "http://zeno.fm/favicon.ico",
+   "tags": "bollywood,club,dj remix,hindi bollywood,hindi songs",
+   "bitrate": 128,
+   "codec": "MP3",
+   "language": "bengali,hindi",
+   "votes": 15371,
+   "homepage": "http://zeno.fm/myremix",
+   "url": "http://stream.zeno.fm/u7eee0hyzp8uv",
+   "url_resolved": "http://stream.zeno.fm/u7eee0hyzp8uv",
+   "clickcount": 356,
+   "clicktrend": 144
   }
  ]
 }
