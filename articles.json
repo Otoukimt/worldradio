@@ -1,5 +1,51 @@
 [
  {
+  "slug": "microsoft-azure-outage-storage-host-agent-37-regions-indigo-disruption",
+  "date": "2026-12-13",
+  "tag": {
+   "en": "Technology",
+   "ar": "تقنية"
+  },
+  "title": {
+   "en": "Microsoft Azure Outage Today: Storage Failure Hits 37 Regions as Host Agent Bug Downs Virtual Machines, Databases and IndiGo Systems",
+   "ar": "انقطاع Microsoft Azure اليوم: عطل التخزين يضرب 37 منطقة وخلل Host Agent يعطّل الأجهزة الافتراضية وقواعد البيانات وأنظمة IndiGo"
+  },
+  "desc": {
+   "en": "A Microsoft Azure outage that began at about 17:30 UTC on Sunday December 13, 2026 knocked Azure Storage servers offline across 37 regions on six continents, taking virtual machines, databases, web apps and other services with them. Microsoft says a Host Agent program managing storage servers is crashing after signs of memory corruption, possibly linked to a recent software or configuration change, with no evidence of a cyberattack. Full recovery was estimated to take at least three more hours from Microsoft's 21:31 UTC update, while Indian airline IndiGo blamed a global Microsoft outage for intermittent problems with its systems and online services.",
+   "ar": "أدى انقطاع في Microsoft Azure بدأ نحو الساعة 17:30 بتوقيت غرينتش يوم الأحد 13 ديسمبر 2026 إلى تعطل خوادم Azure Storage في 37 منطقة عبر ست قارات، ومعها الأجهزة الافتراضية وقواعد البيانات وتطبيقات الويب وخدمات أخرى. وتقول مايكروسوفت إن برنامج Host Agent الذي يدير خوادم التخزين ينهار بعد ظهور علامات تلف في الذاكرة، وربما يرتبط ذلك بتغيير حديث في البرمجيات أو الإعدادات، دون دليل على هجوم سيبراني. وقُدّر أن الاستعادة الكاملة ستحتاج إلى ثلاث ساعات إضافية على الأقل اعتباراً من تحديث مايكروسوفت في 21:31 بتوقيت غرينتش، بينما ألقت شركة الطيران الهندية IndiGo باللوم على انقطاع عالمي في مايكروسوفت لمشاكل متقطعة في أنظمتها وخدماتها عبر الإنترنت."
+  },
+  "cat": "tech",
+  "cc": "US",
+  "pub": "2026-12-13T23:30:50Z",
+  "kw": {
+   "en": [
+    "Microsoft Azure outage today",
+    "Azure down December 13 2026",
+    "Azure Storage outage 37 regions",
+    "Microsoft outage Host Agent RDAgent",
+    "Azure Virtual Machines down",
+    "Azure Cosmos DB Key Vault outage",
+    "IndiGo Microsoft outage systems",
+    "is Azure down right now",
+    "Microsoft cloud outage memory corruption",
+    "Azure recovery three hours"
+   ],
+   "ar": [
+    "انقطاع Microsoft Azure اليوم",
+    "تعطل Azure 13 ديسمبر 2026",
+    "عطل Azure Storage 37 منطقة",
+    "انقطاع مايكروسوفت Host Agent",
+    "تعطل الأجهزة الافتراضية Azure",
+    "عطل Cosmos DB وKey Vault",
+    "IndiGo انقطاع مايكروسوفت أنظمة الحجز",
+    "هل Azure متوقف الآن",
+    "انقطاع سحابة مايكروسوفت تلف الذاكرة",
+    "استعادة Azure ثلاث ساعات"
+   ]
+  },
+  "thumb": "https://worldliveradio.com/assets/microsoft-azure-outage-storage-host-agent-37-regions-indigo-disruption-thumb.webp"
+ },
+ {
   "slug": "real-madrid-5-0-osasuna-mbappe-459-goals-breaks-messi-record-guler-vinicius-laliga",
   "date": "2026-12-13",
   "tag": {
