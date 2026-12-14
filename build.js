@@ -125,6 +125,32 @@ function redirectPage(slug, en) {
     '</head><body><p>This page has moved to <a href="' + to + '">' + esc(en) + ' radio</a>.</p></body></html>\n';
 }
 
+/* تحويلات لروابط قديمة خارج stations/ (مقالات ومدن حُذفت): قائمة مزروعة في
+   redirect-stubs.json {مسار: هدف} تُكتب بعد كل عمليات التنظيف في التوليد
+   (ar/articles والمدن تحذف الملفات غير المعروفة)، فلا تختفي أبداً ولا تتحول
+   روابط عرفها جوجل إلى 404. بلا noindex حتى تُصنَّف تحويلات لا مستبعدة.
+   لا نكتب فوق صفحة حقيقية إن عاد المسار للوجود. */
+function writeRedirectStubs(root) {
+  try {
+    const map = JSON.parse(fs.readFileSync(path.join(root, 'redirect-stubs.json'), 'utf8'));
+    let n = 0;
+    for (const [rel, to] of Object.entries(map)) {
+      if (!/^[a-z0-9\/-]+\.html$/.test(rel) || !/^\/[a-z0-9\/-]+\.html$/.test(to)) continue;
+      const fp = path.join(root, rel);
+      if (fs.existsSync(fp) && fs.statSync(fp).size > 2000) continue;
+      fs.mkdirSync(path.dirname(fp), { recursive: true });
+      fs.writeFileSync(fp, '<!DOCTYPE html>\n<html lang="en"><head><meta charset="utf-8">\n' +
+        '<title>Redirecting… | LiveRadio</title>\n' +
+        '<link rel="canonical" href="https://worldliveradio.com' + to + '">\n' +
+        '<meta http-equiv="refresh" content="0; url=' + to + '">\n' +
+        '<script>location.replace(' + JSON.stringify(to) + '+location.search+location.hash);</script>\n' +
+        '</head><body><p>This page has moved to <a href="' + to + '">https://worldliveradio.com' + to + '</a>.</p></body></html>\n');
+      n++;
+    }
+    console.log('redirect-stubs: ' + n + ' تحويلة');
+  } catch (e) { console.log('redirect-stubs: ' + e.message); }
+}
+
 function esc(s) {
   return String(s || '').replace(/&/g, '&amp;').replace(/"/g, '&quot;')
     .replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -483,6 +509,7 @@ async function generatePages() {
   tickerRootPages();
   tickerFiles();
   await notifyIndexNow(before, after);
+  writeRedirectStubs(root);
   await checkLinks(root);
 
   console.log('تم توليد ' + pages.length + ' صفحة دولة.');
@@ -1070,7 +1097,10 @@ async function writeStationPages(root) {
       }
       for (const [oldF, nf] of Object.entries(urlMap.stubs)) {
         const abs = nf.startsWith('/') ? 'https://worldliveradio.com' + nf : 'https://worldliveradio.com/stations/' + nf;
-        const stub = '<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Redirecting…</title><link rel="canonical" href="' + abs + '"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=' + nf + '"></head><body><p>This station page has moved: <a href="' + nf + '">' + abs + '</a></p></body></html>';
+        /* بلا noindex (2026-12-14): بوجوده يصنّف جوجل التحويلة «مستبعدة بـnoindex»
+           بدل «صفحة تحويل»، فلا تختفي من تقارير الفهرسة. canonical + refresh فوري
+           + location.replace يجعلها تحويلة نظيفة كصفحات الدول القديمة. */
+        const stub = '<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Redirecting…</title><link rel="canonical" href="' + abs + '"><meta http-equiv="refresh" content="0; url=' + nf + '"><script>location.replace(' + JSON.stringify(nf) + '+location.search+location.hash);</script></head><body><p>This station page has moved: <a href="' + nf + '">' + abs + '</a></p></body></html>';
         fs.writeFileSync(path.join(dir, oldF), stub);
         files.add(oldF);
       }
