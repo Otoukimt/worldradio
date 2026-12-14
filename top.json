@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T15:16:12.726Z",
+ "updated": "2026-12-14T16:07:25.999Z",
  "stations": [
   {
    "stationuuid": "042d3140-227c-4fac-9387-4903b692d5f2",
@@ -11,12 +11,12 @@
    "bitrate": 64,
    "codec": "AAC",
    "language": "",
-   "votes": 3535,
+   "votes": 3539,
    "homepage": "https://www.rtl.fr/",
    "url": "https://live.m6radio.quortex.io/webM89Hc99XApzgfhXNX8ASN5/grouprtl/national/short/audio-64000/index.m3u8",
    "url_resolved": "https://live.m6radio.quortex.io/webM89Hc99XApzgfhXNX8ASN5/grouprtl/national/short/audio-64000/index.m3u8",
-   "clickcount": 5158,
-   "clicktrend": 684
+   "clickcount": 5230,
+   "clicktrend": 717
   },
   {
    "stationuuid": "12e68964-5928-4623-b82e-4bf9a4963780",
@@ -28,11 +28,11 @@
    "bitrate": 128,
    "codec": "MP3",
    "language": "french",
-   "votes": 7206,
+   "votes": 7208,
    "homepage": "https://rmc.bfmtv.com/",
    "url": "https://audio.bfmtv.com/rmcradio_128.mp3?aw_0_1st.playerId=RMC_audio_web&aggregator=RMC_audio_web",
    "url_resolved": "https://audio.bfmtv.com/rmcradio_128.mp3?aw_0_1st.playerId=RMC_audio_web&aggregator=RMC_audio_web",
-   "clickcount": 2966,
+   "clickcount": 3000,
    "clicktrend": 437
   },
   {
@@ -45,29 +45,12 @@
    "bitrate": 192,
    "codec": "AAC",
    "language": "french",
-   "votes": 63469,
+   "votes": 63475,
    "homepage": "https://www.franceinfo.fr/",
    "url": "http://icecast.radiofrance.fr/franceinfo-hifi.aac",
    "url_resolved": "http://icecast.radiofrance.fr/franceinfo-hifi.aac",
-   "clickcount": 4491,
-   "clicktrend": 380
-  },
-  {
-   "stationuuid": "71ab8906-a508-4f98-a498-8840b41b79d5",
-   "name": "France Inter",
-   "country": "France",
-   "countrycode": "FR",
-   "favicon": "https://www.radiofrance.fr/dist/favicons/logo-120.png",
-   "tags": "debate,music,news",
-   "bitrate": 128,
-   "codec": "MP3",
-   "language": "french",
-   "votes": 1237,
-   "homepage": "https://www.radiofrance.fr/franceinter",
-   "url": "http://direct.franceinter.fr/live/franceinter-midfi.mp3",
-   "url_resolved": "http://direct.franceinter.fr/live/franceinter-midfi.mp3",
-   "clickcount": 2224,
-   "clicktrend": 305
+   "clickcount": 4529,
+   "clicktrend": 390
   },
   {
    "stationuuid": "b1201e74-2979-44d8-866e-02f74347a8d0",
@@ -79,12 +62,29 @@
    "bitrate": 0,
    "codec": "MP3",
    "language": "english,italian",
-   "votes": 52970,
+   "votes": 53040,
    "homepage": "https://armisa.it/",
    "url": "https://onair.armisa.it/listen/armisa/radio.mp3",
    "url_resolved": "https://onair.armisa.it/listen/armisa/radio.mp3",
-   "clickcount": 5163,
-   "clicktrend": 287
+   "clickcount": 5279,
+   "clicktrend": 342
+  },
+  {
+   "stationuuid": "71ab8906-a508-4f98-a498-8840b41b79d5",
+   "name": "France Inter",
+   "country": "France",
+   "countrycode": "FR",
+   "favicon": "https://www.radiofrance.fr/dist/favicons/logo-120.png",
+   "tags": "debate,music,news",
+   "bitrate": 128,
+   "codec": "MP3",
+   "language": "french",
+   "votes": 1238,
+   "homepage": "https://www.radiofrance.fr/franceinter",
+   "url": "http://direct.franceinter.fr/live/franceinter-midfi.mp3",
+   "url_resolved": "http://direct.franceinter.fr/live/franceinter-midfi.mp3",
+   "clickcount": 2246,
+   "clicktrend": 330
   },
   {
    "stationuuid": "51775b57-e11a-40ef-8894-38b07d80bb73",
@@ -96,12 +96,12 @@
    "bitrate": 128,
    "codec": "MP3",
    "language": "french",
-   "votes": 1504,
+   "votes": 1506,
    "homepage": "https://www.europe1.fr/",
    "url": "https://europe1.lmn.fm/europe1.mp3",
    "url_resolved": "https://europe1.lmn.fm/europe1.mp3",
-   "clickcount": 2748,
-   "clicktrend": 257
+   "clickcount": 2767,
+   "clicktrend": 269
   },
   {
    "stationuuid": "595687e1-9fa0-49d7-8cb7-d6ed63f6d8b3",
@@ -113,12 +113,12 @@
    "bitrate": 128,
    "codec": "AAC",
    "language": "italian",
-   "votes": 56750,
+   "votes": 56827,
    "homepage": "https://armisa.it/natale",
    "url": "https://xmas-node1.zip.wf/live.aac",
    "url_resolved": "https://xmas-node1.zip.wf/live.aac",
-   "clickcount": 7198,
-   "clicktrend": 251
+   "clickcount": 7335,
+   "clicktrend": 263
   },
   {
    "stationuuid": "9f756e2d-8e9b-45f5-8fc1-61573e23036b",
@@ -130,12 +130,12 @@
    "bitrate": 128,
    "codec": "MP3",
    "language": "french",
-   "votes": 2152,
+   "votes": 2153,
    "homepage": "https://www.funradio.fr/",
    "url": "http://icecast.funradio.fr/fun-1-44-128",
    "url_resolved": "http://icecast.funradio.fr/fun-1-44-128",
-   "clickcount": 1611,
-   "clicktrend": 228
+   "clickcount": 1628,
+   "clicktrend": 234
   },
   {
    "stationuuid": "00526b4f-47a3-432d-baca-f914c1273f0b",
@@ -151,8 +151,8 @@
    "homepage": "https://cope.es/",
    "url": "https://net1-cope-rrcast.flumotion.com/cope/net1-low.mp3",
    "url_resolved": "https://net1-cope-rrcast.flumotion.com/cope/net1-low.mp3",
-   "clickcount": 774,
-   "clicktrend": 118
+   "clickcount": 780,
+   "clicktrend": 117
   },
   {
    "stationuuid": "80f3ff2f-3098-4471-b8a0-7e1bdd55ea13",
@@ -168,25 +168,8 @@
    "homepage": "",
    "url": "http://livestreaming3.esradio.fm/stream64.mp3",
    "url_resolved": "http://livestreaming3.esradio.fm/stream64.mp3",
-   "clickcount": 818,
-   "clicktrend": 108
-  },
-  {
-   "stationuuid": "598c4d0e-6b06-43fb-bff4-717c591213a9",
-   "name": "BBC World Service",
-   "country": "The United Kingdom Of Great Britain And Northern Ireland",
-   "countrycode": "GB",
-   "favicon": "https://rmp.files.bbci.co.uk/rmp-shared-assets/1.4.0/img/network-logos/national/bbc_world_service_colour.svg",
-   "tags": "bbc",
-   "bitrate": 56,
-   "codec": "MP3",
-   "language": "english",
-   "votes": 18202,
-   "homepage": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service",
-   "url": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service",
-   "url_resolved": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service",
-   "clickcount": 1655,
-   "clicktrend": 107
+   "clickcount": 828,
+   "clicktrend": 112
   },
   {
    "stationuuid": "960c37c6-0601-11e8-ae97-52543be04c81",
@@ -198,12 +181,29 @@
    "bitrate": 128,
    "codec": "MP3",
    "language": "spanish",
-   "votes": 45347,
+   "votes": 45348,
    "homepage": "http://www.cadena100.es/",
    "url": "http://cadena100-streamers-mp3.flumotion.com/cope/cadena100.mp3",
    "url_resolved": "http://cadena100-streamers-mp3.flumotion.com/cope/cadena100.mp3",
-   "clickcount": 1571,
-   "clicktrend": 97
+   "clickcount": 1583,
+   "clicktrend": 99
+  },
+  {
+   "stationuuid": "598c4d0e-6b06-43fb-bff4-717c591213a9",
+   "name": "BBC World Service",
+   "country": "The United Kingdom Of Great Britain And Northern Ireland",
+   "countrycode": "GB",
+   "favicon": "https://rmp.files.bbci.co.uk/rmp-shared-assets/1.4.0/img/network-logos/national/bbc_world_service_colour.svg",
+   "tags": "bbc",
+   "bitrate": 56,
+   "codec": "MP3",
+   "language": "english",
+   "votes": 18203,
+   "homepage": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service",
+   "url": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service",
+   "url_resolved": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service",
+   "clickcount": 1680,
+   "clicktrend": 98
   },
   {
    "stationuuid": "4ad5bdc7-01e5-47c9-a1f9-751671b4707e",
@@ -219,25 +219,8 @@
    "homepage": "https://www.capitalfm.com/",
    "url": "https://media-ssl.musicradio.com/CapitalUK",
    "url_resolved": "https://media-ssl.musicradio.com/CapitalUK",
-   "clickcount": 1299,
-   "clicktrend": 97
-  },
-  {
-   "stationuuid": "986c5985-41d7-11ea-a95e-52543be04c81",
-   "name": "Radio 24 il sole 24 ore",
-   "country": "Italy",
-   "countrycode": "IT",
-   "favicon": "https://www.radio24.ilsole24ore.com/whitelabel/group-2420101401040528/img/apple-touch-icon.png",
-   "tags": "news talk",
-   "bitrate": 64,
-   "codec": "MP3",
-   "language": "italian",
-   "votes": 37128,
-   "homepage": "https://www.radio24.ilsole24ore.com/",
-   "url": "http://shoutcast2.radio24.it:8000/;",
-   "url_resolved": "http://shoutcast2.radio24.it:8000/;",
-   "clickcount": 1045,
-   "clicktrend": 82
+   "clickcount": 1320,
+   "clicktrend": 96
   },
   {
    "stationuuid": "1c3e8be2-5b14-4933-bad3-87cbc227cba4",
@@ -249,12 +232,12 @@
    "bitrate": 128,
    "codec": "MP3",
    "language": "german",
-   "votes": 12804,
+   "votes": 12805,
    "homepage": "https://www.deutschlandfunk.de/",
    "url": "https://st01.sslstream.dlf.de/dlf/01/128/mp3/stream.mp3?aggregator=web",
    "url_resolved": "https://st01.sslstream.dlf.de/dlf/01/128/mp3/stream.mp3?aggregator=web",
-   "clickcount": 2126,
-   "clicktrend": 80
+   "clickcount": 2142,
+   "clicktrend": 91
   },
   {
    "stationuuid": "6f1c36f4-b02e-48d1-88d8-ffba2798d961",
@@ -266,46 +249,29 @@
    "bitrate": 128,
    "codec": "MP3",
    "language": "french",
-   "votes": 89,
+   "votes": 90,
    "homepage": "https://skyrock.fm/",
    "url": "http://icecast.skyrock.net/s/natio_mp3_128k",
    "url_resolved": "http://icecast.skyrock.net/s/natio_mp3_128k",
-   "clickcount": 942,
-   "clicktrend": 77
+   "clickcount": 952,
+   "clicktrend": 85
   },
   {
-   "stationuuid": "bd561f63-26fa-4bd1-b986-aa5025d7870b",
-   "name": "Christmas Hits Radio NL",
-   "country": "The Netherlands",
-   "countrycode": "NL",
-   "favicon": "",
-   "tags": "season,seasonal,xmas,xmas rock",
-   "bitrate": 128,
-   "codec": "MP3",
-   "language": "dutch,english",
-   "votes": 144,
-   "homepage": "https://www.christmashits.net/",
-   "url": "https://stream06.dotpoint.nl:8006/stream",
-   "url_resolved": "https://stream06.dotpoint.nl:8006/stream",
-   "clickcount": 4416,
-   "clicktrend": 62
-  },
-  {
-   "stationuuid": "510aeeac-e7a0-41c2-aea2-e572e811ffe7",
-   "name": "Fox News Radio",
-   "country": "The United States Of America",
-   "countrycode": "US",
-   "favicon": "https://static.foxnews.com/radio.foxnews.com/content/uploads/2017/10/default_logo-150x150.png",
-   "tags": "news",
+   "stationuuid": "986c5985-41d7-11ea-a95e-52543be04c81",
+   "name": "Radio 24 il sole 24 ore",
+   "country": "Italy",
+   "countrycode": "IT",
+   "favicon": "https://www.radio24.ilsole24ore.com/whitelabel/group-2420101401040528/img/apple-touch-icon.png",
+   "tags": "news talk",
    "bitrate": 64,
-   "codec": "AAC+",
-   "language": "american english",
-   "votes": 9571,
-   "homepage": "https://radio.foxnews.com/",
-   "url": "https://live.amperwave.net/direct/foxnewsradio-foxnewsradioaac-imc?source=fnr.web",
-   "url_resolved": "https://live.amperwave.net/direct/foxnewsradio-foxnewsradioaac-imc?source=fnr.web",
-   "clickcount": 1584,
-   "clicktrend": 61
+   "codec": "MP3",
+   "language": "italian",
+   "votes": 37129,
+   "homepage": "https://www.radio24.ilsole24ore.com/",
+   "url": "http://shoutcast2.radio24.it:8000/;",
+   "url_resolved": "http://shoutcast2.radio24.it:8000/;",
+   "clickcount": 1056,
+   "clicktrend": 72
   },
   {
    "stationuuid": "36eba167-5c51-4421-98f0-d2cda24be928",
@@ -317,12 +283,29 @@
    "bitrate": 128,
    "codec": "AAC+",
    "language": "french",
-   "votes": 1156,
+   "votes": 1158,
    "homepage": "https://www.nrj.fr/webradios/mur-des-radios/nrj-hits",
    "url": "https://streaming.nrjaudio.fm/ou7xugf3s5gi?origine=playernrj&aw_0_req.userConsentV2=&aw_0_1st.station=NRJ-Hits",
    "url_resolved": "https://streaming.nrjaudio.fm/ou7xugf3s5gi?origine=playernrj&aw_0_req.userConsentV2=&aw_0_1st.station=NRJ-Hits",
-   "clickcount": 1567,
-   "clicktrend": 59
+   "clickcount": 1588,
+   "clicktrend": 70
+  },
+  {
+   "stationuuid": "510aeeac-e7a0-41c2-aea2-e572e811ffe7",
+   "name": "Fox News Radio",
+   "country": "The United States Of America",
+   "countrycode": "US",
+   "favicon": "https://static.foxnews.com/radio.foxnews.com/content/uploads/2017/10/default_logo-150x150.png",
+   "tags": "news",
+   "bitrate": 64,
+   "codec": "AAC+",
+   "language": "american english",
+   "votes": 9573,
+   "homepage": "https://radio.foxnews.com/",
+   "url": "https://live.amperwave.net/direct/foxnewsradio-foxnewsradioaac-imc?source=fnr.web",
+   "url_resolved": "https://live.amperwave.net/direct/foxnewsradio-foxnewsradioaac-imc?source=fnr.web",
+   "clickcount": 1610,
+   "clicktrend": 66
   },
   {
    "stationuuid": "c4077677-dc2f-11e9-a8ba-52543be04c81",
@@ -334,46 +317,29 @@
    "bitrate": 128,
    "codec": "MP3",
    "language": "english",
-   "votes": 37573,
+   "votes": 37576,
    "homepage": "https://www.heart.co.uk/80s",
    "url": "https://media-ssl.musicradio.com/Heart80sMP3",
    "url_resolved": "https://media-ssl.musicradio.com/Heart80sMP3",
-   "clickcount": 2164,
-   "clicktrend": 56
+   "clickcount": 2197,
+   "clicktrend": 61
   },
   {
-   "stationuuid": "26e53a33-36a6-44de-a5e2-aa9083797e35",
-   "name": "RFM",
+   "stationuuid": "6a1440b2-e6f0-11e9-a96c-52543be04c81",
+   "name": "France Culture",
    "country": "France",
    "countrycode": "FR",
-   "favicon": "http://cdn-rfm.lanmedia.fr/apple-touch-icon-120x120.png",
-   "tags": "",
-   "bitrate": 128,
-   "codec": "MP3",
-   "language": "",
-   "votes": 93,
-   "homepage": "http://www.rfm.fr/",
-   "url": "http://stream.rfm.fr/rfm.mp3",
-   "url_resolved": "http://stream.rfm.fr/rfm.mp3",
-   "clickcount": 1175,
-   "clicktrend": 56
-  },
-  {
-   "stationuuid": "216ee092-939d-43b6-8562-c646f73ad89f",
-   "name": "Radio Italia Solo Musica Italiana",
-   "country": "Italy",
-   "countrycode": "IT",
-   "favicon": "https://www.radioitalia.it/images/logo-radioitalia.png",
-   "tags": "italian pop",
-   "bitrate": 0,
-   "codec": "UNKNOWN",
-   "language": "italian",
-   "votes": 10845,
-   "homepage": "https://www.radioitalia.it/",
-   "url": "https://radioitaliasmi.akamaized.net/hls/live/2093120/RISMI/stream01/streamPlaylist.m3u8",
-   "url_resolved": "https://radioitaliasmi.akamaized.net/hls/live/2093120/RISMI/stream01/streamPlaylist.m3u8",
-   "clickcount": 941,
-   "clicktrend": 54
+   "favicon": "https://www.radiofrance.fr/external/favicons/franceculture/favicon.png",
+   "tags": "aac,culture,public radio,radio france",
+   "bitrate": 192,
+   "codec": "AAC",
+   "language": "french",
+   "votes": 56763,
+   "homepage": "https://www.radiofrance.fr/franceculture",
+   "url": "http://icecast.radiofrance.fr/franceculture-hifi.aac",
+   "url_resolved": "http://icecast.radiofrance.fr/franceculture-hifi.aac",
+   "clickcount": 990,
+   "clicktrend": 61
   },
   {
    "stationuuid": "961756e4-0601-11e8-ae97-52543be04c81",
@@ -389,8 +355,25 @@
    "homepage": "http://www.kisskiss.it/",
    "url": "http://players.fluidstream.net/kisskissnetwork.pls",
    "url_resolved": "http://wma08.fluidstream.net:4610/",
-   "clickcount": 755,
-   "clicktrend": 52
+   "clickcount": 766,
+   "clicktrend": 58
+  },
+  {
+   "stationuuid": "26e53a33-36a6-44de-a5e2-aa9083797e35",
+   "name": "RFM",
+   "country": "France",
+   "countrycode": "FR",
+   "favicon": "http://cdn-rfm.lanmedia.fr/apple-touch-icon-120x120.png",
+   "tags": "",
+   "bitrate": 128,
+   "codec": "MP3",
+   "language": "",
+   "votes": 95,
+   "homepage": "http://www.rfm.fr/",
+   "url": "http://stream.rfm.fr/rfm.mp3",
+   "url_resolved": "http://stream.rfm.fr/rfm.mp3",
+   "clickcount": 1189,
+   "clicktrend": 57
   },
   {
    "stationuuid": "fd059cc5-b538-41c1-ae76-b8778a84c3db",
@@ -402,12 +385,29 @@
    "bitrate": 128,
    "codec": "MP3",
    "language": "",
-   "votes": 1979,
+   "votes": 1980,
    "homepage": "https://www.538.nl/",
    "url": "http://playerservices.streamtheworld.com/api/livestream-redirect/RADIO538.mp3",
    "url_resolved": "http://playerservices.streamtheworld.com/api/livestream-redirect/RADIO538.mp3",
-   "clickcount": 771,
-   "clicktrend": 50
+   "clickcount": 784,
+   "clicktrend": 56
+  },
+  {
+   "stationuuid": "159e4625-43d8-4cda-b98c-819edfad8667",
+   "name": "Süper FM",
+   "country": "Türkiye",
+   "countrycode": "TR",
+   "favicon": "",
+   "tags": "pop",
+   "bitrate": 64,
+   "codec": "AAC+",
+   "language": "",
+   "votes": 6378,
+   "homepage": "",
+   "url": "http://provisioning.streamtheworld.com/pls/SUPER_FMAAC.pls",
+   "url_resolved": "http://22353.live.streamtheworld.com/SUPER_FMAAC_SC",
+   "clickcount": 1370,
+   "clicktrend": 48
   }
  ]
 }
