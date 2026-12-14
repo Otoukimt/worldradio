@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T12:52:21.551Z",
+ "updated": "2026-12-14T13:00:53.424Z",
  "stations": [
   {
    "stationuuid": "042d3140-227c-4fac-9387-4903b692d5f2",
@@ -45,7 +45,7 @@
    "bitrate": 192,
    "codec": "AAC",
    "language": "french",
-   "votes": 63460,
+   "votes": 63461,
    "homepage": "https://www.franceinfo.fr/",
    "url": "http://icecast.radiofrance.fr/franceinfo-hifi.aac",
    "url_resolved": "http://icecast.radiofrance.fr/franceinfo-hifi.aac",
@@ -130,7 +130,7 @@
    "bitrate": 0,
    "codec": "MP3",
    "language": "english,italian",
-   "votes": 52770,
+   "votes": 52780,
    "homepage": "https://armisa.it/",
    "url": "https://onair.armisa.it/listen/armisa/radio.mp3",
    "url_resolved": "https://onair.armisa.it/listen/armisa/radio.mp3",
@@ -147,7 +147,7 @@
    "bitrate": 128,
    "codec": "AAC",
    "language": "italian",
-   "votes": 56545,
+   "votes": 56555,
    "homepage": "https://armisa.it/natale",
    "url": "https://xmas-node1.zip.wf/live.aac",
    "url_resolved": "https://xmas-node1.zip.wf/live.aac",
