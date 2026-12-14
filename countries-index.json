@@ -5,7 +5,7 @@
     "en": "The United States Of America",
     "ar": "الولايات المتحدة",
     "date": "2026-11-11",
-    "n": 11626,
+    "n": 11625,
     "descEn": "American radio began as a hobby in a garage and became the most commercial broadcasting system on earth. It never had a national public broadcaster fu",
     "descAr": "بدأ الراديو الأمريكي هوايةً في مرآب، وصار أكثر أنظمة البثّ تجارية في العالم. لم تكن له قطّ هيئة عمومية وطنية تموّلها الرسوم؛ كان له سوق، وهذه السوق اخ"
   },
@@ -15,7 +15,7 @@
     "en": "Germany",
     "ar": "ألمانيا",
     "date": "2026-11-11",
-    "n": 6095,
+    "n": 6094,
     "descEn": "German radio is the only major broadcasting system in the world designed, quite deliberately, to be hard to control. To understand why, you have to st",
     "descAr": "الإذاعة الألمانية هي النظام الإذاعي الكبير الوحيد في العالم الذي صُمّم عمداً ليكون صعب السيطرة. ولفهم السبب يجب أن نبدأ من عليّة في برلين ومن جهاز است"
   },
@@ -25,7 +25,7 @@
     "en": "France",
     "ar": "فرنسا",
     "date": "2026-11-11",
-    "n": 2866,
+    "n": 2867,
     "descEn": "French radio is a story of listeners who kept finding ways around the state. For decades the government held a monopoly, and for decades the French tu",
     "descAr": "قصة الإذاعة الفرنسية قصة مستمعين ظلّوا يجدون طرقاً للالتفاف على الدولة. فلعقود احتكرت الحكومة البثّ، ولعقود ضبط الفرنسيون أجهزتهم على محطات تبثّ من خا"
   },
@@ -55,7 +55,7 @@
     "en": "Greece",
     "ar": "اليونان",
     "date": "2026-11-11",
-    "n": 1957,
+    "n": 1956,
     "descEn": "Only twice in its history has Greece's national radio gone completely silent. The first time was in 1941, when German troops occupied the station in A",
     "descAr": "لم تصمت الإذاعة الوطنية اليونانية صمتاً تاماً إلا مرتين في تاريخها. الأولى سنة 1941، حين احتلت القوات الألمانية المحطة في أثينا. والثانية مساء 11 يوني"
   },
@@ -175,7 +175,7 @@
     "en": "Poland",
     "ar": "بولندا",
     "date": "2026-11-11",
-    "n": 816,
+    "n": 814,
     "descEn": "At five in the afternoon on 18 April 1926, a woman's voice in Warsaw spoke the words that every Pole of that generation would remember: \"Halo, halo, P",
     "descAr": "في الخامسة مساء 18 أبريل 1926، نطق صوت امرأة في وارسو بكلمات سيتذكرها كل بولندي من ذلك الجيل: «ألو، ألو، هنا الإذاعة البولندية وارسو، الموجة 480» . وج"
   },
@@ -520,16 +520,6 @@
     "descAr": "بوليفيا بلد جبلي تصل إليه الصحف متأخرة وتنقطع فيه الطرق، فملأ الراديو هذا الفراغ منذ نحو قرن. حين تستمع إلى إذاعة بوليفيا مباشر اليوم تسمع الإسبانية إ"
   },
   {
-    "cc": "PY",
-    "slug": "paraguay",
-    "en": "Paraguay",
-    "ar": "باراغواي",
-    "date": "2026-12-04",
-    "n": 144,
-    "descEn": "Paraguay is a bilingual country where radio, not print, carries the news. Much of the population speaks Guaraní more readily than Spanish, and the rad",
-    "descAr": "باراغواي بلد ثنائي اللغة تحمل فيه الإذاعة الأخبار لا الصحافة المكتوبة. فجزء كبير من السكان يتحدث الغواراني بطلاقة تفوق الإسبانية، وظلت الصحف محدودة ال"
-  },
-  {
     "cc": "FI",
     "slug": "finland",
     "en": "Finland",
@@ -538,6 +528,16 @@
     "n": 143,
     "descEn": "Radio came early to Finland, and for most of the twentieth century it meant one voice: the public broadcaster Yle. Today the dial is shared between Yl",
     "descAr": "وصلت الإذاعة إلى فنلندا مبكراً قياساً بدولة شمالية صغيرة، وظلت طوال معظم القرن العشرين تعني صوتاً واحداً هو هيئة الإذاعة العامة «إيلي» (Yle). أما اليو"
+  },
+  {
+    "cc": "PY",
+    "slug": "paraguay",
+    "en": "Paraguay",
+    "ar": "باراغواي",
+    "date": "2026-12-04",
+    "n": 143,
+    "descEn": "Paraguay is a bilingual country where radio, not print, carries the news. Much of the population speaks Guaraní more readily than Spanish, and the rad",
+    "descAr": "باراغواي بلد ثنائي اللغة تحمل فيه الإذاعة الأخبار لا الصحافة المكتوبة. فجزء كبير من السكان يتحدث الغواراني بطلاقة تفوق الإسبانية، وظلت الصحف محدودة ال"
   },
   {
     "cc": "BA",
