@@ -1,5 +1,5 @@
 {
- "built": "2026-12-14 16:59 UTC",
+ "built": "2026-12-14 18:14 UTC",
  "pages": 461,
  "internal": [
   {
@@ -56,14 +56,28 @@
   }
  ],
  "external": {
-  "checked": "2026-12-07 12:24 UTC",
-  "total": 1309,
+  "checked": "2026-12-14 18:14 UTC",
+  "total": 1975,
   "broken": [
+   {
+    "url": "https://www.beinsports.com/en-nz/football/premier-league/articles/crystal-palace-2-1-manchester-united-mateta-at-the-double-in-relegation-six-pointer-2026-12-13",
+    "why": "404",
+    "pages": [
+     "articles/crystal-palace-2-1-manchester-united-mateta-double-relegation-premier-league.html"
+    ]
+   },
    {
     "url": "https://www.aljazeera.net/arts/2026/12/5/%d8%af%d8%b9%d9%88%d8%a7%d8%aa-%d8%a7%d9%84%d8%b4%d9%81%d8%a7%d8%a1-%d9%88%d8%b0%d9%83%d8%b1%d9%8a%d8%a7%d8%aa-%d9%84%d8%a7-%d8%aa%d8%ba%d9%8a%d8%a8-%d9%81%d9%86%d9%88%d9%86",
     "why": "404",
     "pages": [
      "articles/mohamed-mounir-health-icu-egypt.html"
+    ]
+   },
+   {
+    "url": "https://www.beinsports.com/en-au/football/serie-a/articles/napoli-1-1-ac-milan-mctominay-equaliser-snaps-visitors-winning-run-2026-12-13",
+    "why": "404",
+    "pages": [
+     "articles/napoli-1-1-ac-milan-pulisic-volley-mctominay-equaliser-de-bruyne-serie-a.html"
     ]
    },
    {
@@ -81,6 +95,13 @@
     ]
    },
    {
+    "url": "https://commons.wikimedia.org/wiki/File:Oil_tanker_ship_",
+    "why": "404",
+    "pages": [
+     "articles/two-oil-tankers-explode-fire-east-strait-of-hormuz-iran.html"
+    ]
+   },
+   {
     "url": "https://dailynews.gov.bw/news-detail/93581",
     "why": "ECONNREFUSED",
     "pages": [
@@ -95,13 +116,6 @@
     ]
    },
    {
-    "url": "http://seymediacom.sc/about/media-in-seychelles",
-    "why": "ECONNREFUSED",
-    "pages": [
-     "countries/seychelles.html"
-    ]
-   },
-   {
     "url": "https://ecrea2024ljubljana.eu/tours/",
     "why": "CERT_HAS_EXPIRED",
     "pages": [
@@ -110,6 +124,27 @@
    }
   ],
   "blocked": [
+   {
+    "url": "https://foot-africa.com/en/news/2030-world-cup-sepp-blatter-insists-spain-should-host-the-final-rather-than-morocco-1445465/",
+    "why": "403",
+    "pages": [
+     "articles/2030-world-cup-final-spain-morocco-de-la-fuente-blatter-bernabeu-hassan-ii-stadium.html"
+    ]
+   },
+   {
+    "url": "https://rue20.com/1051915.html",
+    "why": "403",
+    "pages": [
+     "articles/abde-ezzalzouli-psg-60-million-release-clause-real-betis-barcelona.html"
+    ]
+   },
+   {
+    "url": "https://www.reuters.com/world/europe/international-reaction-afd-taking-power-german-eastern-state-2026-12-08/",
+    "why": "401",
+    "pages": [
+     "articles/afd-ulrich-siegmund-saxony-anhalt-premier.html"
+    ]
+   },
    {
     "url": "https://www.reuters.com/technology/openai-anthropic-speed-up-efforts-prevent-cryptography-attacks-2026-12-05/",
     "why": "401",
@@ -125,10 +160,52 @@
     ]
    },
    {
+    "url": "https://www.arabnews.com/sport/al-ittihad-and-al-ahli-share-the-points-in-lackluster-jeddah-derby-3016152",
+    "why": "403",
+    "pages": [
+     "articles/al-ittihad-1-1-al-ahli-jeddah-derby-toney-bergwijn-penalties-saudi-pro-league.html"
+    ]
+   },
+   {
     "url": "https://www.ndtvprofit.com/sports/al-nassr-vs-al-qadsiah-live-telecast-where-to-watch-cristiano-ronaldos-match-on-tv-online-12414714",
     "why": "403",
     "pages": [
      "articles/al-nassr-vs-al-qadsiah-ronaldo-saudi-pro-league.html"
+    ]
+   },
+   {
+    "url": "https://www.reuters.com/world/asia-pacific/japans-top-airlines-cancel-flights-after-system-malfunction-2026-12-09/",
+    "why": "401",
+    "pages": [
+     "articles/amadeus-outage-jal-ana-flights-cancelled-japan.html"
+    ]
+   },
+   {
+    "url": "https://www.firstpost.com/world/japan-airports-system-glitch-jal-ana-flights-disrupted-14065446.html",
+    "why": "403",
+    "pages": [
+     "articles/amadeus-outage-jal-ana-flights-cancelled-japan.html"
+    ]
+   },
+   {
+    "url": "https://www.reuters.com/sports/soccer/mbappe-double-helps-real-madrid-beat-arsenal-seal-last-16-place-2026-12-09/",
+    "why": "401",
+    "pages": [
+     "articles/arsenal-2-4-real-madrid-mbappe-breaks-messi-record.html"
+    ]
+   },
+   {
+    "url": "https://www.reuters.com/sports/soccer/odegaard-double-helps-arsenal-thrash-bournemouth-stretch-lead-six-points-2026-12-13/",
+    "why": "401",
+    "pages": [
+     "articles/arsenal-4-1-bournemouth-odegaard-double-50th-goal-six-points-clear-premier-league.html"
+    ]
+   },
+   {
+    "url": "https://sofascore.ro/news/atletico-madrid-2-2-valencia-grimaldo-strikes-but-valencia-hit-back-twice",
+    "why": "403",
+    "pages": [
+     "articles/atletico-madrid-2-2-valencia-grimaldo-free-kick-sadiq-danjuma-laliga.html"
     ]
    },
    {
@@ -153,10 +230,24 @@
     ]
    },
    {
+    "url": "https://www.reuters.com/world/europe/belgian-government-collapses-premier-de-wever-resigns-2026-12-12/",
+    "why": "401",
+    "pages": [
+     "articles/belgium-government-collapses-bart-de-wever-resigns-king-philippe-budget-deadlock.html"
+    ]
+   },
+   {
     "url": "https://www.dazn.com/de-DE/news/fussball/belgien-gegen-italien-nations-league-heute-im-tv-und-live-stream-sehen/19pwx4yj0jnpw1sdq9cyzp8wgg",
     "why": "403",
     "pages": [
      "articles/belgium-italy-nations-league-match-analysis.html"
+    ]
+   },
+   {
+    "url": "https://www.kora.ma/news/el-khannouss-stuttgart-union-berlin-2-1-bundesliga-j13",
+    "why": "403",
+    "pages": [
+     "articles/bilal-el-khannouss-goal-assist-stuttgart-2-1-union-berlin-man-of-the-match-bundesliga.html"
     ]
    },
    {
@@ -181,10 +272,31 @@
     ]
    },
    {
+    "url": "https://www.reuters.com/sports/celtics-defense-clamps-down-spurs-nba-cup-final-victory--flm-2026-12-12/",
+    "why": "401",
+    "pages": [
+     "articles/boston-celtics-beat-san-antonio-spurs-94-84-nba-cup-final-tatum-mvp-wembanyama.html"
+    ]
+   },
+   {
+    "url": "https://cebudailynews.inquirer.net/793447/celtics-beat-spurs-wembanyama-94-84-for-nba-cup-title/amp",
+    "why": "403",
+    "pages": [
+     "articles/boston-celtics-beat-san-antonio-spurs-94-84-nba-cup-final-tatum-mvp-wembanyama.html"
+    ]
+   },
+   {
     "url": "https://www.reuters.com/sports/soccer/manchester-city-held-1-1-draw-brentford-2026-12-05/",
     "why": "401",
     "pages": [
      "articles/brentford-hold-man-city-1-1-thiago-late-equaliser.html"
+    ]
+   },
+   {
+    "url": "https://billswire.usatoday.com/story/sports/nfl/bills/2026/12/13/buffalo-bills-packers-nfl-week-14-live-updates-news-highlights-stats-josh-allen-jordan-love-nfl--live/93224522007/",
+    "why": "402",
+    "pages": [
+     "articles/buffalo-bills-40-37-green-bay-packers-josh-allen-comeback-jim-kelly-record-nfl.html"
     ]
    },
    {
@@ -223,10 +335,129 @@
     ]
    },
    {
+    "url": "https://www.lemonde.fr/economie/article/2026/12/14/cnews-l-arcom-prononce-de-nouvelles-sanctions-record_6821588_3234.html",
+    "why": "402",
+    "pages": [
+     "articles/cnews-arcom-record-fines-650000-euros-gaza-ukraine-saint-denis-on-air-statement.html"
+    ]
+   },
+   {
+    "url": "https://www.capitol.fr/fr/actualites/categorie/arts-culture-et-spectacles/l-arcom-inflige-a-cnews-deux-amendes-record-pour-650-000-euros-au-total-afp-869d1d8ef63a06401a25ca5ae43f7bd7d20f5240",
+    "why": "UND_ERR_CONNECT_TIMEOUT",
+    "pages": [
+     "articles/cnews-arcom-record-fines-650000-euros-gaza-ukraine-saint-denis-on-air-statement.html"
+    ]
+   },
+   {
     "url": "https://www.arabnews.com/saudi-arabia/coalition-launches-military-operation-against-houthis-amid-escalating-hostilities-3015302",
     "why": "403",
     "pages": [
      "articles/coalition-decisive-military-response-houthis-sanaa.html"
+    ]
+   },
+   {
+    "url": "https://www.elbotola.com/en/article/2026-12-12-22-03-92.html",
+    "why": "403",
+    "pages": [
+     "articles/codm-meknes-3-2-raja-casablanca-botola-top-bahrou-razko-el-janati.html"
+    ]
+   },
+   {
+    "url": "https://www.reuters.com/sports/soccer/como-close-serie-leaders-with-comeback-win-over-bologna-2026-12-12/",
+    "why": "401",
+    "pages": [
+     "articles/como-2-1-bologna-comeback-ramon-valle-fabregas-serie-a.html"
+    ]
+   },
+   {
+    "url": "https://www.reuters.com/sports/soccer/man-uniteds-relegation-fears-deepen-after-defeat-bottom-club-palace-2026-12-13/",
+    "why": "401",
+    "pages": [
+     "articles/crystal-palace-2-1-manchester-united-mateta-double-relegation-premier-league.html"
+    ]
+   },
+   {
+    "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/13/ufc-335-results-diego-lopes-knockout-charles-oliveira-bmf-title/93214607007/",
+    "why": "402",
+    "pages": [
+     "articles/diego-lopes-knocks-out-charles-oliveira-58-seconds-ufc-335-bmf-title.html"
+    ]
+   },
+   {
+    "url": "https://www.albawabhnews.com/5446790",
+    "why": "403",
+    "pages": [
+     "articles/dollar-price-egypt-today-december-10-2026-banque-misr-54-29.html"
+    ]
+   },
+   {
+    "url": "https://www.reuters.com/world/us/don-mclean-american-pie-singer-dies-81-2026-12-10/",
+    "why": "401",
+    "pages": [
+     "articles/don-mclean-dies-81-american-pie-singer-songwriter.html"
+    ]
+   },
+   {
+    "url": "https://people.com/don-mclean-dead-age-81-american-pie-singer-8732184",
+    "why": "403",
+    "pages": [
+     "articles/don-mclean-dies-81-american-pie-singer-songwriter.html"
+    ]
+   },
+   {
+    "url": "https://www.ndtvprofit.com/markets/three-reasons-why-us-stock-market-is-crashing-dow-plunges-1-000-points-nasdaq-sinks-1-5-12446553/amp/1",
+    "why": "403",
+    "pages": [
+     "articles/dow-drops-1000-points-stock-market-down-december-10-2026-cpi-fed.html"
+    ]
+   },
+   {
+    "url": "https://www.radiotoday.uk/2026/12/radio-and-television-presenter-eamonn-holmes-dies-aged-67/",
+    "why": "AbortError",
+    "pages": [
+     "articles/eamonn-holmes-dies-aged-67-this-morning-gmtv-presenter.html"
+    ]
+   },
+   {
+    "url": "https://www.usatoday.com/story/news/nation/2026/12/06/tornadoes-flooding-storm-system-arkansas-tennessee/93114405007/",
+    "why": "402",
+    "pages": [
+     "articles/ef3-tornado-siloam-springs-arkansas-36-injured-state-of-emergency.html"
+    ]
+   },
+   {
+    "url": "https://www.alarabiya.net/aswaq/economy/2026/12/10/%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A7%D8%A1-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D9%86%D8%AF%D8%B1%D8%B3-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D8%B9%D9%86-%D8%A8%D8%B9%D8%AF-%D9%84%D9%81%D8%AA%D8%B1%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D9%88%D9%82%D8%AA-%D9%84%D8%AA%D9%88%D9%81%D9%8A%D8%B1-%D9%81%D8%A7%D8%AA%D9%88%D8%B1%D8%A9-%D8%A7%D9%84%D9%88%D9%82%D9%88%D8%AF-",
+    "why": "403",
+    "pages": [
+     "articles/egypt-electricity-prices-no-increase-madbouly-remote-work-fuel-hike.html"
+    ]
+   },
+   {
+    "url": "https://www.reuters.com/business/energy/egypt-raises-fuel-prices-by-around-10-amid-global-energy-market-pressures-2026-12-09/",
+    "why": "401",
+    "pages": [
+     "articles/egypt-electricity-prices-no-increase-madbouly-remote-work-fuel-hike.html"
+    ]
+   },
+   {
+    "url": "https://www.arabnews.com/business/egypt-gets-access-to-23bn-as-imf-completes-final-program-reviews-3016277",
+    "why": "403",
+    "pages": [
+     "articles/egypt-imf-final-2-3-billion-last-reviews-four-year-loan-programme-ends.html"
+    ]
+   },
+   {
+    "url": "https://www.albawabhnews.com/5442854",
+    "why": "403",
+    "pages": [
+     "articles/egypt-visa-fee-33-dollars-january-2027-qr-code-airports-paper-sticker.html"
+    ]
+   },
+   {
+    "url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=585327",
+    "why": "403",
+    "pages": [
+     "articles/egypt-warns-sudan-eastern-border-escalation.html"
     ]
    },
    {
@@ -241,6 +472,34 @@
     "why": "403",
     "pages": [
      "articles/eisenkot-forms-new-government-ousting-netanyahu.html"
+    ]
+   },
+   {
+    "url": "https://www.timesofisrael.com/eisenkot-says-cabinet-will-approve-october-7-state-commission-of-inquiry-monday/",
+    "why": "403",
+    "pages": [
+     "articles/eisenkot-october-7-state-commission-inquiry-cabinet-approve-monday-israel.html"
+    ]
+   },
+   {
+    "url": "https://www.arabnews.com/middle-east/new-israel-pm-says-to-establish-inquiry-on-october-7-attack-failures-monday-3016301",
+    "why": "403",
+    "pages": [
+     "articles/eisenkot-october-7-state-commission-inquiry-cabinet-approve-monday-israel.html"
+    ]
+   },
+   {
+    "url": "https://www.arabnews.com/middle-east/eisenkot-ousts-netanyahu-to-take-power-in-israel-with-fragile-new-government-3016025",
+    "why": "403",
+    "pages": [
+     "articles/eisenkot-sworn-in-israel-prime-minister-knesset-58-50-netanyahu-ousted.html"
+    ]
+   },
+   {
+    "url": "https://www.timesofisrael.com/liveblog_entry/gadi-eisenkot-voted-in-as-israels-15th-prime-minister-ousting-benjamin-netanyahu/",
+    "why": "403",
+    "pages": [
+     "articles/eisenkot-sworn-in-israel-prime-minister-knesset-58-50-netanyahu-ousted.html"
     ]
    },
    {
@@ -265,6 +524,41 @@
     ]
    },
    {
+    "url": "https://www.reuters.com/world/middle-east/gulf-central-banks-follow-fed-lead-hike-key-interest-rates-2026-12-09/",
+    "why": "401",
+    "pages": [
+     "articles/federal-reserve-raises-rates-gulf-central-banks-follow.html"
+    ]
+   },
+   {
+    "url": "https://www.reuters.com/business/fed-policymakers-see-two-more-rate-hikes-2027-forecasts-show-2026-12-09/",
+    "why": "401",
+    "pages": [
+     "articles/federal-reserve-raises-rates-gulf-central-banks-follow.html"
+    ]
+   },
+   {
+    "url": "https://www.reuters.com/business/view-fed-unanimously-raises-rates-by-quarter-point-2026-12-09/",
+    "why": "401",
+    "pages": [
+     "articles/federal-reserve-raises-rates-gulf-central-banks-follow.html"
+    ]
+   },
+   {
+    "url": "https://www.reuters.com/world/french-pm-forces-taxation-part-budget-bill-through-parliament-2026-12-11/",
+    "why": "401",
+    "pages": [
+     "articles/france-pensions-lecornu-tax-allowance-1000-euros-national-rally-budget-2027.html"
+    ]
+   },
+   {
+    "url": "https://www.reuters.com/sports/ethiopian-runner-gesese-dies-20-husband-named-suspect-2026-12-08/",
+    "why": "401",
+    "pages": [
+     "articles/frehiwot-gesese-dies-20-ethiopia-steeplechase-star.html"
+    ]
+   },
+   {
     "url": "https://www.dazn.com/en-US/news/boxing/tyson-fury-vs-anthony-joshua-how-to-watch-fight-time-ringwalks-prediction-undercard-news-odds/1t01l3ixg4iym1a9oql06fxhev",
     "why": "403",
     "pages": [
@@ -279,11 +573,67 @@
     ]
    },
    {
+    "url": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
+    "why": "429",
+    "pages": [
+     "articles/gamestop-sells-all-bitcoin-3858-btc-328-million.html"
+    ]
+   },
+   {
+    "url": "https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545",
+    "why": "403",
+    "pages": [
+     "articles/gamestop-sells-all-bitcoin-3858-btc-328-million.html"
+    ]
+   },
+   {
+    "url": "https://www.theguardian.com/games",
+    "why": "403",
+    "pages": [
+     "articles/gta-6-release-deluxe-album-and-network-records.html"
+    ]
+   },
+   {
+    "url": "https://www.gadgets360.com/games/news/gta-6-wins-goty-the-game-awards-2026-rockstar-games-full-list-of-winners-12448436",
+    "why": "403",
+    "pages": [
+     "articles/gta-6-wins-game-of-the-year-game-awards-2026-eight-trophies-rockstar.html"
+    ]
+   },
+   {
+    "url": "https://www.gamespot.com/articles/the-game-awards-2026-winners-nominees/",
+    "why": "403",
+    "pages": [
+     "articles/gta-6-wins-game-of-the-year-game-awards-2026-eight-trophies-rockstar.html"
+    ]
+   },
+   {
     "url": "https://www.sba.sa/en",
     "why": "ETIMEDOUT",
     "pages": [
      "articles/gulf-radio-stations-guide.html",
      "articles/quran-radio-stations-guide.html"
+    ]
+   },
+   {
+    "url": "https://www.elbotola.com/en/article/2026-12-09-15-46-481.html",
+    "why": "403",
+    "pages": [
+     "articles/hamza-igamane-lille-return-delayed-january-2027.html"
+    ]
+   },
+   {
+    "url": "https://africasoccer.com/hamza-igamanes-lille-comeback-delayed-until-2027/",
+    "why": "AbortError",
+    "pages": [
+     "articles/hamza-igamane-lille-return-delayed-january-2027.html"
+    ]
+   },
+   {
+    "url": "https://www.reuters.com/world/middle-east/major-gulf-stocks-subdued-saudi-houthi-clashes-hormuz-disruptions-weigh-2026-12-08/",
+    "why": "401",
+    "pages": [
+     "articles/houthi-ballistic-missile-intercepted-over-riyadh.html"
     ]
    },
    {
@@ -308,10 +658,38 @@
     ]
    },
    {
+    "url": "https://www.reuters.com/world/india/india-mobilises-air-force-rescue-teams-after-mine-blast-traps-40-workers-2026-12-14/",
+    "why": "401",
+    "pages": [
+     "articles/india-coal-mine-explosion-chinakuri-57-workers-trapped-one-dead-asansol-west-bengal.html"
+    ]
+   },
+   {
     "url": "https://www.reuters.com/world/middle-east/tanker-struck-by-unidentified-projectile-off-uaes-fujairah-ukmto-says-2026-12-05/",
     "why": "401",
     "pages": [
      "articles/indian-tanker-desh-viraat-attacked-fujairah-uae.html"
+    ]
+   },
+   {
+    "url": "https://www.reuters.com/world/middle-east/iran-says-five-tankers-hit-naval-mines-strait-hormuz-2026-12-13/",
+    "why": "401",
+    "pages": [
+     "articles/iran-five-tankers-naval-mines-strait-of-hormuz-us-centcom-disputes.html"
+    ]
+   },
+   {
+    "url": "https://www.arabnews.com/middle-east/iran-says-5-tankers-hit-naval-mines-in-strait-of-hormuz-3016298",
+    "why": "403",
+    "pages": [
+     "articles/iran-five-tankers-naval-mines-strait-of-hormuz-us-centcom-disputes.html"
+    ]
+   },
+   {
+    "url": "https://www.reuters.com/world/middle-east/irans-irgc-says-it-targeted-us-drone-communication-centre-kuwait-2026-12-14/",
+    "why": "401",
+    "pages": [
+     "articles/iran-irgc-attack-kuwait-ali-al-salem-us-drone-centre-hengam-trump-offensive.html"
     ]
    },
    {
@@ -329,17 +707,73 @@
     ]
    },
    {
-    "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/05/ufc-saudi-arabia-results-roman-kopylov-shocks-israel-adesanya-three-days-notice/93104107007/",
+    "url": "https://www.usatoday.com/story/sports/ncaaf/2026/12/12/heisman-trophy-winner-2026-voting-results-finalists-stats-jeremiah-smith-devon-dampier/93166585007/",
     "why": "402",
     "pages": [
-     "articles/kopylov-beats-adesanya-ufc-saudi-arabia-riyadh.html"
+     "articles/jeremiah-smith-wins-2026-heisman-trophy-ohio-state-wide-receiver.html"
     ]
    },
    {
-    "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/05/roman-kopylov-ufc-saudi-arabia-post-fight-israel-adesanya-title-shot/93107077007/",
+    "url": "https://www.dispatch.com/story/sports/college/football/2026/12/12/jeremiah-smith-heisman-trophy-ohio-state/93206839007/",
     "why": "402",
     "pages": [
-     "articles/kopylov-beats-adesanya-ufc-saudi-arabia-riyadh.html"
+     "articles/jeremiah-smith-wins-2026-heisman-trophy-ohio-state-wide-receiver.html"
+    ]
+   },
+   {
+    "url": "https://www.arabnews.com/finance/kingdom-holding-explores-381bn-purchase-of-riyad-bank-stake-from-pif-3016291",
+    "why": "403",
+    "pages": [
+     "articles/kingdom-holding-17-percent-riyad-bank-pif-14-28-billion-alwaleed.html"
+    ]
+   },
+   {
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeDFxR2xYUEtpdzNJeHIwYnRQSy1HV3I0TTRGdFJQVHlmdEF4ajZ5M05TalU5RzVseEJCdzNGS1l0VzNoclBFQ3RNOWhyNXlUV3pHWktLZkF6ZFpyNHpySmwydGtBeUlTejdFQmN2TVV2TEQ1YnBuM0VfWHpuQUljUjc1WTg2TzJ3UkVyVU9iWHFocG1FUmhJZUJRTzZXaDNMN3VnQzltY2xkbUdscWtjYjdWaHdOZGlDRGhNa1ZfZFBXWW9aNDNLTm1fY2M?oc=5",
+    "why": "429",
+    "pages": [
+     "articles/lamour-est-dans-le-pre-2026-bilan-m6.html"
+    ]
+   },
+   {
+    "url": "https://people.com/lee-majors-dead-the-six-million-dollar-man-actor-was-87-7557695",
+    "why": "403",
+    "pages": [
+     "articles/lee-majors-dies-87-six-million-dollar-man-fall-guy-steve-austin-colt-seavers.html"
+    ]
+   },
+   {
+    "url": "https://en.yna.co.kr/view/AEN20261207004052320",
+    "why": "ECONNRESET",
+    "pages": [
+     "articles/lg-energy-solution-halts-global-production-cyberattack.html"
+    ]
+   },
+   {
+    "url": "https://theanalyst.com/articles/liverpool-vs-porto-stats-champions-league-december-2026",
+    "why": "403",
+    "pages": [
+     "articles/liverpool-1-2-porto-sainz-89th-minute-first-win-england.html"
+    ]
+   },
+   {
+    "url": "https://www.thisisanfield.com/2026/12/liverpool-vs-leeds-live-updates-latest-score-teams-analysis-more/",
+    "why": "403",
+    "pages": [
+     "articles/liverpool-vs-leeds-united-lineups-van-dijk-out-calvert-lewin-anfield-premier-league.html"
+    ]
+   },
+   {
+    "url": "https://www.usatoday.com/story/news/crime/2026/12/10/luigi-mangione-state-murder-trial-decision/93164537007/",
+    "why": "402",
+    "pages": [
+     "articles/luigi-mangione-state-murder-trial-double-jeopardy-rejected-february-2027.html"
+    ]
+   },
+   {
+    "url": "https://athlonsports.com/soccer/malaga-vs-barcelona-lineups-confirmed-team-news",
+    "why": "403",
+    "pages": [
+     "articles/malaga-vs-barcelona-lineups-yamal-pedri-out-raphinha-la-rosaleda-laliga.html"
     ]
    },
    {
@@ -350,10 +784,59 @@
     ]
    },
    {
+    "url": "https://www.reuters.com/sports/soccer/messi-says-he-must-take-future-year-by-year-he-seeks-rediscover-joy-2026-12-08/",
+    "why": "401",
+    "pages": [
+     "articles/messi-lost-joy-football-father-death.html"
+    ]
+   },
+   {
+    "url": "https://www.jsonline.com/story/news/crime/2026/12/11/police-responding-to-shooting-at-milwaukee-mosque/93195223007/",
+    "why": "402",
+    "pages": [
+     "articles/milwaukee-islamic-dawah-center-shooting-multiple-victims-friday-prayer.html"
+    ]
+   },
+   {
+    "url": "https://www.reuters.com/world/us/police-respond-shooting-milwaukee-islamic-center-ap-reports-2026-12-11/",
+    "why": "401",
+    "pages": [
+     "articles/milwaukee-islamic-dawah-center-shooting-multiple-victims-friday-prayer.html"
+    ]
+   },
+   {
+    "url": "https://www.timesofisrael.com/liveblog_entry/shooting-reported-at-islamic-center-in-milwaukee/",
+    "why": "403",
+    "pages": [
+     "articles/milwaukee-islamic-dawah-center-shooting-multiple-victims-friday-prayer.html"
+    ]
+   },
+   {
     "url": "https://english.ahram.org.eg/NewsContent/5/33/585142/Arts--Culture/Music/Egyptian-artists-rally-around-Mohamed-Mounir-amid-.aspx",
     "why": "403",
     "pages": [
      "articles/mohamed-mounir-health-icu-egypt.html"
+    ]
+   },
+   {
+    "url": "https://english.alarabiya.net/News/saudi-arabia/2026/12/11/mbs-to-remain-in-saudi-arabia-to-oversee-efforts-to-protect-the-security-of-the-kingdom",
+    "why": "403",
+    "pages": [
+     "articles/mohammed-bin-salman-cancels-g20-florida-summit-houthi-attacks-riyadh.html"
+    ]
+   },
+   {
+    "url": "https://en.hibapress.com/131654.html",
+    "why": "403",
+    "pages": [
+     "articles/morocco-investment-24-5-billion-dirhams-6000-jobs-mansouri-rabat.html"
+    ]
+   },
+   {
+    "url": "https://telexpresse.com/517042.html",
+    "why": "403",
+    "pages": [
+     "articles/morocco-water-highway-40-billion-dirhams-al-massira-dam-278km.html"
     ]
    },
    {
@@ -364,10 +847,66 @@
     ]
    },
    {
-    "url": "https://www.usatoday.com/story/news/crime/2026/12/04/fort-hood-shooter-nidal-hasan-execution/93082245007/",
-    "why": "402",
+    "url": "https://www.reuters.com/technology/nvidia-ceo-huangs-salary-cut-1-year-2026-12-09/",
+    "why": "401",
     "pages": [
-     "articles/nidal-hasan-fort-hood-execution-firing-squad.html"
+     "articles/nvidia-jensen-huang-salary-1-dollar-forfeits-189-million.html"
+    ]
+   },
+   {
+    "url": "https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/",
+    "why": "401",
+    "pages": [
+     "articles/openai-gpt-6-3-astra-launch-persistent-mode-video-audio-chatgpt.html"
+    ]
+   },
+   {
+    "url": "https://www.huffingtonpost.es/politica/pedro-sanchez-reivindica-legado-pasqual-maragall-muerte-su-vision-transformo-barcelona-siempre-f202612.html",
+    "why": "403",
+    "pages": [
+     "articles/pasqual-maragall-dies-85-barcelona-olympic-mayor-1992-games-catalonia-alzheimer.html"
+    ]
+   },
+   {
+    "url": "https://www.elbotola.com/en/analytics/match/jw2r09hkyj9prz8",
+    "why": "403",
+    "pages": [
+     "articles/porto-3-2-estrela-amadora-samu-winner-froholdt-double-six-points-clear-liga-portugal.html"
+    ]
+   },
+   {
+    "url": "https://www.timesofisrael.com/liveblog_entry/projectile-strikes-iconic-kingdom-tower-in-riyadh/",
+    "why": "403",
+    "pages": [
+     "articles/projectile-hits-kingdom-tower-riyadh-houthi-warning.html"
+    ]
+   },
+   {
+    "url": "https://www.getfootballnewsfrance.com/2026/player-ratings-psg-2-0-paris-fc-ligue-1-leaders-claim-city-supremacy-in-one-sided-paris-derby/",
+    "why": "520",
+    "pages": [
+     "articles/psg-2-0-paris-fc-paris-derby-vitinha-ndjantou-hakimi-ligue-1.html"
+    ]
+   },
+   {
+    "url": "https://www.allfootballapp.com/articles/6164451-psv-1-1-atletico-psv-escape",
+    "why": "403",
+    "pages": [
+     "articles/psv-1-1-atletico-madrid-pepi-85th-minute-equaliser.html"
+    ]
+   },
+   {
+    "url": "https://www.reuters.com/world/putin-doubles-down-ukraine-war-aims-russians-ask-when-it-will-end-2026-12-10/",
+    "why": "401",
+    "pages": [
+     "articles/putin-annual-press-conference-2026-donetsk-nuclear-nato.html"
+    ]
+   },
+   {
+    "url": "https://www.moneyweb.co.za/news/markets/qatari-lng-tanker-caught-fire-in-strait-of-hormuz-after-attack/",
+    "why": "403",
+    "pages": [
+     "articles/qatari-lng-tanker-ablaze-strait-of-hormuz.html"
     ]
    },
    {
@@ -382,6 +921,13 @@
     "why": "401",
     "pages": [
      "articles/raphinha-100th-goal-barcelona-beat-celta-vigo-4-1.html"
+    ]
+   },
+   {
+    "url": "https://www.medi1news.com/ar/article/419415.html",
+    "why": "403",
+    "pages": [
+     "articles/real-betis-1-1-racing-santander-zabiri-13th-goal-isco-100th-appearance-laliga.html"
     ]
    },
    {
@@ -406,6 +952,41 @@
     ]
    },
    {
+    "url": "https://www.usatoday.com/story/sports/soccer/2026/12/04/cristiano-ronaldo-1000-career-goals-al-nassr-al-qadsiah/93090517007/",
+    "why": "402",
+    "pages": [
+     "articles/ronaldo-988-al-nassr-beat-al-qadsiah-1-0-1000-goal-chase.html"
+    ]
+   },
+   {
+    "url": "https://www.arabnews.com/world/several-blasts-in-serbian-explosives-factory-residents-evacuated-3016181",
+    "why": "403",
+    "pages": [
+     "articles/serbia-explosives-factory-explosion-belgrade-baric-300-injured-prva-iskra.html"
+    ]
+   },
+   {
+    "url": "https://www.reuters.com/sports/soccer/slavia-prague-shock-bayern-munich-barca-overcome-man-city-2026-12-08/",
+    "why": "401",
+    "pages": [
+     "articles/slavia-prague-stun-bayern-5-3-barcelona-beat-man-city-2-1.html"
+    ]
+   },
+   {
+    "url": "https://www.reuters.com/world/us/us-supreme-court-leaves-rulings-allowing-ten-commandments-public-schools-place-2026-12-14/",
+    "why": "401",
+    "pages": [
+     "articles/supreme-court-ten-commandments-public-schools-texas-louisiana-laws-stand.html"
+    ]
+   },
+   {
+    "url": "https://www.usatoday.com/story/news/politics/2026/12/14/supreme-court-10-commandments-public-schools-texas/93189524007/",
+    "why": "402",
+    "pages": [
+     "articles/supreme-court-ten-commandments-public-schools-texas-louisiana-laws-stand.html"
+    ]
+   },
+   {
     "url": "https://www.reuters.com/world/china/taiwan-working-with-us-investigate-transshipment-ai-servers-china-2026-12-06/",
     "why": "401",
     "pages": [
@@ -420,6 +1001,13 @@
     ]
    },
    {
+    "url": "https://www.reuters.com/business/media-telecom/tesla-spacex-end-merger-talks-2026-12-07/",
+    "why": "401",
+    "pages": [
+     "articles/tesla-spacex-merger-talks-called-off.html"
+    ]
+   },
+   {
     "url": "https://www.reuters.com/sports/soccer/gabriel-equaliser-earns-arsenal-derby-draw-tottenham-2026-12-06/",
     "why": "401",
     "pages": [
@@ -427,10 +1015,101 @@
     ]
    },
    {
+    "url": "https://www.nbcpalmsprings.com/ca-us-and-world/2026/12/11/trump-administration-reportedly-urges-cuban-leaders-to-accept-exile-as-pressure-for-regime-change-intensifies",
+    "why": "429",
+    "pages": [
+     "articles/trump-cuba-leaders-exile-turkey-military-action-diaz-canel-raul-castro.html"
+    ]
+   },
+   {
+    "url": "https://www.moneycontrol.com/world/trump-says-not-happy-about-houthi-strikes-on-saudi-arabia-during-meeting-with-defence-minister-on-g20-sidelines-article-14102892.html",
+    "why": "403",
+    "pages": [
+     "articles/trump-khalid-bin-salman-miami-abraham-accords-houthi-attacks-saudi-arabia-g20.html"
+    ]
+   },
+   {
     "url": "https://www.reuters.com/world/us/trump-appoints-michael-waltz-white-house-press-secretary-2026-12-05/",
     "why": "401",
     "pages": [
      "articles/trump-names-mike-waltz-white-house-press-secretary.html"
+    ]
+   },
+   {
+    "url": "https://www.northjersey.com/story/news/2026/12/07/government-shutdown-update-2026-continuing-resolution-2027-when-will-congress-vote-status-chances-of/93126565007/",
+    "why": "402",
+    "pages": [
+     "articles/trump-warns-shutdown-troop-withdrawals-ukraine-aid.html"
+    ]
+   },
+   {
+    "url": "https://www.usatoday.com/story/news/politics/2026/12/07/navy-iran-war-sailor-suicide-deaths/93135306007/",
+    "why": "402",
+    "pages": [
+     "articles/us-navy-14-sailors-suicide-carrier-strike-groups-iran-war.html"
+    ]
+   },
+   {
+    "url": "https://www.reuters.com/world/us/us-senate-blocks-bid-stop-trumps-saudi-nuclear-deal-2026-12-08/",
+    "why": "401",
+    "pages": [
+     "articles/us-senate-clears-trump-saudi-nuclear-deal-50-49.html"
+    ]
+   },
+   {
+    "url": "https://www.reuters.com/legal/litigation/us-state-department-payment-tool-shifts-shuts-down-after-hack-nbc-news-reports-2026-12-07/",
+    "why": "401",
+    "pages": [
+     "articles/us-state-department-shifts-payment-system-hacked-shut-down.html"
+    ]
+   },
+   {
+    "url": "https://www.firstpost.com/tech/us-state-department-shifts-payment-system-cyber-breach-14065133.html",
+    "why": "403",
+    "pages": [
+     "articles/us-state-department-shifts-payment-system-hacked-shut-down.html"
+    ]
+   },
+   {
+    "url": "https://www.theguardian.com/artanddesign/2026/nov/14/legendary-collection-sothebys-van-gogh-cezanne-blaquier-arrieta",
+    "why": "403",
+    "pages": [
+     "articles/van-gogh-sothebys-auction-dispute-paris-radio.html"
+    ]
+   },
+   {
+    "url": "https://www.telegraphindia.com/sports/cricket/virat-kohli-surpasses-sachin-tendulkar-with-record-61st-century-in-50-over-format/cid/2194192",
+    "why": "403",
+    "pages": [
+     "articles/virat-kohli-136-breaks-tendulkar-list-a-centuries-record-india-sri-lanka-odi.html"
+    ]
+   },
+   {
+    "url": "https://sports.ndtv.com/india-vs-sri-lanka-2026-27/virat-kohli-surpasses-sachin-tendulkar-shatters-multiple-records-with-ton-in-1st-odi-against-sri-lanka-12457773",
+    "why": "403",
+    "pages": [
+     "articles/virat-kohli-136-breaks-tendulkar-list-a-centuries-record-india-sri-lanka-odi.html"
+    ]
+   },
+   {
+    "url": "https://www.reuters.com/world/middle-east/eus-von-der-leyen-congratulates-new-israeli-pm-eisenkot-says-ready-reset-ties-2026-12-13/",
+    "why": "401",
+    "pages": [
+     "articles/von-der-leyen-eisenkot-eu-israel-reset-relations-sanctions-kallas.html"
+    ]
+   },
+   {
+    "url": "https://www.timesofisrael.com/liveblog_entry/eu-chief-europe-wants-to-reset-relations-with-israel-under-eisenkot-government/",
+    "why": "403",
+    "pages": [
+     "articles/von-der-leyen-eisenkot-eu-israel-reset-relations-sanctions-kallas.html"
+    ]
+   },
+   {
+    "url": "https://www.elbotola.com/en/article/2026-12-10-21-06-86.html",
+    "why": "403",
+    "pages": [
+     "articles/walid-regragui-rennes-head-coach-agreement-ligue-1.html"
     ]
    },
    {
@@ -448,6 +1127,13 @@
     ]
    },
    {
+    "url": "https://www.ndtv.com/offbeat/meta-down-whatsapp-instagram-facebook-users-report-outages-hilarious-memes-flood-x-12460282",
+    "why": "403",
+    "pages": [
+     "articles/whatsapp-instagram-facebook-down-meta-outage-downdetector-32900-instagram-reports.html"
+    ]
+   },
+   {
     "url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=585192",
     "why": "403",
     "pages": [
@@ -455,10 +1141,10 @@
     ]
    },
    {
-    "url": "https://mt-shortwave.blogspot.com/2026/08/a-classic-look-at-broadcasting-from.html",
-    "why": "429",
+    "url": "https://news.radioalgerie.dz/fr/node/54233",
+    "why": "AbortError",
     "pages": [
-     "countries/angola.html"
+     "countries/algeria.html"
     ]
    },
    {
@@ -561,7 +1247,7 @@
    },
    {
     "url": "http://socialsciences.scielo.org/scielo.php?script=sci_arttext&amp;pid=S0717-71942008000100002&amp;lng=es&amp;nrm=iso&amp;tlng=en",
-    "why": "502",
+    "why": "TypeError",
     "pages": [
      "countries/chile.html"
     ]
@@ -644,13 +1330,6 @@
     ]
    },
    {
-    "url": "https://english.nmhh.hu/article/196004/Retro_Radio_neven_indulhat_majd_az_uj_orszagos_kereskedelmi_radio",
-    "why": "UND_ERR_CONNECT_TIMEOUT",
-    "pages": [
-     "countries/hungary.html"
-    ]
-   },
-   {
     "url": "https://rri.co.id/en/national/2714877/the-first-radio-station-in-indonesia-how-bataviase-radio-vereniging-brv-began",
     "why": "403",
     "pages": [
@@ -659,16 +1338,16 @@
    },
    {
     "url": "https://iasj.rdd.edu.iq/journals/uploads/2026/06/05/75725237ea34674e0561bae6860707a4.pdf",
-    "why": "ECONNRESET",
+    "why": "UND_ERR_CONNECT_TIMEOUT",
     "pages": [
      "countries/iraq.html"
     ]
    },
    {
-    "url": "https://www.zoomjapan.info/?p=9776",
-    "why": "AbortError",
+    "url": "https://web-wp.archive.org/web/20260430032627/https://web.archive.org/web/20070628033235/http://www.jamaicaham.org/Radio%20Jamaica%20history.pdf",
+    "why": "429",
     "pages": [
-     "countries/japan.html"
+     "countries/jamaica.html"
     ]
    },
    {
@@ -697,6 +1376,20 @@
     "why": "403",
     "pages": [
      "countries/lesotho.html"
+    ]
+   },
+   {
+    "url": "https://mwnation.com/fm-101-power-one-time-prowess/",
+    "why": "AbortError",
+    "pages": [
+     "countries/malawi.html"
+    ]
+   },
+   {
+    "url": "https://infooutremer.fr/de-radio-comores-a-mayotte-la-1ere-lhistoire-de-la-radio-a-mayotte/",
+    "why": "AbortError",
+    "pages": [
+     "countries/mayotte.html"
     ]
    },
    {
@@ -784,6 +1477,13 @@
     ]
    },
    {
+    "url": "https://broadcastbeat.com/news/radio-san-marino-and-rsm-classic-upgrade-with-dhd-rx2-and-sx2-audio-mixers",
+    "why": "AbortError",
+    "pages": [
+     "countries/san-marino.html"
+    ]
+   },
+   {
     "url": "https://medialandscapes.org/country/serbia/media/radio",
     "why": "500",
     "pages": [
@@ -791,17 +1491,17 @@
     ]
    },
    {
+    "url": "http://seymediacom.sc/about/media-in-seychelles",
+    "why": "403",
+    "pages": [
+     "countries/seychelles.html"
+    ]
+   },
+   {
     "url": "https://moin.govsomaliland.org/article/department-culture",
     "why": "AbortError",
     "pages": [
      "countries/somalia.html"
-    ]
-   },
-   {
-    "url": "https://vukuzenzele.gov.za/month-history-14",
-    "why": "AbortError",
-    "pages": [
-     "countries/south-africa.html"
     ]
    },
    {
@@ -883,6 +1583,14 @@
     ]
    },
    {
+    "url": "https://ethw.org/Milestones:Westinghouse_Radio_Station_KDKA%2C_1920",
+    "why": "403",
+    "pages": [
+     "countries/the-united-states-of-america.html",
+     "countries/united-states.html"
+    ]
+   },
+   {
     "url": "https://www.npr.org/2005/11/30/3059095/conrads-garage",
     "why": "AbortError",
     "pages": [
@@ -895,6 +1603,13 @@
     "why": "503",
     "pages": [
      "countries/togo.html"
+    ]
+   },
+   {
+    "url": "https://www.signis.world/news/14-04-2022/radio-tonga-keeps-hope-alive-during-disastrous-volcanic-eruption/",
+    "why": "AbortError",
+    "pages": [
+     "countries/tonga.html"
     ]
    },
    {
@@ -921,13 +1636,6 @@
    {
     "url": "https://www.researchgate.net/publication/339181153_First_Commercial_Private_Radio_Stations_in_Ukraine_From_Experiments_to_Business",
     "why": "403",
-    "pages": [
-     "countries/ukraine.html"
-    ]
-   },
-   {
-    "url": "https://imi.org.ua/en/news/natsrada-rosiya-pid-chas-okupatsiyi-zahopyla-ponad-570-ukrayinskyh-chastot-i68869",
-    "why": "AbortError",
     "pages": [
      "countries/ukraine.html"
     ]
@@ -961,10 +1669,10 @@
     ]
    },
    {
-    "url": "http://medxr.blogspot.com/2020/06/focus-on-radio-vanuatu.html",
-    "why": "429",
+    "url": "https://vovworld.vn/en-US/saturday-report/born-in-1945-this-is-the-voice-of-vietnam-1418393.vov",
+    "why": "403",
     "pages": [
-     "countries/vanuatu.html"
+     "countries/vietnam.html"
     ]
    },
    {
@@ -993,13 +1701,6 @@
     "why": "AbortError",
     "pages": [
      "countries/somalia.html"
-    ]
-   },
-   {
-    "url": "http://socialsciences.scielo.org/scielo.php?script=sci_arttext&pid=S0717-71942008000100002&lng=es&nrm=iso&tlng=en",
-    "why": "502",
-    "pages": [
-     "countries/chile.html"
     ]
    }
   ]
