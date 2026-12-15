@@ -125,7 +125,7 @@
     "en": "Canada",
     "ar": "كندا",
     "date": "2026-11-11",
-    "n": 1587,
+    "n": 1588,
     "descEn": "Canada has a strong claim to one of the very first scheduled radio broadcasts in the world, and it built a radio system shaped by two languages and a ",
     "descAr": "لكندا ادّعاء قوي بأنها قدّمت واحداً من أول البرامج الإذاعية المجدولة في العالم، وقد بنت نظاماً إذاعياً شكّلته لغتان وجار قوي. والأمران معاً يفسّران ما"
   },
@@ -1290,16 +1290,6 @@
     "descAr": "كانت أول محطة إذاعية في قطر تبثّ يوم الجمعة فقط. ففي 1965 كانت تحمل تلاوات القرآن والبرامج الدينية والأخبار، يوماً واحداً في الأسبوع. واليوم تبثّ إذاع"
   },
   {
-    "cc": "CV",
-    "slug": "cabo-verde",
-    "en": "Cabo Verde",
-    "ar": "الرأس الأخضر",
-    "date": "2026-12-04",
-    "n": 16,
-    "descEn": "Cabo Verde radio live carries the morna, funaná and coladeira of ten Atlantic islands to a diaspora larger than the population at home — listen to Cap",
-    "descAr": "إذاعة الرأس الأخضر مباشر تحمل أنغام المورنا والفونانا والكولاديرا من عشر جزر أطلسية إلى جالية مهاجرة يفوق عددها سكان الأرخبيل أنفسهم — الاستماع إلى إذ"
-  },
-  {
     "cc": "SD",
     "slug": "the-sudan",
     "en": "The Sudan",
@@ -1318,6 +1308,16 @@
     "n": 16,
     "descEn": "Mauritius radio live carries a history that began long before the island's independence, and today you can listen to Mauritian radio online on a dial ",
     "descAr": "تحمل إذاعة موريشيوس مباشر تاريخاً بدأ قبل استقلال الجزيرة بعقود، ويمكنك اليوم الاستماع إلى إذاعات موريشيوس أونلاين عبر موجات يتقاسمها البث الحكومي وثل"
+  },
+  {
+    "cc": "CV",
+    "slug": "cabo-verde",
+    "en": "Cabo Verde",
+    "ar": "الرأس الأخضر",
+    "date": "2026-12-04",
+    "n": 16,
+    "descEn": "Cabo Verde radio live carries the morna, funaná and coladeira of ten Atlantic islands to a diaspora larger than the population at home — listen to Cap",
+    "descAr": "إذاعة الرأس الأخضر مباشر تحمل أنغام المورنا والفونانا والكولاديرا من عشر جزر أطلسية إلى جالية مهاجرة يفوق عددها سكان الأرخبيل أنفسهم — الاستماع إلى إذ"
   },
   {
     "cc": "AW",
@@ -1700,16 +1700,6 @@
     "descAr": "في بوروندي، الإذاعة هي الوسيلة التي تصل إلى الناس فعلاً. فقد أظهر استطلاع أجرته شركة IMMAR سنة 2014 أن الراديو كان مصدر الأخبار الرئيسي لما لا يقل عن "
   },
   {
-    "cc": "GL",
-    "slug": "greenland",
-    "en": "Greenland",
-    "ar": "Greenland",
-    "date": "2026-12-04",
-    "n": 6,
-    "descEn": "Greenland is the world's largest island, with about 56,000 people spread across an area of more than two million square kilometres. No other country a",
-    "descAr": "غرينلاند أكبر جزيرة في العالم، يعيش فيها نحو 56 ألف نسمة موزعين على مساحة تتجاوز مليوني كيلومتر مربع. ولا يوجد بلد يعتمد على الإذاعة كما تعتمد عليها غ"
-  },
-  {
     "cc": "GI",
     "slug": "gibraltar",
     "en": "Gibraltar",
@@ -1780,14 +1770,14 @@
     "descAr": "ليختنشتاين من أصغر دول أوروبا، وعلى مدى معظم تاريخها لم تملك محطة إذاعية خاصة بها، فكبر المستمعون في فادوز وشان وتريزن على البرامج السويسرية والنمساوي"
   },
   {
-    "cc": "NC",
-    "slug": "new-caledonia",
-    "en": "New Caledonia",
-    "ar": "New Caledonia",
+    "cc": "GL",
+    "slug": "greenland",
+    "en": "Greenland",
+    "ar": "Greenland",
     "date": "2026-12-04",
-    "n": 5,
-    "descEn": "To listen to New Caledonian radio online is to hear a Pacific territory argue about its future. Anyone searching for New Caledonia radio live finds a ",
-    "descAr": "من يبحث عن إذاعة كاليدونيا الجديدة مباشر يجد اليوم موجة قصيرة لكنها حادة الانقسام، تختصر نقاش الإقليم كله حول مستقبله. فحين تقرر الاستماع إلى إذاعات ك"
+    "n": 6,
+    "descEn": "Greenland is the world's largest island, with about 56,000 people spread across an area of more than two million square kilometres. No other country a",
+    "descAr": "غرينلاند أكبر جزيرة في العالم، يعيش فيها نحو 56 ألف نسمة موزعين على مساحة تتجاوز مليوني كيلومتر مربع. ولا يوجد بلد يعتمد على الإذاعة كما تعتمد عليها غ"
   },
   {
     "cc": "KM",
@@ -1798,6 +1788,16 @@
     "n": 5,
     "descEn": "Radio in the Comoros has always had geography working against it. The country is three separate islands in the Indian Ocean — Grande Comore, Anjouan a",
     "descAr": "واجهت الإذاعة في جزر القمر منذ بدايتها مشكلة جغرافية بسيطة: فالبلد ثلاث جزر منفصلة في المحيط الهندي — القمر الكبرى وأنجوان وموهيلي — وكان التحدي الأصع"
+  },
+  {
+    "cc": "NC",
+    "slug": "new-caledonia",
+    "en": "New Caledonia",
+    "ar": "New Caledonia",
+    "date": "2026-12-04",
+    "n": 5,
+    "descEn": "To listen to New Caledonian radio online is to hear a Pacific territory argue about its future. Anyone searching for New Caledonia radio live finds a ",
+    "descAr": "من يبحث عن إذاعة كاليدونيا الجديدة مباشر يجد اليوم موجة قصيرة لكنها حادة الانقسام، تختصر نقاش الإقليم كله حول مستقبله. فحين تقرر الاستماع إلى إذاعات ك"
   },
   {
     "cc": "CG",
@@ -1860,16 +1860,6 @@
     "descAr": "لا يتجاوز عدد سكان أنغويلا 15 ألف نسمة، لكن تاريخها الإذاعي أكبر بكثير من حجمها. فمن يبحث اليوم عن إذاعة أنغويلا مباشر سيجد محطة حكومية وُلدت على متن "
   },
   {
-    "cc": "GF",
-    "slug": "french-guiana",
-    "en": "French Guiana",
-    "ar": "French Guiana",
-    "date": "2026-12-04",
-    "n": 4,
-    "descEn": "To hear French Guiana radio live is, most of the time, to hear one station: Guyane La Première, the public broadcaster on air in France's South Americ",
-    "descAr": "من يبحث عن إذاعة غويانا الفرنسية مباشر سيصل في الغالب إلى محطة واحدة: «غويان لا بروميير»، الإذاعة العامة التي تبث في هذا الإقليم الفرنسي الواقع في أمي"
-  },
-  {
     "cc": "SO",
     "slug": "somalia",
     "en": "Somalia",
@@ -1918,6 +1908,16 @@
     "n": 4,
     "descEn": "In the Maldives, radio has always had to cross water. The country is a chain of roughly 1,200 coral islands spread over 800 kilometres of ocean, and f",
     "descAr": "في المالديف، كان على الإذاعة دائماً أن تعبر الماء. فالبلد سلسلة من نحو 1200 جزيرة مرجانية تمتد على مسافة 800 كيلومتر في المحيط الهندي، وظل المرسل المو"
+  },
+  {
+    "cc": "GF",
+    "slug": "french-guiana",
+    "en": "French Guiana",
+    "ar": "French Guiana",
+    "date": "2026-12-04",
+    "n": 4,
+    "descEn": "To hear French Guiana radio live is, most of the time, to hear one station: Guyane La Première, the public broadcaster on air in France's South Americ",
+    "descAr": "من يبحث عن إذاعة غويانا الفرنسية مباشر سيصل في الغالب إلى محطة واحدة: «غويان لا بروميير»، الإذاعة العامة التي تبث في هذا الإقليم الفرنسي الواقع في أمي"
   },
   {
     "cc": "FK",
