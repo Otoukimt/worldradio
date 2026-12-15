@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T18:55:02.514Z",
+ "updated": "2026-12-15T19:41:24.136Z",
  "stations": [
   {
    "stationuuid": "bd561f63-26fa-4bd1-b986-aa5025d7870b",
@@ -15,8 +15,8 @@
    "homepage": "https://www.christmashits.net/",
    "url": "https://stream06.dotpoint.nl:8006/stream",
    "url_resolved": "https://stream06.dotpoint.nl:8006/stream",
-   "clickcount": 6342,
-   "clicktrend": 423
+   "clickcount": 6467,
+   "clicktrend": 459
   },
   {
    "stationuuid": "b1201e74-2979-44d8-866e-02f74347a8d0",
@@ -28,12 +28,12 @@
    "bitrate": 0,
    "codec": "MP3",
    "language": "english,italian",
-   "votes": 54631,
+   "votes": 54666,
    "homepage": "https://armisa.it/",
    "url": "https://onair.armisa.it/listen/armisa/radio.mp3",
    "url_resolved": "https://onair.armisa.it/listen/armisa/radio.mp3",
-   "clickcount": 7426,
-   "clicktrend": 224
+   "clickcount": 7517,
+   "clicktrend": 220
   },
   {
    "stationuuid": "595687e1-9fa0-49d7-8cb7-d6ed63f6d8b3",
@@ -45,46 +45,12 @@
    "bitrate": 128,
    "codec": "AAC",
    "language": "italian",
-   "votes": 58477,
+   "votes": 58515,
    "homepage": "https://armisa.it/natale",
    "url": "https://xmas-node1.zip.wf/live.aac",
    "url_resolved": "https://xmas-node1.zip.wf/live.aac",
-   "clickcount": 10045,
-   "clicktrend": 210
-  },
-  {
-   "stationuuid": "835070cd-bf45-4e48-88a4-e9f9a0d7dd9e",
-   "name": "CNR-1 中国之声",
-   "country": "China",
-   "countrycode": "CN",
-   "favicon": "",
-   "tags": "news",
-   "bitrate": 0,
-   "codec": "MP3",
-   "language": "chinese",
-   "votes": 10581,
-   "homepage": "http://www.cnr.cn/",
-   "url": "https://lhttp.qtfm.cn/live/15318317/64k.mp3",
-   "url_resolved": "https://lhttp.qtfm.cn/live/15318317/64k.mp3",
-   "clickcount": 2433,
-   "clicktrend": 122
-  },
-  {
-   "stationuuid": "598c4d0e-6b06-43fb-bff4-717c591213a9",
-   "name": "BBC World Service",
-   "country": "The United Kingdom Of Great Britain And Northern Ireland",
-   "countrycode": "GB",
-   "favicon": "https://rmp.files.bbci.co.uk/rmp-shared-assets/1.4.0/img/network-logos/national/bbc_world_service_colour.svg",
-   "tags": "bbc",
-   "bitrate": 56,
-   "codec": "MP3",
-   "language": "english",
-   "votes": 18234,
-   "homepage": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service",
-   "url": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service",
-   "url_resolved": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service",
-   "clickcount": 2297,
-   "clicktrend": 108
+   "clickcount": 10155,
+   "clicktrend": 205
   },
   {
    "stationuuid": "8e63e8b6-4e70-4bc0-9f5d-07e8477a4480",
@@ -100,8 +66,42 @@
    "homepage": "http://n12.radiojar.com/8s5u5tpdtwzuv?listening-from-radio-garden=1620219571863&rj-tok=AAABeTyl2zYARSWbLVnrEOlqGw&rj-ttl=5",
    "url": "http://n12.radiojar.com/8s5u5tpdtwzuv?listening-from-radio-garden=1620219571863&rj-tok=AAABeTyl2zYARSWbLVnrEOlqGw&rj-ttl=5",
    "url_resolved": "http://n12.radiojar.com/8s5u5tpdtwzuv?listening-from-radio-garden=1620219571863&rj-tok=AAABeTyl2zYARSWbLVnrEOlqGw&rj-ttl=5",
-   "clickcount": 1962,
-   "clicktrend": 105
+   "clickcount": 2002,
+   "clicktrend": 138
+  },
+  {
+   "stationuuid": "598c4d0e-6b06-43fb-bff4-717c591213a9",
+   "name": "BBC World Service",
+   "country": "The United Kingdom Of Great Britain And Northern Ireland",
+   "countrycode": "GB",
+   "favicon": "https://rmp.files.bbci.co.uk/rmp-shared-assets/1.4.0/img/network-logos/national/bbc_world_service_colour.svg",
+   "tags": "bbc",
+   "bitrate": 56,
+   "codec": "MP3",
+   "language": "english",
+   "votes": 18237,
+   "homepage": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service",
+   "url": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service",
+   "url_resolved": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service",
+   "clickcount": 2318,
+   "clicktrend": 125
+  },
+  {
+   "stationuuid": "835070cd-bf45-4e48-88a4-e9f9a0d7dd9e",
+   "name": "CNR-1 中国之声",
+   "country": "China",
+   "countrycode": "CN",
+   "favicon": "",
+   "tags": "news",
+   "bitrate": 0,
+   "codec": "MP3",
+   "language": "chinese",
+   "votes": 10581,
+   "homepage": "http://www.cnr.cn/",
+   "url": "https://lhttp.qtfm.cn/live/15318317/64k.mp3",
+   "url_resolved": "https://lhttp.qtfm.cn/live/15318317/64k.mp3",
+   "clickcount": 2444,
+   "clicktrend": 124
   },
   {
    "stationuuid": "3bf95cf7-69fd-4ae6-b30a-d833ab3ae77c",
@@ -117,8 +117,8 @@
    "homepage": "https://bigfmindia.com/",
    "url": "https://stream.zeno.fm/dbstwo3dvhhtv",
    "url_resolved": "https://stream.zeno.fm/dbstwo3dvhhtv",
-   "clickcount": 2226,
-   "clicktrend": 94
+   "clickcount": 2244,
+   "clicktrend": 106
   },
   {
    "stationuuid": "510aeeac-e7a0-41c2-aea2-e572e811ffe7",
@@ -130,29 +130,12 @@
    "bitrate": 64,
    "codec": "AAC+",
    "language": "american english",
-   "votes": 9591,
+   "votes": 9592,
    "homepage": "https://radio.foxnews.com/",
    "url": "https://live.amperwave.net/direct/foxnewsradio-foxnewsradioaac-imc?source=fnr.web",
    "url_resolved": "https://live.amperwave.net/direct/foxnewsradio-foxnewsradioaac-imc?source=fnr.web",
-   "clickcount": 2203,
-   "clicktrend": 85
-  },
-  {
-   "stationuuid": "8a76a0d5-8d10-400a-b6eb-a7725646d314",
-   "name": "MY CLUB REMIX",
-   "country": "India",
-   "countrycode": "IN",
-   "favicon": "http://zeno.fm/favicon.ico",
-   "tags": "bollywood,club,dj remix,hindi bollywood,hindi songs",
-   "bitrate": 128,
-   "codec": "MP3",
-   "language": "bengali,hindi",
-   "votes": 15417,
-   "homepage": "http://zeno.fm/myremix",
-   "url": "http://stream.zeno.fm/u7eee0hyzp8uv",
-   "url_resolved": "http://stream.zeno.fm/u7eee0hyzp8uv",
-   "clickcount": 1218,
-   "clicktrend": 83
+   "clickcount": 2226,
+   "clicktrend": 102
   },
   {
    "stationuuid": "94de57d1-542a-46b8-8e18-d97517d93f99",
@@ -168,7 +151,41 @@
    "homepage": "https://www.qtfm.cn/radios/4915/",
    "url": "https://lhttp.qingting.fm/live/4915/64k.mp3",
    "url_resolved": "https://lhttp.qingting.fm/live/4915/64k.mp3",
-   "clickcount": 1117,
+   "clickcount": 1121,
+   "clicktrend": 84
+  },
+  {
+   "stationuuid": "0e54935f-bdef-4c90-9e76-0be87465a8f2",
+   "name": "MY RADIO DJ",
+   "country": "India",
+   "countrycode": "IN",
+   "favicon": "http://zeno.fm/favicon.ico",
+   "tags": "",
+   "bitrate": 128,
+   "codec": "MP3",
+   "language": "hindi",
+   "votes": 33537,
+   "homepage": "http://zeno.fm/myradiodj",
+   "url": "http://stream.zeno.fm/84h97t3ewg0uv",
+   "url_resolved": "http://stream.zeno.fm/84h97t3ewg0uv",
+   "clickcount": 2009,
+   "clicktrend": 83
+  },
+  {
+   "stationuuid": "8a76a0d5-8d10-400a-b6eb-a7725646d314",
+   "name": "MY CLUB REMIX",
+   "country": "India",
+   "countrycode": "IN",
+   "favicon": "http://zeno.fm/favicon.ico",
+   "tags": "bollywood,club,dj remix,hindi bollywood,hindi songs",
+   "bitrate": 128,
+   "codec": "MP3",
+   "language": "bengali,hindi",
+   "votes": 15417,
+   "homepage": "http://zeno.fm/myremix",
+   "url": "http://stream.zeno.fm/u7eee0hyzp8uv",
+   "url_resolved": "http://stream.zeno.fm/u7eee0hyzp8uv",
+   "clickcount": 1224,
    "clicktrend": 83
   },
   {
@@ -185,25 +202,8 @@
    "homepage": "http://www.hj0758.cn/",
    "url": "https://lhttp.qingting.fm/live/4804/64k.mp3",
    "url_resolved": "https://lhttp.qingting.fm/live/4804/64k.mp3",
-   "clickcount": 1422,
-   "clicktrend": 80
-  },
-  {
-   "stationuuid": "0e54935f-bdef-4c90-9e76-0be87465a8f2",
-   "name": "MY RADIO DJ",
-   "country": "India",
-   "countrycode": "IN",
-   "favicon": "http://zeno.fm/favicon.ico",
-   "tags": "",
-   "bitrate": 128,
-   "codec": "MP3",
-   "language": "hindi",
-   "votes": 33537,
-   "homepage": "http://zeno.fm/myradiodj",
-   "url": "http://stream.zeno.fm/84h97t3ewg0uv",
-   "url_resolved": "http://stream.zeno.fm/84h97t3ewg0uv",
-   "clickcount": 2000,
-   "clicktrend": 77
+   "clickcount": 1426,
+   "clicktrend": 79
   },
   {
    "stationuuid": "c6a3534f-d974-4990-a53b-609614066163",
@@ -215,29 +215,12 @@
    "bitrate": 128,
    "codec": "MP3",
    "language": "hindi",
-   "votes": 3567,
+   "votes": 3568,
    "homepage": "",
    "url": "https://stream.zeno.fm/0ghtfp8ztm0uv",
    "url_resolved": "https://stream.zeno.fm/0ghtfp8ztm0uv",
-   "clickcount": 1844,
-   "clicktrend": 73
-  },
-  {
-   "stationuuid": "97f4ca7a-7571-4aeb-b325-d98166a76153",
-   "name": "Kumar Sanu Radio",
-   "country": "India",
-   "countrycode": "IN",
-   "favicon": "https://vividhbharati.in/uploads/kumar-sanu-songs.jpg",
-   "tags": "hindi bollywood",
-   "bitrate": 128,
-   "codec": "MP3",
-   "language": "",
-   "votes": 128,
-   "homepage": "",
-   "url": "https://stream-164.zeno.fm/shxt7qxapy8uv",
-   "url_resolved": "https://stream-164.zeno.fm/shxt7qxapy8uv",
-   "clickcount": 1518,
-   "clicktrend": 72
+   "clickcount": 1855,
+   "clicktrend": 75
   },
   {
    "stationuuid": "db96d521-d1cf-4ce0-8044-e67566361400",
@@ -253,8 +236,25 @@
    "homepage": "https://radiohotstar.com/",
    "url": "https://leo.streamerr.co/8004/stream",
    "url_resolved": "https://leo.streamerr.co/8004/stream",
-   "clickcount": 994,
-   "clicktrend": 70
+   "clickcount": 1001,
+   "clicktrend": 75
+  },
+  {
+   "stationuuid": "97f4ca7a-7571-4aeb-b325-d98166a76153",
+   "name": "Kumar Sanu Radio",
+   "country": "India",
+   "countrycode": "IN",
+   "favicon": "https://vividhbharati.in/uploads/kumar-sanu-songs.jpg",
+   "tags": "hindi bollywood",
+   "bitrate": 128,
+   "codec": "MP3",
+   "language": "",
+   "votes": 128,
+   "homepage": "",
+   "url": "https://stream-164.zeno.fm/shxt7qxapy8uv",
+   "url_resolved": "https://stream-164.zeno.fm/shxt7qxapy8uv",
+   "clickcount": 1530,
+   "clicktrend": 74
   },
   {
    "stationuuid": "984551df-e095-4ace-aa81-d86580f12749",
@@ -270,8 +270,8 @@
    "homepage": "https://superradio.cc/",
    "url": "https://piccpndali.v.myalicdn.com/audio/cctv13_2.m3u8",
    "url_resolved": "https://piccpndali.v.myalicdn.com/audio/cctv13_2.m3u8",
-   "clickcount": 1654,
-   "clicktrend": 68
+   "clickcount": 1660,
+   "clicktrend": 72
   },
   {
    "stationuuid": "53e1a910-fb05-4d22-9a1c-575ca771e0d8",
@@ -283,12 +283,29 @@
    "bitrate": 128,
    "codec": "MP3",
    "language": "hindi",
-   "votes": 2239,
+   "votes": 2240,
    "homepage": "",
    "url": "https://stream.zeno.fm/btrks671ynhvv",
    "url_resolved": "https://stream.zeno.fm/btrks671ynhvv",
-   "clickcount": 1022,
-   "clicktrend": 62
+   "clickcount": 1026,
+   "clicktrend": 61
+  },
+  {
+   "stationuuid": "f1d7a979-b94d-4929-a4ca-758901029ecb",
+   "name": "Free FM Top 100 India",
+   "country": "India",
+   "countrycode": "IN",
+   "favicon": "https://cdn.instant.audio/images/logos/emisora-org-es/free-top-100.png",
+   "tags": "#freefm,#top100,top 40,top hits,top40",
+   "bitrate": 128,
+   "codec": "AAC",
+   "language": "english,hindi",
+   "votes": 1075,
+   "homepage": "http://www.freefmworld.com/",
+   "url": "https://stream.zeno.fm/a5h7vfret68uv",
+   "url_resolved": "https://stream.zeno.fm/a5h7vfret68uv",
+   "clickcount": 996,
+   "clicktrend": 61
   },
   {
    "stationuuid": "6f1c36f4-b02e-48d1-88d8-ffba2798d961",
@@ -304,8 +321,25 @@
    "homepage": "https://skyrock.fm/",
    "url": "http://icecast.skyrock.net/s/natio_mp3_128k",
    "url_resolved": "http://icecast.skyrock.net/s/natio_mp3_128k",
-   "clickcount": 1312,
-   "clicktrend": 60
+   "clickcount": 1325,
+   "clicktrend": 59
+  },
+  {
+   "stationuuid": "5b7687b7-7bef-40ac-b854-81a89c011610",
+   "name": "Diverse FM",
+   "country": "India",
+   "countrycode": "IN",
+   "favicon": "https://onlineradiohub.com/wp-content/uploads/2023/05/diverse-fm-hindi.jpg",
+   "tags": "",
+   "bitrate": 64,
+   "codec": "AAC+",
+   "language": "hindi",
+   "votes": 5683,
+   "homepage": "",
+   "url": "https://carol.epichosts.co.uk:8570/;",
+   "url_resolved": "https://carol.epichosts.co.uk:8570/;",
+   "clickcount": 2039,
+   "clicktrend": 54
   },
   {
    "stationuuid": "cf14e191-7c3d-42c6-bad4-96f87cc10d4f",
@@ -321,25 +355,8 @@
    "homepage": "",
    "url": "https://stream-142.zeno.fm/6n6ewddtad0uv?zs=cKmM_ShzRUaR2AGnxhugOg",
    "url_resolved": "https://stream-142.zeno.fm/6n6ewddtad0uv?zs=cKmM_ShzRUaR2AGnxhugOg",
-   "clickcount": 1332,
-   "clicktrend": 58
-  },
-  {
-   "stationuuid": "5b7687b7-7bef-40ac-b854-81a89c011610",
-   "name": "Diverse FM",
-   "country": "India",
-   "countrycode": "IN",
-   "favicon": "https://onlineradiohub.com/wp-content/uploads/2023/05/diverse-fm-hindi.jpg",
-   "tags": "",
-   "bitrate": 64,
-   "codec": "AAC+",
-   "language": "hindi",
-   "votes": 5682,
-   "homepage": "",
-   "url": "https://carol.epichosts.co.uk:8570/;",
-   "url_resolved": "https://carol.epichosts.co.uk:8570/;",
-   "clickcount": 2023,
-   "clicktrend": 53
+   "clickcount": 1338,
+   "clicktrend": 49
   },
   {
    "stationuuid": "8d500dcb-6352-4009-aae2-5a095021ff2a",
@@ -355,8 +372,25 @@
    "homepage": "https://www.desizoneradio.com/",
    "url": "https://www.desizoneradio.com/relay3",
    "url_resolved": "https://www.desizoneradio.com/relay3",
-   "clickcount": 1062,
-   "clicktrend": 51
+   "clickcount": 1070,
+   "clicktrend": 46
+  },
+  {
+   "stationuuid": "b17fe09a-96b0-46ef-9e2e-5c56faa9d0aa",
+   "name": "Radio Hungama Bollywood Dil Se",
+   "country": "India",
+   "countrycode": "IN",
+   "favicon": "https://onlineradiohub.com/wp-content/uploads/2023/02/bollywood-dilse.jpg",
+   "tags": "",
+   "bitrate": 128,
+   "codec": "MP3",
+   "language": "hindi",
+   "votes": 4075,
+   "homepage": "",
+   "url": "https://stream.zeno.fm/143d7gty24zuv",
+   "url_resolved": "https://stream.zeno.fm/143d7gty24zuv",
+   "clickcount": 1292,
+   "clicktrend": 45
   },
   {
    "stationuuid": "31074f8a-e6f4-11e9-a96c-52543be04c81",
@@ -368,46 +402,12 @@
    "bitrate": 192,
    "codec": "AAC",
    "language": "french",
-   "votes": 63559,
+   "votes": 63562,
    "homepage": "https://www.franceinfo.fr/",
    "url": "http://icecast.radiofrance.fr/franceinfo-hifi.aac",
    "url_resolved": "http://icecast.radiofrance.fr/franceinfo-hifi.aac",
-   "clickcount": 6114,
-   "clicktrend": 49
-  },
-  {
-   "stationuuid": "2e53ff8e-1d21-4e04-b0e9-f68257c4e7e9",
-   "name": "Only Hits K-Pop",
-   "country": "The United States Of America",
-   "countrycode": "US",
-   "favicon": "https://cdn.onlyhitsradio.net/logo/kpop.png",
-   "tags": "k-pop,korean,korean pop,kpop",
-   "bitrate": 128,
-   "codec": "MP3",
-   "language": "english,korean",
-   "votes": 256,
-   "homepage": "https://onlyhit.us/en/radio/kpop",
-   "url": "https://kpop.onlyhit.us/play",
-   "url_resolved": "https://kpop.onlyhit.us/play",
-   "clickcount": 1478,
-   "clicktrend": 46
-  },
-  {
-   "stationuuid": "8c01f241-6fe8-42b1-afd3-d6abf90ec78e",
-   "name": "Ankara Havalari",
-   "country": "Türkiye",
-   "countrycode": "TR",
-   "favicon": "",
-   "tags": "folk",
-   "bitrate": 128,
-   "codec": "MP3",
-   "language": "",
-   "votes": 8881,
-   "homepage": "",
-   "url": "http://37.247.98.8/listen.pls?sid=30",
-   "url_resolved": "http://37.247.98.8/stream/30/;",
-   "clickcount": 1016,
-   "clicktrend": 38
+   "clickcount": 6157,
+   "clicktrend": 43
   }
  ]
 }
