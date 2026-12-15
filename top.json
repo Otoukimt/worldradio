@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T22:10:43.952Z",
+ "updated": "2026-12-15T23:22:08.400Z",
  "stations": [
   {
    "stationuuid": "bd561f63-26fa-4bd1-b986-aa5025d7870b",
@@ -15,8 +15,8 @@
    "homepage": "https://www.christmashits.net/",
    "url": "https://stream06.dotpoint.nl:8006/stream",
    "url_resolved": "https://stream06.dotpoint.nl:8006/stream",
-   "clickcount": 6722,
-   "clicktrend": 523
+   "clickcount": 6835,
+   "clicktrend": 534
   },
   {
    "stationuuid": "8e63e8b6-4e70-4bc0-9f5d-07e8477a4480",
@@ -32,25 +32,8 @@
    "homepage": "http://n12.radiojar.com/8s5u5tpdtwzuv?listening-from-radio-garden=1620219571863&rj-tok=AAABeTyl2zYARSWbLVnrEOlqGw&rj-ttl=5",
    "url": "http://n12.radiojar.com/8s5u5tpdtwzuv?listening-from-radio-garden=1620219571863&rj-tok=AAABeTyl2zYARSWbLVnrEOlqGw&rj-ttl=5",
    "url_resolved": "http://n12.radiojar.com/8s5u5tpdtwzuv?listening-from-radio-garden=1620219571863&rj-tok=AAABeTyl2zYARSWbLVnrEOlqGw&rj-ttl=5",
-   "clickcount": 2103,
-   "clicktrend": 215
-  },
-  {
-   "stationuuid": "595687e1-9fa0-49d7-8cb7-d6ed63f6d8b3",
-   "name": "Christmas FM Non-stop!",
-   "country": "Finland",
-   "countrycode": "FI",
-   "favicon": "https://zip.wf/chfm.jpg",
-   "tags": "advent,canti natalizi,canzoni di natale,carols,chansons de noël,christmas,christmas carols,christmas choir,christmas classics,christmas hits,christmas instrumental,christmas jazz,christmas lounge,christmas music,christmas piano,christmas pop,christmas radio,christmas rock,christmas songs,festive music,happy holidays,holiday music,holiday radio,jingle bells,joulumusiikki,jul,kerstmis,lapland,laponia,lappi,lappland,last christmas,merry christmas,musica di natale,musica natalizia,musique de noël,música navideña,natal,natale,navidad,new year,noël,pop christmas,rovaniemi,santa claus,santa radio,seasonal music,silent night,traditional christmas,villancicos,weihnachten,weihnachtslieder,weihnachtsmusik,winter holidays,winter music,xmas,xmas music,xmas songs",
-   "bitrate": 128,
-   "codec": "AAC",
-   "language": "italian",
-   "votes": 58642,
-   "homepage": "https://armisa.it/natale",
-   "url": "https://xmas-node1.zip.wf/live.aac",
-   "url_resolved": "https://xmas-node1.zip.wf/live.aac",
-   "clickcount": 10433,
-   "clicktrend": 143
+   "clickcount": 2140,
+   "clicktrend": 233
   },
   {
    "stationuuid": "835070cd-bf45-4e48-88a4-e9f9a0d7dd9e",
@@ -66,8 +49,8 @@
    "homepage": "http://www.cnr.cn/",
    "url": "https://lhttp.qtfm.cn/live/15318317/64k.mp3",
    "url_resolved": "https://lhttp.qtfm.cn/live/15318317/64k.mp3",
-   "clickcount": 2455,
-   "clicktrend": 122
+   "clickcount": 2475,
+   "clicktrend": 132
   },
   {
    "stationuuid": "3bf95cf7-69fd-4ae6-b30a-d833ab3ae77c",
@@ -83,8 +66,8 @@
    "homepage": "https://bigfmindia.com/",
    "url": "https://stream.zeno.fm/dbstwo3dvhhtv",
    "url_resolved": "https://stream.zeno.fm/dbstwo3dvhhtv",
-   "clickcount": 2267,
-   "clicktrend": 107
+   "clickcount": 2271,
+   "clicktrend": 97
   },
   {
    "stationuuid": "598c4d0e-6b06-43fb-bff4-717c591213a9",
@@ -96,46 +79,29 @@
    "bitrate": 56,
    "codec": "MP3",
    "language": "english",
-   "votes": 18241,
+   "votes": 18243,
    "homepage": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service",
    "url": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service",
    "url_resolved": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service",
-   "clickcount": 2346,
-   "clicktrend": 97
+   "clickcount": 2369,
+   "clicktrend": 88
   },
   {
-   "stationuuid": "b1201e74-2979-44d8-866e-02f74347a8d0",
-   "name": "Radio Armisa",
-   "country": "Italy",
-   "countrycode": "IT",
-   "favicon": "https://armisa.it/assets/favicon/android-chrome-512x512.png",
-   "tags": "anni 80,anni 90,balera,dance,folk,italiana,liscio,oldies,pop,popolare,tradizione",
-   "bitrate": 0,
-   "codec": "MP3",
-   "language": "english,italian",
-   "votes": 54785,
-   "homepage": "https://armisa.it/",
-   "url": "https://onair.armisa.it/listen/armisa/radio.mp3",
-   "url_resolved": "https://onair.armisa.it/listen/armisa/radio.mp3",
-   "clickcount": 7680,
-   "clicktrend": 95
-  },
-  {
-   "stationuuid": "510aeeac-e7a0-41c2-aea2-e572e811ffe7",
-   "name": "Fox News Radio",
-   "country": "The United States Of America",
-   "countrycode": "US",
-   "favicon": "https://static.foxnews.com/radio.foxnews.com/content/uploads/2017/10/default_logo-150x150.png",
-   "tags": "news",
-   "bitrate": 64,
-   "codec": "AAC+",
-   "language": "american english",
-   "votes": 9593,
-   "homepage": "https://radio.foxnews.com/",
-   "url": "https://live.amperwave.net/direct/foxnewsradio-foxnewsradioaac-imc?source=fnr.web",
-   "url_resolved": "https://live.amperwave.net/direct/foxnewsradio-foxnewsradioaac-imc?source=fnr.web",
-   "clickcount": 2248,
-   "clicktrend": 84
+   "stationuuid": "595687e1-9fa0-49d7-8cb7-d6ed63f6d8b3",
+   "name": "Christmas FM Non-stop!",
+   "country": "Finland",
+   "countrycode": "FI",
+   "favicon": "https://zip.wf/chfm.jpg",
+   "tags": "advent,canti natalizi,canzoni di natale,carols,chansons de noël,christmas,christmas carols,christmas choir,christmas classics,christmas hits,christmas instrumental,christmas jazz,christmas lounge,christmas music,christmas piano,christmas pop,christmas radio,christmas rock,christmas songs,festive music,happy holidays,holiday music,holiday radio,jingle bells,joulumusiikki,jul,kerstmis,lapland,laponia,lappi,lappland,last christmas,merry christmas,musica di natale,musica natalizia,musique de noël,música navideña,natal,natale,navidad,new year,noël,pop christmas,rovaniemi,santa claus,santa radio,seasonal music,silent night,traditional christmas,villancicos,weihnachten,weihnachtslieder,weihnachtsmusik,winter holidays,winter music,xmas,xmas music,xmas songs",
+   "bitrate": 128,
+   "codec": "AAC",
+   "language": "italian",
+   "votes": 58686,
+   "homepage": "https://armisa.it/natale",
+   "url": "https://xmas-node1.zip.wf/live.aac",
+   "url_resolved": "https://xmas-node1.zip.wf/live.aac",
+   "clickcount": 10528,
+   "clicktrend": 80
   },
   {
    "stationuuid": "0e54935f-bdef-4c90-9e76-0be87465a8f2",
@@ -151,8 +117,8 @@
    "homepage": "http://zeno.fm/myradiodj",
    "url": "http://stream.zeno.fm/84h97t3ewg0uv",
    "url_resolved": "http://stream.zeno.fm/84h97t3ewg0uv",
-   "clickcount": 2023,
-   "clicktrend": 81
+   "clickcount": 2028,
+   "clicktrend": 79
   },
   {
    "stationuuid": "8a76a0d5-8d10-400a-b6eb-a7725646d314",
@@ -168,76 +134,8 @@
    "homepage": "http://zeno.fm/myremix",
    "url": "http://stream.zeno.fm/u7eee0hyzp8uv",
    "url_resolved": "http://stream.zeno.fm/u7eee0hyzp8uv",
-   "clickcount": 1232,
-   "clicktrend": 77
-  },
-  {
-   "stationuuid": "97f4ca7a-7571-4aeb-b325-d98166a76153",
-   "name": "Kumar Sanu Radio",
-   "country": "India",
-   "countrycode": "IN",
-   "favicon": "https://vividhbharati.in/uploads/kumar-sanu-songs.jpg",
-   "tags": "hindi bollywood",
-   "bitrate": 128,
-   "codec": "MP3",
-   "language": "",
-   "votes": 128,
-   "homepage": "",
-   "url": "https://stream-164.zeno.fm/shxt7qxapy8uv",
-   "url_resolved": "https://stream-164.zeno.fm/shxt7qxapy8uv",
-   "clickcount": 1543,
-   "clicktrend": 74
-  },
-  {
-   "stationuuid": "f1d7a979-b94d-4929-a4ca-758901029ecb",
-   "name": "Free FM Top 100 India",
-   "country": "India",
-   "countrycode": "IN",
-   "favicon": "https://cdn.instant.audio/images/logos/emisora-org-es/free-top-100.png",
-   "tags": "#freefm,#top100,top 40,top hits,top40",
-   "bitrate": 128,
-   "codec": "AAC",
-   "language": "english,hindi",
-   "votes": 1075,
-   "homepage": "http://www.freefmworld.com/",
-   "url": "https://stream.zeno.fm/a5h7vfret68uv",
-   "url_resolved": "https://stream.zeno.fm/a5h7vfret68uv",
-   "clickcount": 1006,
-   "clicktrend": 74
-  },
-  {
-   "stationuuid": "94de57d1-542a-46b8-8e18-d97517d93f99",
-   "name": "清晨音乐台",
-   "country": "China",
-   "countrycode": "CN",
-   "favicon": "https://pic.qtfm.cn/2022/0211/20220211102019.jpeg",
-   "tags": "music,pop",
-   "bitrate": 0,
-   "codec": "MP3",
-   "language": "chinese",
-   "votes": 5138,
-   "homepage": "https://www.qtfm.cn/radios/4915/",
-   "url": "https://lhttp.qingting.fm/live/4915/64k.mp3",
-   "url_resolved": "https://lhttp.qingting.fm/live/4915/64k.mp3",
-   "clickcount": 1129,
-   "clicktrend": 73
-  },
-  {
-   "stationuuid": "78012206-1aa1-11e9-a80b-52543be04c81",
-   "name": "MANGORADIO",
-   "country": "Germany",
-   "countrycode": "DE",
-   "favicon": "https://mangoradio.de/wp-content/uploads/cropped-Logo-192x192.webp",
-   "tags": "music,variety",
-   "bitrate": 128,
-   "codec": "MP3",
-   "language": "english,german",
-   "votes": 834300,
-   "homepage": "https://mangoradio.de/",
-   "url": "https://mangoradio.stream.laut.fm/mangoradio",
-   "url_resolved": "https://mangoradio.stream.laut.fm/mangoradio",
-   "clickcount": 4630,
-   "clicktrend": 72
+   "clickcount": 1236,
+   "clicktrend": 78
   },
   {
    "stationuuid": "c6a3534f-d974-4990-a53b-609614066163",
@@ -253,8 +151,59 @@
    "homepage": "",
    "url": "https://stream.zeno.fm/0ghtfp8ztm0uv",
    "url_resolved": "https://stream.zeno.fm/0ghtfp8ztm0uv",
-   "clickcount": 1869,
+   "clickcount": 1874,
+   "clicktrend": 76
+  },
+  {
+   "stationuuid": "510aeeac-e7a0-41c2-aea2-e572e811ffe7",
+   "name": "Fox News Radio",
+   "country": "The United States Of America",
+   "countrycode": "US",
+   "favicon": "https://static.foxnews.com/radio.foxnews.com/content/uploads/2017/10/default_logo-150x150.png",
+   "tags": "news",
+   "bitrate": 64,
+   "codec": "AAC+",
+   "language": "american english",
+   "votes": 9594,
+   "homepage": "https://radio.foxnews.com/",
+   "url": "https://live.amperwave.net/direct/foxnewsradio-foxnewsradioaac-imc?source=fnr.web",
+   "url_resolved": "https://live.amperwave.net/direct/foxnewsradio-foxnewsradioaac-imc?source=fnr.web",
+   "clickcount": 2264,
    "clicktrend": 72
+  },
+  {
+   "stationuuid": "94de57d1-542a-46b8-8e18-d97517d93f99",
+   "name": "清晨音乐台",
+   "country": "China",
+   "countrycode": "CN",
+   "favicon": "https://pic.qtfm.cn/2022/0211/20220211102019.jpeg",
+   "tags": "music,pop",
+   "bitrate": 0,
+   "codec": "MP3",
+   "language": "chinese",
+   "votes": 5138,
+   "homepage": "https://www.qtfm.cn/radios/4915/",
+   "url": "https://lhttp.qingting.fm/live/4915/64k.mp3",
+   "url_resolved": "https://lhttp.qingting.fm/live/4915/64k.mp3",
+   "clickcount": 1137,
+   "clicktrend": 72
+  },
+  {
+   "stationuuid": "97f4ca7a-7571-4aeb-b325-d98166a76153",
+   "name": "Kumar Sanu Radio",
+   "country": "India",
+   "countrycode": "IN",
+   "favicon": "https://vividhbharati.in/uploads/kumar-sanu-songs.jpg",
+   "tags": "hindi bollywood",
+   "bitrate": 128,
+   "codec": "MP3",
+   "language": "",
+   "votes": 128,
+   "homepage": "",
+   "url": "https://stream-164.zeno.fm/shxt7qxapy8uv",
+   "url_resolved": "https://stream-164.zeno.fm/shxt7qxapy8uv",
+   "clickcount": 1545,
+   "clicktrend": 71
   },
   {
    "stationuuid": "984551df-e095-4ace-aa81-d86580f12749",
@@ -270,8 +219,8 @@
    "homepage": "https://superradio.cc/",
    "url": "https://piccpndali.v.myalicdn.com/audio/cctv13_2.m3u8",
    "url_resolved": "https://piccpndali.v.myalicdn.com/audio/cctv13_2.m3u8",
-   "clickcount": 1670,
-   "clicktrend": 71
+   "clickcount": 1683,
+   "clicktrend": 66
   },
   {
    "stationuuid": "24711f7f-8ff5-4141-8e0f-ab17f3da1b89",
@@ -287,7 +236,7 @@
    "homepage": "http://www.hj0758.cn/",
    "url": "https://lhttp.qingting.fm/live/4804/64k.mp3",
    "url_resolved": "https://lhttp.qingting.fm/live/4804/64k.mp3",
-   "clickcount": 1434,
+   "clickcount": 1447,
    "clicktrend": 61
   },
   {
@@ -304,7 +253,7 @@
    "homepage": "",
    "url": "https://carol.epichosts.co.uk:8570/;",
    "url_resolved": "https://carol.epichosts.co.uk:8570/;",
-   "clickcount": 2053,
+   "clickcount": 2056,
    "clicktrend": 59
   },
   {
@@ -321,8 +270,8 @@
    "homepage": "https://gaanepurane.my-free.website/",
    "url": "https://stream.zeno.fm/6n6ewddtad0uv",
    "url_resolved": "https://stream.zeno.fm/6n6ewddtad0uv",
-   "clickcount": 2751,
-   "clicktrend": 58
+   "clickcount": 2756,
+   "clicktrend": 52
   },
   {
    "stationuuid": "53e1a910-fb05-4d22-9a1c-575ca771e0d8",
@@ -338,8 +287,42 @@
    "homepage": "",
    "url": "https://stream.zeno.fm/btrks671ynhvv",
    "url_resolved": "https://stream.zeno.fm/btrks671ynhvv",
-   "clickcount": 1033,
-   "clicktrend": 57
+   "clickcount": 1034,
+   "clicktrend": 52
+  },
+  {
+   "stationuuid": "961d9b63-0601-11e8-ae97-52543be04c81",
+   "name": ".977 Country",
+   "country": "The United States Of America",
+   "countrycode": "US",
+   "favicon": "",
+   "tags": "country",
+   "bitrate": 128,
+   "codec": "MP3",
+   "language": "english",
+   "votes": 57113,
+   "homepage": "http://www.977music.com/",
+   "url": "http://playerservices.streamtheworld.com/pls/977_COUNTRY.pls",
+   "url_resolved": "http://15113.live.streamtheworld.com/977_COUNTRY_SC",
+   "clickcount": 1220,
+   "clicktrend": 50
+  },
+  {
+   "stationuuid": "78012206-1aa1-11e9-a80b-52543be04c81",
+   "name": "MANGORADIO",
+   "country": "Germany",
+   "countrycode": "DE",
+   "favicon": "https://mangoradio.de/wp-content/uploads/cropped-Logo-192x192.webp",
+   "tags": "music,variety",
+   "bitrate": 128,
+   "codec": "MP3",
+   "language": "english,german",
+   "votes": 834303,
+   "homepage": "https://mangoradio.de/",
+   "url": "https://mangoradio.stream.laut.fm/mangoradio",
+   "url_resolved": "https://mangoradio.stream.laut.fm/mangoradio",
+   "clickcount": 4651,
+   "clicktrend": 44
   },
   {
    "stationuuid": "8d500dcb-6352-4009-aae2-5a095021ff2a",
@@ -355,25 +338,8 @@
    "homepage": "https://www.desizoneradio.com/",
    "url": "https://www.desizoneradio.com/relay3",
    "url_resolved": "https://www.desizoneradio.com/relay3",
-   "clickcount": 1080,
-   "clicktrend": 48
-  },
-  {
-   "stationuuid": "8c01f241-6fe8-42b1-afd3-d6abf90ec78e",
-   "name": "Ankara Havalari",
-   "country": "Türkiye",
-   "countrycode": "TR",
-   "favicon": "",
-   "tags": "folk",
-   "bitrate": 128,
-   "codec": "MP3",
-   "language": "",
-   "votes": 8882,
-   "homepage": "",
-   "url": "http://37.247.98.8/listen.pls?sid=30",
-   "url_resolved": "http://37.247.98.8/stream/30/;",
-   "clickcount": 1063,
-   "clicktrend": 46
+   "clickcount": 1081,
+   "clicktrend": 44
   },
   {
    "stationuuid": "cf14e191-7c3d-42c6-bad4-96f87cc10d4f",
@@ -389,25 +355,59 @@
    "homepage": "",
    "url": "https://stream-142.zeno.fm/6n6ewddtad0uv?zs=cKmM_ShzRUaR2AGnxhugOg",
    "url_resolved": "https://stream-142.zeno.fm/6n6ewddtad0uv?zs=cKmM_ShzRUaR2AGnxhugOg",
-   "clickcount": 1350,
-   "clicktrend": 45
+   "clickcount": 1352,
+   "clicktrend": 41
   },
   {
-   "stationuuid": "8e9b5ba4-dcc1-4dad-8ddf-e7cc04c33a00",
-   "name": "Rádio Jovem Pan 100.9 FM",
-   "country": "Brazil",
-   "countrycode": "BR",
-   "favicon": "https://img.radios.com.br/radio/lg/radio8829_1708517690.png",
-   "tags": "entertainment,journalism,music,sport",
+   "stationuuid": "8c01f241-6fe8-42b1-afd3-d6abf90ec78e",
+   "name": "Ankara Havalari",
+   "country": "Türkiye",
+   "countrycode": "TR",
+   "favicon": "",
+   "tags": "folk",
    "bitrate": 128,
-   "codec": "AAC",
-   "language": "portuguese",
-   "votes": 652,
-   "homepage": "https://jovempan.com.br/",
-   "url": "https://stream.zeno.fm/c45wbq2us3buv",
-   "url_resolved": "https://stream.zeno.fm/c45wbq2us3buv",
-   "clickcount": 1141,
+   "codec": "MP3",
+   "language": "",
+   "votes": 8882,
+   "homepage": "",
+   "url": "http://37.247.98.8/listen.pls?sid=30",
+   "url_resolved": "http://37.247.98.8/stream/30/;",
+   "clickcount": 1067,
+   "clicktrend": 40
+  },
+  {
+   "stationuuid": "0db90d9a-4ecc-450c-b8fa-695405b24587",
+   "name": "Bollywood 2010's",
+   "country": "India",
+   "countrycode": "IN",
+   "favicon": "",
+   "tags": "bollywood,hindi",
+   "bitrate": 128,
+   "codec": "MP3",
+   "language": "hindi",
+   "votes": 7492,
+   "homepage": "https://drive.uber.radio/",
+   "url": "https://drive.uber.radio/uber/bollywood2010s/icecast.audio",
+   "url_resolved": "https://drive.uber.radio/uber/bollywood2010s/icecast.audio",
+   "clickcount": 1310,
    "clicktrend": 39
+  },
+  {
+   "stationuuid": "b1201e74-2979-44d8-866e-02f74347a8d0",
+   "name": "Radio Armisa",
+   "country": "Italy",
+   "countrycode": "IT",
+   "favicon": "https://armisa.it/assets/favicon/android-chrome-512x512.png",
+   "tags": "anni 80,anni 90,balera,dance,folk,italiana,liscio,oldies,pop,popolare,tradizione",
+   "bitrate": 0,
+   "codec": "MP3",
+   "language": "english,italian",
+   "votes": 54825,
+   "homepage": "https://armisa.it/",
+   "url": "https://onair.armisa.it/listen/armisa/radio.mp3",
+   "url_resolved": "https://onair.armisa.it/listen/armisa/radio.mp3",
+   "clickcount": 7738,
+   "clicktrend": 38
   }
  ]
 }
