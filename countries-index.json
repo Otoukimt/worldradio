@@ -50,6 +50,16 @@
     "descAr": "للإذاعة الصينية تاريخان نادراً ما يلتقيان في مقال واحد. الأول قصة بضع محطات يديرها أجانب في شنغهاي العشرينيات. والثاني قصة مرسل حُمل إلى بلدة كهوف في "
   },
   {
+    "cc": "GB",
+    "slug": "the-united-kingdom-of-great-britain-and-northern-ireland",
+    "en": "The United Kingdom Of Great Britain And Northern Ireland",
+    "ar": "المملكة المتحدة",
+    "date": "2026-11-11",
+    "n": 2000,
+    "descEn": "Britain gave the world a model of public broadcasting, and then watched a group of pirates on ships in the North Sea force that model to change. Both ",
+    "descAr": "قدّمت بريطانيا للعالم نموذج البثّ العمومي، ثم شاهدت مجموعة من القراصنة على سفن في بحر الشمال يجبرون هذا النموذج على التغيّر. ونصفا القصة يفسّران التنو"
+  },
+  {
     "cc": "GR",
     "slug": "greece",
     "en": "Greece",
@@ -58,16 +68,6 @@
     "n": 1959,
     "descEn": "Only twice in its history has Greece's national radio gone completely silent. The first time was in 1941, when German troops occupied the station in A",
     "descAr": "لم تصمت الإذاعة الوطنية اليونانية صمتاً تاماً إلا مرتين في تاريخها. الأولى سنة 1941، حين احتلت القوات الألمانية المحطة في أثينا. والثانية مساء 11 يوني"
-  },
-  {
-    "cc": "GB",
-    "slug": "the-united-kingdom-of-great-britain-and-northern-ireland",
-    "en": "The United Kingdom Of Great Britain And Northern Ireland",
-    "ar": "المملكة المتحدة",
-    "date": "2026-11-11",
-    "n": 1857,
-    "descEn": "Britain gave the world a model of public broadcasting, and then watched a group of pirates on ships in the North Sea force that model to change. Both ",
-    "descAr": "قدّمت بريطانيا للعالم نموذج البثّ العمومي، ثم شاهدت مجموعة من القراصنة على سفن في بحر الشمال يجبرون هذا النموذج على التغيّر. ونصفا القصة يفسّران التنو"
   },
   {
     "cc": "MX",
@@ -85,9 +85,19 @@
     "en": "Spain",
     "ar": "إسبانيا",
     "date": "2026-11-11",
-    "n": 1702,
+    "n": 1703,
     "descEn": "In Spain, radio is where the country goes when something happens — a goal, an election night, or a crisis that stops everyone in their tracks. Spanish",
     "descAr": "في إسبانيا، الراديو هو المكان الذي تذهب إليه البلاد حين يحدث شيء — هدف، أو ليلة انتخابات، أو أزمة توقف الجميع. الإذاعة الإسبانية كثيرة الكلام، مهووسة "
+  },
+  {
+    "cc": "CA",
+    "slug": "canada",
+    "en": "Canada",
+    "ar": "كندا",
+    "date": "2026-11-11",
+    "n": 1702,
+    "descEn": "Canada has a strong claim to one of the very first scheduled radio broadcasts in the world, and it built a radio system shaped by two languages and a ",
+    "descAr": "لكندا ادّعاء قوي بأنها قدّمت واحداً من أول البرامج الإذاعية المجدولة في العالم، وقد بنت نظاماً إذاعياً شكّلته لغتان وجار قوي. والأمران معاً يفسّران ما"
   },
   {
     "cc": "RU",
@@ -118,16 +128,6 @@
     "n": 1601,
     "descEn": "Radio reached Australia just over a century ago, and the system it built — a public broadcaster alongside commercial stations, later joined by communi",
     "descAr": "وصلت الإذاعة إلى أستراليا قبل ما يزيد قليلاً على قرن، وما زال النظام الذي نشأ معها — هيئة عامة إلى جانب محطات تجارية، انضمت إليهما لاحقاً الإذاعات الم"
-  },
-  {
-    "cc": "CA",
-    "slug": "canada",
-    "en": "Canada",
-    "ar": "كندا",
-    "date": "2026-11-11",
-    "n": 1591,
-    "descEn": "Canada has a strong claim to one of the very first scheduled radio broadcasts in the world, and it built a radio system shaped by two languages and a ",
-    "descAr": "لكندا ادّعاء قوي بأنها قدّمت واحداً من أول البرامج الإذاعية المجدولة في العالم، وقد بنت نظاماً إذاعياً شكّلته لغتان وجار قوي. والأمران معاً يفسّران ما"
   },
   {
     "cc": "CO",
@@ -495,7 +495,7 @@
     "en": "The Dominican Republic",
     "ar": "الدومينيكان",
     "date": "2026-12-04",
-    "n": 155,
+    "n": 156,
     "descEn": "Dominican radio is loud, argumentative and woven into daily life, from morning talk shows that grill ministers to all-night merengue and bachata stati",
     "descAr": "الراديو في جمهورية الدومينيكان صاخب ومشاكس وحاضر في كل تفاصيل الحياة اليومية، من برامج الصباح التي تستجوب الوزراء إلى محطات الميرينغي والباتشاتا التي "
   },
@@ -1290,6 +1290,16 @@
     "descAr": "كانت أول محطة إذاعية في قطر تبثّ يوم الجمعة فقط. ففي 1965 كانت تحمل تلاوات القرآن والبرامج الدينية والأخبار، يوماً واحداً في الأسبوع. واليوم تبثّ إذاع"
   },
   {
+    "cc": "SD",
+    "slug": "the-sudan",
+    "en": "The Sudan",
+    "ar": "السودان",
+    "date": "2026-12-04",
+    "n": 16,
+    "descEn": "Radio reached Sudan earlier than almost any other medium. For listeners looking for Sudan radio live , the story starts in Omdurman in 1940 and runs t",
+    "descAr": "وصلت الإذاعة إلى السودان قبل أغلب وسائل الإعلام الأخرى، ولم تغادره فعلياً منذ ذلك الحين. فمن يبحث عن إذاعة السودان مباشر سيجد أن الحكاية بدأت في أم در"
+  },
+  {
     "cc": "MU",
     "slug": "mauritius",
     "en": "Mauritius",
@@ -1308,16 +1318,6 @@
     "n": 16,
     "descEn": "Cabo Verde radio live carries the morna, funaná and coladeira of ten Atlantic islands to a diaspora larger than the population at home — listen to Cap",
     "descAr": "إذاعة الرأس الأخضر مباشر تحمل أنغام المورنا والفونانا والكولاديرا من عشر جزر أطلسية إلى جالية مهاجرة يفوق عددها سكان الأرخبيل أنفسهم — الاستماع إلى إذ"
-  },
-  {
-    "cc": "SD",
-    "slug": "the-sudan",
-    "en": "The Sudan",
-    "ar": "السودان",
-    "date": "2026-12-04",
-    "n": 16,
-    "descEn": "Radio reached Sudan earlier than almost any other medium. For listeners looking for Sudan radio live , the story starts in Omdurman in 1940 and runs t",
-    "descAr": "وصلت الإذاعة إلى السودان قبل أغلب وسائل الإعلام الأخرى، ولم تغادره فعلياً منذ ذلك الحين. فمن يبحث عن إذاعة السودان مباشر سيجد أن الحكاية بدأت في أم در"
   },
   {
     "cc": "AW",
@@ -1440,16 +1440,6 @@
     "descAr": "مدينة الفاتيكان هي أصغر دولة في العالم، لكن محطتها الإذاعية من أقدم الإذاعات الدولية التي ما تزال تبث حتى اليوم. فمن يبحث عن إذاعة الفاتيكان مباشر أو "
   },
   {
-    "cc": "AM",
-    "slug": "armenia",
-    "en": "Armenia",
-    "ar": "أرمينيا",
-    "date": "2026-12-04",
-    "n": 12,
-    "descEn": "To listen to Armenian radio online today is to tune into a century of broadcasting that began with a single 25-minute experiment. Armenia radio live s",
-    "descAr": "الاستماع إلى إذاعات أرمينيا أونلاين اليوم يعني أن تصغي إلى قرن كامل من البث بدأ بتجربة واحدة مدتها 25 دقيقة. فبث إذاعة أرمينيا مباشر يشمل كل شيء، من ا"
-  },
-  {
     "cc": "GD",
     "slug": "grenada",
     "en": "Grenada",
@@ -1458,6 +1448,16 @@
     "n": 12,
     "descEn": "Grenada radio live reaches listeners on three small islands — Grenada, Carriacou and Petite Martinique — and listen to Grenadian radio online is how t",
     "descAr": "إذاعة غرينادا مباشر تصل إلى المستمعين في الجزر الثلاث الصغيرة — غرينادا وكارياكو وبيتيت مارتينيك — و الاستماع إلى إذاعات غرينادا أونلاين هو الطريقة ال"
+  },
+  {
+    "cc": "AM",
+    "slug": "armenia",
+    "en": "Armenia",
+    "ar": "أرمينيا",
+    "date": "2026-12-04",
+    "n": 12,
+    "descEn": "To listen to Armenian radio online today is to tune into a century of broadcasting that began with a single 25-minute experiment. Armenia radio live s",
+    "descAr": "الاستماع إلى إذاعات أرمينيا أونلاين اليوم يعني أن تصغي إلى قرن كامل من البث بدأ بتجربة واحدة مدتها 25 دقيقة. فبث إذاعة أرمينيا مباشر يشمل كل شيء، من ا"
   },
   {
     "cc": "XK",
@@ -1500,16 +1500,6 @@
     "descAr": "تضم غوام، الجزيرة الصغيرة في غرب المحيط الهادئ التي يقطنها نحو 170 ألف نسمة، مشهداً إذاعياً مزدحماً على نحو لافت: حديث بلغة التشامورو، وأغاني بوب فلبي"
   },
   {
-    "cc": "LC",
-    "slug": "saint-lucia",
-    "en": "Saint Lucia",
-    "ar": "Saint Lucia",
-    "date": "2026-12-04",
-    "n": 10,
-    "descEn": "For the best Saint Lucia radio live — news, soca and talk in English and Kwéyòl — you can listen to Saint Lucian radio online from anywhere. The islan",
-    "descAr": "للباحثين عن إذاعة سانت لوسيا مباشر — أخبار وموسيقى سوكا وبرامج حوارية بالإنجليزية والكريول — يمكنكم الاستماع إلى إذاعات سانت لوسيا أونلاين من أي مكان."
-  },
-  {
     "cc": "UZ",
     "slug": "uzbekistan",
     "en": "Uzbekistan",
@@ -1518,6 +1508,16 @@
     "n": 10,
     "descEn": "Uzbekistan radio live reaches back further than most listeners realise: Tashkent had radio equipment as early as 1915, and regular broadcasting in Uzb",
     "descAr": "تعود إذاعة أوزبكستان مباشر إلى أبعد مما يتصور معظم المستمعين: فقد وصلت معدات الراديو إلى طشقند منذ عام 1915، وبدأ البث المنتظم باللغة الأوزبكية في 11 "
+  },
+  {
+    "cc": "LC",
+    "slug": "saint-lucia",
+    "en": "Saint Lucia",
+    "ar": "Saint Lucia",
+    "date": "2026-12-04",
+    "n": 10,
+    "descEn": "For the best Saint Lucia radio live — news, soca and talk in English and Kwéyòl — you can listen to Saint Lucian radio online from anywhere. The islan",
+    "descAr": "للباحثين عن إذاعة سانت لوسيا مباشر — أخبار وموسيقى سوكا وبرامج حوارية بالإنجليزية والكريول — يمكنكم الاستماع إلى إذاعات سانت لوسيا أونلاين من أي مكان."
   },
   {
     "cc": "MN",
@@ -1700,6 +1700,26 @@
     "descAr": "في بوروندي، الإذاعة هي الوسيلة التي تصل إلى الناس فعلاً. فقد أظهر استطلاع أجرته شركة IMMAR سنة 2014 أن الراديو كان مصدر الأخبار الرئيسي لما لا يقل عن "
   },
   {
+    "cc": "PF",
+    "slug": "french-polynesia",
+    "en": "French Polynesia",
+    "ar": "French Polynesia",
+    "date": "2026-12-04",
+    "n": 6,
+    "descEn": "To French Polynesia radio live today is to choose between dozens of stations, but for three decades the territory had exactly one. To listen to French",
+    "descAr": "من يبحث عن إذاعة بولينيزيا الفرنسية مباشر اليوم يجد عشرات المحطات، لكن الإقليم عاش ثلاثة عقود كاملة بصوت واحد لا غير. ومن يريد الاستماع إلى إذاعات بول"
+  },
+  {
+    "cc": "IM",
+    "slug": "isle-of-man",
+    "en": "Isle Of Man",
+    "ar": "Isle Of Man",
+    "date": "2026-12-04",
+    "n": 6,
+    "descEn": "The Isle of Man, home to under 90,000 people, holds an outsized place in British radio history. Anyone searching for Isle of Man radio live today can ",
+    "descAr": "جزيرة مان صغيرة بعدد سكانها الذي لا يتجاوز تسعين ألف نسمة، لكن مكانها في تاريخ الإذاعة البريطانية أكبر من حجمها بكثير. من يبحث عن إذاعة جزيرة مان مباش"
+  },
+  {
     "cc": "LY",
     "slug": "libya",
     "en": "Libya",
@@ -1760,26 +1780,6 @@
     "descAr": "تُعد سيشل من أصغر أسواق الإذاعة في العالم. فهذا الأرخبيل الذي لا يتجاوز عدد سكانه 98 ألف نسمة تخدمه أربع محطات فقط: اثنتان تديرهما هيئة إذاعة سيشل الع"
   },
   {
-    "cc": "PF",
-    "slug": "french-polynesia",
-    "en": "French Polynesia",
-    "ar": "French Polynesia",
-    "date": "2026-12-04",
-    "n": 6,
-    "descEn": "To French Polynesia radio live today is to choose between dozens of stations, but for three decades the territory had exactly one. To listen to French",
-    "descAr": "من يبحث عن إذاعة بولينيزيا الفرنسية مباشر اليوم يجد عشرات المحطات، لكن الإقليم عاش ثلاثة عقود كاملة بصوت واحد لا غير. ومن يريد الاستماع إلى إذاعات بول"
-  },
-  {
-    "cc": "IM",
-    "slug": "isle-of-man",
-    "en": "Isle Of Man",
-    "ar": "Isle Of Man",
-    "date": "2026-12-04",
-    "n": 6,
-    "descEn": "The Isle of Man, home to under 90,000 people, holds an outsized place in British radio history. Anyone searching for Isle of Man radio live today can ",
-    "descAr": "جزيرة مان صغيرة بعدد سكانها الذي لا يتجاوز تسعين ألف نسمة، لكن مكانها في تاريخ الإذاعة البريطانية أكبر من حجمها بكثير. من يبحث عن إذاعة جزيرة مان مباش"
-  },
-  {
     "cc": "KM",
     "slug": "the-comoros",
     "en": "The Comoros",
@@ -1830,16 +1830,6 @@
     "descAr": "رغم أن أنتيغوا وبربودا بلد صغير لا يتجاوز سكانه مئة ألف نسمة، فإن موجاته الإذاعية مزدحمة وصاخبة بالنقاش. يمكن اليوم سماع إذاعة أنتيغوا وبربودا مباشر ع"
   },
   {
-    "cc": "SM",
-    "slug": "san-marino",
-    "en": "San Marino",
-    "ar": "San Marino",
-    "date": "2026-12-04",
-    "n": 4,
-    "descEn": "San Marino was one of the last countries in Europe to get a radio station of its own. Surrounded on all sides by Italy and sharing its language, the r",
-    "descAr": "كانت سان مارينو من آخر دول أوروبا حصولاً على محطة إذاعية خاصة بها. فهذه الجمهورية الصغيرة المحاطة بإيطاليا من كل الجهات، والتي تتكلم الإيطالية مثل جار"
-  },
-  {
     "cc": "BZ",
     "slug": "belize",
     "en": "Belize",
@@ -1858,6 +1848,26 @@
     "n": 4,
     "descEn": "For an island of 15,000 people, Anguilla's radio history is out of proportion to its size. Anyone searching for Anguilla radio live finds a government",
     "descAr": "لا يتجاوز عدد سكان أنغويلا 15 ألف نسمة، لكن تاريخها الإذاعي أكبر بكثير من حجمها. فمن يبحث اليوم عن إذاعة أنغويلا مباشر سيجد محطة حكومية وُلدت على متن "
+  },
+  {
+    "cc": "SM",
+    "slug": "san-marino",
+    "en": "San Marino",
+    "ar": "San Marino",
+    "date": "2026-12-04",
+    "n": 4,
+    "descEn": "San Marino was one of the last countries in Europe to get a radio station of its own. Surrounded on all sides by Italy and sharing its language, the r",
+    "descAr": "كانت سان مارينو من آخر دول أوروبا حصولاً على محطة إذاعية خاصة بها. فهذه الجمهورية الصغيرة المحاطة بإيطاليا من كل الجهات، والتي تتكلم الإيطالية مثل جار"
+  },
+  {
+    "cc": "VU",
+    "slug": "vanuatu",
+    "en": "Vanuatu",
+    "ar": "Vanuatu",
+    "date": "2026-12-04",
+    "n": 4,
+    "descEn": "For a country scattered across more than 80 Pacific islands, radio is not background entertainment. It is the national noticeboard, the weather servic",
+    "descAr": "في بلد يتوزع سكانه على أكثر من ثمانين جزيرة في المحيط الهادئ، ليست الإذاعة مجرد وسيلة ترفيه، بل هي لوحة الإعلانات الوطنية ونشرة الطقس، وفي موسم الأعاص"
   },
   {
     "cc": "NE",
@@ -1908,16 +1918,6 @@
     "n": 4,
     "descEn": "Radio fits Somali life in a way no other medium does. In a country with a strong oral culture, low incomes and patchy electricity, a cheap battery-pow",
     "descAr": "تناسب الإذاعة حياة الصوماليين أكثر من أي وسيلة إعلام أخرى. ففي بلد ذي ثقافة شفوية قوية ودخل محدود وكهرباء متقطعة، يصل جهاز راديو رخيص يعمل بالبطاريات "
-  },
-  {
-    "cc": "VU",
-    "slug": "vanuatu",
-    "en": "Vanuatu",
-    "ar": "Vanuatu",
-    "date": "2026-12-04",
-    "n": 4,
-    "descEn": "For a country scattered across more than 80 Pacific islands, radio is not background entertainment. It is the national noticeboard, the weather servic",
-    "descAr": "في بلد يتوزع سكانه على أكثر من ثمانين جزيرة في المحيط الهادئ، ليست الإذاعة مجرد وسيلة ترفيه، بل هي لوحة الإعلانات الوطنية ونشرة الطقس، وفي موسم الأعاص"
   },
   {
     "cc": "TM",
