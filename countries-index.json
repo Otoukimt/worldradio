@@ -25,7 +25,7 @@
     "en": "France",
     "ar": "فرنسا",
     "date": "2026-11-11",
-    "n": 2872,
+    "n": 2879,
     "descEn": "French radio is a story of listeners who kept finding ways around the state. For decades the government held a monopoly, and for decades the French tu",
     "descAr": "قصة الإذاعة الفرنسية قصة مستمعين ظلّوا يجدون طرقاً للالتفاف على الدولة. فلعقود احتكرت الحكومة البثّ، ولعقود ضبط الفرنسيون أجهزتهم على محطات تبثّ من خا"
   },
@@ -325,7 +325,7 @@
     "en": "Ecuador",
     "ar": "الإكوادور",
     "date": "2026-12-04",
-    "n": 312,
+    "n": 313,
     "descEn": "Ecuador produced two different radio firsts: a station in a textile factory, and a missionary broadcaster whose shortwave signal circled the planet. T",
     "descAr": "قلّما جمع بلد واحد بين بدايتين مختلفتين كهاتين: محطة محلية وُلدت داخل مصنع نسيج، ومحطة تبشيرية وصلت موجاتها القصيرة إلى كل قارات العالم. واليوم تحمل م"
   },
@@ -1470,16 +1470,6 @@
     "descAr": "كوسوفو من أحدث دول أوروبا، وتاريخ إذاعتها مرتبط ارتباطاً وثيقاً بالنضال من أجل صوت باللغة الألبانية. فمستمعو إذاعة كوسوفو مباشر يجدون على الموجات قصة "
   },
   {
-    "cc": "GU",
-    "slug": "guam",
-    "en": "Guam",
-    "ar": "Guam",
-    "date": "2026-12-04",
-    "n": 11,
-    "descEn": "Guam packs a crowded radio dial into one small island. Around 170,000 people can choose between Chamorro talk, Filipino pop, Catholic teaching, Americ",
-    "descAr": "تضم غوام، الجزيرة الصغيرة في غرب المحيط الهادئ التي يقطنها نحو 170 ألف نسمة، مشهداً إذاعياً مزدحماً على نحو لافت: حديث بلغة التشامورو، وأغاني بوب فلبي"
-  },
-  {
     "cc": "KY",
     "slug": "the-cayman-islands",
     "en": "The Cayman Islands",
@@ -1498,6 +1488,16 @@
     "n": 11,
     "descEn": "For an archipelago of fishing villages scattered across the North Atlantic, radio was never just entertainment. Anyone searching for Faroe Islands rad",
     "descAr": "بالنسبة إلى أرخبيل من قرى الصيد المتناثرة في شمال الأطلسي، لم تكن الإذاعة يوماً مجرد وسيلة ترفيه. فمن يبحث عن إذاعة جزر فارو مباشر أو يريد الاستماع إل"
+  },
+  {
+    "cc": "GU",
+    "slug": "guam",
+    "en": "Guam",
+    "ar": "Guam",
+    "date": "2026-12-04",
+    "n": 11,
+    "descEn": "Guam packs a crowded radio dial into one small island. Around 170,000 people can choose between Chamorro talk, Filipino pop, Catholic teaching, Americ",
+    "descAr": "تضم غوام، الجزيرة الصغيرة في غرب المحيط الهادئ التي يقطنها نحو 170 ألف نسمة، مشهداً إذاعياً مزدحماً على نحو لافت: حديث بلغة التشامورو، وأغاني بوب فلبي"
   },
   {
     "cc": "UZ",
@@ -1530,16 +1530,6 @@
     "descAr": "في بلد شاسع يتنقل فيه الرعاة عبر السهوب، ما تزال الإذاعة أهم وسيلة إعلامية، ومن يبحث عن إذاعة منغوليا مباشر أو يريد الاستماع إلى إذاعات منغوليا أونلاي"
   },
   {
-    "cc": "BS",
-    "slug": "the-bahamas",
-    "en": "The Bahamas",
-    "ar": "The Bahamas",
-    "date": "2026-12-04",
-    "n": 10,
-    "descEn": "Anyone looking for Bahamas radio live or to listen to Bahamian radio online finds a crowded dial today, but for more than half a century there was onl",
-    "descAr": "من يبحث عن إذاعة جزر البهاما مباشر أو يريد الاستماع إلى إذاعات جزر البهاما أونلاين يجد اليوم موجة مزدحمة بالمحطات، لكنّ الوضع لم يكن كذلك دائماً؛ فأكث"
-  },
-  {
     "cc": "VC",
     "slug": "saint-vincent-and-the-grenadines",
     "en": "Saint Vincent And The Grenadines",
@@ -1548,6 +1538,16 @@
     "n": 10,
     "descEn": "Radio has been the everyday voice of Saint Vincent and the Grenadines for seventy years, through colonial rule, independence, volcanic eruptions and p",
     "descAr": "ظلّت الإذاعة الصوت اليومي لسانت فنسنت والغرينادين طوال سبعين عاماً، رافقت البلاد من الحكم الاستعماري إلى الاستقلال، ومن ثورات البراكين إلى وصول محطات "
+  },
+  {
+    "cc": "BS",
+    "slug": "the-bahamas",
+    "en": "The Bahamas",
+    "ar": "The Bahamas",
+    "date": "2026-12-04",
+    "n": 10,
+    "descEn": "Anyone looking for Bahamas radio live or to listen to Bahamian radio online finds a crowded dial today, but for more than half a century there was onl",
+    "descAr": "من يبحث عن إذاعة جزر البهاما مباشر أو يريد الاستماع إلى إذاعات جزر البهاما أونلاين يجد اليوم موجة مزدحمة بالمحطات، لكنّ الوضع لم يكن كذلك دائماً؛ فأكث"
   },
   {
     "cc": "KH",
@@ -1610,16 +1610,6 @@
     "descAr": "حين تختار الاستماع إلى إذاعات فلسطين أونلاين ، فأنت تنضم إلى جمهور يجتمع حول جهاز الراديو منذ عام 1936. فـ إذاعة فلسطين مباشر تعني اليوم «صوت فلسطين» "
   },
   {
-    "cc": "BW",
-    "slug": "botswana",
-    "en": "Botswana",
-    "ar": "بوتسوانا",
-    "date": "2026-12-04",
-    "n": 8,
-    "descEn": "Radio in Botswana started with a government transmitter in Mafikeng and a station that took the country's name on independence night in 1966. The choi",
-    "descAr": "بدأت الإذاعة في بوتسوانا من جهاز إرسال حكومي في مافيكينغ، ومن محطة حملت اسم البلاد ليلة الاستقلال عام 1966. والخيارات اليوم محدودة لكنها واضحة: قناتان"
-  },
-  {
     "cc": "AD",
     "slug": "andorra",
     "en": "Andorra",
@@ -1658,6 +1648,16 @@
     "n": 8,
     "descEn": "Antarctica has no cities or commercial stations, and only about a thousand people winter there, yet its radio history runs from Morse code in 1912 to ",
     "descAr": "لا مدن في القارة القطبية الجنوبية ولا محطات تجارية، وعدد من يقضون الشتاء فيها لا يتجاوز ألف شخص تقريباً، لكن تاريخها الإذاعي يمتد من شفرة مورس تُبث من"
+  },
+  {
+    "cc": "BW",
+    "slug": "botswana",
+    "en": "Botswana",
+    "ar": "بوتسوانا",
+    "date": "2026-12-04",
+    "n": 8,
+    "descEn": "Radio in Botswana started with a government transmitter in Mafikeng and a station that took the country's name on independence night in 1966. The choi",
+    "descAr": "بدأت الإذاعة في بوتسوانا من جهاز إرسال حكومي في مافيكينغ، ومن محطة حملت اسم البلاد ليلة الاستقلال عام 1966. والخيارات اليوم محدودة لكنها واضحة: قناتان"
   },
   {
     "cc": "VI",
@@ -1860,16 +1860,6 @@
     "descAr": "لا يتجاوز عدد سكان أنغويلا 15 ألف نسمة، لكن تاريخها الإذاعي أكبر بكثير من حجمها. فمن يبحث اليوم عن إذاعة أنغويلا مباشر سيجد محطة حكومية وُلدت على متن "
   },
   {
-    "cc": "BF",
-    "slug": "burkina-faso",
-    "en": "Burkina Faso",
-    "ar": "بوركينا فاسو",
-    "date": "2026-12-04",
-    "n": 4,
-    "descEn": "Radio is the medium that reaches almost everyone in Burkina Faso, and the dial is far wider than the state network alone. Alongside Radio Burkina, the",
-    "descAr": "تُعدّ الإذاعة الوسيلة التي تصل إلى كل بيت تقريباً في بوركينا فاسو، والمشهد لا يقتصر على الشبكة الرسمية. فإلى جانب «راديو بوركينا»، المحطة الوطنية التا"
-  },
-  {
     "cc": "MV",
     "slug": "maldives",
     "en": "Maldives",
@@ -1920,6 +1910,16 @@
     "descAr": "في بلد لا يستطيع فيه نحو سبعة من كل عشرة بالغين قراءة صحيفة، ليست الإذاعة في النيجر وسيلة إعلام بين أخرى، بل هي الوسيلة الأولى. أجهزة تعمل بالبطاريات "
   },
   {
+    "cc": "BF",
+    "slug": "burkina-faso",
+    "en": "Burkina Faso",
+    "ar": "بوركينا فاسو",
+    "date": "2026-12-04",
+    "n": 4,
+    "descEn": "Radio is the medium that reaches almost everyone in Burkina Faso, and the dial is far wider than the state network alone. Alongside Radio Burkina, the",
+    "descAr": "تُعدّ الإذاعة الوسيلة التي تصل إلى كل بيت تقريباً في بوركينا فاسو، والمشهد لا يقتصر على الشبكة الرسمية. فإلى جانب «راديو بوركينا»، المحطة الوطنية التا"
+  },
+  {
     "cc": "KN",
     "slug": "saint-kitts-and-nevis",
     "en": "Saint Kitts And Nevis",
@@ -1948,16 +1948,6 @@
     "n": 3,
     "descEn": "Radio in Turkmenistan means four national channels, all owned by the state and all broadcasting in Turkmen. If you want Turkmenistan radio live , the ",
     "descAr": "الإذاعة في تركمانستان تعني أربع قنوات وطنية فقط، تملكها الدولة كلها وتبث جميعها باللغة التركمانية. فمن يبحث عن إذاعة تركمانستان مباشر سيختار بين «وطن»"
-  },
-  {
-    "cc": "TD",
-    "slug": "chad",
-    "en": "Chad",
-    "ar": "تشاد",
-    "date": "2026-12-04",
-    "n": 3,
-    "descEn": "Chad is one of Africa's largest countries, and for most of its people radio is still the first source of news. A 2011 survey by Intermedia found that ",
-    "descAr": "تشاد من أكبر بلدان إفريقيا مساحة، وبالنسبة لمعظم سكانها تبقى الإذاعة المصدر الأول للأخبار. فقد أظهر استطلاع أجرته مؤسسة إنترميديا عام 2011 أن 88 في ال"
   },
   {
     "cc": "BN",
@@ -2018,6 +2008,16 @@
     "n": 3,
     "descEn": "Radio in Laos was shaped by war. Two rival stations went on air in 1960, one for the royal government in Vientiane and one for the Pathet Lao guerrill",
     "descAr": "تشكّلت الإذاعة في لاوس على وقع الحرب. ففي عام 1960 ظهرت محطتان متنافستان، واحدة للحكومة الملكية في فينتيان وأخرى لمقاتلي الباثيت لاو في الشمال الشرقي،"
+  },
+  {
+    "cc": "TD",
+    "slug": "chad",
+    "en": "Chad",
+    "ar": "تشاد",
+    "date": "2026-12-04",
+    "n": 3,
+    "descEn": "Chad is one of Africa's largest countries, and for most of its people radio is still the first source of news. A 2011 survey by Intermedia found that ",
+    "descAr": "تشاد من أكبر بلدان إفريقيا مساحة، وبالنسبة لمعظم سكانها تبقى الإذاعة المصدر الأول للأخبار. فقد أظهر استطلاع أجرته مؤسسة إنترميديا عام 2011 أن 88 في ال"
   },
   {
     "cc": "SL",
