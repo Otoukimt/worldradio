@@ -195,7 +195,7 @@
     "en": "Chile",
     "ar": "تشيلي",
     "date": "2026-12-04",
-    "n": 725,
+    "n": 726,
     "descEn": "Chile was one of the first countries in the world to hear a radio broadcast, and radio has stayed close to the centre of public life ever since. Today",
     "descAr": "كانت تشيلي من أوائل دول العالم التي سمعت بثاً إذاعياً، ومنذ ذلك الحين بقيت الإذاعة قريبة من قلب الحياة العامة. اليوم يمكنك متابعة إذاعة تشيلي مباشر من"
   },
@@ -225,7 +225,7 @@
     "en": "Indonesia",
     "ar": "إندونيسيا",
     "date": "2026-11-11",
-    "n": 612,
+    "n": 613,
     "descEn": "In most countries radio arrived first and politics followed. In Indonesia the order was reversed: the national radio was founded in the weeks after in",
     "descAr": "في معظم البلدان وصل الراديو أولاً ثم تبعته السياسة. أما في إندونيسيا فانقلب الترتيب: فقد تأسست الإذاعة الوطنية في الأسابيع التي تلت إعلان الاستقلال، ع"
   },
@@ -1000,16 +1000,6 @@
     "descAr": "إذاعة ريونيون مباشر متاحة اليوم بنقرة واحدة، لكن موجات هذه الجزيرة الفرنسية في المحيط الهندي تحمل ماضياً طويلاً وصاخباً. كانت ريونيون أول إقليم فرنسي "
   },
   {
-    "cc": "KZ",
-    "slug": "kazakhstan",
-    "en": "Kazakhstan",
-    "ar": "كازاخستان",
-    "date": "2026-12-04",
-    "n": 44,
-    "descEn": "Kazakh radio is celebrating its centenary this decade: on 29 September 1921 it was decided to create state broadcasting for Kazakhstan, and in October",
-    "descAr": "تحتفل الإذاعة الكازاخستانية بمئويتها هذا العقد: ففي 29 سبتمبر 1921 تقرر إنشاء بث حكومي لكازاخستان، وفي أكتوبر من العام نفسه انطلقت البرامج من أورينبور"
-  },
-  {
     "cc": "AZ",
     "slug": "azerbaijan",
     "en": "Azerbaijan",
@@ -1018,6 +1008,16 @@
     "n": 44,
     "descEn": "Azerbaijan radio live today reaches listeners across the Caucasus, but the country's airwaves began almost a century ago with two words spoken from lo",
     "descAr": "إذاعة أذربيجان مباشر تصل اليوم إلى المستمعين في القوقاز وما وراءها، لكن موجات البلاد بدأت قبل نحو قرن بكلمتين انطلقتا من مكبرات الصوت في شوارع باكو. إ"
+  },
+  {
+    "cc": "KZ",
+    "slug": "kazakhstan",
+    "en": "Kazakhstan",
+    "ar": "كازاخستان",
+    "date": "2026-12-04",
+    "n": 44,
+    "descEn": "Kazakh radio is celebrating its centenary this decade: on 29 September 1921 it was decided to create state broadcasting for Kazakhstan, and in October",
+    "descAr": "تحتفل الإذاعة الكازاخستانية بمئويتها هذا العقد: ففي 29 سبتمبر 1921 تقرر إنشاء بث حكومي لكازاخستان، وفي أكتوبر من العام نفسه انطلقت البرامج من أورينبور"
   },
   {
     "cc": "PR",
@@ -1390,16 +1390,6 @@
     "descAr": "تصل إذاعة موزمبيق مباشر إلى المستمعين من نهر روفوما شمالاً حتى مابوتو جنوباً، وأصبح الاستماع إلى إذاعات موزمبيق أونلاين أسهل وسيلة للجالية الموزمبيقية"
   },
   {
-    "cc": "DM",
-    "slug": "dominica",
-    "en": "Dominica",
-    "ar": "Dominica",
-    "date": "2026-12-04",
-    "n": 14,
-    "descEn": "Dominica is a small Eastern Caribbean island of about 65,000 people, and for most of its modern history radio has been the medium that holds it togeth",
-    "descAr": "دومينيكا جزيرة صغيرة يسكنها نحو 65 ألف نسمة في شرق الكاريبي، وكان الراديو طوال تاريخها الحديث الوسيلة التي تجمع شملها. الطرق الجبلية بطيئة والقرى متنا"
-  },
-  {
     "cc": "OM",
     "slug": "oman",
     "en": "Oman",
@@ -1408,6 +1398,16 @@
     "n": 14,
     "descEn": "Oman radio live is only a little over fifty years old, which makes it one of the youngest national radio stories in the Arab world. Before 1970 Oman h",
     "descAr": "إذاعة عمان مباشر قصة حديثة نسبياً، فهي لا تتجاوز خمسين عاماً بقليل، ما يجعلها من أصغر قصص الإذاعة الوطنية في العالم العربي. فقبل عام 1970 لم تكن في عم"
+  },
+  {
+    "cc": "DM",
+    "slug": "dominica",
+    "en": "Dominica",
+    "ar": "Dominica",
+    "date": "2026-12-04",
+    "n": 14,
+    "descEn": "Dominica is a small Eastern Caribbean island of about 65,000 people, and for most of its modern history radio has been the medium that holds it togeth",
+    "descAr": "دومينيكا جزيرة صغيرة يسكنها نحو 65 ألف نسمة في شرق الكاريبي، وكان الراديو طوال تاريخها الحديث الوسيلة التي تجمع شملها. الطرق الجبلية بطيئة والقرى متنا"
   },
   {
     "cc": "BB",
@@ -1470,6 +1470,16 @@
     "descAr": "كوسوفو من أحدث دول أوروبا، وتاريخ إذاعتها مرتبط ارتباطاً وثيقاً بالنضال من أجل صوت باللغة الألبانية. فمستمعو إذاعة كوسوفو مباشر يجدون على الموجات قصة "
   },
   {
+    "cc": "FO",
+    "slug": "the-faroe-islands",
+    "en": "The Faroe Islands",
+    "ar": "The Faroe Islands",
+    "date": "2026-12-04",
+    "n": 11,
+    "descEn": "For an archipelago of fishing villages scattered across the North Atlantic, radio was never just entertainment. Anyone searching for Faroe Islands rad",
+    "descAr": "بالنسبة إلى أرخبيل من قرى الصيد المتناثرة في شمال الأطلسي، لم تكن الإذاعة يوماً مجرد وسيلة ترفيه. فمن يبحث عن إذاعة جزر فارو مباشر أو يريد الاستماع إل"
+  },
+  {
     "cc": "GU",
     "slug": "guam",
     "en": "Guam",
@@ -1490,14 +1500,14 @@
     "descAr": "من يبحث عن إذاعة جزر كايمان مباشر أو يريد الاستماع إلى إذاعات جزر كايمان أونلاين يبدأ من محطة واحدة. إذاعة كايمان الحكومية هي الصوت المشترك للجزر منذ "
   },
   {
-    "cc": "FO",
-    "slug": "the-faroe-islands",
-    "en": "The Faroe Islands",
-    "ar": "The Faroe Islands",
+    "cc": "LC",
+    "slug": "saint-lucia",
+    "en": "Saint Lucia",
+    "ar": "Saint Lucia",
     "date": "2026-12-04",
-    "n": 11,
-    "descEn": "For an archipelago of fishing villages scattered across the North Atlantic, radio was never just entertainment. Anyone searching for Faroe Islands rad",
-    "descAr": "بالنسبة إلى أرخبيل من قرى الصيد المتناثرة في شمال الأطلسي، لم تكن الإذاعة يوماً مجرد وسيلة ترفيه. فمن يبحث عن إذاعة جزر فارو مباشر أو يريد الاستماع إل"
+    "n": 10,
+    "descEn": "For the best Saint Lucia radio live — news, soca and talk in English and Kwéyòl — you can listen to Saint Lucian radio online from anywhere. The islan",
+    "descAr": "للباحثين عن إذاعة سانت لوسيا مباشر — أخبار وموسيقى سوكا وبرامج حوارية بالإنجليزية والكريول — يمكنكم الاستماع إلى إذاعات سانت لوسيا أونلاين من أي مكان."
   },
   {
     "cc": "UZ",
@@ -1510,16 +1520,6 @@
     "descAr": "تعود إذاعة أوزبكستان مباشر إلى أبعد مما يتصور معظم المستمعين: فقد وصلت معدات الراديو إلى طشقند منذ عام 1915، وبدأ البث المنتظم باللغة الأوزبكية في 11 "
   },
   {
-    "cc": "LC",
-    "slug": "saint-lucia",
-    "en": "Saint Lucia",
-    "ar": "Saint Lucia",
-    "date": "2026-12-04",
-    "n": 10,
-    "descEn": "For the best Saint Lucia radio live — news, soca and talk in English and Kwéyòl — you can listen to Saint Lucian radio online from anywhere. The islan",
-    "descAr": "للباحثين عن إذاعة سانت لوسيا مباشر — أخبار وموسيقى سوكا وبرامج حوارية بالإنجليزية والكريول — يمكنكم الاستماع إلى إذاعات سانت لوسيا أونلاين من أي مكان."
-  },
-  {
     "cc": "MN",
     "slug": "mongolia",
     "en": "Mongolia",
@@ -1530,16 +1530,6 @@
     "descAr": "في بلد شاسع يتنقل فيه الرعاة عبر السهوب، ما تزال الإذاعة أهم وسيلة إعلامية، ومن يبحث عن إذاعة منغوليا مباشر أو يريد الاستماع إلى إذاعات منغوليا أونلاي"
   },
   {
-    "cc": "BS",
-    "slug": "the-bahamas",
-    "en": "The Bahamas",
-    "ar": "The Bahamas",
-    "date": "2026-12-04",
-    "n": 10,
-    "descEn": "Anyone looking for Bahamas radio live or to listen to Bahamian radio online finds a crowded dial today, but for more than half a century there was onl",
-    "descAr": "من يبحث عن إذاعة جزر البهاما مباشر أو يريد الاستماع إلى إذاعات جزر البهاما أونلاين يجد اليوم موجة مزدحمة بالمحطات، لكنّ الوضع لم يكن كذلك دائماً؛ فأكث"
-  },
-  {
     "cc": "VC",
     "slug": "saint-vincent-and-the-grenadines",
     "en": "Saint Vincent And The Grenadines",
@@ -1548,6 +1538,16 @@
     "n": 10,
     "descEn": "Radio has been the everyday voice of Saint Vincent and the Grenadines for seventy years, through colonial rule, independence, volcanic eruptions and p",
     "descAr": "ظلّت الإذاعة الصوت اليومي لسانت فنسنت والغرينادين طوال سبعين عاماً، رافقت البلاد من الحكم الاستعماري إلى الاستقلال، ومن ثورات البراكين إلى وصول محطات "
+  },
+  {
+    "cc": "BS",
+    "slug": "the-bahamas",
+    "en": "The Bahamas",
+    "ar": "The Bahamas",
+    "date": "2026-12-04",
+    "n": 10,
+    "descEn": "Anyone looking for Bahamas radio live or to listen to Bahamian radio online finds a crowded dial today, but for more than half a century there was onl",
+    "descAr": "من يبحث عن إذاعة جزر البهاما مباشر أو يريد الاستماع إلى إذاعات جزر البهاما أونلاين يجد اليوم موجة مزدحمة بالمحطات، لكنّ الوضع لم يكن كذلك دائماً؛ فأكث"
   },
   {
     "cc": "KH",
@@ -1610,6 +1610,26 @@
     "descAr": "حين تختار الاستماع إلى إذاعات فلسطين أونلاين ، فأنت تنضم إلى جمهور يجتمع حول جهاز الراديو منذ عام 1936. فـ إذاعة فلسطين مباشر تعني اليوم «صوت فلسطين» "
   },
   {
+    "cc": "KG",
+    "slug": "kyrgyzstan",
+    "en": "Kyrgyzstan",
+    "ar": "قيرغيزستان",
+    "date": "2026-12-04",
+    "n": 8,
+    "descEn": "Kyrgyz radio began as a wired network and grew into one of the country's most trusted media. Anyone who wants to listen to Kyrgyz radio online today o",
+    "descAr": "بدأت الإذاعة القيرغيزية شبكة سلكية في جمهورية سوفياتية كانت الكهرباء نادرة في بيوتها، ثم صارت من أكثر وسائل الإعلام موثوقية في البلاد. واليوم يجد من ي"
+  },
+  {
+    "cc": "AQ",
+    "slug": "antarctica",
+    "en": "Antarctica",
+    "ar": "Antarctica",
+    "date": "2026-12-04",
+    "n": 8,
+    "descEn": "Antarctica has no cities or commercial stations, and only about a thousand people winter there, yet its radio history runs from Morse code in 1912 to ",
+    "descAr": "لا مدن في القارة القطبية الجنوبية ولا محطات تجارية، وعدد من يقضون الشتاء فيها لا يتجاوز ألف شخص تقريباً، لكن تاريخها الإذاعي يمتد من شفرة مورس تُبث من"
+  },
+  {
     "cc": "BW",
     "slug": "botswana",
     "en": "Botswana",
@@ -1638,26 +1658,6 @@
     "n": 8,
     "descEn": "Radio is how Liberia talks to itself. Literacy rates are low, newspapers reach only part of the country, and television has never had national reach, ",
     "descAr": "الراديو هو الوسيلة التي تخاطب بها ليبيريا نفسها. فمعدلات الإلمام بالقراءة منخفضة، والصحف لا تصل إلا إلى جزء من البلاد، والتلفزيون لم يحقق يوماً انتشار"
-  },
-  {
-    "cc": "KG",
-    "slug": "kyrgyzstan",
-    "en": "Kyrgyzstan",
-    "ar": "قيرغيزستان",
-    "date": "2026-12-04",
-    "n": 8,
-    "descEn": "Kyrgyz radio began as a wired network and grew into one of the country's most trusted media. Anyone who wants to listen to Kyrgyz radio online today o",
-    "descAr": "بدأت الإذاعة القيرغيزية شبكة سلكية في جمهورية سوفياتية كانت الكهرباء نادرة في بيوتها، ثم صارت من أكثر وسائل الإعلام موثوقية في البلاد. واليوم يجد من ي"
-  },
-  {
-    "cc": "AQ",
-    "slug": "antarctica",
-    "en": "Antarctica",
-    "ar": "Antarctica",
-    "date": "2026-12-04",
-    "n": 8,
-    "descEn": "Antarctica has no cities or commercial stations, and only about a thousand people winter there, yet its radio history runs from Morse code in 1912 to ",
-    "descAr": "لا مدن في القارة القطبية الجنوبية ولا محطات تجارية، وعدد من يقضون الشتاء فيها لا يتجاوز ألف شخص تقريباً، لكن تاريخها الإذاعي يمتد من شفرة مورس تُبث من"
   },
   {
     "cc": "VI",
@@ -1698,6 +1698,26 @@
     "n": 6,
     "descEn": "In Burundi, radio is the medium that reaches people. A 2014 IMMAR survey found radio was the main news source for at least 85 percent of the populatio",
     "descAr": "في بوروندي، الإذاعة هي الوسيلة التي تصل إلى الناس فعلاً. فقد أظهر استطلاع أجرته شركة IMMAR سنة 2014 أن الراديو كان مصدر الأخبار الرئيسي لما لا يقل عن "
+  },
+  {
+    "cc": "ER",
+    "slug": "eritrea",
+    "en": "Eritrea",
+    "ar": "Eritrea",
+    "date": "2026-12-04",
+    "n": 6,
+    "descEn": "Eritrea has fewer radio stations than almost any country of its size. Anyone looking for Eritrea radio live today finds a short list: Dimtsi Hafash, A",
+    "descAr": "إريتريا من أقل بلدان منطقتها محطاتٍ إذاعية، ولكل محطة فيها قصة طويلة. فمن يبحث اليوم عن إذاعة إريتريا مباشر لن يجد قائمة طويلة: «دمتسي حافاش» (صوت الج"
+  },
+  {
+    "cc": "LI",
+    "slug": "liechtenstein",
+    "en": "Liechtenstein",
+    "ar": "Liechtenstein",
+    "date": "2026-12-04",
+    "n": 6,
+    "descEn": "Liechtenstein is one of the smallest countries in Europe, and for most of its history it had no radio station of its own: listeners in Vaduz, Schaan a",
+    "descAr": "ليختنشتاين من أصغر دول أوروبا، وعلى مدى معظم تاريخها لم تملك محطة إذاعية خاصة بها، فكبر المستمعون في فادوز وشان وتريزن على البرامج السويسرية والنمساوي"
   },
   {
     "cc": "GL",
@@ -1758,26 +1778,6 @@
     "n": 6,
     "descEn": "For anyone searching for Libya radio live , today's dial runs from the state broadcaster in Tripoli to FM stations run by single towns. For most of th",
     "descAr": "من يبحث اليوم عن إذاعة ليبيا مباشر سيجد أمامه مشهداً مختلفاً تماماً عما عرفته البلاد أغلب القرن العشرين: هيئة رسمية في طرابلس، ومحطات خاصة، وإذاعات مح"
-  },
-  {
-    "cc": "ER",
-    "slug": "eritrea",
-    "en": "Eritrea",
-    "ar": "Eritrea",
-    "date": "2026-12-04",
-    "n": 6,
-    "descEn": "Eritrea has fewer radio stations than almost any country of its size. Anyone looking for Eritrea radio live today finds a short list: Dimtsi Hafash, A",
-    "descAr": "إريتريا من أقل بلدان منطقتها محطاتٍ إذاعية، ولكل محطة فيها قصة طويلة. فمن يبحث اليوم عن إذاعة إريتريا مباشر لن يجد قائمة طويلة: «دمتسي حافاش» (صوت الج"
-  },
-  {
-    "cc": "LI",
-    "slug": "liechtenstein",
-    "en": "Liechtenstein",
-    "ar": "Liechtenstein",
-    "date": "2026-12-04",
-    "n": 6,
-    "descEn": "Liechtenstein is one of the smallest countries in Europe, and for most of its history it had no radio station of its own: listeners in Vaduz, Schaan a",
-    "descAr": "ليختنشتاين من أصغر دول أوروبا، وعلى مدى معظم تاريخها لم تملك محطة إذاعية خاصة بها، فكبر المستمعون في فادوز وشان وتريزن على البرامج السويسرية والنمساوي"
   },
   {
     "cc": "NC",
