@@ -25,7 +25,7 @@
     "en": "France",
     "ar": "فرنسا",
     "date": "2026-11-11",
-    "n": 2883,
+    "n": 2884,
     "descEn": "French radio is a story of listeners who kept finding ways around the state. For decades the government held a monopoly, and for decades the French tu",
     "descAr": "قصة الإذاعة الفرنسية قصة مستمعين ظلّوا يجدون طرقاً للالتفاف على الدولة. فلعقود احتكرت الحكومة البثّ، ولعقود ضبط الفرنسيون أجهزتهم على محطات تبثّ من خا"
   },
@@ -35,7 +35,7 @@
     "en": "Brazil",
     "ar": "البرازيل",
     "date": "2026-11-11",
-    "n": 2635,
+    "n": 2636,
     "descEn": "Brazilian radio was born as a national show and grew into the country's great storyteller. Long before television, Brazilians followed radio soap oper",
     "descAr": "وُلد الراديو البرازيلي عرضاً وطنياً، ثم صار الراوي الأكبر في البلاد. فقبل التلفزيون بزمن طويل، تابع البرازيليون المسلسلات الإذاعية حلقة بحلقة، واستمر "
   },
@@ -105,7 +105,7 @@
     "en": "Italy",
     "ar": "إيطاليا",
     "date": "2026-11-11",
-    "n": 1625,
+    "n": 1626,
     "descEn": "Italy has one of the most crowded radio dials in Europe, and the reason is a court ruling and a generation of young people with transmitters in their ",
     "descAr": "تملك إيطاليا واحداً من أكثر المؤشرات الإذاعية ازدحاماً في أوروبا، والسبب حكم قضائي وجيل من الشباب وضعوا مرسلات في مرائبهم. وما زالت تلك الطاقة تحدّد ش"
   },
@@ -195,7 +195,7 @@
     "en": "Chile",
     "ar": "تشيلي",
     "date": "2026-12-04",
-    "n": 724,
+    "n": 725,
     "descEn": "Chile was one of the first countries in the world to hear a radio broadcast, and radio has stayed close to the centre of public life ever since. Today",
     "descAr": "كانت تشيلي من أوائل دول العالم التي سمعت بثاً إذاعياً، ومنذ ذلك الحين بقيت الإذاعة قريبة من قلب الحياة العامة. اليوم يمكنك متابعة إذاعة تشيلي مباشر من"
   },
@@ -1470,16 +1470,6 @@
     "descAr": "كوسوفو من أحدث دول أوروبا، وتاريخ إذاعتها مرتبط ارتباطاً وثيقاً بالنضال من أجل صوت باللغة الألبانية. فمستمعو إذاعة كوسوفو مباشر يجدون على الموجات قصة "
   },
   {
-    "cc": "KY",
-    "slug": "the-cayman-islands",
-    "en": "The Cayman Islands",
-    "ar": "The Cayman Islands",
-    "date": "2026-12-04",
-    "n": 11,
-    "descEn": "Anyone looking for Cayman Islands radio live , or wanting to listen to Cayman Islands radio online , starts with one station. Radio Cayman, the govern",
-    "descAr": "من يبحث عن إذاعة جزر كايمان مباشر أو يريد الاستماع إلى إذاعات جزر كايمان أونلاين يبدأ من محطة واحدة. إذاعة كايمان الحكومية هي الصوت المشترك للجزر منذ "
-  },
-  {
     "cc": "FO",
     "slug": "the-faroe-islands",
     "en": "The Faroe Islands",
@@ -1498,6 +1488,16 @@
     "n": 11,
     "descEn": "Guam packs a crowded radio dial into one small island. Around 170,000 people can choose between Chamorro talk, Filipino pop, Catholic teaching, Americ",
     "descAr": "تضم غوام، الجزيرة الصغيرة في غرب المحيط الهادئ التي يقطنها نحو 170 ألف نسمة، مشهداً إذاعياً مزدحماً على نحو لافت: حديث بلغة التشامورو، وأغاني بوب فلبي"
+  },
+  {
+    "cc": "KY",
+    "slug": "the-cayman-islands",
+    "en": "The Cayman Islands",
+    "ar": "The Cayman Islands",
+    "date": "2026-12-04",
+    "n": 11,
+    "descEn": "Anyone looking for Cayman Islands radio live , or wanting to listen to Cayman Islands radio online , starts with one station. Radio Cayman, the govern",
+    "descAr": "من يبحث عن إذاعة جزر كايمان مباشر أو يريد الاستماع إلى إذاعات جزر كايمان أونلاين يبدأ من محطة واحدة. إذاعة كايمان الحكومية هي الصوت المشترك للجزر منذ "
   },
   {
     "cc": "LC",
@@ -1710,36 +1710,6 @@
     "descAr": "واجهت الإذاعة في جزر القمر منذ بدايتها مشكلة جغرافية بسيطة: فالبلد ثلاث جزر منفصلة في المحيط الهندي — القمر الكبرى وأنجوان وموهيلي — وكان التحدي الأصع"
   },
   {
-    "cc": "ER",
-    "slug": "eritrea",
-    "en": "Eritrea",
-    "ar": "Eritrea",
-    "date": "2026-12-04",
-    "n": 6,
-    "descEn": "Eritrea has fewer radio stations than almost any country of its size. Anyone looking for Eritrea radio live today finds a short list: Dimtsi Hafash, A",
-    "descAr": "إريتريا من أقل بلدان منطقتها محطاتٍ إذاعية، ولكل محطة فيها قصة طويلة. فمن يبحث اليوم عن إذاعة إريتريا مباشر لن يجد قائمة طويلة: «دمتسي حافاش» (صوت الج"
-  },
-  {
-    "cc": "LY",
-    "slug": "libya",
-    "en": "Libya",
-    "ar": "ليبيا",
-    "date": "2026-12-04",
-    "n": 6,
-    "descEn": "For anyone searching for Libya radio live , today's dial runs from the state broadcaster in Tripoli to FM stations run by single towns. For most of th",
-    "descAr": "من يبحث اليوم عن إذاعة ليبيا مباشر سيجد أمامه مشهداً مختلفاً تماماً عما عرفته البلاد أغلب القرن العشرين: هيئة رسمية في طرابلس، ومحطات خاصة، وإذاعات مح"
-  },
-  {
-    "cc": "LI",
-    "slug": "liechtenstein",
-    "en": "Liechtenstein",
-    "ar": "Liechtenstein",
-    "date": "2026-12-04",
-    "n": 6,
-    "descEn": "Liechtenstein is one of the smallest countries in Europe, and for most of its history it had no radio station of its own: listeners in Vaduz, Schaan a",
-    "descAr": "ليختنشتاين من أصغر دول أوروبا، وعلى مدى معظم تاريخها لم تملك محطة إذاعية خاصة بها، فكبر المستمعون في فادوز وشان وتريزن على البرامج السويسرية والنمساوي"
-  },
-  {
     "cc": "GL",
     "slug": "greenland",
     "en": "Greenland",
@@ -1788,6 +1758,36 @@
     "n": 6,
     "descEn": "Radio is the only medium that reaches all of Guinea. Television barely gets beyond the big towns and newspapers rarely leave Conakry, so most Guineans",
     "descAr": "الراديو هو الوسيلة الوحيدة التي تصل إلى غينيا كلها. فالتلفزيون بالكاد يتجاوز المدن الكبيرة، والصحف نادراً ما تغادر كوناكري، ولذلك ما زال معظم الغينيين"
+  },
+  {
+    "cc": "ER",
+    "slug": "eritrea",
+    "en": "Eritrea",
+    "ar": "Eritrea",
+    "date": "2026-12-04",
+    "n": 6,
+    "descEn": "Eritrea has fewer radio stations than almost any country of its size. Anyone looking for Eritrea radio live today finds a short list: Dimtsi Hafash, A",
+    "descAr": "إريتريا من أقل بلدان منطقتها محطاتٍ إذاعية، ولكل محطة فيها قصة طويلة. فمن يبحث اليوم عن إذاعة إريتريا مباشر لن يجد قائمة طويلة: «دمتسي حافاش» (صوت الج"
+  },
+  {
+    "cc": "LY",
+    "slug": "libya",
+    "en": "Libya",
+    "ar": "ليبيا",
+    "date": "2026-12-04",
+    "n": 6,
+    "descEn": "For anyone searching for Libya radio live , today's dial runs from the state broadcaster in Tripoli to FM stations run by single towns. For most of th",
+    "descAr": "من يبحث اليوم عن إذاعة ليبيا مباشر سيجد أمامه مشهداً مختلفاً تماماً عما عرفته البلاد أغلب القرن العشرين: هيئة رسمية في طرابلس، ومحطات خاصة، وإذاعات مح"
+  },
+  {
+    "cc": "LI",
+    "slug": "liechtenstein",
+    "en": "Liechtenstein",
+    "ar": "Liechtenstein",
+    "date": "2026-12-04",
+    "n": 6,
+    "descEn": "Liechtenstein is one of the smallest countries in Europe, and for most of its history it had no radio station of its own: listeners in Vaduz, Schaan a",
+    "descAr": "ليختنشتاين من أصغر دول أوروبا، وعلى مدى معظم تاريخها لم تملك محطة إذاعية خاصة بها، فكبر المستمعون في فادوز وشان وتريزن على البرامج السويسرية والنمساوي"
   },
   {
     "cc": "NC",
@@ -1940,16 +1940,6 @@
     "descAr": "للإذاعة مكانة خاصة في جزر فوكلاند منذ ما يقرب من قرن، فالعاصمة ستانلي صغيرة، ومزارع الريف المعروف باسم «الكامب» متناثرة على جزيرتين كبيرتين. المحطة ال"
   },
   {
-    "cc": "CF",
-    "slug": "the-central-african-republic",
-    "en": "The Central African Republic",
-    "ar": "إفريقيا الوسطى",
-    "date": "2026-12-04",
-    "n": 3,
-    "descEn": "In a country of poor roads and scattered towns, radio has linked the Central African Republic's capital to its countryside since the 1950s, and it is ",
-    "descAr": "في بلد تقلّ فيه الطرق الجيدة وتتباعد مدنه، ظلّت الإذاعة منذ الخمسينيات هي الرابط الأساسي بين عاصمة جمهورية أفريقيا الوسطى وأريافها، وما تزال الوسيلة ا"
-  },
-  {
     "cc": "LA",
     "slug": "the-lao-peoples-democratic-republic",
     "en": "The Lao Peoples Democratic Republic",
@@ -2008,6 +1998,16 @@
     "n": 3,
     "descEn": "Gabon's radio story starts with a single government station in Libreville in 1959, yet this small country went on to host one of the most powerful sta",
     "descAr": "بدأت قصة الإذاعة في الغابون بصوت حكومي واحد من ليبرفيل سنة 1959، لكن هذا البلد الصغير احتضن لاحقاً واحدة من أقوى المحطات في القارة الأفريقية. ظل المشه"
+  },
+  {
+    "cc": "CF",
+    "slug": "the-central-african-republic",
+    "en": "The Central African Republic",
+    "ar": "إفريقيا الوسطى",
+    "date": "2026-12-04",
+    "n": 3,
+    "descEn": "In a country of poor roads and scattered towns, radio has linked the Central African Republic's capital to its countryside since the 1950s, and it is ",
+    "descAr": "في بلد تقلّ فيه الطرق الجيدة وتتباعد مدنه، ظلّت الإذاعة منذ الخمسينيات هي الرابط الأساسي بين عاصمة جمهورية أفريقيا الوسطى وأريافها، وما تزال الوسيلة ا"
   },
   {
     "cc": "SL",
