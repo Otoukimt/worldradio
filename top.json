@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T19:53:19.090Z",
+ "updated": "2026-12-19T20:01:07.748Z",
  "stations": [
   {
    "stationuuid": "bd561f63-26fa-4bd1-b986-aa5025d7870b",
@@ -15,8 +15,8 @@
    "homepage": "https://www.christmashits.net/",
    "url": "https://stream06.dotpoint.nl:8006/stream",
    "url_resolved": "https://stream06.dotpoint.nl:8006/stream",
-   "clickcount": 3571,
-   "clicktrend": 905
+   "clickcount": 3588,
+   "clicktrend": 915
   },
   {
    "stationuuid": "595687e1-9fa0-49d7-8cb7-d6ed63f6d8b3",
@@ -28,12 +28,12 @@
    "bitrate": 128,
    "codec": "AAC",
    "language": "italian",
-   "votes": 61961,
+   "votes": 61967,
    "homepage": "https://armisa.it/natale",
    "url": "https://xmas-node1.zip.wf/live.aac",
    "url_resolved": "https://xmas-node1.zip.wf/live.aac",
-   "clickcount": 4177,
-   "clicktrend": 353
+   "clickcount": 4199,
+   "clicktrend": 344
   },
   {
    "stationuuid": "96185693-0601-11e8-ae97-52543be04c81",
@@ -49,8 +49,8 @@
    "homepage": "http://www.radio1.rai.it/",
    "url": "http://icestreaming.rai.it/1.mp3",
    "url_resolved": "http://icestreaming.rai.it/1.mp3",
-   "clickcount": 912,
-   "clicktrend": 196
+   "clickcount": 929,
+   "clicktrend": 186
   },
   {
    "stationuuid": "e6e6a598-8a7e-447d-8616-cdc3b310b681",
@@ -66,7 +66,7 @@
    "homepage": "https://www.regenbogen.de/",
    "url": "https://stream.regenbogen.de/christmas/mp3-128/radiobrowser",
    "url_resolved": "https://stream.regenbogen.de/christmas/mp3-128/radiobrowser",
-   "clickcount": 526,
+   "clickcount": 527,
    "clicktrend": 138
   },
   {
@@ -83,8 +83,8 @@
    "homepage": "https://mangoradio.de/",
    "url": "https://mangoradio.stream.laut.fm/mangoradio",
    "url_resolved": "https://mangoradio.stream.laut.fm/mangoradio",
-   "clickcount": 1950,
-   "clicktrend": 135
+   "clickcount": 1954,
+   "clicktrend": 132
   },
   {
    "stationuuid": "02b19b6c-e106-47ac-9628-39c5c5b591ac",
@@ -100,8 +100,8 @@
    "homepage": "https://www.kralmuzik.com.tr/",
    "url": "https://dygedge2.radyotvonline.net/kralfm/playlist.m3u8",
    "url_resolved": "https://dygedge2.radyotvonline.net/kralfm/playlist.m3u8",
-   "clickcount": 1191,
-   "clicktrend": 88
+   "clickcount": 1197,
+   "clicktrend": 91
   },
   {
    "stationuuid": "d28420a4-eccf-47a2-ace1-088c7e7cb7e0",
@@ -117,8 +117,8 @@
    "homepage": "http://101smoothjazz.com/",
    "url": "http://www.101smoothjazz.com/101-smoothjazz.m3u",
    "url_resolved": "http://jking.cdnstream1.com/b22139_128mp3",
-   "clickcount": 1994,
-   "clicktrend": 86
+   "clickcount": 1999,
+   "clicktrend": 81
   },
   {
    "stationuuid": "fb1fd397-78fd-11ea-8a3b-52543be04c81",
@@ -134,7 +134,7 @@
    "homepage": "https://www.powerapp.com.tr/powerpop/",
    "url": "https://listen.powerapp.com.tr/powerpop/128/chunks.m3u8",
    "url_resolved": "https://listen.powerapp.com.tr/powerpop/128/chunks.m3u8",
-   "clickcount": 1371,
+   "clickcount": 1375,
    "clicktrend": 75
   },
   {
@@ -151,8 +151,8 @@
    "homepage": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK_SC?/",
    "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK_SC?/",
    "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK_SC?/",
-   "clickcount": 758,
-   "clicktrend": 64
+   "clickcount": 762,
+   "clicktrend": 68
   },
   {
    "stationuuid": "960969eb-0601-11e8-ae97-52543be04c81",
@@ -168,8 +168,8 @@
    "homepage": "http://www.virginradioturkiye.com/",
    "url": "http://provisioning.streamtheworld.com/pls/VIRGIN_RADIO.pls",
    "url_resolved": "http://28003.live.streamtheworld.com/VIRGIN_RADIO_SC",
-   "clickcount": 625,
-   "clicktrend": 61
+   "clickcount": 629,
+   "clicktrend": 60
   },
   {
    "stationuuid": "0de82079-04e7-407b-b616-e0726eba5244",
@@ -185,8 +185,8 @@
    "homepage": "https://www.bayern3.de/",
    "url": "https://dispatcher.rndfnk.com/br/br3/live/mp3/mid",
    "url_resolved": "https://dispatcher.rndfnk.com/br/br3/live/mp3/mid",
-   "clickcount": 679,
-   "clicktrend": 56
+   "clickcount": 680,
+   "clicktrend": 55
   },
   {
    "stationuuid": "a96f83d1-d225-4eda-91cd-1a99dc230032",
@@ -202,8 +202,8 @@
    "homepage": "https://www.alemfm.com/",
    "url": "https://turkmedya.radyotvonline.net/alemfmaac",
    "url_resolved": "https://turkmedya.radyotvonline.net/alemfmaac",
-   "clickcount": 680,
-   "clicktrend": 51
+   "clickcount": 683,
+   "clicktrend": 52
   },
   {
    "stationuuid": "960cf833-0601-11e8-ae97-52543be04c81",
@@ -219,8 +219,8 @@
    "homepage": "https://somafm.com/groovesalad/",
    "url": "https://somafm.com/groovesalad.pls",
    "url_resolved": "https://ice2.somafm.com/groovesalad-128-mp3",
-   "clickcount": 847,
-   "clicktrend": 49
+   "clickcount": 851,
+   "clicktrend": 51
   },
   {
    "stationuuid": "360028f5-46ba-11ea-a860-52543be04c81",
@@ -236,8 +236,42 @@
    "homepage": "https://www.canliradyodinle.fm/radyo-turkulerle-turkiye-dinle.html",
    "url": "http://37.247.98.8/listen.pls?sid=22",
    "url_resolved": "http://37.247.98.8/stream/22/;",
-   "clickcount": 570,
-   "clicktrend": 49
+   "clickcount": 574,
+   "clicktrend": 51
+  },
+  {
+   "stationuuid": "7afae7e3-8d06-42f5-b59e-a52d6e09e60e",
+   "name": "# RdMix Classic Rock 70s 80s 90s",
+   "country": "Canada",
+   "countrycode": "CA",
+   "favicon": "https://static.wixstatic.com/media/f361b3_1bad7e5fb9a54196b2ac2c2fe71d6e4f~mv2.jpg",
+   "tags": "60s,60s and 70s.,70's,70er,70s,80's,80er,80s,90's,90er,90s,blues,blues rock,classic blues,classic hits,classic hits 60s 70a 80s,classic rock,classic rock  50's 60's 70's 80's 90's,classic rock music,classic rock oldies,classic rock oldies soul,classic rock; alternative rock indie,country,entretenimiento,fm,hard rock,high quality audio,hits,local radio,melodic hard rock,music,music 70s 80s 90s,musica,oldies,pop rock,public radio,radio,real classic rock,rhythm and blues,rock,soft rock",
+   "bitrate": 128,
+   "codec": "MP3",
+   "language": "english",
+   "votes": 5486,
+   "homepage": "https://radiodimensionemix.torontocast.stream/",
+   "url": "https://cast1.torontocast.com:4610/stream",
+   "url_resolved": "https://cast1.torontocast.com:4610/stream",
+   "clickcount": 558,
+   "clicktrend": 47
+  },
+  {
+   "stationuuid": "961d9b63-0601-11e8-ae97-52543be04c81",
+   "name": ".977 Country",
+   "country": "The United States Of America",
+   "countrycode": "US",
+   "favicon": "",
+   "tags": "country",
+   "bitrate": 128,
+   "codec": "MP3",
+   "language": "english",
+   "votes": 57206,
+   "homepage": "http://www.977music.com/",
+   "url": "http://playerservices.streamtheworld.com/pls/977_COUNTRY.pls",
+   "url_resolved": "http://15113.live.streamtheworld.com/977_COUNTRY_SC",
+   "clickcount": 462,
+   "clicktrend": 46
   },
   {
    "stationuuid": "984551df-e095-4ace-aa81-d86580f12749",
@@ -257,55 +291,21 @@
    "clicktrend": 42
   },
   {
-   "stationuuid": "7afae7e3-8d06-42f5-b59e-a52d6e09e60e",
-   "name": "# RdMix Classic Rock 70s 80s 90s",
-   "country": "Canada",
-   "countrycode": "CA",
-   "favicon": "https://static.wixstatic.com/media/f361b3_1bad7e5fb9a54196b2ac2c2fe71d6e4f~mv2.jpg",
-   "tags": "60s,60s and 70s.,70's,70er,70s,80's,80er,80s,90's,90er,90s,blues,blues rock,classic blues,classic hits,classic hits 60s 70a 80s,classic rock,classic rock  50's 60's 70's 80's 90's,classic rock music,classic rock oldies,classic rock oldies soul,classic rock; alternative rock indie,country,entretenimiento,fm,hard rock,high quality audio,hits,local radio,melodic hard rock,music,music 70s 80s 90s,musica,oldies,pop rock,public radio,radio,real classic rock,rhythm and blues,rock,soft rock",
-   "bitrate": 128,
-   "codec": "MP3",
-   "language": "english",
-   "votes": 5486,
-   "homepage": "https://radiodimensionemix.torontocast.stream/",
-   "url": "https://cast1.torontocast.com:4610/stream",
-   "url_resolved": "https://cast1.torontocast.com:4610/stream",
-   "clickcount": 554,
-   "clicktrend": 42
-  },
-  {
-   "stationuuid": "961d9b63-0601-11e8-ae97-52543be04c81",
-   "name": ".977 Country",
-   "country": "The United States Of America",
-   "countrycode": "US",
-   "favicon": "",
-   "tags": "country",
-   "bitrate": 128,
-   "codec": "MP3",
-   "language": "english",
-   "votes": 57206,
-   "homepage": "http://www.977music.com/",
-   "url": "http://playerservices.streamtheworld.com/pls/977_COUNTRY.pls",
-   "url_resolved": "http://15113.live.streamtheworld.com/977_COUNTRY_SC",
-   "clickcount": 456,
-   "clicktrend": 40
-  },
-  {
-   "stationuuid": "1b762b21-2ec6-412a-a231-fa34a96f4f99",
-   "name": "80s80s Radio",
-   "country": "Germany",
-   "countrycode": "DE",
-   "favicon": "https://upload.80s80s.de/production/static/1697296555757/icons/icon_512.ewwAEi8A30w.png",
-   "tags": "80s,new wave,pop,rock",
+   "stationuuid": "1c6dcd6f-88c6-4fd4-8191-078435168e85",
+   "name": "BBC Radio 6 Music",
+   "country": "The United Kingdom Of Great Britain And Northern Ireland",
+   "countrycode": "GB",
+   "favicon": "https://de8as167a043l.cloudfront.net/styles/images/logosplus/120x120xBBCR6.png",
+   "tags": "alternative,blues,dance,eclectic,electronic,experimental,funk,grime,hip hop,house,indie,jazz,metal,pop,punk,r&b,reggae,rock,ska,soul,techno,world",
    "bitrate": 0,
-   "codec": "MP3",
-   "language": "",
-   "votes": 7810,
-   "homepage": "https://www.80s80s.de/streams/80s80s",
-   "url": "http://streams.80s80s.de/web/mp3-192/play.m3u",
-   "url_resolved": "http://regiocast.streamabc.net/regc-80s80smweb2517500-mp3-192-1672667?sABC=6o26q462%230%236q8s7o7o3p7411o9n0871834qs5r90so%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1797706850",
-   "clickcount": 1227,
-   "clicktrend": 38
+   "codec": "UNKNOWN",
+   "language": "english",
+   "votes": 3827,
+   "homepage": "https://www.bbc.co.uk/sounds/play/live:bbc_6music",
+   "url": "http://as-hls-ww-live.akamaized.net/pool_81827798/live/ww/bbc_6music/bbc_6music.isml/bbc_6music-audio%3d320000.norewind.m3u8",
+   "url_resolved": "http://as-hls-ww-live.akamaized.net/pool_81827798/live/ww/bbc_6music/bbc_6music.isml/bbc_6music-audio%3d320000.norewind.m3u8",
+   "clickcount": 487,
+   "clicktrend": 42
   },
   {
    "stationuuid": "e723f7f8-0db1-4bc5-a64c-64d8377f9f9a",
@@ -321,59 +321,8 @@
    "homepage": "http://oe3.orf.at/",
    "url": "https://orf-live.ors-shoutcast.at/oe3-q2a",
    "url_resolved": "https://orf-live.ors-shoutcast.at/oe3-q2a",
-   "clickcount": 528,
-   "clicktrend": 38
-  },
-  {
-   "stationuuid": "1c6dcd6f-88c6-4fd4-8191-078435168e85",
-   "name": "BBC Radio 6 Music",
-   "country": "The United Kingdom Of Great Britain And Northern Ireland",
-   "countrycode": "GB",
-   "favicon": "https://de8as167a043l.cloudfront.net/styles/images/logosplus/120x120xBBCR6.png",
-   "tags": "alternative,blues,dance,eclectic,electronic,experimental,funk,grime,hip hop,house,indie,jazz,metal,pop,punk,r&b,reggae,rock,ska,soul,techno,world",
-   "bitrate": 0,
-   "codec": "UNKNOWN",
-   "language": "english",
-   "votes": 3827,
-   "homepage": "https://www.bbc.co.uk/sounds/play/live:bbc_6music",
-   "url": "http://as-hls-ww-live.akamaized.net/pool_81827798/live/ww/bbc_6music/bbc_6music.isml/bbc_6music-audio%3d320000.norewind.m3u8",
-   "url_resolved": "http://as-hls-ww-live.akamaized.net/pool_81827798/live/ww/bbc_6music/bbc_6music.isml/bbc_6music-audio%3d320000.norewind.m3u8",
-   "clickcount": 485,
-   "clicktrend": 37
-  },
-  {
-   "stationuuid": "33128b7d-e1b9-46e3-be4d-8515b186a9a2",
-   "name": "90lar turkey",
-   "country": "Türkiye",
-   "countrycode": "TR",
-   "favicon": "https://onlineradio.com.tr/images/50_radio.png",
-   "tags": "hits 90's,turkish pop",
-   "bitrate": 128,
-   "codec": "MP3",
-   "language": "turkish",
-   "votes": 4933,
-   "homepage": "https://radyohome.com/radyolar/90lar",
-   "url": "http://37.247.98.8/stream/166/",
-   "url_resolved": "http://37.247.98.8/stream/166/",
-   "clickcount": 750,
-   "clicktrend": 35
-  },
-  {
-   "stationuuid": "f9ed1fa4-63d7-45a4-bdd6-48c5567f0f6b",
-   "name": "Chérie FM",
-   "country": "France",
-   "countrycode": "FR",
-   "favicon": "https://media.info/l/o/6/6812.1503485369.png",
-   "tags": "",
-   "bitrate": 128,
-   "codec": "MP3",
-   "language": "",
-   "votes": 399,
-   "homepage": "",
-   "url": "https://cdnradio.streamakaci.com/cheriefm1.mp3",
-   "url_resolved": "https://cdnradio.streamakaci.com/cheriefm1.mp3",
-   "clickcount": 452,
-   "clicktrend": 35
+   "clickcount": 530,
+   "clicktrend": 40
   },
   {
    "stationuuid": "598c4d0e-6b06-43fb-bff4-717c591213a9",
@@ -389,25 +338,76 @@
    "homepage": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service",
    "url": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service",
    "url_resolved": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service",
-   "clickcount": 1016,
-   "clicktrend": 34
+   "clickcount": 1019,
+   "clicktrend": 38
   },
   {
-   "stationuuid": "9616a843-0601-11e8-ae97-52543be04c81",
-   "name": "Mosaique FM",
-   "country": "Tunisia",
-   "countrycode": "TN",
-   "favicon": "",
-   "tags": "",
-   "bitrate": 90,
+   "stationuuid": "33128b7d-e1b9-46e3-be4d-8515b186a9a2",
+   "name": "90lar turkey",
+   "country": "Türkiye",
+   "countrycode": "TR",
+   "favicon": "https://onlineradio.com.tr/images/50_radio.png",
+   "tags": "hits 90's,turkish pop",
+   "bitrate": 128,
    "codec": "MP3",
-   "language": "arabic",
-   "votes": 88872,
-   "homepage": "http://www.mosaiquefm.net/ar/",
-   "url": "http://radio.mosaiquefm.net:8000/mosalive",
-   "url_resolved": "http://radio.mosaiquefm.net:8000/mosalive",
-   "clickcount": 445,
-   "clicktrend": 34
+   "language": "turkish",
+   "votes": 4933,
+   "homepage": "https://radyohome.com/radyolar/90lar",
+   "url": "http://37.247.98.8/stream/166/",
+   "url_resolved": "http://37.247.98.8/stream/166/",
+   "clickcount": 752,
+   "clicktrend": 36
+  },
+  {
+   "stationuuid": "f9ed1fa4-63d7-45a4-bdd6-48c5567f0f6b",
+   "name": "Chérie FM",
+   "country": "France",
+   "countrycode": "FR",
+   "favicon": "https://media.info/l/o/6/6812.1503485369.png",
+   "tags": "",
+   "bitrate": 128,
+   "codec": "MP3",
+   "language": "",
+   "votes": 399,
+   "homepage": "",
+   "url": "https://cdnradio.streamakaci.com/cheriefm1.mp3",
+   "url_resolved": "https://cdnradio.streamakaci.com/cheriefm1.mp3",
+   "clickcount": 453,
+   "clicktrend": 33
+  },
+  {
+   "stationuuid": "9a7f14e6-2826-47e4-8008-d54af25cf0d8",
+   "name": "baba radyo",
+   "country": "Türkiye",
+   "countrycode": "TR",
+   "favicon": "https://www.babaradyo.com/wp-content/uploads/2025/01/cropped-baba-radyo-23-180x180.png",
+   "tags": "classic hits",
+   "bitrate": 128,
+   "codec": "MP3",
+   "language": "turkish",
+   "votes": 1303,
+   "homepage": "http://babaradyo.com/",
+   "url": "http://officialbabaradyo.radyotvonline.net/babaofficial",
+   "url_resolved": "http://officialbabaradyo.radyotvonline.net/babaofficial",
+   "clickcount": 512,
+   "clicktrend": 29
+  },
+  {
+   "stationuuid": "1b762b21-2ec6-412a-a231-fa34a96f4f99",
+   "name": "80s80s Radio",
+   "country": "Germany",
+   "countrycode": "DE",
+   "favicon": "https://upload.80s80s.de/production/static/1697296555757/icons/icon_512.ewwAEi8A30w.png",
+   "tags": "80s,new wave,pop,rock",
+   "bitrate": 0,
+   "codec": "MP3",
+   "language": "",
+   "votes": 7810,
+   "homepage": "https://www.80s80s.de/streams/80s80s",
+   "url": "http://streams.80s80s.de/web/mp3-192/play.m3u",
+   "url_resolved": "http://regiocast.streamabc.net/regc-80s80smweb2517500-mp3-192-1672667?sABC=6o26q462%230%236q8s7o7o3p7411o9n0871834qs5r90so%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1797706850",
+   "clickcount": 1228,
+   "clicktrend": 28
   }
  ]
 }

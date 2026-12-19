@@ -1310,16 +1310,6 @@
     "descAr": "لا تتجاوز مساحة موناكو كيلومترين مربعين، لكن صوتها على الموجات تجاوز الريفييرا الفرنسية منذ أكثر من ثمانين عاماً. فمن يريد الاستماع إلى إذاعات موناكو "
   },
   {
-    "cc": "SD",
-    "slug": "the-sudan",
-    "en": "The Sudan",
-    "ar": "السودان",
-    "date": "2026-12-04",
-    "n": 16,
-    "descEn": "Radio reached Sudan earlier than almost any other medium. For listeners looking for Sudan radio live , the story starts in Omdurman in 1940 and runs t",
-    "descAr": "وصلت الإذاعة إلى السودان قبل أغلب وسائل الإعلام الأخرى، ولم تغادره فعلياً منذ ذلك الحين. فمن يبحث عن إذاعة السودان مباشر سيجد أن الحكاية بدأت في أم در"
-  },
-  {
     "cc": "MU",
     "slug": "mauritius",
     "en": "Mauritius",
@@ -1328,6 +1318,16 @@
     "n": 16,
     "descEn": "Mauritius radio live carries a history that began long before the island's independence, and today you can listen to Mauritian radio online on a dial ",
     "descAr": "تحمل إذاعة موريشيوس مباشر تاريخاً بدأ قبل استقلال الجزيرة بعقود، ويمكنك اليوم الاستماع إلى إذاعات موريشيوس أونلاين عبر موجات يتقاسمها البث الحكومي وثل"
+  },
+  {
+    "cc": "SD",
+    "slug": "the-sudan",
+    "en": "The Sudan",
+    "ar": "السودان",
+    "date": "2026-12-04",
+    "n": 16,
+    "descEn": "Radio reached Sudan earlier than almost any other medium. For listeners looking for Sudan radio live , the story starts in Omdurman in 1940 and runs t",
+    "descAr": "وصلت الإذاعة إلى السودان قبل أغلب وسائل الإعلام الأخرى، ولم تغادره فعلياً منذ ذلك الحين. فمن يبحث عن إذاعة السودان مباشر سيجد أن الحكاية بدأت في أم در"
   },
   {
     "cc": "UM",
@@ -1550,16 +1550,6 @@
     "descAr": "من يبحث عن إذاعة كمبوديا مباشر اليوم سيجد موجاتٍ صنعتها عقود صعبة من تاريخ البلاد. فالإذاعة الوطنية الكمبودية (RNK) ما زالت تبثّ بإشارة قوية على الموج"
   },
   {
-    "cc": "UZ",
-    "slug": "uzbekistan",
-    "en": "Uzbekistan",
-    "ar": "أوزبكستان",
-    "date": "2026-12-04",
-    "n": 9,
-    "descEn": "Uzbekistan radio live reaches back further than most listeners realise: Tashkent had radio equipment as early as 1915, and regular broadcasting in Uzb",
-    "descAr": "تعود إذاعة أوزبكستان مباشر إلى أبعد مما يتصور معظم المستمعين: فقد وصلت معدات الراديو إلى طشقند منذ عام 1915، وبدأ البث المنتظم باللغة الأوزبكية في 11 "
-  },
-  {
     "cc": "BM",
     "slug": "bermuda",
     "en": "Bermuda",
@@ -1568,6 +1558,16 @@
     "n": 9,
     "descEn": "Bermuda has about 60,000 residents, yet its radio dial has carried local news, phone-ins, cricket, church services and hurricane warnings for over sev",
     "descAr": "يبلغ عدد سكان برمودا نحو 60 ألف نسمة فقط، ومع ذلك تحمل موجاتها منذ أكثر من سبعين عاما الأخبار المحلية وبرامج الاتصالات الهاتفية والكريكت والبرامج الدي"
+  },
+  {
+    "cc": "UZ",
+    "slug": "uzbekistan",
+    "en": "Uzbekistan",
+    "ar": "أوزبكستان",
+    "date": "2026-12-04",
+    "n": 9,
+    "descEn": "Uzbekistan radio live reaches back further than most listeners realise: Tashkent had radio equipment as early as 1915, and regular broadcasting in Uzb",
+    "descAr": "تعود إذاعة أوزبكستان مباشر إلى أبعد مما يتصور معظم المستمعين: فقد وصلت معدات الراديو إلى طشقند منذ عام 1915، وبدأ البث المنتظم باللغة الأوزبكية في 11 "
   },
   {
     "cc": "BQ",
@@ -1700,16 +1700,6 @@
     "descAr": "قضت الإذاعة في ميانمار معظم عمرها تحت سيطرة الدولة، وهذا التاريخ يفسّر عادات الاستماع حتى اليوم. فأجهزة الراديو الصغيرة التي تعمل بالبطاريات تصل إلى ق"
   },
   {
-    "cc": "KM",
-    "slug": "the-comoros",
-    "en": "The Comoros",
-    "ar": "جزر القمر",
-    "date": "2026-12-04",
-    "n": 6,
-    "descEn": "Radio in the Comoros has always had geography working against it. The country is three separate islands in the Indian Ocean — Grande Comore, Anjouan a",
-    "descAr": "واجهت الإذاعة في جزر القمر منذ بدايتها مشكلة جغرافية بسيطة: فالبلد ثلاث جزر منفصلة في المحيط الهندي — القمر الكبرى وأنجوان وموهيلي — وكان التحدي الأصع"
-  },
-  {
     "cc": "BI",
     "slug": "burundi",
     "en": "Burundi",
@@ -1720,14 +1710,14 @@
     "descAr": "في بوروندي، الإذاعة هي الوسيلة التي تصل إلى الناس فعلاً. فقد أظهر استطلاع أجرته شركة IMMAR سنة 2014 أن الراديو كان مصدر الأخبار الرئيسي لما لا يقل عن "
   },
   {
-    "cc": "PF",
-    "slug": "french-polynesia",
-    "en": "French Polynesia",
-    "ar": "French Polynesia",
+    "cc": "KM",
+    "slug": "the-comoros",
+    "en": "The Comoros",
+    "ar": "جزر القمر",
     "date": "2026-12-04",
     "n": 6,
-    "descEn": "To French Polynesia radio live today is to choose between dozens of stations, but for three decades the territory had exactly one. To listen to French",
-    "descAr": "من يبحث عن إذاعة بولينيزيا الفرنسية مباشر اليوم يجد عشرات المحطات، لكن الإقليم عاش ثلاثة عقود كاملة بصوت واحد لا غير. ومن يريد الاستماع إلى إذاعات بول"
+    "descEn": "Radio in the Comoros has always had geography working against it. The country is three separate islands in the Indian Ocean — Grande Comore, Anjouan a",
+    "descAr": "واجهت الإذاعة في جزر القمر منذ بدايتها مشكلة جغرافية بسيطة: فالبلد ثلاث جزر منفصلة في المحيط الهندي — القمر الكبرى وأنجوان وموهيلي — وكان التحدي الأصع"
   },
   {
     "cc": "ER",
@@ -1790,6 +1780,16 @@
     "descAr": "تُعد سيشل من أصغر أسواق الإذاعة في العالم. فهذا الأرخبيل الذي لا يتجاوز عدد سكانه 98 ألف نسمة تخدمه أربع محطات فقط: اثنتان تديرهما هيئة إذاعة سيشل الع"
   },
   {
+    "cc": "PF",
+    "slug": "french-polynesia",
+    "en": "French Polynesia",
+    "ar": "French Polynesia",
+    "date": "2026-12-04",
+    "n": 6,
+    "descEn": "To French Polynesia radio live today is to choose between dozens of stations, but for three decades the territory had exactly one. To listen to French",
+    "descAr": "من يبحث عن إذاعة بولينيزيا الفرنسية مباشر اليوم يجد عشرات المحطات، لكن الإقليم عاش ثلاثة عقود كاملة بصوت واحد لا غير. ومن يريد الاستماع إلى إذاعات بول"
+  },
+  {
     "cc": "NC",
     "slug": "new-caledonia",
     "en": "New Caledonia",
@@ -1830,16 +1830,6 @@
     "descAr": "رغم أن أنتيغوا وبربودا بلد صغير لا يتجاوز سكانه مئة ألف نسمة، فإن موجاته الإذاعية مزدحمة وصاخبة بالنقاش. يمكن اليوم سماع إذاعة أنتيغوا وبربودا مباشر ع"
   },
   {
-    "cc": "AI",
-    "slug": "anguilla",
-    "en": "Anguilla",
-    "ar": "Anguilla",
-    "date": "2026-12-04",
-    "n": 4,
-    "descEn": "For an island of 15,000 people, Anguilla's radio history is out of proportion to its size. Anyone searching for Anguilla radio live finds a government",
-    "descAr": "لا يتجاوز عدد سكان أنغويلا 15 ألف نسمة، لكن تاريخها الإذاعي أكبر بكثير من حجمها. فمن يبحث اليوم عن إذاعة أنغويلا مباشر سيجد محطة حكومية وُلدت على متن "
-  },
-  {
     "cc": "SM",
     "slug": "san-marino",
     "en": "San Marino",
@@ -1850,14 +1840,14 @@
     "descAr": "كانت سان مارينو من آخر دول أوروبا حصولاً على محطة إذاعية خاصة بها. فهذه الجمهورية الصغيرة المحاطة بإيطاليا من كل الجهات، والتي تتكلم الإيطالية مثل جار"
   },
   {
-    "cc": "VU",
-    "slug": "vanuatu",
-    "en": "Vanuatu",
-    "ar": "Vanuatu",
+    "cc": "AI",
+    "slug": "anguilla",
+    "en": "Anguilla",
+    "ar": "Anguilla",
     "date": "2026-12-04",
     "n": 4,
-    "descEn": "For a country scattered across more than 80 Pacific islands, radio is not background entertainment. It is the national noticeboard, the weather servic",
-    "descAr": "في بلد يتوزع سكانه على أكثر من ثمانين جزيرة في المحيط الهادئ، ليست الإذاعة مجرد وسيلة ترفيه، بل هي لوحة الإعلانات الوطنية ونشرة الطقس، وفي موسم الأعاص"
+    "descEn": "For an island of 15,000 people, Anguilla's radio history is out of proportion to its size. Anyone searching for Anguilla radio live finds a government",
+    "descAr": "لا يتجاوز عدد سكان أنغويلا 15 ألف نسمة، لكن تاريخها الإذاعي أكبر بكثير من حجمها. فمن يبحث اليوم عن إذاعة أنغويلا مباشر سيجد محطة حكومية وُلدت على متن "
   },
   {
     "cc": "NE",
@@ -1918,6 +1908,16 @@
     "n": 4,
     "descEn": "Radio fits Somali life in a way no other medium does. In a country with a strong oral culture, low incomes and patchy electricity, a cheap battery-pow",
     "descAr": "تناسب الإذاعة حياة الصوماليين أكثر من أي وسيلة إعلام أخرى. ففي بلد ذي ثقافة شفوية قوية ودخل محدود وكهرباء متقطعة، يصل جهاز راديو رخيص يعمل بالبطاريات "
+  },
+  {
+    "cc": "VU",
+    "slug": "vanuatu",
+    "en": "Vanuatu",
+    "ar": "Vanuatu",
+    "date": "2026-12-04",
+    "n": 4,
+    "descEn": "For a country scattered across more than 80 Pacific islands, radio is not background entertainment. It is the national noticeboard, the weather servic",
+    "descAr": "في بلد يتوزع سكانه على أكثر من ثمانين جزيرة في المحيط الهادئ، ليست الإذاعة مجرد وسيلة ترفيه، بل هي لوحة الإعلانات الوطنية ونشرة الطقس، وفي موسم الأعاص"
   },
   {
     "cc": "KN",
