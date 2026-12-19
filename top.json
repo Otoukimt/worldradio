@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:21:09.632Z",
+ "updated": "2026-12-19T23:49:46.699Z",
  "stations": [
   {
    "stationuuid": "bd561f63-26fa-4bd1-b986-aa5025d7870b",
@@ -15,8 +15,8 @@
    "homepage": "https://www.christmashits.net/",
    "url": "https://stream06.dotpoint.nl:8006/stream",
    "url_resolved": "https://stream06.dotpoint.nl:8006/stream",
-   "clickcount": 3768,
-   "clicktrend": 589
+   "clickcount": 3720,
+   "clicktrend": 583
   },
   {
    "stationuuid": "595687e1-9fa0-49d7-8cb7-d6ed63f6d8b3",
@@ -28,12 +28,12 @@
    "bitrate": 128,
    "codec": "AAC",
    "language": "italian",
-   "votes": 62016,
+   "votes": 62022,
    "homepage": "https://armisa.it/natale",
    "url": "https://xmas-node1.zip.wf/live.aac",
    "url_resolved": "https://xmas-node1.zip.wf/live.aac",
-   "clickcount": 4264,
-   "clicktrend": 273
+   "clickcount": 4241,
+   "clicktrend": 276
   },
   {
    "stationuuid": "96185693-0601-11e8-ae97-52543be04c81",
@@ -49,8 +49,8 @@
    "homepage": "http://www.radio1.rai.it/",
    "url": "http://icestreaming.rai.it/1.mp3",
    "url_resolved": "http://icestreaming.rai.it/1.mp3",
-   "clickcount": 1043,
-   "clicktrend": 171
+   "clickcount": 1035,
+   "clicktrend": 172
   },
   {
    "stationuuid": "e6e6a598-8a7e-447d-8616-cdc3b310b681",
@@ -66,25 +66,8 @@
    "homepage": "https://www.regenbogen.de/",
    "url": "https://stream.regenbogen.de/christmas/mp3-128/radiobrowser",
    "url_resolved": "https://stream.regenbogen.de/christmas/mp3-128/radiobrowser",
-   "clickcount": 575,
+   "clickcount": 567,
    "clicktrend": 112
-  },
-  {
-   "stationuuid": "d28420a4-eccf-47a2-ace1-088c7e7cb7e0",
-   "name": "101 SMOOTH JAZZ",
-   "country": "The United States Of America",
-   "countrycode": "US",
-   "favicon": "http://101smoothjazz.com/favicon.ico",
-   "tags": "easy listening,jazz,smooth jazz",
-   "bitrate": 192,
-   "codec": "MP3",
-   "language": "english",
-   "votes": 93876,
-   "homepage": "http://101smoothjazz.com/",
-   "url": "http://www.101smoothjazz.com/101-smoothjazz.m3u",
-   "url_resolved": "http://jking.cdnstream1.com/b22139_128mp3",
-   "clickcount": 2059,
-   "clicktrend": 81
   },
   {
    "stationuuid": "78012206-1aa1-11e9-a80b-52543be04c81",
@@ -96,12 +79,12 @@
    "bitrate": 128,
    "codec": "MP3",
    "language": "english,german",
-   "votes": 834653,
+   "votes": 834654,
    "homepage": "https://mangoradio.de/",
    "url": "https://mangoradio.stream.laut.fm/mangoradio",
    "url_resolved": "https://mangoradio.stream.laut.fm/mangoradio",
-   "clickcount": 1987,
-   "clicktrend": 79
+   "clickcount": 1960,
+   "clicktrend": 76
   },
   {
    "stationuuid": "6675d9a2-382f-46c3-a894-ada62e688ddc",
@@ -117,25 +100,8 @@
    "homepage": "https://walmradio.com/christmas",
    "url": "https://icecast.walmradio.com:8443/christmas",
    "url_resolved": "https://icecast.walmradio.com:8443/christmas",
-   "clickcount": 436,
-   "clicktrend": 68
-  },
-  {
-   "stationuuid": "02b19b6c-e106-47ac-9628-39c5c5b591ac",
-   "name": "KRAL FM",
-   "country": "Türkiye",
-   "countrycode": "TR",
-   "favicon": "https://www.kralmuzik.com.tr/app/themes/kral/assets/images/kralmuzik_logo.png?v=2",
-   "tags": "",
-   "bitrate": 128,
-   "codec": "AAC",
-   "language": "",
-   "votes": 580,
-   "homepage": "https://www.kralmuzik.com.tr/",
-   "url": "https://dygedge2.radyotvonline.net/kralfm/playlist.m3u8",
-   "url_resolved": "https://dygedge2.radyotvonline.net/kralfm/playlist.m3u8",
-   "clickcount": 1238,
-   "clicktrend": 66
+   "clickcount": 429,
+   "clicktrend": 71
   },
   {
    "stationuuid": "fb1fd397-78fd-11ea-8a3b-52543be04c81",
@@ -151,8 +117,8 @@
    "homepage": "https://www.powerapp.com.tr/powerpop/",
    "url": "https://listen.powerapp.com.tr/powerpop/128/chunks.m3u8",
    "url_resolved": "https://listen.powerapp.com.tr/powerpop/128/chunks.m3u8",
-   "clickcount": 1410,
-   "clicktrend": 54
+   "clickcount": 1403,
+   "clicktrend": 56
   },
   {
    "stationuuid": "1c6dcd6f-88c6-4fd4-8191-078435168e85",
@@ -168,7 +134,41 @@
    "homepage": "https://www.bbc.co.uk/sounds/play/live:bbc_6music",
    "url": "http://as-hls-ww-live.akamaized.net/pool_81827798/live/ww/bbc_6music/bbc_6music.isml/bbc_6music-audio%3d320000.norewind.m3u8",
    "url_resolved": "http://as-hls-ww-live.akamaized.net/pool_81827798/live/ww/bbc_6music/bbc_6music.isml/bbc_6music-audio%3d320000.norewind.m3u8",
-   "clickcount": 499,
+   "clickcount": 497,
+   "clicktrend": 56
+  },
+  {
+   "stationuuid": "02b19b6c-e106-47ac-9628-39c5c5b591ac",
+   "name": "KRAL FM",
+   "country": "Türkiye",
+   "countrycode": "TR",
+   "favicon": "https://www.kralmuzik.com.tr/app/themes/kral/assets/images/kralmuzik_logo.png?v=2",
+   "tags": "",
+   "bitrate": 128,
+   "codec": "AAC",
+   "language": "",
+   "votes": 580,
+   "homepage": "https://www.kralmuzik.com.tr/",
+   "url": "https://dygedge2.radyotvonline.net/kralfm/playlist.m3u8",
+   "url_resolved": "https://dygedge2.radyotvonline.net/kralfm/playlist.m3u8",
+   "clickcount": 1234,
+   "clicktrend": 55
+  },
+  {
+   "stationuuid": "d28420a4-eccf-47a2-ace1-088c7e7cb7e0",
+   "name": "101 SMOOTH JAZZ",
+   "country": "The United States Of America",
+   "countrycode": "US",
+   "favicon": "http://101smoothjazz.com/favicon.ico",
+   "tags": "easy listening,jazz,smooth jazz",
+   "bitrate": 192,
+   "codec": "MP3",
+   "language": "english",
+   "votes": 93877,
+   "homepage": "http://101smoothjazz.com/",
+   "url": "http://www.101smoothjazz.com/101-smoothjazz.m3u",
+   "url_resolved": "http://jking.cdnstream1.com/b22139_128mp3",
+   "clickcount": 2035,
    "clicktrend": 54
   },
   {
@@ -185,8 +185,25 @@
    "homepage": "http://www.977music.com/",
    "url": "http://playerservices.streamtheworld.com/pls/977_COUNTRY.pls",
    "url_resolved": "http://26343.live.streamtheworld.com/977_COUNTRY_SC",
-   "clickcount": 494,
-   "clicktrend": 53
+   "clickcount": 489,
+   "clicktrend": 54
+  },
+  {
+   "stationuuid": "598c4d0e-6b06-43fb-bff4-717c591213a9",
+   "name": "BBC World Service",
+   "country": "The United Kingdom Of Great Britain And Northern Ireland",
+   "countrycode": "GB",
+   "favicon": "https://rmp.files.bbci.co.uk/rmp-shared-assets/1.4.0/img/network-logos/national/bbc_world_service_colour.svg",
+   "tags": "bbc",
+   "bitrate": 56,
+   "codec": "MP3",
+   "language": "english",
+   "votes": 18333,
+   "homepage": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service",
+   "url": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service",
+   "url_resolved": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service",
+   "clickcount": 1039,
+   "clicktrend": 49
   },
   {
    "stationuuid": "984551df-e095-4ace-aa81-d86580f12749",
@@ -202,42 +219,8 @@
    "homepage": "https://superradio.cc/",
    "url": "https://piccpndali.v.myalicdn.com/audio/cctv13_2.m3u8",
    "url_resolved": "https://piccpndali.v.myalicdn.com/audio/cctv13_2.m3u8",
-   "clickcount": 720,
-   "clicktrend": 49
-  },
-  {
-   "stationuuid": "598c4d0e-6b06-43fb-bff4-717c591213a9",
-   "name": "BBC World Service",
-   "country": "The United Kingdom Of Great Britain And Northern Ireland",
-   "countrycode": "GB",
-   "favicon": "https://rmp.files.bbci.co.uk/rmp-shared-assets/1.4.0/img/network-logos/national/bbc_world_service_colour.svg",
-   "tags": "bbc",
-   "bitrate": 56,
-   "codec": "MP3",
-   "language": "english",
-   "votes": 18332,
-   "homepage": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service",
-   "url": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service",
-   "url_resolved": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service",
-   "clickcount": 1056,
-   "clicktrend": 48
-  },
-  {
-   "stationuuid": "e723f7f8-0db1-4bc5-a64c-64d8377f9f9a",
-   "name": "ORF Hitradio Ö3 | HQ",
-   "country": "Austria",
-   "countrycode": "AT",
-   "favicon": "https://tubestatic.orf.at/mojo/1_3/storyserver//tube/common/images/apple-icons/oe3.png",
-   "tags": "orf,pop",
-   "bitrate": 192,
-   "codec": "MP3",
-   "language": "german",
-   "votes": 2631,
-   "homepage": "http://oe3.orf.at/",
-   "url": "https://orf-live.ors-shoutcast.at/oe3-q2a",
-   "url_resolved": "https://orf-live.ors-shoutcast.at/oe3-q2a",
-   "clickcount": 537,
-   "clicktrend": 43
+   "clickcount": 704,
+   "clicktrend": 44
   },
   {
    "stationuuid": "960cf833-0601-11e8-ae97-52543be04c81",
@@ -253,8 +236,8 @@
    "homepage": "https://somafm.com/groovesalad/",
    "url": "https://somafm.com/groovesalad.pls",
    "url_resolved": "https://ice4.somafm.com/groovesalad-128-mp3",
-   "clickcount": 881,
-   "clicktrend": 40
+   "clickcount": 862,
+   "clicktrend": 41
   },
   {
    "stationuuid": "0de82079-04e7-407b-b616-e0726eba5244",
@@ -271,41 +254,24 @@
    "url": "https://dispatcher.rndfnk.com/br/br3/live/mp3/mid",
    "url_resolved": "https://dispatcher.rndfnk.com/br/br3/live/mp3/mid",
    "clickcount": 700,
+   "clicktrend": 40
+  },
+  {
+   "stationuuid": "e723f7f8-0db1-4bc5-a64c-64d8377f9f9a",
+   "name": "ORF Hitradio Ö3 | HQ",
+   "country": "Austria",
+   "countrycode": "AT",
+   "favicon": "https://tubestatic.orf.at/mojo/1_3/storyserver//tube/common/images/apple-icons/oe3.png",
+   "tags": "orf,pop",
+   "bitrate": 192,
+   "codec": "MP3",
+   "language": "german",
+   "votes": 2631,
+   "homepage": "http://oe3.orf.at/",
+   "url": "https://orf-live.ors-shoutcast.at/oe3-q2a",
+   "url_resolved": "https://orf-live.ors-shoutcast.at/oe3-q2a",
+   "clickcount": 534,
    "clicktrend": 38
-  },
-  {
-   "stationuuid": "960969eb-0601-11e8-ae97-52543be04c81",
-   "name": "Virgin Radio Türkiye",
-   "country": "Türkiye",
-   "countrycode": "TR",
-   "favicon": "https://i.karnavalcdn.com/media/site_media/icons/android-icon-192x192.png",
-   "tags": "pop rock",
-   "bitrate": 64,
-   "codec": "MP3",
-   "language": "turkish",
-   "votes": 21012,
-   "homepage": "http://www.virginradioturkiye.com/",
-   "url": "http://provisioning.streamtheworld.com/pls/VIRGIN_RADIO.pls",
-   "url_resolved": "http://25653.live.streamtheworld.com/VIRGIN_RADIO_SC",
-   "clickcount": 638,
-   "clicktrend": 34
-  },
-  {
-   "stationuuid": "2a372113-4b74-41aa-a1e8-3dcb5d66de61",
-   "name": "JOY TÜRK TURKEY",
-   "country": "Türkiye",
-   "countrycode": "TR",
-   "favicon": "",
-   "tags": "",
-   "bitrate": 64,
-   "codec": "MP3",
-   "language": "",
-   "votes": 3539,
-   "homepage": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK_SC?/",
-   "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK_SC?/",
-   "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK_SC?/",
-   "clickcount": 771,
-   "clicktrend": 31
   },
   {
    "stationuuid": "de39fc19-0636-4d05-acbb-2aba2c0d1f7a",
@@ -321,8 +287,59 @@
    "homepage": "https://play.los40.com/emisora/los40_classic/",
    "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_CLASSIC.mp3",
    "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_CLASSIC.mp3",
-   "clickcount": 499,
+   "clickcount": 491,
+   "clicktrend": 34
+  },
+  {
+   "stationuuid": "961f1bea-0601-11e8-ae97-52543be04c81",
+   "name": "Sky Radio Christmas",
+   "country": "The Netherlands",
+   "countrycode": "NL",
+   "favicon": "http://www.skyradio.nl/favicon.ico",
+   "tags": "christmas music",
+   "bitrate": 128,
+   "codec": "MP3",
+   "language": "dutch",
+   "votes": 2626,
+   "homepage": "http://www.skyradio.nl/player/sky-radio-christmas",
+   "url": "http://playerservices.streamtheworld.com/api/livestream-redirect/SRGSTR08.mp3",
+   "url_resolved": "http://playerservices.streamtheworld.com/api/livestream-redirect/SRGSTR08.mp3",
+   "clickcount": 487,
+   "clicktrend": 32
+  },
+  {
+   "stationuuid": "960969eb-0601-11e8-ae97-52543be04c81",
+   "name": "Virgin Radio Türkiye",
+   "country": "Türkiye",
+   "countrycode": "TR",
+   "favicon": "https://i.karnavalcdn.com/media/site_media/icons/android-icon-192x192.png",
+   "tags": "pop rock",
+   "bitrate": 64,
+   "codec": "MP3",
+   "language": "turkish",
+   "votes": 21012,
+   "homepage": "http://www.virginradioturkiye.com/",
+   "url": "http://provisioning.streamtheworld.com/pls/VIRGIN_RADIO.pls",
+   "url_resolved": "http://25653.live.streamtheworld.com/VIRGIN_RADIO_SC",
+   "clickcount": 635,
    "clicktrend": 30
+  },
+  {
+   "stationuuid": "2a372113-4b74-41aa-a1e8-3dcb5d66de61",
+   "name": "JOY TÜRK TURKEY",
+   "country": "Türkiye",
+   "countrycode": "TR",
+   "favicon": "",
+   "tags": "",
+   "bitrate": 64,
+   "codec": "MP3",
+   "language": "",
+   "votes": 3539,
+   "homepage": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK_SC?/",
+   "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK_SC?/",
+   "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK_SC?/",
+   "clickcount": 768,
+   "clicktrend": 28
   },
   {
    "stationuuid": "f9ed1fa4-63d7-45a4-bdd6-48c5567f0f6b",
@@ -338,42 +355,8 @@
    "homepage": "",
    "url": "https://cdnradio.streamakaci.com/cheriefm1.mp3",
    "url_resolved": "https://cdnradio.streamakaci.com/cheriefm1.mp3",
-   "clickcount": 464,
-   "clicktrend": 29
-  },
-  {
-   "stationuuid": "961fa288-0601-11e8-ae97-52543be04c81",
-   "name": "Ambient Sleeping Pill",
-   "country": "The United States Of America",
-   "countrycode": "US",
-   "favicon": "",
-   "tags": "ambient,meditation,sleep",
-   "bitrate": 256,
-   "codec": "MP3",
-   "language": "english",
-   "votes": 55500,
-   "homepage": "http://ambientsleepingpill.com/",
-   "url": "http://radio.stereoscenic.com/asp-h",
-   "url_resolved": "http://radio.stereoscenic.com/asp-h",
-   "clickcount": 424,
-   "clicktrend": 27
-  },
-  {
-   "stationuuid": "961f1bea-0601-11e8-ae97-52543be04c81",
-   "name": "Sky Radio Christmas",
-   "country": "The Netherlands",
-   "countrycode": "NL",
-   "favicon": "http://www.skyradio.nl/favicon.ico",
-   "tags": "christmas music",
-   "bitrate": 128,
-   "codec": "MP3",
-   "language": "dutch",
-   "votes": 2625,
-   "homepage": "http://www.skyradio.nl/player/sky-radio-christmas",
-   "url": "http://playerservices.streamtheworld.com/api/livestream-redirect/SRGSTR08.mp3",
-   "url_resolved": "http://playerservices.streamtheworld.com/api/livestream-redirect/SRGSTR08.mp3",
-   "clickcount": 488,
-   "clicktrend": 25
+   "clickcount": 463,
+   "clicktrend": 28
   },
   {
    "stationuuid": "37acc36e-e070-4225-9d9f-d3c3610470fd",
@@ -389,25 +372,42 @@
    "homepage": "https://www.iranintl.com/",
    "url": "https://stream.radiojar.com/iintl_c",
    "url_resolved": "https://stream.radiojar.com/iintl_c",
-   "clickcount": 492,
-   "clicktrend": 23
+   "clickcount": 487,
+   "clicktrend": 25
   },
   {
-   "stationuuid": "7afae7e3-8d06-42f5-b59e-a52d6e09e60e",
-   "name": "# RdMix Classic Rock 70s 80s 90s",
-   "country": "Canada",
-   "countrycode": "CA",
-   "favicon": "https://static.wixstatic.com/media/f361b3_1bad7e5fb9a54196b2ac2c2fe71d6e4f~mv2.jpg",
-   "tags": "60s,60s and 70s.,70's,70er,70s,80's,80er,80s,90's,90er,90s,blues,blues rock,classic blues,classic hits,classic hits 60s 70a 80s,classic rock,classic rock  50's 60's 70's 80's 90's,classic rock music,classic rock oldies,classic rock oldies soul,classic rock; alternative rock indie,country,entretenimiento,fm,hard rock,high quality audio,hits,local radio,melodic hard rock,music,music 70s 80s 90s,musica,oldies,pop rock,public radio,radio,real classic rock,rhythm and blues,rock,soft rock",
+   "stationuuid": "60ceaabd-4efd-4f47-b961-0dab6f475731",
+   "name": "EuroDance 90 radio",
+   "country": "France",
+   "countrycode": "FR",
+   "favicon": "https://eurodance90.fr/favicon.ico",
+   "tags": "dancefloor,electronic dance music,eurodance,pop dance,pop music",
    "bitrate": 128,
    "codec": "MP3",
-   "language": "english",
-   "votes": 5488,
-   "homepage": "https://radiodimensionemix.torontocast.stream/",
-   "url": "https://cast1.torontocast.com:4610/stream",
-   "url_resolved": "https://cast1.torontocast.com:4610/stream",
-   "clickcount": 571,
-   "clicktrend": 22
+   "language": "french",
+   "votes": 45955,
+   "homepage": "https://eurodance90.fr/",
+   "url": "https://stream-eurodance90.fr/radio/8000/128.mp3?1627933323",
+   "url_resolved": "https://stream-eurodance90.fr/radio/8000/128.mp3?1627933323",
+   "clickcount": 506,
+   "clicktrend": 24
+  },
+  {
+   "stationuuid": "0e54935f-bdef-4c90-9e76-0be87465a8f2",
+   "name": "MY RADIO DJ",
+   "country": "India",
+   "countrycode": "IN",
+   "favicon": "http://zeno.fm/favicon.ico",
+   "tags": "",
+   "bitrate": 128,
+   "codec": "MP3",
+   "language": "hindi",
+   "votes": 33605,
+   "homepage": "http://zeno.fm/myradiodj",
+   "url": "http://stream.zeno.fm/84h97t3ewg0uv",
+   "url_resolved": "http://stream.zeno.fm/84h97t3ewg0uv",
+   "clickcount": 896,
+   "clicktrend": 21
   }
  ]
 }
