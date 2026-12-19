@@ -5,7 +5,7 @@
     "en": "The United States Of America",
     "ar": "الولايات المتحدة",
     "date": "2026-11-11",
-    "n": 11671,
+    "n": 11730,
     "descEn": "American radio began as a hobby in a garage and became the most commercial broadcasting system on earth. It never had a national public broadcaster fu",
     "descAr": "بدأ الراديو الأمريكي هوايةً في مرآب، وصار أكثر أنظمة البثّ تجارية في العالم. لم تكن له قطّ هيئة عمومية وطنية تموّلها الرسوم؛ كان له سوق، وهذه السوق اخ"
   },
@@ -15,7 +15,7 @@
     "en": "Germany",
     "ar": "ألمانيا",
     "date": "2026-11-11",
-    "n": 6297,
+    "n": 6300,
     "descEn": "German radio is the only major broadcasting system in the world designed, quite deliberately, to be hard to control. To understand why, you have to st",
     "descAr": "الإذاعة الألمانية هي النظام الإذاعي الكبير الوحيد في العالم الذي صُمّم عمداً ليكون صعب السيطرة. ولفهم السبب يجب أن نبدأ من عليّة في برلين ومن جهاز است"
   },
@@ -45,7 +45,7 @@
     "en": "China",
     "ar": "الصين",
     "date": "2026-11-11",
-    "n": 2292,
+    "n": 2295,
     "descEn": "Chinese radio has two histories that rarely meet in the same article. One is the story of a few foreign-run stations in 1920s Shanghai. The other is t",
     "descAr": "للإذاعة الصينية تاريخان نادراً ما يلتقيان في مقال واحد. الأول قصة بضع محطات يديرها أجانب في شنغهاي العشرينيات. والثاني قصة مرسل حُمل إلى بلدة كهوف في "
   },
@@ -65,7 +65,7 @@
     "en": "Greece",
     "ar": "اليونان",
     "date": "2026-11-11",
-    "n": 1956,
+    "n": 1957,
     "descEn": "Only twice in its history has Greece's national radio gone completely silent. The first time was in 1941, when German troops occupied the station in A",
     "descAr": "لم تصمت الإذاعة الوطنية اليونانية صمتاً تاماً إلا مرتين في تاريخها. الأولى سنة 1941، حين احتلت القوات الألمانية المحطة في أثينا. والثانية مساء 11 يوني"
   },
@@ -105,7 +105,7 @@
     "en": "Italy",
     "ar": "إيطاليا",
     "date": "2026-11-11",
-    "n": 1626,
+    "n": 1627,
     "descEn": "Italy has one of the most crowded radio dials in Europe, and the reason is a court ruling and a generation of young people with transmitters in their ",
     "descAr": "تملك إيطاليا واحداً من أكثر المؤشرات الإذاعية ازدحاماً في أوروبا، والسبب حكم قضائي وجيل من الشباب وضعوا مرسلات في مرائبهم. وما زالت تلك الطاقة تحدّد ش"
   },
@@ -205,7 +205,7 @@
     "en": "India",
     "ar": "الهند",
     "date": "2026-11-11",
-    "n": 698,
+    "n": 699,
     "descEn": "In India, the national broadcaster has a poetic name: Akashvani , \"the voice from the sky.\" Few countries have depended on radio as heavily to reach p",
     "descAr": "في الهند، للهيئة الإذاعية الوطنية اسم شاعري: «أكاشفاني»، أي «الصوت الآتي من السماء». وقليلة هي الدول التي اعتمدت على الراديو بهذا القدر للوصول إلى الن"
   },
@@ -445,7 +445,7 @@
     "en": "Uganda",
     "ar": "أوغندا",
     "date": "2026-12-04",
-    "n": 184,
+    "n": 185,
     "descEn": "Radio is the medium Uganda runs on. Where electricity for television is scarce, the battery-powered set — and now the mobile phone — carries the news,",
     "descAr": "الراديو هو الوسيلة الأولى في أوغندا. فحيث يندر التيار الكهربائي اللازم للتلفزيون، يحمل جهاز الراديو العامل بالبطاريات — والهاتف المحمول اليوم — الأخبا"
   },
@@ -1270,6 +1270,16 @@
     "descAr": "للاستماع إلى إذاعة رواندا مباشر اليوم يكفي فتح تطبيق على الهاتف، لكن تاريخ الراديو في هذا البلد الصغير يروي قصة أخطر مما قد يبدو: فهنا تحولت الإذاعة م"
   },
   {
+    "cc": "QA",
+    "slug": "qatar",
+    "en": "Qatar",
+    "ar": "قطر",
+    "date": "2026-11-11",
+    "n": 17,
+    "descEn": "Qatar's first radio station broadcast only on Fridays. In 1965 it carried Quranic recitation, religious programmes and news, one day a week. Today Qat",
+    "descAr": "كانت أول محطة إذاعية في قطر تبثّ يوم الجمعة فقط. ففي 1965 كانت تحمل تلاوات القرآن والبرامج الدينية والأخبار، يوماً واحداً في الأسبوع. واليوم تبثّ إذاع"
+  },
+  {
     "cc": "BJ",
     "slug": "benin",
     "en": "Benin",
@@ -1288,16 +1298,6 @@
     "n": 17,
     "descEn": "Fiji's airwaves began in a two-room studio in Suva. In 1935 Amalgamated Wireless (Australasia) opened station ZJV: a 500-watt transmitter and a studio",
     "descAr": "بدأت إذاعة فيجي في استوديو صغير من غرفتين في العاصمة سوفا. ففي عام 1935 افتتحت شركة «أمالغاميتد وايرلس» الأسترالية محطة ZJV عبر شركة فيجي للبث، بجهاز "
-  },
-  {
-    "cc": "QA",
-    "slug": "qatar",
-    "en": "Qatar",
-    "ar": "قطر",
-    "date": "2026-11-11",
-    "n": 17,
-    "descEn": "Qatar's first radio station broadcast only on Fridays. In 1965 it carried Quranic recitation, religious programmes and news, one day a week. Today Qat",
-    "descAr": "كانت أول محطة إذاعية في قطر تبثّ يوم الجمعة فقط. ففي 1965 كانت تحمل تلاوات القرآن والبرامج الدينية والأخبار، يوماً واحداً في الأسبوع. واليوم تبثّ إذاع"
   },
   {
     "cc": "MC",
@@ -1570,6 +1570,16 @@
     "descAr": "يبلغ عدد سكان برمودا نحو 60 ألف نسمة فقط، ومع ذلك تحمل موجاتها منذ أكثر من سبعين عاما الأخبار المحلية وبرامج الاتصالات الهاتفية والكريكت والبرامج الدي"
   },
   {
+    "cc": "KP",
+    "slug": "the-democratic-peoples-republic-of-korea",
+    "en": "The Democratic Peoples Republic Of Korea",
+    "ar": "كوريا الشمالية",
+    "date": "2026-12-04",
+    "n": 9,
+    "descEn": "In North Korea, radio has only one legal voice: the state's. Anyone sampling North Korea radio live hears KCBS, the speaker network in homes, and the ",
+    "descAr": "للإذاعة في كوريا الشمالية صوت قانوني واحد فقط: صوت الدولة. من يتابع إذاعة كوريا الشمالية مباشر يسمع محطة البث المركزية الكورية (KCBS)، وشبكة مكبرات ال"
+  },
+  {
     "cc": "BQ",
     "slug": "bonaire",
     "en": "Bonaire",
@@ -1590,16 +1600,6 @@
     "descAr": "ساموا الأمريكية إقليم صغير تابع للولايات المتحدة في جنوب المحيط الهادئ، وموجاتها الإذاعية على قدر حجمها: بضع محطات تخدم جزيرة توتويلا وجزر مانوا باللغ"
   },
   {
-    "cc": "KP",
-    "slug": "the-democratic-peoples-republic-of-korea",
-    "en": "The Democratic Peoples Republic Of Korea",
-    "ar": "كوريا الشمالية",
-    "date": "2026-12-04",
-    "n": 9,
-    "descEn": "In North Korea, radio has only one legal voice: the state's. Anyone sampling North Korea radio live hears KCBS, the speaker network in homes, and the ",
-    "descAr": "للإذاعة في كوريا الشمالية صوت قانوني واحد فقط: صوت الدولة. من يتابع إذاعة كوريا الشمالية مباشر يسمع محطة البث المركزية الكورية (KCBS)، وشبكة مكبرات ال"
-  },
-  {
     "cc": "IM",
     "slug": "isle-of-man",
     "en": "Isle Of Man",
@@ -1618,6 +1618,16 @@
     "n": 8,
     "descEn": "To listen to Palestinian radio online is to join an audience that first gathered around a wireless set in 1936. Palestine radio live today means the o",
     "descAr": "حين تختار الاستماع إلى إذاعات فلسطين أونلاين ، فأنت تنضم إلى جمهور يجتمع حول جهاز الراديو منذ عام 1936. فـ إذاعة فلسطين مباشر تعني اليوم «صوت فلسطين» "
+  },
+  {
+    "cc": "LR",
+    "slug": "liberia",
+    "en": "Liberia",
+    "ar": "Liberia",
+    "date": "2026-12-04",
+    "n": 8,
+    "descEn": "Radio is how Liberia talks to itself. Literacy rates are low, newspapers reach only part of the country, and television has never had national reach, ",
+    "descAr": "الراديو هو الوسيلة التي تخاطب بها ليبيريا نفسها. فمعدلات الإلمام بالقراءة منخفضة، والصحف لا تصل إلا إلى جزء من البلاد، والتلفزيون لم يحقق يوماً انتشار"
   },
   {
     "cc": "KG",
@@ -1658,16 +1668,6 @@
     "n": 8,
     "descEn": "For a country of fewer than 80,000 people, Andorra once had one of the loudest voices in European radio. Today you can hear Andorra radio live from th",
     "descAr": "رغم أن عدد سكان أندورا لا يتجاوز ثمانين ألف نسمة، فقد كان لهذا البلد الصغير في يوم من الأيام أحد أقوى الأصوات الإذاعية في أوروبا. واليوم يمكنك سماع إذ"
-  },
-  {
-    "cc": "LR",
-    "slug": "liberia",
-    "en": "Liberia",
-    "ar": "Liberia",
-    "date": "2026-12-04",
-    "n": 8,
-    "descEn": "Radio is how Liberia talks to itself. Literacy rates are low, newspapers reach only part of the country, and television has never had national reach, ",
-    "descAr": "الراديو هو الوسيلة التي تخاطب بها ليبيريا نفسها. فمعدلات الإلمام بالقراءة منخفضة، والصحف لا تصل إلا إلى جزء من البلاد، والتلفزيون لم يحقق يوماً انتشار"
   },
   {
     "cc": "VI",
