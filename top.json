@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T05:41:47.379Z",
+ "updated": "2026-12-20T05:53:55.668Z",
  "stations": [
   {
    "stationuuid": "bd561f63-26fa-4bd1-b986-aa5025d7870b",
@@ -15,7 +15,7 @@
    "homepage": "https://www.christmashits.net/",
    "url": "https://stream06.dotpoint.nl:8006/stream",
    "url_resolved": "https://stream06.dotpoint.nl:8006/stream",
-   "clickcount": 3768,
+   "clickcount": 3772,
    "clicktrend": 591
   },
   {
@@ -33,7 +33,7 @@
    "url": "http://icestreaming.rai.it/1.mp3",
    "url_resolved": "http://icestreaming.rai.it/1.mp3",
    "clickcount": 1035,
-   "clicktrend": 185
+   "clicktrend": 180
   },
   {
    "stationuuid": "595687e1-9fa0-49d7-8cb7-d6ed63f6d8b3",
@@ -45,12 +45,12 @@
    "bitrate": 128,
    "codec": "AAC",
    "language": "italian",
-   "votes": 62081,
+   "votes": 62085,
    "homepage": "https://armisa.it/natale",
    "url": "https://xmas-node1.zip.wf/live.aac",
    "url_resolved": "https://xmas-node1.zip.wf/live.aac",
-   "clickcount": 4217,
-   "clicktrend": 170
+   "clickcount": 4222,
+   "clicktrend": 172
   },
   {
    "stationuuid": "e6e6a598-8a7e-447d-8616-cdc3b310b681",
@@ -83,8 +83,8 @@
    "homepage": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service",
    "url": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service",
    "url_resolved": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service",
-   "clickcount": 1069,
-   "clicktrend": 101
+   "clickcount": 1072,
+   "clicktrend": 103
   },
   {
    "stationuuid": "0de82079-04e7-407b-b616-e0726eba5244",
@@ -101,41 +101,7 @@
    "url": "https://dispatcher.rndfnk.com/br/br3/live/mp3/mid",
    "url_resolved": "https://dispatcher.rndfnk.com/br/br3/live/mp3/mid",
    "clickcount": 688,
-   "clicktrend": 79
-  },
-  {
-   "stationuuid": "961d9b63-0601-11e8-ae97-52543be04c81",
-   "name": ".977 Country",
-   "country": "The United States Of America",
-   "countrycode": "US",
-   "favicon": "",
-   "tags": "country",
-   "bitrate": 128,
-   "codec": "MP3",
-   "language": "english",
-   "votes": 57219,
-   "homepage": "http://www.977music.com/",
-   "url": "http://playerservices.streamtheworld.com/pls/977_COUNTRY.pls",
-   "url_resolved": "http://26343.live.streamtheworld.com/977_COUNTRY_SC",
-   "clickcount": 523,
-   "clicktrend": 71
-  },
-  {
-   "stationuuid": "fb1fd397-78fd-11ea-8a3b-52543be04c81",
-   "name": "Power POP",
-   "country": "Türkiye",
-   "countrycode": "TR",
-   "favicon": "https://www.powerapp.com.tr/i/favicov2/apple-icon-120x120.png?v=817",
-   "tags": "00s,70s,80s,90s,pop,rock",
-   "bitrate": 0,
-   "codec": "UNKNOWN",
-   "language": "turkish",
-   "votes": 11692,
-   "homepage": "https://www.powerapp.com.tr/powerpop/",
-   "url": "https://listen.powerapp.com.tr/powerpop/128/chunks.m3u8",
-   "url_resolved": "https://listen.powerapp.com.tr/powerpop/128/chunks.m3u8",
-   "clickcount": 1352,
-   "clicktrend": 69
+   "clicktrend": 82
   },
   {
    "stationuuid": "97f4ca7a-7571-4aeb-b325-d98166a76153",
@@ -151,8 +117,42 @@
    "homepage": "",
    "url": "https://stream-164.zeno.fm/shxt7qxapy8uv",
    "url_resolved": "https://stream-164.zeno.fm/shxt7qxapy8uv",
-   "clickcount": 583,
+   "clickcount": 584,
+   "clicktrend": 70
+  },
+  {
+   "stationuuid": "961d9b63-0601-11e8-ae97-52543be04c81",
+   "name": ".977 Country",
+   "country": "The United States Of America",
+   "countrycode": "US",
+   "favicon": "",
+   "tags": "country",
+   "bitrate": 128,
+   "codec": "MP3",
+   "language": "english",
+   "votes": 57220,
+   "homepage": "http://www.977music.com/",
+   "url": "http://playerservices.streamtheworld.com/pls/977_COUNTRY.pls",
+   "url_resolved": "http://26343.live.streamtheworld.com/977_COUNTRY_SC",
+   "clickcount": 523,
    "clicktrend": 69
+  },
+  {
+   "stationuuid": "fb1fd397-78fd-11ea-8a3b-52543be04c81",
+   "name": "Power POP",
+   "country": "Türkiye",
+   "countrycode": "TR",
+   "favicon": "https://www.powerapp.com.tr/i/favicov2/apple-icon-120x120.png?v=817",
+   "tags": "00s,70s,80s,90s,pop,rock",
+   "bitrate": 0,
+   "codec": "UNKNOWN",
+   "language": "turkish",
+   "votes": 11692,
+   "homepage": "https://www.powerapp.com.tr/powerpop/",
+   "url": "https://listen.powerapp.com.tr/powerpop/128/chunks.m3u8",
+   "url_resolved": "https://listen.powerapp.com.tr/powerpop/128/chunks.m3u8",
+   "clickcount": 1353,
+   "clicktrend": 68
   },
   {
    "stationuuid": "1c6dcd6f-88c6-4fd4-8191-078435168e85",
@@ -168,8 +168,8 @@
    "homepage": "https://www.bbc.co.uk/sounds/play/live:bbc_6music",
    "url": "http://as-hls-ww-live.akamaized.net/pool_81827798/live/ww/bbc_6music/bbc_6music.isml/bbc_6music-audio%3d320000.norewind.m3u8",
    "url_resolved": "http://as-hls-ww-live.akamaized.net/pool_81827798/live/ww/bbc_6music/bbc_6music.isml/bbc_6music-audio%3d320000.norewind.m3u8",
-   "clickcount": 489,
-   "clicktrend": 64
+   "clickcount": 490,
+   "clicktrend": 63
   },
   {
    "stationuuid": "984551df-e095-4ace-aa81-d86580f12749",
@@ -185,7 +185,7 @@
    "homepage": "https://superradio.cc/",
    "url": "https://piccpndali.v.myalicdn.com/audio/cctv13_2.m3u8",
    "url_resolved": "https://piccpndali.v.myalicdn.com/audio/cctv13_2.m3u8",
-   "clickcount": 718,
+   "clickcount": 719,
    "clicktrend": 62
   },
   {
@@ -202,8 +202,8 @@
    "homepage": "https://swr3.de/",
    "url": "https://liveradio.swr.de/sw282p3/swr3/play.mp3",
    "url_resolved": "https://liveradio.swr.de/sw282p3/swr3/play.mp3",
-   "clickcount": 1484,
-   "clicktrend": 57
+   "clickcount": 1485,
+   "clicktrend": 58
   },
   {
    "stationuuid": "78012206-1aa1-11e9-a80b-52543be04c81",
@@ -219,8 +219,8 @@
    "homepage": "https://mangoradio.de/",
    "url": "https://mangoradio.stream.laut.fm/mangoradio",
    "url_resolved": "https://mangoradio.stream.laut.fm/mangoradio",
-   "clickcount": 1954,
-   "clicktrend": 55
+   "clickcount": 1956,
+   "clicktrend": 53
   },
   {
    "stationuuid": "7dd71b85-139b-4362-81b1-4206133a517c",
@@ -236,25 +236,8 @@
    "homepage": "",
    "url": "https://azuracast.vibesounds.in:8010/radio.mp3",
    "url_resolved": "https://azuracast.vibesounds.in:8010/radio.mp3",
-   "clickcount": 1404,
-   "clicktrend": 55
-  },
-  {
-   "stationuuid": "02b19b6c-e106-47ac-9628-39c5c5b591ac",
-   "name": "KRAL FM",
-   "country": "Türkiye",
-   "countrycode": "TR",
-   "favicon": "https://www.kralmuzik.com.tr/app/themes/kral/assets/images/kralmuzik_logo.png?v=2",
-   "tags": "",
-   "bitrate": 128,
-   "codec": "AAC",
-   "language": "",
-   "votes": 580,
-   "homepage": "https://www.kralmuzik.com.tr/",
-   "url": "https://dygedge2.radyotvonline.net/kralfm/playlist.m3u8",
-   "url_resolved": "https://dygedge2.radyotvonline.net/kralfm/playlist.m3u8",
-   "clickcount": 1225,
-   "clicktrend": 52
+   "clickcount": 1406,
+   "clicktrend": 51
   },
   {
    "stationuuid": "e723f7f8-0db1-4bc5-a64c-64d8377f9f9a",
@@ -271,24 +254,7 @@
    "url": "https://orf-live.ors-shoutcast.at/oe3-q2a",
    "url_resolved": "https://orf-live.ors-shoutcast.at/oe3-q2a",
    "clickcount": 508,
-   "clicktrend": 52
-  },
-  {
-   "stationuuid": "2a372113-4b74-41aa-a1e8-3dcb5d66de61",
-   "name": "JOY TÜRK TURKEY",
-   "country": "Türkiye",
-   "countrycode": "TR",
-   "favicon": "",
-   "tags": "",
-   "bitrate": 64,
-   "codec": "MP3",
-   "language": "",
-   "votes": 3539,
-   "homepage": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK_SC?/",
-   "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK_SC?/",
-   "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK_SC?/",
-   "clickcount": 752,
-   "clicktrend": 46
+   "clicktrend": 51
   },
   {
    "stationuuid": "707832f4-833b-4e47-a62c-c647dd77583f",
@@ -304,8 +270,25 @@
    "homepage": "",
    "url": "https://stream.zeno.fm/tqnws2eafwzuv.aac",
    "url_resolved": "https://stream.zeno.fm/tqnws2eafwzuv.aac",
-   "clickcount": 442,
-   "clicktrend": 46
+   "clickcount": 445,
+   "clicktrend": 51
+  },
+  {
+   "stationuuid": "02b19b6c-e106-47ac-9628-39c5c5b591ac",
+   "name": "KRAL FM",
+   "country": "Türkiye",
+   "countrycode": "TR",
+   "favicon": "https://www.kralmuzik.com.tr/app/themes/kral/assets/images/kralmuzik_logo.png?v=2",
+   "tags": "",
+   "bitrate": 128,
+   "codec": "AAC",
+   "language": "",
+   "votes": 580,
+   "homepage": "https://www.kralmuzik.com.tr/",
+   "url": "https://dygedge2.radyotvonline.net/kralfm/playlist.m3u8",
+   "url_resolved": "https://dygedge2.radyotvonline.net/kralfm/playlist.m3u8",
+   "clickcount": 1226,
+   "clicktrend": 49
   },
   {
    "stationuuid": "960969eb-0601-11e8-ae97-52543be04c81",
@@ -359,6 +342,23 @@
    "clicktrend": 44
   },
   {
+   "stationuuid": "2a372113-4b74-41aa-a1e8-3dcb5d66de61",
+   "name": "JOY TÜRK TURKEY",
+   "country": "Türkiye",
+   "countrycode": "TR",
+   "favicon": "",
+   "tags": "",
+   "bitrate": 64,
+   "codec": "MP3",
+   "language": "",
+   "votes": 3539,
+   "homepage": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK_SC?/",
+   "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK_SC?/",
+   "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK_SC?/",
+   "clickcount": 752,
+   "clicktrend": 44
+  },
+  {
    "stationuuid": "273c4a22-5a4a-11e8-b0ce-52543be04c81",
    "name": "Fnf.Fm Hindi",
    "country": "India",
@@ -372,41 +372,41 @@
    "homepage": "http://hi.fnf.fm/?m=1",
    "url": "http://192.99.8.192:5032/;stream",
    "url_resolved": "http://192.99.8.192:5032/;stream",
-   "clickcount": 665,
-   "clicktrend": 39
+   "clickcount": 669,
+   "clicktrend": 41
   },
   {
-   "stationuuid": "6124c9b3-024c-4650-9c68-a5de9a7d89eb",
-   "name": "Hits Of Lata Mangeshkar",
+   "stationuuid": "e928bf7b-7de2-4447-87ec-369d1be1b9f5",
+   "name": "Bollywood Gaane Purane",
    "country": "India",
    "countrycode": "IN",
-   "favicon": "",
-   "tags": "bollywood,desi,hindi,indian",
+   "favicon": "https://mytuner.global.ssl.fastly.net/media/tvos_radios/ppqbgfej6skx.jpeg",
+   "tags": "",
    "bitrate": 128,
    "codec": "MP3",
-   "language": "english,hindi",
-   "votes": 16416,
-   "homepage": "http://www.hitsofbollywood.com/",
-   "url": "http://stream.zeno.fm/g95zm67prfhvv.m3u",
-   "url_resolved": "http://stream.zeno.fm/g95zm67prfhvv",
-   "clickcount": 574,
-   "clicktrend": 38
+   "language": "",
+   "votes": 44301,
+   "homepage": "https://gaanepurane.my-free.website/",
+   "url": "https://stream.zeno.fm/6n6ewddtad0uv",
+   "url_resolved": "https://stream.zeno.fm/6n6ewddtad0uv",
+   "clickcount": 1107,
+   "clicktrend": 35
   },
   {
-   "stationuuid": "8e9b5ba4-dcc1-4dad-8ddf-e7cc04c33a00",
-   "name": "Rádio Jovem Pan 100.9 FM",
-   "country": "Brazil",
-   "countrycode": "BR",
-   "favicon": "https://img.radios.com.br/radio/lg/radio8829_1708517690.png",
-   "tags": "entertainment,journalism,music,sport",
+   "stationuuid": "961f1bea-0601-11e8-ae97-52543be04c81",
+   "name": "Sky Radio Christmas",
+   "country": "The Netherlands",
+   "countrycode": "NL",
+   "favicon": "http://www.skyradio.nl/favicon.ico",
+   "tags": "christmas music",
    "bitrate": 128,
-   "codec": "AAC",
-   "language": "portuguese",
-   "votes": 661,
-   "homepage": "https://jovempan.com.br/",
-   "url": "https://stream.zeno.fm/c45wbq2us3buv",
-   "url_resolved": "https://stream.zeno.fm/c45wbq2us3buv",
-   "clickcount": 477,
+   "codec": "MP3",
+   "language": "dutch",
+   "votes": 2626,
+   "homepage": "http://www.skyradio.nl/player/sky-radio-christmas",
+   "url": "http://playerservices.streamtheworld.com/api/livestream-redirect/SRGSTR08.mp3",
+   "url_resolved": "http://playerservices.streamtheworld.com/api/livestream-redirect/SRGSTR08.mp3",
+   "clickcount": 478,
    "clicktrend": 35
   }
  ]
