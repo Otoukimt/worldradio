@@ -105,7 +105,7 @@
     "en": "Italy",
     "ar": "إيطاليا",
     "date": "2026-11-11",
-    "n": 1628,
+    "n": 1629,
     "descEn": "Italy has one of the most crowded radio dials in Europe, and the reason is a court ruling and a generation of young people with transmitters in their ",
     "descAr": "تملك إيطاليا واحداً من أكثر المؤشرات الإذاعية ازدحاماً في أوروبا، والسبب حكم قضائي وجيل من الشباب وضعوا مرسلات في مرائبهم. وما زالت تلك الطاقة تحدّد ش"
   },
@@ -165,7 +165,7 @@
     "en": "Romania",
     "ar": "رومانيا",
     "date": "2026-12-04",
-    "n": 835,
+    "n": 836,
     "descEn": "Romania has one of the busiest radio markets in south-eastern Europe, and anyone looking for Romania radio live finds a public broadcaster founded in ",
     "descAr": "تملك رومانيا واحداً من أنشط أسواق الراديو في جنوب شرق أوروبا، فمن يبحث عن إذاعة رومانيا مباشر يجد هيئة إذاعية عامة تأسست عام 1928 في مواجهة عشرات الشب"
   },
@@ -185,7 +185,7 @@
     "en": "Türkiye",
     "ar": "تركيا",
     "date": "2026-11-11",
-    "n": 745,
+    "n": 746,
     "descEn": "Turkish radio began with a loudspeaker fixed above the door of a post office in Istanbul, so that people in the street could hear what the new machine",
     "descAr": "بدأ الراديو التركي بمكبّر صوت ثُبّت فوق باب مكتب بريد في إسطنبول، ليسمع المارّة في الشارع ما تستطيع الآلة الجديدة فعله. وبعد سبعة عقود، انتقل البلد نف"
   },
@@ -345,7 +345,7 @@
     "en": "Ukraine",
     "ar": "أوكرانيا",
     "date": "2026-12-04",
-    "n": 300,
+    "n": 301,
     "descEn": "Ukrainian radio is over a century old and still central to national life. Listeners follow Ukraine radio live on FM, while millions in the diaspora li",
     "descAr": "تجاوز عمر الإذاعة الأوكرانية قرنًا كاملًا ولم تغادر يومًا قلب الحياة الوطنية. يتابع المستمعون إذاعة أوكرانيا مباشر عبر FM والموجة المتوسطة، بينما يفضّ"
   },
@@ -1170,16 +1170,6 @@
     "descAr": "إذاعة الرأس الأخضر مباشر تحمل أنغام المورنا والفونانا والكولاديرا من عشر جزر أطلسية إلى جالية مهاجرة يفوق عددها سكان الأرخبيل أنفسهم — الاستماع إلى إذ"
   },
   {
-    "cc": "CW",
-    "slug": "curacao",
-    "en": "Curacao",
-    "ar": "Curacao",
-    "date": "2026-12-04",
-    "n": 23,
-    "descEn": "For Curaçao radio live , the island offers one of the Caribbean's most crowded dials for its size, and to listen to Curaçao radio online is to hear Pa",
-    "descAr": "لمن يبحث عن إذاعة كوراساو مباشر ، تقدّم الجزيرة واحداً من أكثر موجات الراديو ازدحاماً في الكاريبي نسبةً إلى حجمها، ومن يختار الاستماع إلى إذاعات كوراس"
-  },
-  {
     "cc": "CD",
     "slug": "the-democratic-republic-of-the-congo",
     "en": "The Democratic Republic Of The Congo",
@@ -1188,6 +1178,16 @@
     "n": 23,
     "descEn": "In a country the size of Western Europe, with poor roads and little electricity, radio remains the main source of news and music. More than 690 statio",
     "descAr": "في بلد بحجم أوروبا الغربية تقريباً، تضعف فيه الطرق والكهرباء، تبقى الإذاعة المصدر الأول للأخبار والموسيقى لدى معظم الكونغوليين. أكثر من 690 محطة تبث ع"
+  },
+  {
+    "cc": "CW",
+    "slug": "curacao",
+    "en": "Curacao",
+    "ar": "Curacao",
+    "date": "2026-12-04",
+    "n": 23,
+    "descEn": "For Curaçao radio live , the island offers one of the Caribbean's most crowded dials for its size, and to listen to Curaçao radio online is to hear Pa",
+    "descAr": "لمن يبحث عن إذاعة كوراساو مباشر ، تقدّم الجزيرة واحداً من أكثر موجات الراديو ازدحاماً في الكاريبي نسبةً إلى حجمها، ومن يختار الاستماع إلى إذاعات كوراس"
   },
   {
     "cc": "ML",
@@ -1270,6 +1270,16 @@
     "descAr": "للاستماع إلى إذاعة رواندا مباشر اليوم يكفي فتح تطبيق على الهاتف، لكن تاريخ الراديو في هذا البلد الصغير يروي قصة أخطر مما قد يبدو: فهنا تحولت الإذاعة م"
   },
   {
+    "cc": "BJ",
+    "slug": "benin",
+    "en": "Benin",
+    "ar": "بنين",
+    "date": "2026-12-04",
+    "n": 17,
+    "descEn": "Benin radio live brings you one of West Africa's most dramatic media stories — and you can listen to Beninese radio online today, from the state netwo",
+    "descAr": "إذاعة بنين مباشر تضعك أمام موجة تحمل واحدة من أكثر قصص الإعلام درامية في غرب أفريقيا، ويمكنك الاستماع إلى إذاعات بنين أونلاين اليوم، من الشبكة الرسمية"
+  },
+  {
     "cc": "FJ",
     "slug": "fiji",
     "en": "Fiji",
@@ -1288,16 +1298,6 @@
     "n": 17,
     "descEn": "Qatar's first radio station broadcast only on Fridays. In 1965 it carried Quranic recitation, religious programmes and news, one day a week. Today Qat",
     "descAr": "كانت أول محطة إذاعية في قطر تبثّ يوم الجمعة فقط. ففي 1965 كانت تحمل تلاوات القرآن والبرامج الدينية والأخبار، يوماً واحداً في الأسبوع. واليوم تبثّ إذاع"
-  },
-  {
-    "cc": "BJ",
-    "slug": "benin",
-    "en": "Benin",
-    "ar": "بنين",
-    "date": "2026-12-04",
-    "n": 17,
-    "descEn": "Benin radio live brings you one of West Africa's most dramatic media stories — and you can listen to Beninese radio online today, from the state netwo",
-    "descAr": "إذاعة بنين مباشر تضعك أمام موجة تحمل واحدة من أكثر قصص الإعلام درامية في غرب أفريقيا، ويمكنك الاستماع إلى إذاعات بنين أونلاين اليوم، من الشبكة الرسمية"
   },
   {
     "cc": "MC",
@@ -1410,16 +1410,6 @@
     "descAr": "رغم صغر حجمها، تملك بربادوس قصة إذاعية كبيرة. إذاعة بربادوس مباشر اليوم تعني موجة FM مزدحمة — برامج حوارية وكاليبسو وسوكا وإنجيل وكريكيت واتصالات المس"
   },
   {
-    "cc": "MZ",
-    "slug": "mozambique",
-    "en": "Mozambique",
-    "ar": "موزمبيق",
-    "date": "2026-12-04",
-    "n": 13,
-    "descEn": "Mozambique radio live reaches listeners from the Rovuma river to Maputo, and listen to Mozambican radio online keeps the country's large diaspora in t",
-    "descAr": "تصل إذاعة موزمبيق مباشر إلى المستمعين من نهر روفوما شمالاً حتى مابوتو جنوباً، وأصبح الاستماع إلى إذاعات موزمبيق أونلاين أسهل وسيلة للجالية الموزمبيقية"
-  },
-  {
     "cc": "DM",
     "slug": "dominica",
     "en": "Dominica",
@@ -1428,6 +1418,16 @@
     "n": 13,
     "descEn": "Dominica is a small Eastern Caribbean island of about 65,000 people, and for most of its modern history radio has been the medium that holds it togeth",
     "descAr": "دومينيكا جزيرة صغيرة يسكنها نحو 65 ألف نسمة في شرق الكاريبي، وكان الراديو طوال تاريخها الحديث الوسيلة التي تجمع شملها. الطرق الجبلية بطيئة والقرى متنا"
+  },
+  {
+    "cc": "MZ",
+    "slug": "mozambique",
+    "en": "Mozambique",
+    "ar": "موزمبيق",
+    "date": "2026-12-04",
+    "n": 13,
+    "descEn": "Mozambique radio live reaches listeners from the Rovuma river to Maputo, and listen to Mozambican radio online keeps the country's large diaspora in t",
+    "descAr": "تصل إذاعة موزمبيق مباشر إلى المستمعين من نهر روفوما شمالاً حتى مابوتو جنوباً، وأصبح الاستماع إلى إذاعات موزمبيق أونلاين أسهل وسيلة للجالية الموزمبيقية"
   },
   {
     "cc": "VA",
@@ -1440,16 +1440,6 @@
     "descAr": "مدينة الفاتيكان هي أصغر دولة في العالم، لكن محطتها الإذاعية من أقدم الإذاعات الدولية التي ما تزال تبث حتى اليوم. فمن يبحث عن إذاعة الفاتيكان مباشر أو "
   },
   {
-    "cc": "AM",
-    "slug": "armenia",
-    "en": "Armenia",
-    "ar": "أرمينيا",
-    "date": "2026-12-04",
-    "n": 12,
-    "descEn": "To listen to Armenian radio online today is to tune into a century of broadcasting that began with a single 25-minute experiment. Armenia radio live s",
-    "descAr": "الاستماع إلى إذاعات أرمينيا أونلاين اليوم يعني أن تصغي إلى قرن كامل من البث بدأ بتجربة واحدة مدتها 25 دقيقة. فبث إذاعة أرمينيا مباشر يشمل كل شيء، من ا"
-  },
-  {
     "cc": "GD",
     "slug": "grenada",
     "en": "Grenada",
@@ -1460,6 +1450,16 @@
     "descAr": "إذاعة غرينادا مباشر تصل إلى المستمعين في الجزر الثلاث الصغيرة — غرينادا وكارياكو وبيتيت مارتينيك — و الاستماع إلى إذاعات غرينادا أونلاين هو الطريقة ال"
   },
   {
+    "cc": "AM",
+    "slug": "armenia",
+    "en": "Armenia",
+    "ar": "أرمينيا",
+    "date": "2026-12-04",
+    "n": 12,
+    "descEn": "To listen to Armenian radio online today is to tune into a century of broadcasting that began with a single 25-minute experiment. Armenia radio live s",
+    "descAr": "الاستماع إلى إذاعات أرمينيا أونلاين اليوم يعني أن تصغي إلى قرن كامل من البث بدأ بتجربة واحدة مدتها 25 دقيقة. فبث إذاعة أرمينيا مباشر يشمل كل شيء، من ا"
+  },
+  {
     "cc": "XK",
     "slug": "kosovo",
     "en": "Kosovo",
@@ -1468,6 +1468,16 @@
     "n": 11,
     "descEn": "Kosovo is one of Europe's youngest countries, and its radio history is inseparable from the fight for an Albanian-language voice. For Kosovo radio liv",
     "descAr": "كوسوفو من أحدث دول أوروبا، وتاريخ إذاعتها مرتبط ارتباطاً وثيقاً بالنضال من أجل صوت باللغة الألبانية. فمستمعو إذاعة كوسوفو مباشر يجدون على الموجات قصة "
+  },
+  {
+    "cc": "KY",
+    "slug": "the-cayman-islands",
+    "en": "The Cayman Islands",
+    "ar": "The Cayman Islands",
+    "date": "2026-12-04",
+    "n": 11,
+    "descEn": "Anyone looking for Cayman Islands radio live , or wanting to listen to Cayman Islands radio online , starts with one station. Radio Cayman, the govern",
+    "descAr": "من يبحث عن إذاعة جزر كايمان مباشر أو يريد الاستماع إلى إذاعات جزر كايمان أونلاين يبدأ من محطة واحدة. إذاعة كايمان الحكومية هي الصوت المشترك للجزر منذ "
   },
   {
     "cc": "FO",
@@ -1488,16 +1498,6 @@
     "n": 11,
     "descEn": "Guam packs a crowded radio dial into one small island. Around 170,000 people can choose between Chamorro talk, Filipino pop, Catholic teaching, Americ",
     "descAr": "تضم غوام، الجزيرة الصغيرة في غرب المحيط الهادئ التي يقطنها نحو 170 ألف نسمة، مشهداً إذاعياً مزدحماً على نحو لافت: حديث بلغة التشامورو، وأغاني بوب فلبي"
-  },
-  {
-    "cc": "KY",
-    "slug": "the-cayman-islands",
-    "en": "The Cayman Islands",
-    "ar": "The Cayman Islands",
-    "date": "2026-12-04",
-    "n": 11,
-    "descEn": "Anyone looking for Cayman Islands radio live , or wanting to listen to Cayman Islands radio online , starts with one station. Radio Cayman, the govern",
-    "descAr": "من يبحث عن إذاعة جزر كايمان مباشر أو يريد الاستماع إلى إذاعات جزر كايمان أونلاين يبدأ من محطة واحدة. إذاعة كايمان الحكومية هي الصوت المشترك للجزر منذ "
   },
   {
     "cc": "LC",
@@ -1570,6 +1570,16 @@
     "descAr": "يبلغ عدد سكان برمودا نحو 60 ألف نسمة فقط، ومع ذلك تحمل موجاتها منذ أكثر من سبعين عاما الأخبار المحلية وبرامج الاتصالات الهاتفية والكريكت والبرامج الدي"
   },
   {
+    "cc": "BQ",
+    "slug": "bonaire",
+    "en": "Bonaire",
+    "ar": "Bonaire",
+    "date": "2026-12-04",
+    "n": 9,
+    "descEn": "Bonaire is a small Dutch Caribbean island off the coast of Venezuela, yet its name carries further on the radio dial than places a hundred times its s",
+    "descAr": "بونير جزيرة صغيرة في الكاريبي الهولندي قبالة سواحل فنزويلا، لكن اسمها يصل عبر موجات الراديو إلى أبعد مما تصل إليه أماكن أكبر منها بمئة مرة. فمن يبحث ا"
+  },
+  {
     "cc": "AS",
     "slug": "american-samoa",
     "en": "American Samoa",
@@ -1588,16 +1598,6 @@
     "n": 9,
     "descEn": "In North Korea, radio has only one legal voice: the state's. Anyone sampling North Korea radio live hears KCBS, the speaker network in homes, and the ",
     "descAr": "للإذاعة في كوريا الشمالية صوت قانوني واحد فقط: صوت الدولة. من يتابع إذاعة كوريا الشمالية مباشر يسمع محطة البث المركزية الكورية (KCBS)، وشبكة مكبرات ال"
-  },
-  {
-    "cc": "BQ",
-    "slug": "bonaire",
-    "en": "Bonaire",
-    "ar": "Bonaire",
-    "date": "2026-12-04",
-    "n": 9,
-    "descEn": "Bonaire is a small Dutch Caribbean island off the coast of Venezuela, yet its name carries further on the radio dial than places a hundred times its s",
-    "descAr": "بونير جزيرة صغيرة في الكاريبي الهولندي قبالة سواحل فنزويلا، لكن اسمها يصل عبر موجات الراديو إلى أبعد مما تصل إليه أماكن أكبر منها بمئة مرة. فمن يبحث ا"
   },
   {
     "cc": "IM",
@@ -1680,16 +1680,6 @@
     "descAr": "لأخبار الجزر وأغانيها وتحذيرات الأعاصير في سانت توماس وسانت كروا وسانت جون، يعتمد السكان على إذاعة جزر العذراء الأمريكية مباشر ، ويمكن لأبناء الجزر في"
   },
   {
-    "cc": "MM",
-    "slug": "myanmar",
-    "en": "Myanmar",
-    "ar": "ميانمار",
-    "date": "2026-12-04",
-    "n": 7,
-    "descEn": "Radio has spent most of its life in Myanmar under state control, and that history explains the listening habits you still see today. Battery-powered s",
-    "descAr": "قضت الإذاعة في ميانمار معظم عمرها تحت سيطرة الدولة، وهذا التاريخ يفسّر عادات الاستماع حتى اليوم. فأجهزة الراديو الصغيرة التي تعمل بالبطاريات تصل إلى ق"
-  },
-  {
     "cc": "GN",
     "slug": "guinea",
     "en": "Guinea",
@@ -1698,6 +1688,16 @@
     "n": 7,
     "descEn": "Radio is the only medium that reaches all of Guinea. Television barely gets beyond the big towns and newspapers rarely leave Conakry, so most Guineans",
     "descAr": "الراديو هو الوسيلة الوحيدة التي تصل إلى غينيا كلها. فالتلفزيون بالكاد يتجاوز المدن الكبيرة، والصحف نادراً ما تغادر كوناكري، ولذلك ما زال معظم الغينيين"
+  },
+  {
+    "cc": "MM",
+    "slug": "myanmar",
+    "en": "Myanmar",
+    "ar": "ميانمار",
+    "date": "2026-12-04",
+    "n": 7,
+    "descEn": "Radio has spent most of its life in Myanmar under state control, and that history explains the listening habits you still see today. Battery-powered s",
+    "descAr": "قضت الإذاعة في ميانمار معظم عمرها تحت سيطرة الدولة، وهذا التاريخ يفسّر عادات الاستماع حتى اليوم. فأجهزة الراديو الصغيرة التي تعمل بالبطاريات تصل إلى ق"
   },
   {
     "cc": "NC",
@@ -1728,16 +1728,6 @@
     "n": 6,
     "descEn": "Radio in the Comoros has always had geography working against it. The country is three separate islands in the Indian Ocean — Grande Comore, Anjouan a",
     "descAr": "واجهت الإذاعة في جزر القمر منذ بدايتها مشكلة جغرافية بسيطة: فالبلد ثلاث جزر منفصلة في المحيط الهندي — القمر الكبرى وأنجوان وموهيلي — وكان التحدي الأصع"
-  },
-  {
-    "cc": "GL",
-    "slug": "greenland",
-    "en": "Greenland",
-    "ar": "Greenland",
-    "date": "2026-12-04",
-    "n": 6,
-    "descEn": "Greenland is the world's largest island, with about 56,000 people spread across an area of more than two million square kilometres. No other country a",
-    "descAr": "غرينلاند أكبر جزيرة في العالم، يعيش فيها نحو 56 ألف نسمة موزعين على مساحة تتجاوز مليوني كيلومتر مربع. ولا يوجد بلد يعتمد على الإذاعة كما تعتمد عليها غ"
   },
   {
     "cc": "GI",
@@ -1800,6 +1790,16 @@
     "descAr": "ليختنشتاين من أصغر دول أوروبا، وعلى مدى معظم تاريخها لم تملك محطة إذاعية خاصة بها، فكبر المستمعون في فادوز وشان وتريزن على البرامج السويسرية والنمساوي"
   },
   {
+    "cc": "GL",
+    "slug": "greenland",
+    "en": "Greenland",
+    "ar": "Greenland",
+    "date": "2026-12-04",
+    "n": 6,
+    "descEn": "Greenland is the world's largest island, with about 56,000 people spread across an area of more than two million square kilometres. No other country a",
+    "descAr": "غرينلاند أكبر جزيرة في العالم، يعيش فيها نحو 56 ألف نسمة موزعين على مساحة تتجاوز مليوني كيلومتر مربع. ولا يوجد بلد يعتمد على الإذاعة كما تعتمد عليها غ"
+  },
+  {
     "cc": "CG",
     "slug": "the-congo",
     "en": "The Congo",
@@ -1848,6 +1848,26 @@
     "n": 4,
     "descEn": "For an island of 15,000 people, Anguilla's radio history is out of proportion to its size. Anyone searching for Anguilla radio live finds a government",
     "descAr": "لا يتجاوز عدد سكان أنغويلا 15 ألف نسمة، لكن تاريخها الإذاعي أكبر بكثير من حجمها. فمن يبحث اليوم عن إذاعة أنغويلا مباشر سيجد محطة حكومية وُلدت على متن "
+  },
+  {
+    "cc": "SO",
+    "slug": "somalia",
+    "en": "Somalia",
+    "ar": "الصومال",
+    "date": "2026-12-04",
+    "n": 4,
+    "descEn": "Radio fits Somali life in a way no other medium does. In a country with a strong oral culture, low incomes and patchy electricity, a cheap battery-pow",
+    "descAr": "تناسب الإذاعة حياة الصوماليين أكثر من أي وسيلة إعلام أخرى. ففي بلد ذي ثقافة شفوية قوية ودخل محدود وكهرباء متقطعة، يصل جهاز راديو رخيص يعمل بالبطاريات "
+  },
+  {
+    "cc": "VU",
+    "slug": "vanuatu",
+    "en": "Vanuatu",
+    "ar": "Vanuatu",
+    "date": "2026-12-04",
+    "n": 4,
+    "descEn": "For a country scattered across more than 80 Pacific islands, radio is not background entertainment. It is the national noticeboard, the weather servic",
+    "descAr": "في بلد يتوزع سكانه على أكثر من ثمانين جزيرة في المحيط الهادئ، ليست الإذاعة مجرد وسيلة ترفيه، بل هي لوحة الإعلانات الوطنية ونشرة الطقس، وفي موسم الأعاص"
   },
   {
     "cc": "NE",
@@ -1900,24 +1920,14 @@
     "descAr": "من يبحث عن إذاعة غويانا الفرنسية مباشر سيصل في الغالب إلى محطة واحدة: «غويان لا بروميير»، الإذاعة العامة التي تبث في هذا الإقليم الفرنسي الواقع في أمي"
   },
   {
-    "cc": "SO",
-    "slug": "somalia",
-    "en": "Somalia",
-    "ar": "الصومال",
+    "cc": "FK",
+    "slug": "the-falkland-islands-malvinas",
+    "en": "The Falkland Islands Malvinas",
+    "ar": "The Falkland Islands Malvinas",
     "date": "2026-12-04",
-    "n": 4,
-    "descEn": "Radio fits Somali life in a way no other medium does. In a country with a strong oral culture, low incomes and patchy electricity, a cheap battery-pow",
-    "descAr": "تناسب الإذاعة حياة الصوماليين أكثر من أي وسيلة إعلام أخرى. ففي بلد ذي ثقافة شفوية قوية ودخل محدود وكهرباء متقطعة، يصل جهاز راديو رخيص يعمل بالبطاريات "
-  },
-  {
-    "cc": "VU",
-    "slug": "vanuatu",
-    "en": "Vanuatu",
-    "ar": "Vanuatu",
-    "date": "2026-12-04",
-    "n": 4,
-    "descEn": "For a country scattered across more than 80 Pacific islands, radio is not background entertainment. It is the national noticeboard, the weather servic",
-    "descAr": "في بلد يتوزع سكانه على أكثر من ثمانين جزيرة في المحيط الهادئ، ليست الإذاعة مجرد وسيلة ترفيه، بل هي لوحة الإعلانات الوطنية ونشرة الطقس، وفي موسم الأعاص"
+    "n": 3,
+    "descEn": "Radio has been part of daily life in the Falkland Islands for nearly a century, and it still matters in a place where the capital, Stanley, is small a",
+    "descAr": "للإذاعة مكانة خاصة في جزر فوكلاند منذ ما يقرب من قرن، فالعاصمة ستانلي صغيرة، ومزارع الريف المعروف باسم «الكامب» متناثرة على جزيرتين كبيرتين. المحطة ال"
   },
   {
     "cc": "KN",
@@ -1930,14 +1940,34 @@
     "descAr": "لاتحاد صغير من جزيرتين، تملك سانت كيتس ونيفيس مشهدًا إذاعيًا واسعًا. فمن يبحث عن إذاعة سانت كيتس ونيفيس مباشر يجد أمامه إذاعة ZIZ الحكومية، وإذاعة VON"
   },
   {
-    "cc": "FK",
-    "slug": "the-falkland-islands-malvinas",
-    "en": "The Falkland Islands Malvinas",
-    "ar": "The Falkland Islands Malvinas",
+    "cc": "LS",
+    "slug": "lesotho",
+    "en": "Lesotho",
+    "ar": "Lesotho",
     "date": "2026-12-04",
     "n": 3,
-    "descEn": "Radio has been part of daily life in the Falkland Islands for nearly a century, and it still matters in a place where the capital, Stanley, is small a",
-    "descAr": "للإذاعة مكانة خاصة في جزر فوكلاند منذ ما يقرب من قرن، فالعاصمة ستانلي صغيرة، ومزارع الريف المعروف باسم «الكامب» متناثرة على جزيرتين كبيرتين. المحطة ال"
+    "descEn": "Lesotho is a mountain kingdom completely surrounded by South Africa, and for over three decades one station spoke to the whole country. Radio Lesotho ",
+    "descAr": "ليسوتو مملكة جبلية تحيط بها جنوب أفريقيا من كل الجهات، وعلى مدى أكثر من ثلاثة عقود كانت محطة واحدة تخاطب البلاد بأكملها. تلك المحطة هي راديو ليسوتو، و"
+  },
+  {
+    "cc": "GA",
+    "slug": "gabon",
+    "en": "Gabon",
+    "ar": "الغابون",
+    "date": "2026-12-04",
+    "n": 3,
+    "descEn": "Gabon's radio story starts with a single government station in Libreville in 1959, yet this small country went on to host one of the most powerful sta",
+    "descAr": "بدأت قصة الإذاعة في الغابون بصوت حكومي واحد من ليبرفيل سنة 1959، لكن هذا البلد الصغير احتضن لاحقاً واحدة من أقوى المحطات في القارة الأفريقية. ظل المشه"
+  },
+  {
+    "cc": "CF",
+    "slug": "the-central-african-republic",
+    "en": "The Central African Republic",
+    "ar": "إفريقيا الوسطى",
+    "date": "2026-12-04",
+    "n": 3,
+    "descEn": "In a country of poor roads and scattered towns, radio has linked the Central African Republic's capital to its countryside since the 1950s, and it is ",
+    "descAr": "في بلد تقلّ فيه الطرق الجيدة وتتباعد مدنه، ظلّت الإذاعة منذ الخمسينيات هي الرابط الأساسي بين عاصمة جمهورية أفريقيا الوسطى وأريافها، وما تزال الوسيلة ا"
   },
   {
     "cc": "LA",
@@ -1980,46 +2010,6 @@
     "descAr": "تونغا مملكة تضم أكثر من 150 جزيرة متناثرة في مساحة واسعة من جنوب المحيط الهادئ، وظل صوت واحد يجمع بينها طوال معظم تاريخها الحديث. إذاعة تونغا، وهي الم"
   },
   {
-    "cc": "LS",
-    "slug": "lesotho",
-    "en": "Lesotho",
-    "ar": "Lesotho",
-    "date": "2026-12-04",
-    "n": 3,
-    "descEn": "Lesotho is a mountain kingdom completely surrounded by South Africa, and for over three decades one station spoke to the whole country. Radio Lesotho ",
-    "descAr": "ليسوتو مملكة جبلية تحيط بها جنوب أفريقيا من كل الجهات، وعلى مدى أكثر من ثلاثة عقود كانت محطة واحدة تخاطب البلاد بأكملها. تلك المحطة هي راديو ليسوتو، و"
-  },
-  {
-    "cc": "GA",
-    "slug": "gabon",
-    "en": "Gabon",
-    "ar": "الغابون",
-    "date": "2026-12-04",
-    "n": 3,
-    "descEn": "Gabon's radio story starts with a single government station in Libreville in 1959, yet this small country went on to host one of the most powerful sta",
-    "descAr": "بدأت قصة الإذاعة في الغابون بصوت حكومي واحد من ليبرفيل سنة 1959، لكن هذا البلد الصغير احتضن لاحقاً واحدة من أقوى المحطات في القارة الأفريقية. ظل المشه"
-  },
-  {
-    "cc": "CF",
-    "slug": "the-central-african-republic",
-    "en": "The Central African Republic",
-    "ar": "إفريقيا الوسطى",
-    "date": "2026-12-04",
-    "n": 3,
-    "descEn": "In a country of poor roads and scattered towns, radio has linked the Central African Republic's capital to its countryside since the 1950s, and it is ",
-    "descAr": "في بلد تقلّ فيه الطرق الجيدة وتتباعد مدنه، ظلّت الإذاعة منذ الخمسينيات هي الرابط الأساسي بين عاصمة جمهورية أفريقيا الوسطى وأريافها، وما تزال الوسيلة ا"
-  },
-  {
-    "cc": "SL",
-    "slug": "sierra-leone",
-    "en": "Sierra Leone",
-    "ar": "Sierra Leone",
-    "date": "2026-12-04",
-    "n": 2,
-    "descEn": "Sierra Leone was one of the first countries in West Africa to get radio, and it is still the medium people trust most. A 2007 BBC survey found 85 per ",
-    "descAr": "سيراليون من أوائل دول غرب أفريقيا التي عرفت الإذاعة، وما تزال الإذاعة حتى اليوم الوسيلة الأكثر ثقة لدى الناس. فقد وجد مسح أجرته هيئة الإذاعة البريطاني"
-  },
-  {
     "cc": "YT",
     "slug": "mayotte",
     "en": "Mayotte",
@@ -2038,5 +2028,15 @@
     "n": 2,
     "descEn": "Radio in the British Virgin Islands started with one station, and for years that single signal did the work of a national broadcaster. ZBVI signed on ",
     "descAr": "بدأت الإذاعة في جزر العذراء البريطانية بمحطة واحدة، وظلت تلك الإشارة الوحيدة لسنوات تقوم بدور الإذاعة الوطنية. انطلقت ZBVI من جزيرة تورتولا عام 1965، "
+  },
+  {
+    "cc": "SL",
+    "slug": "sierra-leone",
+    "en": "Sierra Leone",
+    "ar": "Sierra Leone",
+    "date": "2026-12-04",
+    "n": 2,
+    "descEn": "Sierra Leone was one of the first countries in West Africa to get radio, and it is still the medium people trust most. A 2007 BBC survey found 85 per ",
+    "descAr": "سيراليون من أوائل دول غرب أفريقيا التي عرفت الإذاعة، وما تزال الإذاعة حتى اليوم الوسيلة الأكثر ثقة لدى الناس. فقد وجد مسح أجرته هيئة الإذاعة البريطاني"
   }
 ]
