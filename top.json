@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T01:20:54.765Z",
+ "updated": "2026-12-20T01:40:21.807Z",
  "stations": [
   {
    "stationuuid": "bd561f63-26fa-4bd1-b986-aa5025d7870b",
@@ -15,8 +15,8 @@
    "homepage": "https://www.christmashits.net/",
    "url": "https://stream06.dotpoint.nl:8006/stream",
    "url_resolved": "https://stream06.dotpoint.nl:8006/stream",
-   "clickcount": 3755,
-   "clicktrend": 550
+   "clickcount": 3739,
+   "clicktrend": 553
   },
   {
    "stationuuid": "595687e1-9fa0-49d7-8cb7-d6ed63f6d8b3",
@@ -28,12 +28,12 @@
    "bitrate": 128,
    "codec": "AAC",
    "language": "italian",
-   "votes": 62031,
+   "votes": 62038,
    "homepage": "https://armisa.it/natale",
    "url": "https://xmas-node1.zip.wf/live.aac",
    "url_resolved": "https://xmas-node1.zip.wf/live.aac",
-   "clickcount": 4270,
-   "clicktrend": 264
+   "clickcount": 4256,
+   "clicktrend": 273
   },
   {
    "stationuuid": "96185693-0601-11e8-ae97-52543be04c81",
@@ -49,8 +49,8 @@
    "homepage": "http://www.radio1.rai.it/",
    "url": "http://icestreaming.rai.it/1.mp3",
    "url_resolved": "http://icestreaming.rai.it/1.mp3",
-   "clickcount": 1036,
-   "clicktrend": 169
+   "clickcount": 1039,
+   "clicktrend": 175
   },
   {
    "stationuuid": "e6e6a598-8a7e-447d-8616-cdc3b310b681",
@@ -66,25 +66,8 @@
    "homepage": "https://www.regenbogen.de/",
    "url": "https://stream.regenbogen.de/christmas/mp3-128/radiobrowser",
    "url_resolved": "https://stream.regenbogen.de/christmas/mp3-128/radiobrowser",
-   "clickcount": 571,
-   "clicktrend": 112
-  },
-  {
-   "stationuuid": "6675d9a2-382f-46c3-a894-ada62e688ddc",
-   "name": "Christmas Vinyl HD",
-   "country": "The United States Of America",
-   "countrycode": "US",
-   "favicon": "https://icecast.walmradio.com:8443/christmas.png",
-   "tags": "christian,christmas,easy listening,hd,holiday,otr,seasonal,vintage,vinyl,walm",
-   "bitrate": 320,
-   "codec": "MP3",
-   "language": "english",
-   "votes": 385,
-   "homepage": "https://walmradio.com/christmas",
-   "url": "https://icecast.walmradio.com:8443/christmas",
-   "url_resolved": "https://icecast.walmradio.com:8443/christmas",
-   "clickcount": 433,
-   "clicktrend": 64
+   "clickcount": 568,
+   "clicktrend": 116
   },
   {
    "stationuuid": "598c4d0e-6b06-43fb-bff4-717c591213a9",
@@ -96,46 +79,12 @@
    "bitrate": 56,
    "codec": "MP3",
    "language": "english",
-   "votes": 18334,
+   "votes": 18335,
    "homepage": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service",
    "url": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service",
    "url_resolved": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service",
-   "clickcount": 1059,
-   "clicktrend": 60
-  },
-  {
-   "stationuuid": "1c6dcd6f-88c6-4fd4-8191-078435168e85",
-   "name": "BBC Radio 6 Music",
-   "country": "The United Kingdom Of Great Britain And Northern Ireland",
-   "countrycode": "GB",
-   "favicon": "https://de8as167a043l.cloudfront.net/styles/images/logosplus/120x120xBBCR6.png",
-   "tags": "alternative,blues,dance,eclectic,electronic,experimental,funk,grime,hip hop,house,indie,jazz,metal,pop,punk,r&b,reggae,rock,ska,soul,techno,world",
-   "bitrate": 0,
-   "codec": "UNKNOWN",
-   "language": "english",
-   "votes": 3827,
-   "homepage": "https://www.bbc.co.uk/sounds/play/live:bbc_6music",
-   "url": "http://as-hls-ww-live.akamaized.net/pool_81827798/live/ww/bbc_6music/bbc_6music.isml/bbc_6music-audio%3d320000.norewind.m3u8",
-   "url_resolved": "http://as-hls-ww-live.akamaized.net/pool_81827798/live/ww/bbc_6music/bbc_6music.isml/bbc_6music-audio%3d320000.norewind.m3u8",
-   "clickcount": 500,
-   "clicktrend": 59
-  },
-  {
-   "stationuuid": "961d9b63-0601-11e8-ae97-52543be04c81",
-   "name": ".977 Country",
-   "country": "The United States Of America",
-   "countrycode": "US",
-   "favicon": "",
-   "tags": "country",
-   "bitrate": 128,
-   "codec": "MP3",
-   "language": "english",
-   "votes": 57212,
-   "homepage": "http://www.977music.com/",
-   "url": "http://playerservices.streamtheworld.com/pls/977_COUNTRY.pls",
-   "url_resolved": "http://26343.live.streamtheworld.com/977_COUNTRY_SC",
-   "clickcount": 501,
-   "clicktrend": 58
+   "clickcount": 1049,
+   "clicktrend": 72
   },
   {
    "stationuuid": "984551df-e095-4ace-aa81-d86580f12749",
@@ -151,8 +100,59 @@
    "homepage": "https://superradio.cc/",
    "url": "https://piccpndali.v.myalicdn.com/audio/cctv13_2.m3u8",
    "url_resolved": "https://piccpndali.v.myalicdn.com/audio/cctv13_2.m3u8",
-   "clickcount": 710,
-   "clicktrend": 56
+   "clickcount": 706,
+   "clicktrend": 72
+  },
+  {
+   "stationuuid": "1c6dcd6f-88c6-4fd4-8191-078435168e85",
+   "name": "BBC Radio 6 Music",
+   "country": "The United Kingdom Of Great Britain And Northern Ireland",
+   "countrycode": "GB",
+   "favicon": "https://de8as167a043l.cloudfront.net/styles/images/logosplus/120x120xBBCR6.png",
+   "tags": "alternative,blues,dance,eclectic,electronic,experimental,funk,grime,hip hop,house,indie,jazz,metal,pop,punk,r&b,reggae,rock,ska,soul,techno,world",
+   "bitrate": 0,
+   "codec": "UNKNOWN",
+   "language": "english",
+   "votes": 3827,
+   "homepage": "https://www.bbc.co.uk/sounds/play/live:bbc_6music",
+   "url": "http://as-hls-ww-live.akamaized.net/pool_81827798/live/ww/bbc_6music/bbc_6music.isml/bbc_6music-audio%3d320000.norewind.m3u8",
+   "url_resolved": "http://as-hls-ww-live.akamaized.net/pool_81827798/live/ww/bbc_6music/bbc_6music.isml/bbc_6music-audio%3d320000.norewind.m3u8",
+   "clickcount": 497,
+   "clicktrend": 64
+  },
+  {
+   "stationuuid": "6675d9a2-382f-46c3-a894-ada62e688ddc",
+   "name": "Christmas Vinyl HD",
+   "country": "The United States Of America",
+   "countrycode": "US",
+   "favicon": "https://icecast.walmradio.com:8443/christmas.png",
+   "tags": "christian,christmas,easy listening,hd,holiday,otr,seasonal,vintage,vinyl,walm",
+   "bitrate": 320,
+   "codec": "MP3",
+   "language": "english",
+   "votes": 385,
+   "homepage": "https://walmradio.com/christmas",
+   "url": "https://icecast.walmradio.com:8443/christmas",
+   "url_resolved": "https://icecast.walmradio.com:8443/christmas",
+   "clickcount": 430,
+   "clicktrend": 61
+  },
+  {
+   "stationuuid": "961d9b63-0601-11e8-ae97-52543be04c81",
+   "name": ".977 Country",
+   "country": "The United States Of America",
+   "countrycode": "US",
+   "favicon": "",
+   "tags": "country",
+   "bitrate": 128,
+   "codec": "MP3",
+   "language": "english",
+   "votes": 57213,
+   "homepage": "http://www.977music.com/",
+   "url": "http://playerservices.streamtheworld.com/pls/977_COUNTRY.pls",
+   "url_resolved": "http://26343.live.streamtheworld.com/977_COUNTRY_SC",
+   "clickcount": 497,
+   "clicktrend": 59
   },
   {
    "stationuuid": "fb1fd397-78fd-11ea-8a3b-52543be04c81",
@@ -168,8 +168,8 @@
    "homepage": "https://www.powerapp.com.tr/powerpop/",
    "url": "https://listen.powerapp.com.tr/powerpop/128/chunks.m3u8",
    "url_resolved": "https://listen.powerapp.com.tr/powerpop/128/chunks.m3u8",
-   "clickcount": 1395,
-   "clicktrend": 55
+   "clickcount": 1390,
+   "clicktrend": 57
   },
   {
    "stationuuid": "78012206-1aa1-11e9-a80b-52543be04c81",
@@ -181,12 +181,12 @@
    "bitrate": 128,
    "codec": "MP3",
    "language": "english,german",
-   "votes": 834655,
+   "votes": 834656,
    "homepage": "https://mangoradio.de/",
    "url": "https://mangoradio.stream.laut.fm/mangoradio",
    "url_resolved": "https://mangoradio.stream.laut.fm/mangoradio",
-   "clickcount": 1984,
-   "clicktrend": 54
+   "clickcount": 1974,
+   "clicktrend": 47
   },
   {
    "stationuuid": "02b19b6c-e106-47ac-9628-39c5c5b591ac",
@@ -202,8 +202,8 @@
    "homepage": "https://www.kralmuzik.com.tr/",
    "url": "https://dygedge2.radyotvonline.net/kralfm/playlist.m3u8",
    "url_resolved": "https://dygedge2.radyotvonline.net/kralfm/playlist.m3u8",
-   "clickcount": 1232,
-   "clicktrend": 49
+   "clickcount": 1231,
+   "clicktrend": 47
   },
   {
    "stationuuid": "0de82079-04e7-407b-b616-e0726eba5244",
@@ -219,8 +219,8 @@
    "homepage": "https://www.bayern3.de/",
    "url": "https://dispatcher.rndfnk.com/br/br3/live/mp3/mid",
    "url_resolved": "https://dispatcher.rndfnk.com/br/br3/live/mp3/mid",
-   "clickcount": 707,
-   "clicktrend": 46
+   "clickcount": 703,
+   "clicktrend": 47
   },
   {
    "stationuuid": "e723f7f8-0db1-4bc5-a64c-64d8377f9f9a",
@@ -236,8 +236,25 @@
    "homepage": "http://oe3.orf.at/",
    "url": "https://orf-live.ors-shoutcast.at/oe3-q2a",
    "url_resolved": "https://orf-live.ors-shoutcast.at/oe3-q2a",
-   "clickcount": 536,
-   "clicktrend": 42
+   "clickcount": 535,
+   "clicktrend": 41
+  },
+  {
+   "stationuuid": "707832f4-833b-4e47-a62c-c647dd77583f",
+   "name": "90s-tamil-melodies",
+   "country": "India",
+   "countrycode": "IN",
+   "favicon": "https://liveradios.in/wp-content/uploads/90hd.jpg",
+   "tags": "",
+   "bitrate": 128,
+   "codec": "MP3",
+   "language": "tamil",
+   "votes": 1322,
+   "homepage": "",
+   "url": "https://stream.zeno.fm/tqnws2eafwzuv.aac",
+   "url_resolved": "https://stream.zeno.fm/tqnws2eafwzuv.aac",
+   "clickcount": 439,
+   "clicktrend": 40
   },
   {
    "stationuuid": "7afae7e3-8d06-42f5-b59e-a52d6e09e60e",
@@ -253,7 +270,7 @@
    "homepage": "https://radiodimensionemix.torontocast.stream/",
    "url": "https://cast1.torontocast.com:4610/stream",
    "url_resolved": "https://cast1.torontocast.com:4610/stream",
-   "clickcount": 575,
+   "clickcount": 567,
    "clicktrend": 37
   },
   {
@@ -274,23 +291,6 @@
    "clicktrend": 36
   },
   {
-   "stationuuid": "707832f4-833b-4e47-a62c-c647dd77583f",
-   "name": "90s-tamil-melodies",
-   "country": "India",
-   "countrycode": "IN",
-   "favicon": "https://liveradios.in/wp-content/uploads/90hd.jpg",
-   "tags": "",
-   "bitrate": 128,
-   "codec": "MP3",
-   "language": "tamil",
-   "votes": 1321,
-   "homepage": "",
-   "url": "https://stream.zeno.fm/tqnws2eafwzuv.aac",
-   "url_resolved": "https://stream.zeno.fm/tqnws2eafwzuv.aac",
-   "clickcount": 443,
-   "clicktrend": 34
-  },
-  {
    "stationuuid": "961f1bea-0601-11e8-ae97-52543be04c81",
    "name": "Sky Radio Christmas",
    "country": "The Netherlands",
@@ -304,8 +304,8 @@
    "homepage": "http://www.skyradio.nl/player/sky-radio-christmas",
    "url": "http://playerservices.streamtheworld.com/api/livestream-redirect/SRGSTR08.mp3",
    "url_resolved": "http://playerservices.streamtheworld.com/api/livestream-redirect/SRGSTR08.mp3",
-   "clickcount": 491,
-   "clicktrend": 31
+   "clickcount": 488,
+   "clicktrend": 33
   },
   {
    "stationuuid": "960cf833-0601-11e8-ae97-52543be04c81",
@@ -321,25 +321,8 @@
    "homepage": "https://somafm.com/groovesalad/",
    "url": "https://somafm.com/groovesalad.pls",
    "url_resolved": "https://ice4.somafm.com/groovesalad-128-mp3",
-   "clickcount": 869,
-   "clicktrend": 30
-  },
-  {
-   "stationuuid": "de39fc19-0636-4d05-acbb-2aba2c0d1f7a",
-   "name": "LOS40 Classic",
-   "country": "Spain",
-   "countrycode": "ES",
-   "favicon": "https://los40es00.epimg.net/estaticos/recursosgraficos/v1/img/app/los40_192.png",
-   "tags": "pop rock",
-   "bitrate": 128,
-   "codec": "MP3",
-   "language": "spanish",
-   "votes": 9223,
-   "homepage": "https://play.los40.com/emisora/los40_classic/",
-   "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_CLASSIC.mp3",
-   "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_CLASSIC.mp3",
-   "clickcount": 498,
-   "clicktrend": 27
+   "clickcount": 862,
+   "clicktrend": 32
   },
   {
    "stationuuid": "2a372113-4b74-41aa-a1e8-3dcb5d66de61",
@@ -355,8 +338,8 @@
    "homepage": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK_SC?/",
    "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK_SC?/",
    "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK_SC?/",
-   "clickcount": 773,
-   "clicktrend": 26
+   "clickcount": 772,
+   "clicktrend": 28
   },
   {
    "stationuuid": "37acc36e-e070-4225-9d9f-d3c3610470fd",
@@ -368,12 +351,12 @@
    "bitrate": 0,
    "codec": "MP3",
    "language": "persian",
-   "votes": 36551,
+   "votes": 36553,
    "homepage": "https://www.iranintl.com/",
    "url": "https://stream.radiojar.com/iintl_c",
    "url_resolved": "https://stream.radiojar.com/iintl_c",
-   "clickcount": 491,
-   "clicktrend": 25
+   "clickcount": 490,
+   "clicktrend": 26
   },
   {
    "stationuuid": "6ce8da92-859f-4f96-a5e4-503c1ddfbfbf",
@@ -389,25 +372,42 @@
    "homepage": "https://walmradio.com/classic",
    "url": "https://icecast.walmradio.com:8443/classic_opus",
    "url_resolved": "https://icecast.walmradio.com:8443/classic_opus",
-   "clickcount": 472,
+   "clickcount": 469,
    "clicktrend": 24
   },
   {
-   "stationuuid": "d28420a4-eccf-47a2-ace1-088c7e7cb7e0",
-   "name": "101 SMOOTH JAZZ",
-   "country": "The United States Of America",
-   "countrycode": "US",
-   "favicon": "http://101smoothjazz.com/favicon.ico",
-   "tags": "easy listening,jazz,smooth jazz",
-   "bitrate": 192,
+   "stationuuid": "273c4a22-5a4a-11e8-b0ce-52543be04c81",
+   "name": "Fnf.Fm Hindi",
+   "country": "India",
+   "countrycode": "IN",
+   "favicon": "",
+   "tags": "bollywood",
+   "bitrate": 64,
    "codec": "MP3",
-   "language": "english",
-   "votes": 93877,
-   "homepage": "http://101smoothjazz.com/",
-   "url": "http://www.101smoothjazz.com/101-smoothjazz.m3u",
-   "url_resolved": "http://jking.cdnstream1.com/b22139_128mp3",
-   "clickcount": 2063,
-   "clicktrend": 19
+   "language": "hindi",
+   "votes": 42692,
+   "homepage": "http://hi.fnf.fm/?m=1",
+   "url": "http://192.99.8.192:5032/;stream",
+   "url_resolved": "http://192.99.8.192:5032/;stream",
+   "clickcount": 657,
+   "clicktrend": 23
+  },
+  {
+   "stationuuid": "835070cd-bf45-4e48-88a4-e9f9a0d7dd9e",
+   "name": "CNR-1 中国之声",
+   "country": "China",
+   "countrycode": "CN",
+   "favicon": "",
+   "tags": "news",
+   "bitrate": 0,
+   "codec": "MP3",
+   "language": "chinese",
+   "votes": 10598,
+   "homepage": "http://www.cnr.cn/",
+   "url": "https://lhttp.qtfm.cn/live/15318317/64k.mp3",
+   "url_resolved": "https://lhttp.qtfm.cn/live/15318317/64k.mp3",
+   "clickcount": 862,
+   "clicktrend": 22
   }
  ]
 }
