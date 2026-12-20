@@ -15,7 +15,7 @@
     "en": "Germany",
     "ar": "ألمانيا",
     "date": "2026-11-11",
-    "n": 6319,
+    "n": 6320,
     "descEn": "German radio is the only major broadcasting system in the world designed, quite deliberately, to be hard to control. To understand why, you have to st",
     "descAr": "الإذاعة الألمانية هي النظام الإذاعي الكبير الوحيد في العالم الذي صُمّم عمداً ليكون صعب السيطرة. ولفهم السبب يجب أن نبدأ من عليّة في برلين ومن جهاز است"
   },
@@ -35,7 +35,7 @@
     "en": "Brazil",
     "ar": "البرازيل",
     "date": "2026-11-11",
-    "n": 2669,
+    "n": 2725,
     "descEn": "Brazilian radio was born as a national show and grew into the country's great storyteller. Long before television, Brazilians followed radio soap oper",
     "descAr": "وُلد الراديو البرازيلي عرضاً وطنياً، ثم صار الراوي الأكبر في البلاد. فقبل التلفزيون بزمن طويل، تابع البرازيليون المسلسلات الإذاعية حلقة بحلقة، واستمر "
   },
@@ -650,6 +650,16 @@
     "descAr": "نيجيريا أكثر بلدان إفريقيا سكاناً، ومن أكثر أسواقها الإذاعية صخباً. بدأ البثّ فيها نقلاً سلكياً لبرامج قادمة من لندن، واليوم تتكلم أكثر محطاتها استماع"
   },
   {
+    "cc": "MD",
+    "slug": "the-republic-of-moldova",
+    "en": "The Republic Of Moldova",
+    "ar": "مولدوفا",
+    "date": "2026-12-04",
+    "n": 98,
+    "descEn": "Radio in Moldova was born in an argument. The land between the Prut and the Dniester sat within earshot of two capitals, Bucharest and Moscow, and bot",
+    "descAr": "وُلدت الإذاعة في مولدوفا من رحم صراع. فالأرض الواقعة بين نهري بروت ودنيستر كانت في مرمى سمع عاصمتين، بوخارست وموسكو، وبنى كلٌّ منهما أجهزة إرسال لكسب "
+  },
+  {
     "cc": "LT",
     "slug": "lithuania",
     "en": "Lithuania",
@@ -668,16 +678,6 @@
     "n": 97,
     "descEn": "Albania came late to radio, but it made up for lost time with volume. A station launched by a king in 1938 became, under communism, one of Europe's lo",
     "descAr": "تأخرت ألبانيا في دخول عصر الراديو، لكنها عوّضت ذلك بصوت مرتفع. فالمحطة التي أطلقها ملك عام 1938 تحوّلت في عهد الشيوعية إلى واحدة من أقوى الإذاعات الدو"
-  },
-  {
-    "cc": "MD",
-    "slug": "the-republic-of-moldova",
-    "en": "The Republic Of Moldova",
-    "ar": "مولدوفا",
-    "date": "2026-12-04",
-    "n": 97,
-    "descEn": "Radio in Moldova was born in an argument. The land between the Prut and the Dniester sat within earshot of two capitals, Bucharest and Moscow, and bot",
-    "descAr": "وُلدت الإذاعة في مولدوفا من رحم صراع. فالأرض الواقعة بين نهري بروت ودنيستر كانت في مرمى سمع عاصمتين، بوخارست وموسكو، وبنى كلٌّ منهما أجهزة إرسال لكسب "
   },
   {
     "cc": "DZ",
@@ -1270,16 +1270,6 @@
     "descAr": "للاستماع إلى إذاعة رواندا مباشر اليوم يكفي فتح تطبيق على الهاتف، لكن تاريخ الراديو في هذا البلد الصغير يروي قصة أخطر مما قد يبدو: فهنا تحولت الإذاعة م"
   },
   {
-    "cc": "BJ",
-    "slug": "benin",
-    "en": "Benin",
-    "ar": "بنين",
-    "date": "2026-12-04",
-    "n": 17,
-    "descEn": "Benin radio live brings you one of West Africa's most dramatic media stories — and you can listen to Beninese radio online today, from the state netwo",
-    "descAr": "إذاعة بنين مباشر تضعك أمام موجة تحمل واحدة من أكثر قصص الإعلام درامية في غرب أفريقيا، ويمكنك الاستماع إلى إذاعات بنين أونلاين اليوم، من الشبكة الرسمية"
-  },
-  {
     "cc": "FJ",
     "slug": "fiji",
     "en": "Fiji",
@@ -1298,6 +1288,16 @@
     "n": 17,
     "descEn": "Qatar's first radio station broadcast only on Fridays. In 1965 it carried Quranic recitation, religious programmes and news, one day a week. Today Qat",
     "descAr": "كانت أول محطة إذاعية في قطر تبثّ يوم الجمعة فقط. ففي 1965 كانت تحمل تلاوات القرآن والبرامج الدينية والأخبار، يوماً واحداً في الأسبوع. واليوم تبثّ إذاع"
+  },
+  {
+    "cc": "BJ",
+    "slug": "benin",
+    "en": "Benin",
+    "ar": "بنين",
+    "date": "2026-12-04",
+    "n": 17,
+    "descEn": "Benin radio live brings you one of West Africa's most dramatic media stories — and you can listen to Beninese radio online today, from the state netwo",
+    "descAr": "إذاعة بنين مباشر تضعك أمام موجة تحمل واحدة من أكثر قصص الإعلام درامية في غرب أفريقيا، ويمكنك الاستماع إلى إذاعات بنين أونلاين اليوم، من الشبكة الرسمية"
   },
   {
     "cc": "MC",
@@ -1710,16 +1710,6 @@
     "descAr": "من يبحث عن إذاعة كاليدونيا الجديدة مباشر يجد اليوم موجة قصيرة لكنها حادة الانقسام، تختصر نقاش الإقليم كله حول مستقبله. فحين تقرر الاستماع إلى إذاعات ك"
   },
   {
-    "cc": "KM",
-    "slug": "the-comoros",
-    "en": "The Comoros",
-    "ar": "جزر القمر",
-    "date": "2026-12-04",
-    "n": 6,
-    "descEn": "Radio in the Comoros has always had geography working against it. The country is three separate islands in the Indian Ocean — Grande Comore, Anjouan a",
-    "descAr": "واجهت الإذاعة في جزر القمر منذ بدايتها مشكلة جغرافية بسيطة: فالبلد ثلاث جزر منفصلة في المحيط الهندي — القمر الكبرى وأنجوان وموهيلي — وكان التحدي الأصع"
-  },
-  {
     "cc": "BI",
     "slug": "burundi",
     "en": "Burundi",
@@ -1728,6 +1718,16 @@
     "n": 6,
     "descEn": "In Burundi, radio is the medium that reaches people. A 2014 IMMAR survey found radio was the main news source for at least 85 percent of the populatio",
     "descAr": "في بوروندي، الإذاعة هي الوسيلة التي تصل إلى الناس فعلاً. فقد أظهر استطلاع أجرته شركة IMMAR سنة 2014 أن الراديو كان مصدر الأخبار الرئيسي لما لا يقل عن "
+  },
+  {
+    "cc": "KM",
+    "slug": "the-comoros",
+    "en": "The Comoros",
+    "ar": "جزر القمر",
+    "date": "2026-12-04",
+    "n": 6,
+    "descEn": "Radio in the Comoros has always had geography working against it. The country is three separate islands in the Indian Ocean — Grande Comore, Anjouan a",
+    "descAr": "واجهت الإذاعة في جزر القمر منذ بدايتها مشكلة جغرافية بسيطة: فالبلد ثلاث جزر منفصلة في المحيط الهندي — القمر الكبرى وأنجوان وموهيلي — وكان التحدي الأصع"
   },
   {
     "cc": "ER",
