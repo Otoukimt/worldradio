@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T02:19:32.777Z",
+ "updated": "2026-12-22T02:27:52.073Z",
  "stations": [
   {
    "stationuuid": "b6fa9d93-97bf-48b0-8624-e8f84b817823",
@@ -11,12 +11,12 @@
    "bitrate": 192,
    "codec": "MP3",
    "language": "english,russian,ukrainian",
-   "votes": 46582,
+   "votes": 46587,
    "homepage": "https://anon.radio.fm/",
    "url": "https://icecast.anon.fm/radio",
    "url_resolved": "https://icecast.anon.fm/radio",
-   "clickcount": 1009,
-   "clicktrend": 650
+   "clickcount": 1010,
+   "clicktrend": 649
   },
   {
    "stationuuid": "042d3140-227c-4fac-9387-4903b692d5f2",
@@ -32,8 +32,8 @@
    "homepage": "https://www.rtl.fr/",
    "url": "https://live.m6radio.quortex.io/webM89Hc99XApzgfhXNX8ASN5/grouprtl/national/short/audio-64000/index.m3u8",
    "url_resolved": "https://live.m6radio.quortex.io/webM89Hc99XApzgfhXNX8ASN5/grouprtl/national/short/audio-64000/index.m3u8",
-   "clickcount": 2760,
-   "clicktrend": 530
+   "clickcount": 2762,
+   "clicktrend": 529
   },
   {
    "stationuuid": "7471224a-fae1-4324-a912-6585db34fd7b",
@@ -50,7 +50,7 @@
    "url": "https://myradio24.org/69366.m3u",
    "url_resolved": "http://myradio24.org/69366",
    "clickcount": 474,
-   "clicktrend": 311
+   "clicktrend": 312
   },
   {
    "stationuuid": "12e68964-5928-4623-b82e-4bf9a4963780",
@@ -66,7 +66,7 @@
    "homepage": "https://rmc.bfmtv.com/",
    "url": "https://audio.bfmtv.com/rmcradio_128.mp3?aw_0_1st.playerId=RMC_audio_web&aggregator=RMC_audio_web",
    "url_resolved": "https://audio.bfmtv.com/rmcradio_128.mp3?aw_0_1st.playerId=RMC_audio_web&aggregator=RMC_audio_web",
-   "clickcount": 1347,
+   "clickcount": 1348,
    "clicktrend": 283
   },
   {
@@ -83,8 +83,8 @@
    "homepage": "https://www.franceinfo.fr/",
    "url": "http://icecast.radiofrance.fr/franceinfo-hifi.aac",
    "url_resolved": "http://icecast.radiofrance.fr/franceinfo-hifi.aac",
-   "clickcount": 2361,
-   "clicktrend": 279
+   "clickcount": 2362,
+   "clicktrend": 277
   },
   {
    "stationuuid": "51775b57-e11a-40ef-8894-38b07d80bb73",
@@ -101,7 +101,7 @@
    "url": "https://europe1.lmn.fm/europe1.mp3",
    "url_resolved": "https://europe1.lmn.fm/europe1.mp3",
    "clickcount": 1526,
-   "clicktrend": 172
+   "clicktrend": 167
   },
   {
    "stationuuid": "960c37c6-0601-11e8-ae97-52543be04c81",
@@ -118,7 +118,7 @@
    "url": "http://cadena100-streamers-mp3.flumotion.com/cope/cadena100.mp3",
    "url_resolved": "http://cadena100-streamers-mp3.flumotion.com/cope/cadena100.mp3",
    "clickcount": 892,
-   "clicktrend": 163
+   "clicktrend": 164
   },
   {
    "stationuuid": "9f756e2d-8e9b-45f5-8fc1-61573e23036b",
@@ -134,25 +134,8 @@
    "homepage": "https://www.funradio.fr/",
    "url": "http://icecast.funradio.fr/fun-1-44-128",
    "url_resolved": "http://icecast.funradio.fr/fun-1-44-128",
-   "clickcount": 667,
-   "clicktrend": 156
-  },
-  {
-   "stationuuid": "36eba167-5c51-4421-98f0-d2cda24be928",
-   "name": "Nrj Hits",
-   "country": "France",
-   "countrycode": "FR",
-   "favicon": "https://img.nrj.fr/8loJFyDgG_Gm_fgnk1fhkYIewhI=/medias%2F2021%2F06%2Flogo-nrj_60db2627d4729.svg",
-   "tags": "hits",
-   "bitrate": 128,
-   "codec": "AAC+",
-   "language": "french",
-   "votes": 1197,
-   "homepage": "https://www.nrj.fr/webradios/mur-des-radios/nrj-hits",
-   "url": "https://streaming.nrjaudio.fm/ou7xugf3s5gi?origine=playernrj&aw_0_req.userConsentV2=&aw_0_1st.station=NRJ-Hits",
-   "url_resolved": "https://streaming.nrjaudio.fm/ou7xugf3s5gi?origine=playernrj&aw_0_req.userConsentV2=&aw_0_1st.station=NRJ-Hits",
-   "clickcount": 876,
-   "clicktrend": 148
+   "clickcount": 668,
+   "clicktrend": 157
   },
   {
    "stationuuid": "c1792128-4c6a-4fd6-8f16-4115607c0f1b",
@@ -168,8 +151,8 @@
    "homepage": "https://www.retro-ko.com/",
    "url": "https://radio.retroko.com/listen/retroko/radio.mp3",
    "url_resolved": "https://radio.retroko.com/listen/retroko/radio.mp3",
-   "clickcount": 591,
-   "clicktrend": 148
+   "clickcount": 595,
+   "clicktrend": 150
   },
   {
    "stationuuid": "71ab8906-a508-4f98-a498-8840b41b79d5",
@@ -186,6 +169,40 @@
    "url": "http://direct.franceinter.fr/live/franceinter-midfi.mp3",
    "url_resolved": "http://direct.franceinter.fr/live/franceinter-midfi.mp3",
    "clickcount": 1108,
+   "clicktrend": 148
+  },
+  {
+   "stationuuid": "36eba167-5c51-4421-98f0-d2cda24be928",
+   "name": "Nrj Hits",
+   "country": "France",
+   "countrycode": "FR",
+   "favicon": "https://img.nrj.fr/8loJFyDgG_Gm_fgnk1fhkYIewhI=/medias%2F2021%2F06%2Flogo-nrj_60db2627d4729.svg",
+   "tags": "hits",
+   "bitrate": 128,
+   "codec": "AAC+",
+   "language": "french",
+   "votes": 1197,
+   "homepage": "https://www.nrj.fr/webradios/mur-des-radios/nrj-hits",
+   "url": "https://streaming.nrjaudio.fm/ou7xugf3s5gi?origine=playernrj&aw_0_req.userConsentV2=&aw_0_1st.station=NRJ-Hits",
+   "url_resolved": "https://streaming.nrjaudio.fm/ou7xugf3s5gi?origine=playernrj&aw_0_req.userConsentV2=&aw_0_1st.station=NRJ-Hits",
+   "clickcount": 877,
+   "clicktrend": 148
+  },
+  {
+   "stationuuid": "26e53a33-36a6-44de-a5e2-aa9083797e35",
+   "name": "RFM",
+   "country": "France",
+   "countrycode": "FR",
+   "favicon": "http://cdn-rfm.lanmedia.fr/apple-touch-icon-120x120.png",
+   "tags": "",
+   "bitrate": 128,
+   "codec": "MP3",
+   "language": "",
+   "votes": 112,
+   "homepage": "http://www.rfm.fr/",
+   "url": "http://stream.rfm.fr/rfm.mp3",
+   "url_resolved": "http://stream.rfm.fr/rfm.mp3",
+   "clickcount": 599,
    "clicktrend": 147
   },
   {
@@ -203,24 +220,7 @@
    "url": "http://shoutcast2.radio24.it:8000/;",
    "url_resolved": "http://shoutcast2.radio24.it:8000/;",
    "clickcount": 581,
-   "clicktrend": 147
-  },
-  {
-   "stationuuid": "26e53a33-36a6-44de-a5e2-aa9083797e35",
-   "name": "RFM",
-   "country": "France",
-   "countrycode": "FR",
-   "favicon": "http://cdn-rfm.lanmedia.fr/apple-touch-icon-120x120.png",
-   "tags": "",
-   "bitrate": 128,
-   "codec": "MP3",
-   "language": "",
-   "votes": 112,
-   "homepage": "http://www.rfm.fr/",
-   "url": "http://stream.rfm.fr/rfm.mp3",
-   "url_resolved": "http://stream.rfm.fr/rfm.mp3",
-   "clickcount": 598,
-   "clicktrend": 146
+   "clicktrend": 145
   },
   {
    "stationuuid": "ac15c045-6f16-4021-b35c-00b265b7201d",
@@ -236,7 +236,7 @@
    "homepage": "https://www.mediamax.app/kameme-fm",
    "url": "https://kamemefm-atunwadigital.streamguys1.com/kamemefm",
    "url_resolved": "https://kamemefm-atunwadigital.streamguys1.com/kamemefm",
-   "clickcount": 447,
+   "clickcount": 448,
    "clicktrend": 143
   },
   {
@@ -253,8 +253,8 @@
    "homepage": "https://www.nostalgie.fr/",
    "url": "https://streaming.nrjaudio.fm/oua8a3w2dqao?origine=playernostalgie&aw_0_req.userConsentV2=&aw_0_1st.station=",
    "url_resolved": "https://streaming.nrjaudio.fm/oua8a3w2dqao?origine=playernostalgie&aw_0_req.userConsentV2=&aw_0_1st.station=",
-   "clickcount": 1284,
-   "clicktrend": 141
+   "clickcount": 1285,
+   "clicktrend": 140
   },
   {
    "stationuuid": "240d28b9-7858-48d2-a816-9cf8e1875fe8",
@@ -270,8 +270,8 @@
    "homepage": "https://swr3.de/",
    "url": "https://liveradio.swr.de/sw282p3/swr3/play.mp3",
    "url_resolved": "https://liveradio.swr.de/sw282p3/swr3/play.mp3",
-   "clickcount": 1630,
-   "clicktrend": 135
+   "clickcount": 1631,
+   "clicktrend": 134
   },
   {
    "stationuuid": "1c3e8be2-5b14-4933-bad3-87cbc227cba4",
@@ -287,8 +287,8 @@
    "homepage": "https://www.deutschlandfunk.de/",
    "url": "https://st01.sslstream.dlf.de/dlf/01/128/mp3/stream.mp3?aggregator=web",
    "url_resolved": "https://st01.sslstream.dlf.de/dlf/01/128/mp3/stream.mp3?aggregator=web",
-   "clickcount": 1128,
-   "clicktrend": 125
+   "clickcount": 1129,
+   "clicktrend": 127
   },
   {
    "stationuuid": "80f3ff2f-3098-4471-b8a0-7e1bdd55ea13",
@@ -305,7 +305,7 @@
    "url": "http://livestreaming3.esradio.fm/stream64.mp3",
    "url_resolved": "http://livestreaming3.esradio.fm/stream64.mp3",
    "clickcount": 445,
-   "clicktrend": 121
+   "clicktrend": 119
   },
   {
    "stationuuid": "c038a859-7be1-11e9-aa30-52543be04c81",
@@ -321,8 +321,8 @@
    "homepage": "http://www.kbs.co.kr/",
    "url": "http://serpent0.duckdns.org:8088/kbsfm.pls",
    "url_resolved": "https://1fm.gscdn.kbs.co.kr/1fm_192_2.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8xZm0uZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTgwNjMxMzN9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=HBk1-ykEVMwm~tRuAAABUeGEgy1dr5HV1ZZqBJcP9kFcxG8yO505Yf17xfKgLPKU2rPU1AsSHkqagakIXuOtgz3WzfKCheA4mMT8Qq-DOUhErEy35XGyxcEjKIJaOwyn6ZQmPYRJJQFTUg59I5Zn0kH~GOYKdfETF2y2uY7lYRzWvTeQogyod6TJBcKPw75TttUcAQog5pHEhzaz~p6NrRzp3vUjoupwU6vw3zXgEE6cvKrkrDAlzCvtZhFMVuEtl7lW-xEdMS1KouTnc1VYFcU6RVoASJa2BQmWIFb9Z3IzdhNLpWDwdYEhuhIxizcizDz6tYfstUYiPRN0471Qdg__",
-   "clickcount": 433,
-   "clicktrend": 115
+   "clickcount": 434,
+   "clicktrend": 116
   },
   {
    "stationuuid": "6f1c36f4-b02e-48d1-88d8-ffba2798d961",
@@ -339,7 +339,7 @@
    "url": "http://icecast.skyrock.net/s/natio_mp3_128k",
    "url_resolved": "http://icecast.skyrock.net/s/natio_mp3_128k",
    "clickcount": 490,
-   "clicktrend": 108
+   "clicktrend": 109
   },
   {
    "stationuuid": "fb1fd397-78fd-11ea-8a3b-52543be04c81",
@@ -356,7 +356,7 @@
    "url": "https://listen.powerapp.com.tr/powerpop/128/chunks.m3u8",
    "url_resolved": "https://listen.powerapp.com.tr/powerpop/128/chunks.m3u8",
    "clickcount": 1191,
-   "clicktrend": 73
+   "clicktrend": 69
   },
   {
    "stationuuid": "d1a54d2e-623e-4970-ab11-35f7b56c5ec3",
@@ -368,12 +368,12 @@
    "bitrate": 320,
    "codec": "MP3",
    "language": "english",
-   "votes": 317181,
+   "votes": 317182,
    "homepage": "https://walmradio.com/classic",
    "url": "https://icecast.walmradio.com:8443/classic",
    "url_resolved": "https://icecast.walmradio.com:8443/classic",
-   "clickcount": 3113,
-   "clicktrend": 70
+   "clickcount": 3117,
+   "clicktrend": 64
   },
   {
    "stationuuid": "216ee092-939d-43b6-8562-c646f73ad89f",
@@ -389,8 +389,8 @@
    "homepage": "https://www.radioitalia.it/",
    "url": "https://radioitaliasmi.akamaized.net/hls/live/2093120/RISMI/stream01/streamPlaylist.m3u8",
    "url_resolved": "https://radioitaliasmi.akamaized.net/hls/live/2093120/RISMI/stream01/streamPlaylist.m3u8",
-   "clickcount": 476,
-   "clicktrend": 63
+   "clickcount": 477,
+   "clicktrend": 64
   },
   {
    "stationuuid": "78012206-1aa1-11e9-a80b-52543be04c81",
@@ -406,7 +406,7 @@
    "homepage": "https://mangoradio.de/",
    "url": "https://mangoradio.stream.laut.fm/mangoradio",
    "url_resolved": "https://mangoradio.stream.laut.fm/mangoradio",
-   "clickcount": 1827,
+   "clickcount": 1829,
    "clicktrend": 61
   }
  ]
