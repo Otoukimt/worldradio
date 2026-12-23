@@ -1,5 +1,51 @@
 [
  {
+  "slug": "apple-iphone-zero-day-ios-27-3-1-update-extremely-sophisticated-attack-cve-2026-145459",
+  "date": "2026-12-23",
+  "tag": {
+   "en": "Technology",
+   "ar": "تكنولوجيا"
+  },
+  "title": {
+   "en": "Apple iPhone Zero-Day: Update to iOS 27.3.1 Now After 'Extremely Sophisticated Attack' on Targeted Users",
+   "ar": "ثغرة خطيرة في آيفون: حدّث إلى iOS 27.3.1 الآن بعد «هجوم بالغ التطور» على مستخدمين مستهدفين"
+  },
+  "desc": {
+   "en": "Apple has released iOS 27.3.1 and iPadOS 27.3.1 to fix CVE-2026-145459, a MobileBackup zero-day flaw that may have been exploited in an extremely sophisticated attack against specific targeted individuals on iOS versions before 27.3. The update, for iPhone 11 and later, also fixes a Private Relay IP leak and a certificate flaw that could let an attacker intercept traffic. Users should install it now via Settings, General, Software Update.",
+   "ar": "أصدرت أبل تحديثي iOS 27.3.1 وiPadOS 27.3.1 لإصلاح الثغرة CVE-2026-145459 في مكوّن MobileBackup، وهي ثغرة يوم صفر ربما استُغلت في هجوم بالغ التطور ضد أفراد مستهدفين بعينهم على إصدارات iOS قبل 27.3. ويصلح التحديث، الموجه لأجهزة iPhone 11 وما بعدها، أيضاً تسرب عنوان IP في خدمة Private Relay وثغرة في التحقق من الشهادات قد تتيح اعتراض حركة البيانات. وينبغي للمستخدمين تثبيته الآن من الإعدادات ثم عام ثم تحديث البرامج."
+  },
+  "cat": "tech",
+  "cc": "US",
+  "pub": "2026-12-23T05:22:00Z",
+  "kw": {
+   "en": [
+    "Apple iPhone zero-day iOS 27.3.1 update",
+    "CVE-2026-145459 MobileBackup flaw",
+    "Apple extremely sophisticated attack iPhone",
+    "iOS 27.3.1 security update install now",
+    "iPhone zero-day targeted attack December 2026",
+    "Apple Private Relay IP leak WebKit CVE-2026-145443",
+    "BoringSSL certificate flaw CVE-2026-114015 Apple",
+    "Maddie Stone Bill Marczak Citizen Lab iPhone flaw",
+    "iPhone 11 iOS update security December 21 2026",
+    "Apple cyber attack update iPhone iPad"
+   ],
+   "ar": [
+    "ثغرة آيفون تحديث iOS 27.3.1",
+    "CVE-2026-145459 ثغرة MobileBackup",
+    "هجوم بالغ التطور أبل آيفون",
+    "تحديث iOS 27.3.1 الأمني تثبيت الآن",
+    "ثغرة يوم صفر آيفون هجوم مستهدف ديسمبر 2026",
+    "تسرب IP خدمة Private Relay أبل",
+    "ثغرة شهادات BoringSSL أبل CVE-2026-114015",
+    "مادي ستون بيل مارساك سيتيزن لاب ثغرة آيفون",
+    "تحديث أمان iPhone 11 ديسمبر 2026",
+    "هجوم سيبراني أبل تحديث آيفون آيباد"
+   ]
+  },
+  "thumb": "https://worldliveradio.com/assets/apple-iphone-zero-day-ios-27-3-1-update-extremely-sophisticated-attack-cve-2026-145459-thumb.webp"
+ },
+ {
   "slug": "badr-banoun-raja-captain-instagram-message-criticism-casablanca-derby-wydad-december-24-2026",
   "date": "2026-12-23",
   "tag": {
