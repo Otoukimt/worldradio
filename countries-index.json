@@ -35,7 +35,7 @@
     "en": "Brazil",
     "ar": "البرازيل",
     "date": "2026-11-11",
-    "n": 2771,
+    "n": 2772,
     "descEn": "Brazilian radio was born as a national show and grew into the country's great storyteller. Long before television, Brazilians followed radio soap oper",
     "descAr": "وُلد الراديو البرازيلي عرضاً وطنياً، ثم صار الراوي الأكبر في البلاد. فقبل التلفزيون بزمن طويل، تابع البرازيليون المسلسلات الإذاعية حلقة بحلقة، واستمر "
   },
@@ -105,7 +105,7 @@
     "en": "The Russian Federation",
     "ar": "روسيا",
     "date": "2026-11-11",
-    "n": 1643,
+    "n": 1642,
     "descEn": "Few countries have asked as much of radio as Russia. It had to reach villages across eleven time zones, speak to dozens of nations in their own langua",
     "descAr": "قلّما طلب بلد من الراديو ما طلبته روسيا. فقد كان عليه أن يصل إلى قرى موزّعة على إحدى عشرة منطقة زمنية، وأن يخاطب عشرات الشعوب بلغاتها، وأن يحمل صوت ال"
   },
@@ -125,7 +125,7 @@
     "en": "Canada",
     "ar": "كندا",
     "date": "2026-11-11",
-    "n": 1593,
+    "n": 1592,
     "descEn": "Canada has a strong claim to one of the very first scheduled radio broadcasts in the world, and it built a radio system shaped by two languages and a ",
     "descAr": "لكندا ادّعاء قوي بأنها قدّمت واحداً من أول البرامج الإذاعية المجدولة في العالم، وقد بنت نظاماً إذاعياً شكّلته لغتان وجار قوي. والأمران معاً يفسّران ما"
   },
@@ -195,7 +195,7 @@
     "en": "Türkiye",
     "ar": "تركيا",
     "date": "2026-11-11",
-    "n": 752,
+    "n": 753,
     "descEn": "Turkish radio began with a loudspeaker fixed above the door of a post office in Istanbul, so that people in the street could hear what the new machine",
     "descAr": "بدأ الراديو التركي بمكبّر صوت ثُبّت فوق باب مكتب بريد في إسطنبول، ليسمع المارّة في الشارع ما تستطيع الآلة الجديدة فعله. وبعد سبعة عقود، انتقل البلد نف"
   },
@@ -245,7 +245,7 @@
     "en": "Belgium",
     "ar": "بلجيكا",
     "date": "2026-12-04",
-    "n": 561,
+    "n": 560,
     "descEn": "Belgium was one of the first countries in Europe with a regular radio service. On 24 November 1923, Radio Belgique began broadcasting in French from B",
     "descAr": "كانت بلجيكا من أوائل دول أوروبا التي عرفت خدمة إذاعية منتظمة، ففي 24 نوفمبر 1923 بدأت إذاعة «راديو بلجيك» البث بالفرنسية من بروكسل على موجة 732 كيلوهر"
   },
@@ -650,6 +650,16 @@
     "descAr": "نيجيريا أكثر بلدان إفريقيا سكاناً، ومن أكثر أسواقها الإذاعية صخباً. بدأ البثّ فيها نقلاً سلكياً لبرامج قادمة من لندن، واليوم تتكلم أكثر محطاتها استماع"
   },
   {
+    "cc": "DZ",
+    "slug": "algeria",
+    "en": "Algeria",
+    "ar": "الجزائر",
+    "date": "2026-11-11",
+    "n": 98,
+    "descEn": "In Algeria, radio is remembered as a weapon before it was a pastime. During the war of independence, a clandestine transmitter carried the voice of th",
+    "descAr": "في الجزائر، يُذكر الراديو سلاحاً قبل أن يكون وسيلة تسلية. ففي أثناء حرب التحرير، حمل مرسل سري صوت الثورة إلى بيوت لم تستطع السلطات الاستعمارية الوصول "
+  },
+  {
     "cc": "LT",
     "slug": "lithuania",
     "en": "Lithuania",
@@ -680,16 +690,6 @@
     "descAr": "وُلدت الإذاعة في مولدوفا من رحم صراع. فالأرض الواقعة بين نهري بروت ودنيستر كانت في مرمى سمع عاصمتين، بوخارست وموسكو، وبنى كلٌّ منهما أجهزة إرسال لكسب "
   },
   {
-    "cc": "DZ",
-    "slug": "algeria",
-    "en": "Algeria",
-    "ar": "الجزائر",
-    "date": "2026-11-11",
-    "n": 97,
-    "descEn": "In Algeria, radio is remembered as a weapon before it was a pastime. During the war of independence, a clandestine transmitter carried the voice of th",
-    "descAr": "في الجزائر، يُذكر الراديو سلاحاً قبل أن يكون وسيلة تسلية. ففي أثناء حرب التحرير، حمل مرسل سري صوت الثورة إلى بيوت لم تستطع السلطات الاستعمارية الوصول "
-  },
-  {
     "cc": "AF",
     "slug": "afghanistan",
     "en": "Afghanistan",
@@ -715,7 +715,7 @@
     "en": "Malaysia",
     "ar": "ماليزيا",
     "date": "2026-12-04",
-    "n": 86,
+    "n": 87,
     "descEn": "Radio in Malaysia began with amateur wireless clubs in the 1920s and is now split between state broadcaster RTM and some of Southeast Asia's most list",
     "descAr": "بدأت الإذاعة في ماليزيا من نوادي الهواة اللاسلكية في عشرينيات القرن الماضي، وأصبحت اليوم موزعة بين هيئة الإذاعة الحكومية RTM وشبكات تجارية من الأكثر ا"
   },
