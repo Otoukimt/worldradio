@@ -3167,6 +3167,8 @@ function applyLang(){
   $('langBtn').textContent=d.langBtn;
   headerNav(!isHome());
   drawLocal();drawRecent();drawBecause();drawTrend();drawFeatured();drawArticles();drawStats();drawUsage();syncQ();drawFooter();drawGuides();
+  /* روابط الدول في التذييل وكتلة التواصل في الرئيسية تحمل data-en/data-ar ولا يصلها trans(pageEl) */
+  trans(homeEl);var ft=document.querySelector('footer');if(ft)trans(ft);
   if(window.__redrawSotd)window.__redrawSotd();
   if(isHome()&&d.pgTitle)document.title=d.pgTitle;
   if(countries.length){drawFlags();if(view==='all')drawAllFlags();}
