@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-24T19:56:35.627Z",
+ "updated": "2026-12-24T20:58:42.621Z",
  "stations": [
+  {
+   "stationuuid": "3c43e68e-a8bf-4d22-83e4-c7a944a3cb2a",
+   "name": "Christmas FM Non-stop!",
+   "country": "Finland",
+   "countrycode": "FI",
+   "favicon": "https://zip.wf/chfm.jpg",
+   "tags": "advent,canti natalizi,canzoni di natale,carols,chansons de noël,christmas,christmas carols,christmas choir,christmas classics,christmas hits,christmas instrumental,christmas jazz,christmas lounge,christmas music,christmas piano,christmas pop,christmas radio,christmas rock,christmas songs,festive music,happy holidays,holiday music,holiday radio,jingle bells,joulumusiikki,jul,kerstmis,lapland,laponia,lappi,lappland,last christmas,merry christmas,musica di natale,musica natalizia,musique de noël,música navideña,natal,natale,navidad,new year,noël,pop christmas,rovaniemi,santa claus,santa radio,seasonal,silent night,traditional christmas,villancicos,weihnachten,weihnachtslieder,weihnachtsmusik,winter holidays,winter music,xmas,xmas songs",
+   "bitrate": 128,
+   "codec": "AAC",
+   "language": "italian",
+   "votes": 1139,
+   "homepage": "https://armisa.it/natale",
+   "url": "https://xmas-node1.zip.wf/live.aac",
+   "url_resolved": "https://xmas-node1.zip.wf/live.aac",
+   "clickcount": 3195,
+   "clicktrend": 983
+  },
   {
    "stationuuid": "99a26a24-9b70-4c61-9e24-a705ac1ac6b7",
    "name": "DJ DUGEM",
@@ -15,25 +32,8 @@
    "homepage": "https://zeno.fm/",
    "url": "https://stream.zeno.fm/ooaqxeogpfdvv",
    "url_resolved": "https://stream.zeno.fm/ooaqxeogpfdvv",
-   "clickcount": 2415,
-   "clicktrend": 989
-  },
-  {
-   "stationuuid": "3c43e68e-a8bf-4d22-83e4-c7a944a3cb2a",
-   "name": "Christmas FM Non-stop!",
-   "country": "Finland",
-   "countrycode": "FI",
-   "favicon": "https://zip.wf/chfm.jpg",
-   "tags": "advent,canti natalizi,canzoni di natale,carols,chansons de noël,christmas,christmas carols,christmas choir,christmas classics,christmas hits,christmas instrumental,christmas jazz,christmas lounge,christmas music,christmas piano,christmas pop,christmas radio,christmas rock,christmas songs,festive music,happy holidays,holiday music,holiday radio,jingle bells,joulumusiikki,jul,kerstmis,lapland,laponia,lappi,lappland,last christmas,merry christmas,musica di natale,musica natalizia,musique de noël,música navideña,natal,natale,navidad,new year,noël,pop christmas,rovaniemi,santa claus,santa radio,seasonal,silent night,traditional christmas,villancicos,weihnachten,weihnachtslieder,weihnachtsmusik,winter holidays,winter music,xmas,xmas songs",
-   "bitrate": 128,
-   "codec": "AAC",
-   "language": "italian",
-   "votes": 1115,
-   "homepage": "https://armisa.it/natale",
-   "url": "https://xmas-node1.zip.wf/live.aac",
-   "url_resolved": "https://xmas-node1.zip.wf/live.aac",
-   "clickcount": 3146,
-   "clicktrend": 969
+   "clickcount": 2467,
+   "clicktrend": 978
   },
   {
    "stationuuid": "d1a54d2e-623e-4970-ab11-35f7b56c5ec3",
@@ -45,12 +45,12 @@
    "bitrate": 320,
    "codec": "MP3",
    "language": "english",
-   "votes": 386,
+   "votes": 389,
    "homepage": "https://walmradio.com/classic",
    "url": "https://icecast.walmradio.com:8443/classic",
    "url_resolved": "https://icecast.walmradio.com:8443/classic",
-   "clickcount": 3950,
-   "clicktrend": 586
+   "clickcount": 3969,
+   "clicktrend": 629
   },
   {
    "stationuuid": "bd561f63-26fa-4bd1-b986-aa5025d7870b",
@@ -66,8 +66,8 @@
    "homepage": "https://www.christmashits.net/",
    "url": "https://stream06.dotpoint.nl:8006/stream",
    "url_resolved": "https://stream06.dotpoint.nl:8006/stream",
-   "clickcount": 5691,
-   "clicktrend": 486
+   "clickcount": 5666,
+   "clicktrend": 478
   },
   {
    "stationuuid": "7c3927d0-f5c2-4295-82d9-3db0f54fe219",
@@ -83,8 +83,8 @@
    "homepage": "https://zeno.fm/",
    "url": "https://stream.zeno.fm/hiut6cwfoneuv",
    "url_resolved": "https://stream.zeno.fm/hiut6cwfoneuv",
-   "clickcount": 1236,
-   "clicktrend": 450
+   "clickcount": 1255,
+   "clicktrend": 453
   },
   {
    "stationuuid": "6675d9a2-382f-46c3-a894-ada62e688ddc",
@@ -96,12 +96,12 @@
    "bitrate": 320,
    "codec": "MP3",
    "language": "english",
-   "votes": 42,
+   "votes": 43,
    "homepage": "https://walmradio.com/christmas",
    "url": "https://icecast.walmradio.com:8443/christmas",
    "url_resolved": "https://icecast.walmradio.com:8443/christmas",
-   "clickcount": 1010,
-   "clicktrend": 421
+   "clickcount": 1035,
+   "clicktrend": 435
   },
   {
    "stationuuid": "961f1bea-0601-11e8-ae97-52543be04c81",
@@ -117,8 +117,8 @@
    "homepage": "http://www.skyradio.nl/player/sky-radio-christmas",
    "url": "http://playerservices.streamtheworld.com/api/livestream-redirect/SRGSTR08.mp3",
    "url_resolved": "http://playerservices.streamtheworld.com/api/livestream-redirect/SRGSTR08.mp3",
-   "clickcount": 766,
-   "clicktrend": 282
+   "clickcount": 768,
+   "clicktrend": 284
   },
   {
    "stationuuid": "960d031f-0601-11e8-ae97-52543be04c81",
@@ -134,8 +134,8 @@
    "homepage": "http://www.antenne.de/programm/empfang/antenne-bayern-hoeren-internet",
    "url": "http://mp3channels.webradio.antenne.de/weihnachts-hits",
    "url_resolved": "http://mp3channels.webradio.antenne.de/weihnachts-hits",
-   "clickcount": 613,
-   "clicktrend": 281
+   "clickcount": 618,
+   "clicktrend": 272
   },
   {
    "stationuuid": "225e51f4-d04a-48a6-9c84-c1b103e8eea1",
@@ -151,7 +151,7 @@
    "homepage": "https://christmasfm.com/",
    "url": "https://christmasfm.cdnstream1.com/2550_128.mp3?aw_0_1st.playerid=esPlayer&aw_0_1st.skey=1605423292",
    "url_resolved": "https://christmasfm.cdnstream1.com/2550_128.mp3?aw_0_1st.playerid=esPlayer&aw_0_1st.skey=1605423292",
-   "clickcount": 673,
+   "clickcount": 682,
    "clicktrend": 269
   },
   {
@@ -164,12 +164,12 @@
    "bitrate": 128,
    "codec": "MP3",
    "language": "german",
-   "votes": 131,
+   "votes": 134,
    "homepage": "https://swr3.de/",
    "url": "https://liveradio.swr.de/sw282p3/swr3/play.mp3",
    "url_resolved": "https://liveradio.swr.de/sw282p3/swr3/play.mp3",
-   "clickcount": 2218,
-   "clicktrend": 232
+   "clickcount": 2214,
+   "clicktrend": 228
   },
   {
    "stationuuid": "b6fa9d93-97bf-48b0-8624-e8f84b817823",
@@ -181,12 +181,12 @@
    "bitrate": 192,
    "codec": "MP3",
    "language": "english,russian,ukrainian",
-   "votes": 897,
+   "votes": 902,
    "homepage": "https://anon.radio.fm/",
    "url": "https://icecast.anon.fm/radio",
    "url_resolved": "https://icecast.anon.fm/radio",
-   "clickcount": 2675,
-   "clicktrend": 221
+   "clickcount": 2678,
+   "clicktrend": 208
   },
   {
    "stationuuid": "96301ea7-0601-11e8-ae97-52543be04c81",
@@ -198,29 +198,29 @@
    "bitrate": 128,
    "codec": "MP3",
    "language": "english",
-   "votes": 33,
+   "votes": 34,
    "homepage": "http://www.181.fm/",
    "url": "http://www.181.fm/stream/pls/181-xtraditional.pls",
    "url_resolved": "https://listen.181fm.com/181-xtraditional_128k.mp3",
-   "clickcount": 511,
-   "clicktrend": 206
+   "clickcount": 519,
+   "clicktrend": 208
   },
   {
-   "stationuuid": "e6e6a598-8a7e-447d-8616-cdc3b310b681",
-   "name": "Radio Regenbogen Christmas Hits",
-   "country": "Germany",
-   "countrycode": "DE",
-   "favicon": "https://cdn.regenbogen.de/sites/default/files/scald/image/RR2_Christmas_Rock_600x600.jpg",
-   "tags": "christmas,christmas music,weihnachten,weihnachtslieder,weihnachtsradio,weihnachtsstream",
-   "bitrate": 0,
+   "stationuuid": "d28420a4-eccf-47a2-ace1-088c7e7cb7e0",
+   "name": "101 SMOOTH JAZZ",
+   "country": "The United States Of America",
+   "countrycode": "US",
+   "favicon": "http://101smoothjazz.com/favicon.ico",
+   "tags": "easy listening,jazz,smooth jazz",
+   "bitrate": 192,
    "codec": "MP3",
-   "language": "german",
-   "votes": 14,
-   "homepage": "https://www.regenbogen.de/",
-   "url": "https://stream.regenbogen.de/christmas/mp3-128/radiobrowser",
-   "url_resolved": "https://stream.regenbogen.de/christmas/mp3-128/radiobrowser",
-   "clickcount": 897,
-   "clicktrend": 199
+   "language": "english",
+   "votes": 214,
+   "homepage": "http://101smoothjazz.com/",
+   "url": "http://www.101smoothjazz.com/101-smoothjazz.m3u",
+   "url_resolved": "http://jking.cdnstream1.com/b22139_128mp3",
+   "clickcount": 2349,
+   "clicktrend": 205
   },
   {
    "stationuuid": "c0c02d01-f94e-11e8-a97a-52543be04c81",
@@ -236,8 +236,8 @@
    "homepage": "https://somafm.com/christmas/",
    "url": "https://somafm.com/christmas256.pls",
    "url_resolved": "https://ice6.somafm.com/christmas-256-mp3",
-   "clickcount": 586,
-   "clicktrend": 188
+   "clickcount": 600,
+   "clicktrend": 202
   },
   {
    "stationuuid": "9617a958-0601-11e8-ae97-52543be04c81",
@@ -249,12 +249,29 @@
    "bitrate": 320,
    "codec": "AAC",
    "language": "english",
-   "votes": 275,
+   "votes": 278,
    "homepage": "https://radioparadise.com/",
    "url": "http://stream-uk1.radioparadise.com/aac-320",
    "url_resolved": "http://stream-uk1.radioparadise.com/aac-320",
-   "clickcount": 1494,
-   "clicktrend": 183
+   "clickcount": 1500,
+   "clicktrend": 201
+  },
+  {
+   "stationuuid": "e6e6a598-8a7e-447d-8616-cdc3b310b681",
+   "name": "Radio Regenbogen Christmas Hits",
+   "country": "Germany",
+   "countrycode": "DE",
+   "favicon": "https://cdn.regenbogen.de/sites/default/files/scald/image/RR2_Christmas_Rock_600x600.jpg",
+   "tags": "christmas,christmas music,weihnachten,weihnachtslieder,weihnachtsradio,weihnachtsstream",
+   "bitrate": 0,
+   "codec": "MP3",
+   "language": "german",
+   "votes": 14,
+   "homepage": "https://www.regenbogen.de/",
+   "url": "https://stream.regenbogen.de/christmas/mp3-128/radiobrowser",
+   "url_resolved": "https://stream.regenbogen.de/christmas/mp3-128/radiobrowser",
+   "clickcount": 898,
+   "clicktrend": 198
   },
   {
    "stationuuid": "510aeeac-e7a0-41c2-aea2-e572e811ffe7",
@@ -270,8 +287,25 @@
    "homepage": "https://radio.foxnews.com/",
    "url": "https://live.amperwave.net/direct/foxnewsradio-foxnewsradioaac-imc?source=fnr.web",
    "url_resolved": "https://live.amperwave.net/direct/foxnewsradio-foxnewsradioaac-imc?source=fnr.web",
-   "clickcount": 1347,
-   "clicktrend": 169
+   "clickcount": 1355,
+   "clicktrend": 187
+  },
+  {
+   "stationuuid": "2b01f54c-3e79-4bda-b1f5-eb7563f81362",
+   "name": "Pulse 102.7 FM (The Hits)",
+   "country": "The United States Of America",
+   "countrycode": "US",
+   "favicon": "https://lh3.googleusercontent.com/d/1EOvcpUDvnCzHE0D9fgaoxP-FgmVAYOil",
+   "tags": "club dance electronic house trance,hip hop,pop,rnb,top 40",
+   "bitrate": 192,
+   "codec": "MP3",
+   "language": "english",
+   "votes": 84,
+   "homepage": "https://pulselinks.pro/pulse-1027fm-official-hub",
+   "url": "https://a10.asurahosting.com:7100/radio.mp3",
+   "url_resolved": "https://a10.asurahosting.com:7100/radio.mp3",
+   "clickcount": 701,
+   "clicktrend": 142
   },
   {
    "stationuuid": "1c6dcd6f-88c6-4fd4-8191-078435168e85",
@@ -283,12 +317,12 @@
    "bitrate": 0,
    "codec": "UNKNOWN",
    "language": "english",
-   "votes": 172,
+   "votes": 176,
    "homepage": "https://www.bbc.co.uk/sounds/play/live:bbc_6music",
    "url": "http://as-hls-ww-live.akamaized.net/pool_81827798/live/ww/bbc_6music/bbc_6music.isml/bbc_6music-audio%3d320000.norewind.m3u8",
    "url_resolved": "http://as-hls-ww-live.akamaized.net/pool_81827798/live/ww/bbc_6music/bbc_6music.isml/bbc_6music-audio%3d320000.norewind.m3u8",
-   "clickcount": 968,
-   "clicktrend": 145
+   "clickcount": 971,
+   "clicktrend": 140
   },
   {
    "stationuuid": "c6486607-cf60-4f47-8696-5e98ee2f5f36",
@@ -304,59 +338,8 @@
    "homepage": "https://www.heart.co.uk/christmas/",
    "url": "http://icecast.thisisdax.com/HeartXmasMP3",
    "url_resolved": "http://icecast.thisisdax.com/HeartXmasMP3",
-   "clickcount": 515,
-   "clicktrend": 142
-  },
-  {
-   "stationuuid": "d28420a4-eccf-47a2-ace1-088c7e7cb7e0",
-   "name": "101 SMOOTH JAZZ",
-   "country": "The United States Of America",
-   "countrycode": "US",
-   "favicon": "http://101smoothjazz.com/favicon.ico",
-   "tags": "easy listening,jazz,smooth jazz",
-   "bitrate": 192,
-   "codec": "MP3",
-   "language": "english",
-   "votes": 209,
-   "homepage": "http://101smoothjazz.com/",
-   "url": "http://www.101smoothjazz.com/101-smoothjazz.m3u",
-   "url_resolved": "http://jking.cdnstream1.com/b22139_128mp3",
-   "clickcount": 2320,
-   "clicktrend": 141
-  },
-  {
-   "stationuuid": "2b01f54c-3e79-4bda-b1f5-eb7563f81362",
-   "name": "Pulse 102.7 FM (The Hits)",
-   "country": "The United States Of America",
-   "countrycode": "US",
-   "favicon": "https://lh3.googleusercontent.com/d/1EOvcpUDvnCzHE0D9fgaoxP-FgmVAYOil",
-   "tags": "club dance electronic house trance,hip hop,pop,rnb,top 40",
-   "bitrate": 192,
-   "codec": "MP3",
-   "language": "english",
-   "votes": 82,
-   "homepage": "https://pulselinks.pro/pulse-1027fm-official-hub",
-   "url": "https://a10.asurahosting.com:7100/radio.mp3",
-   "url_resolved": "https://a10.asurahosting.com:7100/radio.mp3",
-   "clickcount": 685,
-   "clicktrend": 121
-  },
-  {
-   "stationuuid": "d39ab442-6c34-4097-afd0-e298ac21e50c",
-   "name": "Nostalgie HQ",
-   "country": "France",
-   "countrycode": "FR",
-   "favicon": "https://img.nrj.fr/J6jlakQsQ2siRzCzCI_2IDCQj1E=/80x80/https%3A%2F%2Fplayers.nrjaudio.fm%2Flive-metadata%2Fplayer%2Fimg%2Fplayer-files%2Fnosta%2Flogos%2F640x640%2FP_Nostalgie_Premium_Logo_2023.png",
-   "tags": "",
-   "bitrate": 320,
-   "codec": "AAC",
-   "language": "",
-   "votes": 25,
-   "homepage": "https://www.nostalgie.fr/",
-   "url": "https://streaming.nrjaudio.fm/oua8a3w2dqao?origine=playernostalgie&aw_0_req.userConsentV2=&aw_0_1st.station=",
-   "url_resolved": "https://streaming.nrjaudio.fm/oua8a3w2dqao?origine=playernostalgie&aw_0_req.userConsentV2=&aw_0_1st.station=",
-   "clickcount": 1522,
-   "clicktrend": 118
+   "clickcount": 525,
+   "clicktrend": 134
   },
   {
    "stationuuid": "7dd71b85-139b-4362-81b1-4206133a517c",
@@ -372,25 +355,8 @@
    "homepage": "",
    "url": "https://azuracast.vibesounds.in:8010/radio.mp3",
    "url_resolved": "https://azuracast.vibesounds.in:8010/radio.mp3",
-   "clickcount": 1565,
-   "clicktrend": 112
-  },
-  {
-   "stationuuid": "961e3b9a-0601-11e8-ae97-52543be04c81",
-   "name": "NPO Radio 2",
-   "country": "The Netherlands",
-   "countrycode": "NL",
-   "favicon": "http://www.nporadio2.nl/apple-touch-icon.png",
-   "tags": "",
-   "bitrate": 32,
-   "codec": "AAC",
-   "language": "dutch",
-   "votes": 14,
-   "homepage": "http://www.nporadio2.nl/",
-   "url": "http://icecast.omroep.nl/radio2-sb-aac",
-   "url_resolved": "http://icecast.omroep.nl/radio2-sb-aac",
-   "clickcount": 559,
-   "clicktrend": 104
+   "clickcount": 1581,
+   "clicktrend": 124
   },
   {
    "stationuuid": "598c4d0e-6b06-43fb-bff4-717c591213a9",
@@ -402,12 +368,46 @@
    "bitrate": 56,
    "codec": "MP3",
    "language": "english",
-   "votes": 72,
+   "votes": 73,
    "homepage": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service",
    "url": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service",
    "url_resolved": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service",
-   "clickcount": 1334,
-   "clicktrend": 99
+   "clickcount": 1346,
+   "clicktrend": 111
+  },
+  {
+   "stationuuid": "d39ab442-6c34-4097-afd0-e298ac21e50c",
+   "name": "Nostalgie HQ",
+   "country": "France",
+   "countrycode": "FR",
+   "favicon": "https://img.nrj.fr/J6jlakQsQ2siRzCzCI_2IDCQj1E=/80x80/https%3A%2F%2Fplayers.nrjaudio.fm%2Flive-metadata%2Fplayer%2Fimg%2Fplayer-files%2Fnosta%2Flogos%2F640x640%2FP_Nostalgie_Premium_Logo_2023.png",
+   "tags": "",
+   "bitrate": 320,
+   "codec": "AAC",
+   "language": "",
+   "votes": 25,
+   "homepage": "https://www.nostalgie.fr/",
+   "url": "https://streaming.nrjaudio.fm/oua8a3w2dqao?origine=playernostalgie&aw_0_req.userConsentV2=&aw_0_1st.station=",
+   "url_resolved": "https://streaming.nrjaudio.fm/oua8a3w2dqao?origine=playernostalgie&aw_0_req.userConsentV2=&aw_0_1st.station=",
+   "clickcount": 1524,
+   "clicktrend": 110
+  },
+  {
+   "stationuuid": "0de82079-04e7-407b-b616-e0726eba5244",
+   "name": "Bayern 3",
+   "country": "Germany",
+   "countrycode": "DE",
+   "favicon": "https://api.ardmediathek.de/image-service/images/urn:ard:image:52fd25fc45de7c6a?w=512",
+   "tags": "pop",
+   "bitrate": 128,
+   "codec": "MP3",
+   "language": "german",
+   "votes": 61,
+   "homepage": "https://www.bayern3.de/",
+   "url": "https://dispatcher.rndfnk.com/br/br3/live/mp3/mid",
+   "url_resolved": "https://dispatcher.rndfnk.com/br/br3/live/mp3/mid",
+   "clickcount": 976,
+   "clicktrend": 103
   }
  ]
 }
