@@ -255,6 +255,15 @@ function injectArticles(root) {
     out = out.replace('<script src="/assets/ads.js" defer></script>', '<script src="/ads.js" defer></script>');
     if (!out.includes('/ads.js"') && out.includes('</body>'))
       out = out.replace('</body>', () => '<script src="/ads.js" defer></script>\n</body>');
+    /* أيقونة الموقع + روابط تذييل موحّدة في كل مقال (فحص AdSense 2026-12-24) */
+    if (!out.includes('rel="icon"') && out.includes('</head>'))
+      out = out.replace('</head>', () => '<link rel="icon" href="../icon-192.png">\n</head>');
+    if (!out.includes('../editorial.html') || !out.includes('../terms.html')) {
+      const extra = (!out.includes('../editorial.html') ? '    <a href="../editorial.html" data-en="Editorial standards" data-ar="معايير التحرير">Editorial standards</a>\n' : '') +
+        (!out.includes('../terms.html') ? '    <a href="../terms.html" data-en="Terms of use" data-ar="شروط الاستخدام">Terms of use</a>\n' : '') +
+        (!out.includes('../broadcasters.html') ? '    <a href="../broadcasters.html" data-en="For broadcasters" data-ar="للمذيعين">For broadcasters</a>\n' : '');
+      out = out.replace(/(<footer>[\s\S]*?<\/nav>)/, m => m.replace('</nav>', () => extra + '  </nav>'));
+    }
     /* أزرار المشاركة، زر محطات الدولة، الكلمات المفتاحية، والصورة كاملة */
     if (!out.includes('/art.js"') && out.includes('</body>'))
       out = out.replace('</body>', () => '<script src="/art.js" defer></script>\n</body>');
@@ -890,6 +899,13 @@ async function writeStationPages(root) {
        كان ترتيبه 43 في المغرب فسقط تحت سقف 40 وحُذفت صفحته في آخر توليد. */
     let FEATURED = new Set();
     try { const sj = JSON.parse(fs.readFileSync(path.join(root, 'site.json'), 'utf8')); (sj.featured || []).forEach(n => FEATURED.add(n)); } catch (e) {}
+    /* المدن/الأنواع الحية فعلاً (من البناء السابق): لا روابط لصفحات ساقطة تعيد 404 */
+    let liveGenres = null, liveCities = null;
+    try {
+      const ll = JSON.parse(fs.readFileSync(path.join(root, 'landing-live.json'), 'utf8'));
+      if (Array.isArray(ll.genres)) liveGenres = new Set(ll.genres);
+      if (Array.isArray(ll.cities)) liveCities = new Set(ll.cities.map(x => String(x).toLowerCase()));
+    } catch (e) {}
     const chart = cleanPool(chartData, bu, bh).slice(0, 500);
     /* توسيع التغطية (رشيد 2026-12-04): من كل دولة 10-20 محطة مختارة، والدول الغنية
        بالمحطات أكثر — حتى 120. تُجلب قوائم الدول بستة عمال متوازية */
@@ -953,14 +969,16 @@ async function writeStationPages(root) {
       const gLinks = [], gLinksAr = [];
       for (const t of tags) {
         const g = GENRES.find(x => x.tag === t.toLowerCase());
-        if (g) { gLinks.push('<a href="../genres/' + g.tag + '.html">' + esc(g.en) + ' radio</a>'); gLinksAr.push('<a href="../genres/' + g.tag + '.html">راديو ' + esc(g.ar) + '</a>'); }
+        if (g && (!liveGenres || liveGenres.has(g.tag))) { gLinks.push('<a href="../genres/' + g.tag + '.html">' + esc(g.en) + ' radio</a>'); gLinksAr.push('<a href="../genres/' + g.tag + '.html">راديو ' + esc(g.ar) + '</a>'); }
       }
-      const cityHit = CITIES.find(x => state && x.state.toLowerCase() === state.toLowerCase());
-      desc.en += '<p>Keep exploring: <a href="../countries/' + cslug + '.html">all radio stations from ' + esc(country) + '</a>' +
+      const cityHit = CITIES.find(x => state && x.state.toLowerCase() === state.toLowerCase() &&
+        (!liveCities || liveCities.has(x.state.toLowerCase())));
+      const countryHref = countrySlugOk(cslug) ? '../countries/' + cslug + '.html' : '../stations.html';
+      desc.en += '<p>Keep exploring: <a href="' + countryHref + '">all radio stations from ' + esc(country) + '</a>' +
         (gLinks.length ? ' · ' + gLinks.slice(0, 3).join(' · ') : '') +
         (cityHit ? ' · <a href="../cities/' + slugify(cityHit.state) + '.html">radio stations in ' + esc(cityHit.en) + '</a>' : '') +
         (s.homepage && /^https?:\/\//.test(s.homepage) ? ' · <a href="' + esc(s.homepage) + '" target="_blank" rel="noopener nofollow">the official ' + esc(s.name.trim()) + ' website</a>' : '') + '.</p>';
-      desc.ar += '<p>واصل الاستكشاف: <a href="../countries/' + cslug + '.html">كل محطات ' + esc(countryAr) + '</a>' +
+      desc.ar += '<p>واصل الاستكشاف: <a href="' + countryHref + '">كل محطات ' + esc(countryAr) + '</a>' +
         (gLinksAr.length ? ' · ' + gLinksAr.slice(0, 3).join(' · ') : '') +
         (cityHit ? ' · <a href="../cities/' + slugify(cityHit.state) + '.html">محطات راديو في ' + esc(cityHit.en) + '</a>' : '') +
         (s.homepage && /^https?:\/\//.test(s.homepage) ? ' · <a href="' + esc(s.homepage) + '" target="_blank" rel="noopener nofollow">الموقع الرسمي لـ' + esc(s.name.trim()) + '</a>' : '') + '.</p>';
@@ -1028,6 +1046,8 @@ async function writeStationPages(root) {
         .replace(/\{\{homerow\}\}/g, () => homerow)
         .replace(/\{\{faq\}\}/g, () => faq.html)
         .replace(/\{\{similar\}\}/g, () => simHtml);
+      /* دولة بلا صفحة (slug فارغ أو تحت العتبة): لا رابط ../countries/.html معطّل */
+      if (!countrySlugOk(cslug)) html = html.split('../countries/' + cslug + '.html').join('../stations.html');
       html = putTicker(html, tk.countries[cc] || tk.global);
       fs.writeFileSync(path.join(dir, file), html);
       out.urls.push({ loc: 'https://worldliveradio.com/stations/' + file, mod: today, pr: '0.5' });
@@ -1185,8 +1205,19 @@ function shortName(n) {
 }
 const ST_PALETTE = ['#0f766e', '#1d4ed8', '#b45309', '#be123c', '#6d28d9', '#15803d', '#0e7490', '#a21caf'];
 function stColor(nm) { let h = 0; const t = String(nm || '?'); for (let i = 0; i < t.length; i++) h = (h * 31 + t.charCodeAt(i)) >>> 0; return ST_PALETTE[h % ST_PALETTE.length]; }
+let COUNTRY_SLUGS = null;
+function countrySlugOk(slug) {
+  if (!slug) return false;
+  if (!COUNTRY_SLUGS) {
+    COUNTRY_SLUGS = new Set();
+    try { JSON.parse(fs.readFileSync(path.join(__dirname, 'countries-index.json'), 'utf8')).forEach(c => { if (c.slug) COUNTRY_SLUGS.add(c.slug); }); } catch (e) {}
+  }
+  return !COUNTRY_SLUGS.size || COUNTRY_SLUGS.has(slug);
+}
 function landingRow(s, i, pool) {
-  const target = pool && pool.has(s.stationuuid) ? '../stations/' + stationFile(s) : '../countries/' + slugify(s.country || '') + '.html';
+  const cslug = slugify(s.country || '');
+  const target = pool && pool.has(s.stationuuid) ? '../stations/' + stationFile(s)
+    : (countrySlugOk(cslug) ? '../countries/' + cslug + '.html' : '../stations.html');
   const ic = '<span class="sic"><span class="fb" style="background:' + stColor(s.name) + ';color:#fff">' + esc((s.name || '?').trim().charAt(0).toUpperCase()) + '</span>' +
     (s.favicon && s.favicon.startsWith('https') ? '<img loading="lazy" src="' + esc(s.favicon) + '" alt="" onerror="this.remove()">' : '') + '</span>';
   return '<a class="sim" href="' + target + '" title="' + esc(s.name) + '"><span class="rk">' + (i + 1) + '</span>' + ic + '<span class="snm">' + esc(shortName(s.name)) +
@@ -1203,15 +1234,19 @@ async function writeLandingPages(root, pool) {
 
     const gdir = path.join(root, 'genres');
     if (!fs.existsSync(gdir)) fs.mkdirSync(gdir);
-    const gOk = [];
+    /* جلب أولاً ثم توليد: الروابط المتقاطعة لا تشير إلا لصفحات ستوجد فعلاً
+       (مدن/أنواع سقطت تحت عتبة 12 كانت تُربط وتعيد 404 — فحص AdSense 2026-12-24) */
+    const gData = [];
     for (const g of GENRES) {
       const raw = await rbFetch('/json/stations/bytag/' + encodeURIComponent(g.tag) + '?order=clickcount&reverse=true&limit=40&hidebroken=true');
       const top = cleanPool(raw, bu, bh).slice(0, 36);
-      if (top.length < 12) continue;
-      gOk.push(g);
+      if (top.length >= 12) gData.push({ g, top });
+    }
+    const gOk = gData.map(x => x.g);
+    for (const { g, top } of gData) {
       const file = g.tag + '.html';
       const cross = '<div class="sec"><h2 data-en="More genres" data-ar="أنواع أخرى">More genres</h2><div class="simgrid">' +
-        GENRES.filter(x => x.tag !== g.tag).slice(0, 8).map(x =>
+        gOk.filter(x => x.tag !== g.tag).slice(0, 8).map(x =>
           '<a class="sim" href="' + x.tag + '.html" data-en="' + esc(x.en) + '" data-ar="' + esc(x.ar) + '">' + esc(x.en) + '</a>').join('') + '</div></div>';
       let html = tpl
         .replace(/\{\{jsonld\}\}/g, '')
@@ -1238,15 +1273,17 @@ async function writeLandingPages(root, pool) {
 
     const cdir = path.join(root, 'cities');
     if (!fs.existsSync(cdir)) fs.mkdirSync(cdir);
-    const cOk = [];
+    const cData = [];
     for (const c of CITIES) {
       const raw = await rbFetch('/json/stations/search?state=' + encodeURIComponent(c.state) + '&order=clickcount&reverse=true&limit=40&hidebroken=true');
       const top = cleanPool(raw, bu, bh).filter(s => (s.state || '').trim().toLowerCase() === c.state.toLowerCase()).slice(0, 36);
-      if (top.length < 12) continue;
-      cOk.push(c);
+      if (top.length >= 12) cData.push({ c, top });
+    }
+    const cOk = cData.map(x => x.c);
+    for (const { c, top } of cData) {
       const file = stationFile({ name: c.en, stationuuid: 'city0000' }).replace(/-city0000\.html$/, '.html');
       const cross = '<div class="sec"><h2 data-en="More cities" data-ar="مدن أخرى">More cities</h2><div class="simgrid">' +
-        CITIES.filter(x => x.state !== c.state).slice(0, 8).map(x => {
+        cOk.filter(x => x.state !== c.state).slice(0, 8).map(x => {
           const f2 = stationFile({ name: x.en, stationuuid: 'city0000' }).replace(/-city0000\.html$/, '.html');
           return '<a class="sim" href="' + f2 + '" data-en="' + esc(x.en) + '" data-ar="' + esc(x.ar) + '">' + esc(x.en) + '</a>';
         }).join('') + '</div></div>';
@@ -1272,6 +1309,10 @@ async function writeLandingPages(root, pool) {
     }
     for (const f of fs.readdirSync(cdir)) if (f.endsWith('.html') && !cOk.some(c => stationFile({ name: c.en, stationuuid: 'city0000' }).replace(/-city0000\.html$/, '.html') === f)) fs.unlinkSync(path.join(cdir, f));
     console.log('cities: ' + cOk.length + ' صفحة');
+    /* صفحات المحطات تُولَّد قبل صفحات الهبوط، فتقرأ هذه القائمة من البناء السابق
+       حتى لا تربط مدينة/نوعاً سقط تحت العتبة (رابط 404) */
+    fs.writeFileSync(path.join(root, 'landing-live.json'),
+      JSON.stringify({ genres: gOk.map(g => g.tag), cities: cOk.map(c => c.state) }, null, 1) + '\n');
   } catch (e) { console.log('landings: تعذّر التوليد — ' + e.message); }
   return urls;
 }
