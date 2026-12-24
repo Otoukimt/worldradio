@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T00:51:04.419Z",
+ "updated": "2026-12-24T02:00:33.858Z",
  "stations": [
   {
    "stationuuid": "99a26a24-9b70-4c61-9e24-a705ac1ac6b7",
@@ -15,8 +15,8 @@
    "homepage": "https://zeno.fm/",
    "url": "https://stream.zeno.fm/ooaqxeogpfdvv",
    "url_resolved": "https://stream.zeno.fm/ooaqxeogpfdvv",
-   "clickcount": 878,
-   "clicktrend": 746
+   "clickcount": 901,
+   "clicktrend": 766
   },
   {
    "stationuuid": "7c3927d0-f5c2-4295-82d9-3db0f54fe219",
@@ -32,8 +32,8 @@
    "homepage": "https://zeno.fm/",
    "url": "https://stream.zeno.fm/hiut6cwfoneuv",
    "url_resolved": "https://stream.zeno.fm/hiut6cwfoneuv",
-   "clickcount": 560,
-   "clicktrend": 300
+   "clickcount": 571,
+   "clicktrend": 305
   },
   {
    "stationuuid": "3c43e68e-a8bf-4d22-83e4-c7a944a3cb2a",
@@ -45,12 +45,12 @@
    "bitrate": 128,
    "codec": "AAC",
    "language": "italian",
-   "votes": 796,
+   "votes": 814,
    "homepage": "https://armisa.it/natale",
    "url": "https://xmas-node1.zip.wf/live.aac",
    "url_resolved": "https://xmas-node1.zip.wf/live.aac",
-   "clickcount": 2069,
-   "clicktrend": 271
+   "clickcount": 2117,
+   "clicktrend": 298
   },
   {
    "stationuuid": "1b762b21-2ec6-412a-a231-fa34a96f4f99",
@@ -62,29 +62,12 @@
    "bitrate": 0,
    "codec": "MP3",
    "language": "",
-   "votes": 79,
+   "votes": 81,
    "homepage": "https://www.80s80s.de/streams/80s80s",
    "url": "http://streams.80s80s.de/web/mp3-192/play.m3u",
    "url_resolved": "http://regiocast.streamabc.net/regc-80s80smweb2517500-mp3-192-1672667?sABC=6o2p20r6%230%236q8s7o7o3p7411o9n0871834qs5r90so%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1798054118",
-   "clickcount": 1603,
-   "clicktrend": 117
-  },
-  {
-   "stationuuid": "7afae7e3-8d06-42f5-b59e-a52d6e09e60e",
-   "name": "# RdMix Classic Rock 70s 80s 90s",
-   "country": "Canada",
-   "countrycode": "CA",
-   "favicon": "https://static.wixstatic.com/media/f361b3_1bad7e5fb9a54196b2ac2c2fe71d6e4f~mv2.jpg",
-   "tags": "60s,60s and 70s.,70's,70er,70s,80's,80er,80s,90's,90er,90s,blues,blues rock,classic blues,classic hits,classic hits 60s 70a 80s,classic rock,classic rock  50's 60's 70's 80's 90's,classic rock music,classic rock oldies,classic rock oldies soul,classic rock; alternative rock indie,country,entretenimiento,fm,hard rock,high quality audio,hits,local radio,melodic hard rock,music,music 70s 80s 90s,musica,oldies,pop rock,public radio,radio,real classic rock,rhythm and blues,rock,soft rock",
-   "bitrate": 128,
-   "codec": "MP3",
-   "language": "english",
-   "votes": 60,
-   "homepage": "https://radiodimensionemix.torontocast.stream/",
-   "url": "https://cast1.torontocast.com:4610/stream",
-   "url_resolved": "https://cast1.torontocast.com:4610/stream",
-   "clickcount": 734,
-   "clicktrend": 108
+   "clickcount": 1619,
+   "clicktrend": 111
   },
   {
    "stationuuid": "6675d9a2-382f-46c3-a894-ada62e688ddc",
@@ -100,7 +83,7 @@
    "homepage": "https://walmradio.com/christmas",
    "url": "https://icecast.walmradio.com:8443/christmas",
    "url_resolved": "https://icecast.walmradio.com:8443/christmas",
-   "clickcount": 553,
+   "clickcount": 566,
    "clicktrend": 105
   },
   {
@@ -117,8 +100,25 @@
    "homepage": "https://www.kralmuzik.com.tr/",
    "url": "https://dygedge2.radyotvonline.net/kralfm/playlist.m3u8",
    "url_resolved": "https://dygedge2.radyotvonline.net/kralfm/playlist.m3u8",
-   "clickcount": 1279,
-   "clicktrend": 97
+   "clickcount": 1281,
+   "clicktrend": 103
+  },
+  {
+   "stationuuid": "7afae7e3-8d06-42f5-b59e-a52d6e09e60e",
+   "name": "# RdMix Classic Rock 70s 80s 90s",
+   "country": "Canada",
+   "countrycode": "CA",
+   "favicon": "https://static.wixstatic.com/media/f361b3_1bad7e5fb9a54196b2ac2c2fe71d6e4f~mv2.jpg",
+   "tags": "60s,60s and 70s.,70's,70er,70s,80's,80er,80s,90's,90er,90s,blues,blues rock,classic blues,classic hits,classic hits 60s 70a 80s,classic rock,classic rock  50's 60's 70's 80's 90's,classic rock music,classic rock oldies,classic rock oldies soul,classic rock; alternative rock indie,country,entretenimiento,fm,hard rock,high quality audio,hits,local radio,melodic hard rock,music,music 70s 80s 90s,musica,oldies,pop rock,public radio,radio,real classic rock,rhythm and blues,rock,soft rock",
+   "bitrate": 128,
+   "codec": "MP3",
+   "language": "english",
+   "votes": 64,
+   "homepage": "https://radiodimensionemix.torontocast.stream/",
+   "url": "https://cast1.torontocast.com:4610/stream",
+   "url_resolved": "https://cast1.torontocast.com:4610/stream",
+   "clickcount": 747,
+   "clicktrend": 103
   },
   {
    "stationuuid": "b6fa9d93-97bf-48b0-8624-e8f84b817823",
@@ -130,46 +130,12 @@
    "bitrate": 192,
    "codec": "MP3",
    "language": "english,russian,ukrainian",
-   "votes": 780,
+   "votes": 783,
    "homepage": "https://anon.radio.fm/",
    "url": "https://icecast.anon.fm/radio",
    "url_resolved": "https://icecast.anon.fm/radio",
-   "clickcount": 2408,
-   "clicktrend": 88
-  },
-  {
-   "stationuuid": "9eb3eafc-5e10-4a79-9d22-256d6d3fce39",
-   "name": "bollywood 90s radio",
-   "country": "India",
-   "countrycode": "IN",
-   "favicon": "null",
-   "tags": "music",
-   "bitrate": 128,
-   "codec": "MP3",
-   "language": "hindi",
-   "votes": 24,
-   "homepage": "https://stream-159.zeno.fm/rm4i9pdex3cuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJybTRpOXBkZXgzY3V2IiwiaG9zdCI6InN0cmVhbS0xNTkuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IlMzMHdNYU40UUZtNml2WnR3UFRhSmciLCJpYXQiOjE",
-   "url": "https://stream-159.zeno.fm/rm4i9pdex3cuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJybTRpOXBkZXgzY3V2IiwiaG9zdCI6InN0cmVhbS0xNTkuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IlMzMHdNYU40UUZtNml2WnR3UFRhSmciLCJpYXQiOjE",
-   "url_resolved": "https://stream-159.zeno.fm/rm4i9pdex3cuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJybTRpOXBkZXgzY3V2IiwiaG9zdCI6InN0cmVhbS0xNTkuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IlMzMHdNYU40UUZtNml2WnR3UFRhSmciLCJpYXQiOjE",
-   "clickcount": 551,
-   "clicktrend": 67
-  },
-  {
-   "stationuuid": "0de82079-04e7-407b-b616-e0726eba5244",
-   "name": "Bayern 3",
-   "country": "Germany",
-   "countrycode": "DE",
-   "favicon": "https://api.ardmediathek.de/image-service/images/urn:ard:image:52fd25fc45de7c6a?w=512",
-   "tags": "pop",
-   "bitrate": 128,
-   "codec": "MP3",
-   "language": "german",
-   "votes": 43,
-   "homepage": "https://www.bayern3.de/",
-   "url": "https://dispatcher.rndfnk.com/br/br3/live/mp3/mid",
-   "url_resolved": "https://dispatcher.rndfnk.com/br/br3/live/mp3/mid",
-   "clickcount": 813,
-   "clicktrend": 65
+   "clickcount": 2447,
+   "clicktrend": 68
   },
   {
    "stationuuid": "fb1fd397-78fd-11ea-8a3b-52543be04c81",
@@ -185,25 +151,42 @@
    "homepage": "https://www.powerapp.com.tr/powerpop/",
    "url": "https://listen.powerapp.com.tr/powerpop/128/chunks.m3u8",
    "url_resolved": "https://listen.powerapp.com.tr/powerpop/128/chunks.m3u8",
-   "clickcount": 1196,
-   "clicktrend": 62
+   "clickcount": 1201,
+   "clicktrend": 68
   },
   {
-   "stationuuid": "60ceaabd-4efd-4f47-b961-0dab6f475731",
-   "name": "EuroDance 90 radio",
-   "country": "France",
-   "countrycode": "FR",
-   "favicon": "https://eurodance90.fr/favicon.ico",
-   "tags": "dancefloor,electronic dance music,eurodance,pop,pop dance",
+   "stationuuid": "9eb3eafc-5e10-4a79-9d22-256d6d3fce39",
+   "name": "bollywood 90s radio",
+   "country": "India",
+   "countrycode": "IN",
+   "favicon": "null",
+   "tags": "music",
    "bitrate": 128,
    "codec": "MP3",
-   "language": "french",
-   "votes": 164,
-   "homepage": "https://eurodance90.fr/",
-   "url": "https://stream-eurodance90.fr/radio/8000/128.mp3?1627933323",
-   "url_resolved": "https://stream-eurodance90.fr/radio/8000/128.mp3?1627933323",
-   "clickcount": 773,
-   "clicktrend": 55
+   "language": "hindi",
+   "votes": 24,
+   "homepage": "https://stream-159.zeno.fm/rm4i9pdex3cuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJybTRpOXBkZXgzY3V2IiwiaG9zdCI6InN0cmVhbS0xNTkuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IlMzMHdNYU40UUZtNml2WnR3UFRhSmciLCJpYXQiOjE",
+   "url": "https://stream-159.zeno.fm/rm4i9pdex3cuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJybTRpOXBkZXgzY3V2IiwiaG9zdCI6InN0cmVhbS0xNTkuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IlMzMHdNYU40UUZtNml2WnR3UFRhSmciLCJpYXQiOjE",
+   "url_resolved": "https://stream-159.zeno.fm/rm4i9pdex3cuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJybTRpOXBkZXgzY3V2IiwiaG9zdCI6InN0cmVhbS0xNTkuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IlMzMHdNYU40UUZtNml2WnR3UFRhSmciLCJpYXQiOjE",
+   "clickcount": 557,
+   "clicktrend": 68
+  },
+  {
+   "stationuuid": "0de82079-04e7-407b-b616-e0726eba5244",
+   "name": "Bayern 3",
+   "country": "Germany",
+   "countrycode": "DE",
+   "favicon": "https://api.ardmediathek.de/image-service/images/urn:ard:image:52fd25fc45de7c6a?w=512",
+   "tags": "pop",
+   "bitrate": 128,
+   "codec": "MP3",
+   "language": "german",
+   "votes": 43,
+   "homepage": "https://www.bayern3.de/",
+   "url": "https://dispatcher.rndfnk.com/br/br3/live/mp3/mid",
+   "url_resolved": "https://dispatcher.rndfnk.com/br/br3/live/mp3/mid",
+   "clickcount": 816,
+   "clicktrend": 58
   },
   {
    "stationuuid": "2b01f54c-3e79-4bda-b1f5-eb7563f81362",
@@ -219,8 +202,42 @@
    "homepage": "https://pulselinks.pro/pulse-1027fm-official-hub",
    "url": "https://a10.asurahosting.com:7100/radio.mp3",
    "url_resolved": "https://a10.asurahosting.com:7100/radio.mp3",
-   "clickcount": 512,
-   "clicktrend": 50
+   "clickcount": 526,
+   "clicktrend": 57
+  },
+  {
+   "stationuuid": "984551df-e095-4ace-aa81-d86580f12749",
+   "name": "CCTV-13 新闻（伴音）",
+   "country": "China",
+   "countrycode": "CN",
+   "favicon": "",
+   "tags": "",
+   "bitrate": 0,
+   "codec": "UNKNOWN",
+   "language": "chinese",
+   "votes": 8,
+   "homepage": "https://superradio.cc/",
+   "url": "https://piccpndali.v.myalicdn.com/audio/cctv13_2.m3u8",
+   "url_resolved": "https://piccpndali.v.myalicdn.com/audio/cctv13_2.m3u8",
+   "clickcount": 906,
+   "clicktrend": 55
+  },
+  {
+   "stationuuid": "60ceaabd-4efd-4f47-b961-0dab6f475731",
+   "name": "EuroDance 90 radio",
+   "country": "France",
+   "countrycode": "FR",
+   "favicon": "https://eurodance90.fr/favicon.ico",
+   "tags": "dancefloor,electronic dance music,eurodance,pop,pop dance",
+   "bitrate": 128,
+   "codec": "MP3",
+   "language": "french",
+   "votes": 164,
+   "homepage": "https://eurodance90.fr/",
+   "url": "https://stream-eurodance90.fr/radio/8000/128.mp3?1627933323",
+   "url_resolved": "https://stream-eurodance90.fr/radio/8000/128.mp3?1627933323",
+   "clickcount": 784,
+   "clicktrend": 52
   },
   {
    "stationuuid": "598c4d0e-6b06-43fb-bff4-717c591213a9",
@@ -236,8 +253,8 @@
    "homepage": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service",
    "url": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service",
    "url_resolved": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service",
-   "clickcount": 1211,
-   "clicktrend": 45
+   "clickcount": 1231,
+   "clicktrend": 50
   },
   {
    "stationuuid": "c4077677-dc2f-11e9-a8ba-52543be04c81",
@@ -253,25 +270,8 @@
    "homepage": "https://www.heart.co.uk/80s",
    "url": "https://media-ssl.musicradio.com/Heart80sMP3",
    "url_resolved": "https://media-ssl.musicradio.com/Heart80sMP3",
-   "clickcount": 1135,
+   "clickcount": 1151,
    "clicktrend": 41
-  },
-  {
-   "stationuuid": "984551df-e095-4ace-aa81-d86580f12749",
-   "name": "CCTV-13 新闻（伴音）",
-   "country": "China",
-   "countrycode": "CN",
-   "favicon": "",
-   "tags": "",
-   "bitrate": 0,
-   "codec": "UNKNOWN",
-   "language": "chinese",
-   "votes": 7,
-   "homepage": "https://superradio.cc/",
-   "url": "https://piccpndali.v.myalicdn.com/audio/cctv13_2.m3u8",
-   "url_resolved": "https://piccpndali.v.myalicdn.com/audio/cctv13_2.m3u8",
-   "clickcount": 876,
-   "clicktrend": 38
   },
   {
    "stationuuid": "961f1bea-0601-11e8-ae97-52543be04c81",
@@ -287,8 +287,8 @@
    "homepage": "http://www.skyradio.nl/player/sky-radio-christmas",
    "url": "http://playerservices.streamtheworld.com/api/livestream-redirect/SRGSTR08.mp3",
    "url_resolved": "http://playerservices.streamtheworld.com/api/livestream-redirect/SRGSTR08.mp3",
-   "clickcount": 469,
-   "clicktrend": 33
+   "clickcount": 470,
+   "clicktrend": 36
   },
   {
    "stationuuid": "1c6dcd6f-88c6-4fd4-8191-078435168e85",
@@ -300,12 +300,12 @@
    "bitrate": 0,
    "codec": "UNKNOWN",
    "language": "english",
-   "votes": 125,
+   "votes": 126,
    "homepage": "https://www.bbc.co.uk/sounds/play/live:bbc_6music",
    "url": "http://as-hls-ww-live.akamaized.net/pool_81827798/live/ww/bbc_6music/bbc_6music.isml/bbc_6music-audio%3d320000.norewind.m3u8",
    "url_resolved": "http://as-hls-ww-live.akamaized.net/pool_81827798/live/ww/bbc_6music/bbc_6music.isml/bbc_6music-audio%3d320000.norewind.m3u8",
-   "clickcount": 832,
-   "clicktrend": 30
+   "clickcount": 851,
+   "clicktrend": 34
   },
   {
    "stationuuid": "b2cbd1fd-275d-432a-8b20-37dcb3572315",
@@ -317,12 +317,12 @@
    "bitrate": 128,
    "codec": "MP3",
    "language": "german",
-   "votes": 38,
+   "votes": 39,
    "homepage": "https://einslive.de/",
    "url": "https://wdr-1live-live.icecastssl.wdr.de/wdr/1live/live/mp3/128/stream.mp3",
    "url_resolved": "https://wdr-1live-live.icecastssl.wdr.de/wdr/1live/live/mp3/128/stream.mp3",
-   "clickcount": 744,
-   "clicktrend": 30
+   "clickcount": 749,
+   "clicktrend": 33
   },
   {
    "stationuuid": "d377fdb9-9136-47de-a1f4-6b02a1bc7f72",
@@ -338,7 +338,7 @@
    "homepage": "https://radio357.pl/",
    "url": "https://n-11-21.dcs.redcdn.pl/sc/o2/radio357/live/radio357_pr.livx?preroll=0",
    "url_resolved": "https://n-11-21.dcs.redcdn.pl/sc/o2/radio357/live/radio357_pr.livx?preroll=0",
-   "clickcount": 606,
+   "clickcount": 610,
    "clicktrend": 30
   },
   {
@@ -355,8 +355,8 @@
    "homepage": "",
    "url": "http://37.247.98.8/listen.pls?sid=30",
    "url_resolved": "http://37.247.98.8/stream/30/;",
-   "clickcount": 485,
-   "clicktrend": 29
+   "clickcount": 487,
+   "clicktrend": 30
   },
   {
    "stationuuid": "240d28b9-7858-48d2-a816-9cf8e1875fe8",
@@ -368,29 +368,12 @@
    "bitrate": 128,
    "codec": "MP3",
    "language": "german",
-   "votes": 70,
+   "votes": 71,
    "homepage": "https://swr3.de/",
    "url": "https://liveradio.swr.de/sw282p3/swr3/play.mp3",
    "url_resolved": "https://liveradio.swr.de/sw282p3/swr3/play.mp3",
-   "clickcount": 1907,
-   "clicktrend": 25
-  },
-  {
-   "stationuuid": "3bf95cf7-69fd-4ae6-b30a-d833ab3ae77c",
-   "name": "BIG 92.7 FM",
-   "country": "India",
-   "countrycode": "IN",
-   "favicon": "https://bigfmindia.com/wp-content/themes/big-fm/assets/images/favicon.png",
-   "tags": "",
-   "bitrate": 128,
-   "codec": "MP3",
-   "language": "hindi,kashmiri,urdu",
-   "votes": 15,
-   "homepage": "https://bigfmindia.com/",
-   "url": "https://stream.zeno.fm/dbstwo3dvhhtv",
-   "url_resolved": "https://stream.zeno.fm/dbstwo3dvhhtv",
-   "clickcount": 958,
-   "clicktrend": 24
+   "clickcount": 1920,
+   "clicktrend": 28
   },
   {
    "stationuuid": "b17fe09a-96b0-46ef-9e2e-5c56faa9d0aa",
@@ -406,8 +389,25 @@
    "homepage": "",
    "url": "https://stream.zeno.fm/143d7gty24zuv",
    "url_resolved": "https://stream.zeno.fm/143d7gty24zuv",
-   "clickcount": 671,
-   "clicktrend": 23
+   "clickcount": 678,
+   "clicktrend": 28
+  },
+  {
+   "stationuuid": "042d3140-227c-4fac-9387-4903b692d5f2",
+   "name": "RTL",
+   "country": "France",
+   "countrycode": "FR",
+   "favicon": "https://duckduckgo.com/i/035a5e15d396c67a.png",
+   "tags": "généraliste",
+   "bitrate": 64,
+   "codec": "AAC",
+   "language": "",
+   "votes": 39,
+   "homepage": "https://www.rtl.fr/",
+   "url": "https://live.m6radio.quortex.io/webM89Hc99XApzgfhXNX8ASN5/grouprtl/national/short/audio-64000/index.m3u8",
+   "url_resolved": "https://live.m6radio.quortex.io/webM89Hc99XApzgfhXNX8ASN5/grouprtl/national/short/audio-64000/index.m3u8",
+   "clickcount": 3141,
+   "clicktrend": 27
   }
  ]
 }
