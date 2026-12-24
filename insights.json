@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-23 12:00 UTC",
+ "updated": "2026-12-24 12:09 UTC",
  "search": {
   "site": "https://worldliveradio.com/",
   "range": {
-   "startDate": "2026-11-23",
-   "endDate": "2026-12-21"
+   "startDate": "2026-11-24",
+   "endDate": "2026-12-22"
   },
   "totals": {
-   "clicks": 78,
-   "impressions": 4833
+   "clicks": 77,
+   "impressions": 4832
   },
   "queries": [
    {
@@ -916,8 +916,8 @@
    {
     "u": "/",
     "c": 19,
-    "i": 165,
-    "p": 42.6
+    "i": 174,
+    "p": 45.5
    },
    {
     "u": "/stations/radio-r.html",
@@ -976,13 +976,13 @@
    {
     "u": "/about.html",
     "c": 1,
-    "i": 19,
-    "p": 3.3
+    "i": 16,
+    "p": 3.5
    },
    {
     "u": "/articles.html",
     "c": 1,
-    "i": 14,
+    "i": 12,
     "p": 4.9
    },
    {
@@ -1048,20 +1048,14 @@
    {
     "u": "/countries/china.html",
     "c": 1,
-    "i": 9,
-    "p": 18
-   },
-   {
-    "u": "/countries/morocco.html",
-    "c": 1,
-    "i": 15,
-    "p": 14.8
+    "i": 8,
+    "p": 18.6
    },
    {
     "u": "/countries/senegal.html",
     "c": 1,
-    "i": 12,
-    "p": 5.5
+    "i": 10,
+    "p": 4.8
    },
    {
     "u": "/genres/hip-hop.html",
@@ -1258,20 +1252,26 @@
    {
     "u": "/articles/bbc-radio-1-guide.html",
     "c": 0,
-    "i": 27,
-    "p": 47.3
+    "i": 24,
+    "p": 52.3
    },
    {
     "u": "/articles/best-radio-stations-world.html",
     "c": 0,
-    "i": 51,
-    "p": 41.1
+    "i": 48,
+    "p": 43.3
    },
    {
     "u": "/articles/bitcoin-below-50000-ai-encryption-fears.html",
     "c": 0,
     "i": 2,
     "p": 9
+   },
+   {
+    "u": "/articles/boston-celtics-beat-san-antonio-spurs-94-84-nba-cup-final-tatum-mvp-wembanyama.html",
+    "c": 0,
+    "i": 9,
+    "p": 61.8
    }
   ]
  },
@@ -1280,15 +1280,15 @@
    "u": "/",
    "v": "PASS",
    "st": "Submitted and indexed",
-   "crawl": "2026-12-11",
-   "at": "2026-12-17"
+   "crawl": "2026-12-21",
+   "at": "2026-12-24"
   },
   {
    "u": "/articles.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-04",
-   "at": "2026-12-17"
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
+   "crawl": "2026-12-21",
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/the-united-states-of-america.html",
@@ -1302,14 +1302,14 @@
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-12-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/france.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
    "crawl": "2026-12-10",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/brazil.html",
@@ -1327,24 +1327,24 @@
   },
   {
    "u": "/countries/the-united-kingdom-of-great-britain-and-northern-ireland.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
    "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/greece.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-12-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/mexico.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
    "crawl": "2026-12-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/spain.html",
@@ -1372,7 +1372,7 @@
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-12-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/canada.html",
@@ -1390,17 +1390,24 @@
   },
   {
    "u": "/countries/the-netherlands.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
    "crawl": "2026-12-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/argentina.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-12-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/countries/india.html",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
+   "crawl": "2026-12-23",
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/romania.html",
@@ -1411,38 +1418,31 @@
   },
   {
    "u": "/countries/poland.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
    "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/turkiye.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/chile.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-12-12",
-   "at": "2026-12-17"
-  },
-  {
-   "u": "/countries/india.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/switzerland.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/indonesia.html",
@@ -1453,17 +1453,17 @@
   },
   {
    "u": "/countries/the-united-arab-emirates.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
+   "crawl": "2026-12-21",
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/belgium.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-12-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/portugal.html",
@@ -1491,21 +1491,21 @@
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-12-12",
-   "at": "2026-12-17"
-  },
-  {
-   "u": "/countries/austria.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-12",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/serbia.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/countries/austria.html",
+   "v": "PASS",
+   "st": "Submitted and indexed",
+   "crawl": "2026-12-12",
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/hungary.html",
@@ -1515,60 +1515,60 @@
    "at": "2026-12-18"
   },
   {
+   "u": "/countries/uruguay.html",
+   "v": "PASS",
+   "st": "Submitted and indexed",
+   "crawl": "2026-12-11",
+   "at": "2026-12-24"
+  },
+  {
    "u": "/countries/ecuador.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-12-12",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/ukraine.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-16",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/czechia.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-12-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/bulgaria.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-12-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/croatia.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-11",
-   "at": "2026-12-17"
-  },
-  {
-   "u": "/countries/uruguay.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/denmark.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-12-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/sweden.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-11-28",
-   "at": "2026-12-17"
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
+   "crawl": "2026-12-21",
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/south-africa.html",
@@ -1579,17 +1579,17 @@
   },
   {
    "u": "/countries/ireland.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
+   "crawl": "2026-12-22",
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/new-zealand.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-25",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/kuwait.html",
@@ -1603,42 +1603,42 @@
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/uganda.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
    "crawl": "2026-11-24",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/ghana.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-30",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/israel.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-11-11",
-   "at": "2026-12-17"
-  },
-  {
-   "u": "/countries/latvia.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
+   "crawl": "2026-12-22",
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/the-dominican-republic.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/countries/latvia.html",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
+   "crawl": "2026-12-21",
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/nepal.html",
@@ -1663,31 +1663,31 @@
   },
   {
    "u": "/countries/bosnia-and-herzegovina.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
    "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/paraguay.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/kenya.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
+   "crawl": "2026-12-23",
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/honduras.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
    "crawl": "2026-12-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/thailand.html",
@@ -1708,28 +1708,28 @@
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/taiwan-republic-of-china.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/estonia.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-12-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/lebanon.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/slovenia.html",
@@ -1740,10 +1740,17 @@
   },
   {
    "u": "/countries/nigeria.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
+   "crawl": "2026-12-22",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/countries/algeria.html",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
+   "crawl": "2026-12-22",
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/lithuania.html",
@@ -1761,17 +1768,10 @@
   },
   {
    "u": "/countries/the-republic-of-moldova.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
    "crawl": "2026-11-11",
-   "at": "2026-12-17"
-  },
-  {
-   "u": "/countries/algeria.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/afghanistan.html",
@@ -1785,28 +1785,28 @@
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-13",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/malaysia.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/el-salvador.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
    "crawl": "2026-11-30",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/the-republic-of-korea.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
    "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/panama.html",
@@ -1817,10 +1817,10 @@
   },
   {
    "u": "/countries/cyprus.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
    "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/zambia.html",
@@ -1831,24 +1831,31 @@
   },
   {
    "u": "/countries/united-republic-of-tanzania.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
    "crawl": "2026-12-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/nicaragua.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-12-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/angola.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
    "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/countries/morocco.html",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
+   "crawl": "2026-12-05",
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/hong-kong.html",
@@ -1858,32 +1865,25 @@
    "at": "2026-12-18"
   },
   {
-   "u": "/countries/morocco.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-05",
-   "at": "2026-12-17"
+   "u": "/countries/sri-lanka.html",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
+   "crawl": "2026-12-11",
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/singapore.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-12-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/jamaica.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
    "crawl": "2026-11-11",
-   "at": "2026-12-17"
-  },
-  {
-   "u": "/countries/sri-lanka.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/egypt.html",
@@ -1900,46 +1900,46 @@
    "at": "2026-12-18"
   },
   {
-   "u": "/countries/senegal.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "u": "/countries/tunisia.html",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
+   "crawl": "2026-12-11",
+   "at": "2026-12-24"
   },
   {
-   "u": "/countries/tunisia.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
+   "u": "/countries/senegal.html",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
+   "crawl": "2026-11-11",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/countries/coted-ivoire.html",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
    "crawl": "2026-12-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/pakistan.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-11",
-   "at": "2026-12-17"
-  },
-  {
-   "u": "/countries/coted-ivoire.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/haiti.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
    "crawl": "2026-12-03",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/costa-rica.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
    "crawl": "2026-12-05",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/belarus.html",
@@ -1953,70 +1953,70 @@
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-12-12",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/reunion.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
    "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/cameroon.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
    "crawl": "2026-12-11",
-   "at": "2026-12-17"
-  },
-  {
-   "u": "/countries/luxembourg.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-11-11",
-   "at": "2026-12-17"
-  },
-  {
-   "u": "/countries/montenegro.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/saudi-arabia.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-12",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/countries/luxembourg.html",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
+   "crawl": "2026-11-11",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/countries/montenegro.html",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
+   "crawl": "2026-11-11",
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/kazakhstan.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/azerbaijan.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-26",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/puerto-rico.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-13",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/iceland.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
    "crawl": "2026-11-13",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/vietnam.html",
@@ -2027,45 +2027,38 @@
   },
   {
    "u": "/countries/ethiopia.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
    "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/georgia.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/bangladesh.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/malta.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
    "crawl": "2026-11-11",
-   "at": "2026-12-17"
-  },
-  {
-   "u": "/countries/zimbabwe.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/suriname.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/guadeloupe.html",
@@ -2075,46 +2068,46 @@
    "at": "2026-12-18"
   },
   {
-   "u": "/countries/martinique.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
+   "u": "/countries/zimbabwe.html",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
    "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/madagascar.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
    "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/countries/martinique.html",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
+   "crawl": "2026-11-11",
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/jordan.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
    "crawl": "2026-11-27",
-   "at": "2026-12-17"
-  },
-  {
-   "u": "/countries/cabo-verde.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/islamic-republic-of-iran.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
-   "u": "/countries/curacao.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-11-13",
-   "at": "2026-12-18"
+   "u": "/countries/cabo-verde.html",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
+   "crawl": "2026-11-11",
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/the-democratic-republic-of-the-congo.html",
@@ -2124,32 +2117,39 @@
    "at": "2026-12-18"
   },
   {
+   "u": "/countries/curacao.html",
+   "v": "PASS",
+   "st": "Submitted and indexed",
+   "crawl": "2026-11-13",
+   "at": "2026-12-18"
+  },
+  {
    "u": "/countries/mali.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/iraq.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
    "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/cuba.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
    "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/syrian-arab-republic.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/macao.html",
@@ -2181,31 +2181,38 @@
   },
   {
    "u": "/countries/qatar.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
    "crawl": "2026-11-28",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/benin.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/fiji.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
    "crawl": "2026-11-13",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/countries/bahrain.html",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
+   "crawl": "2026-11-11",
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/monaco.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
    "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/the-sudan.html",
@@ -2223,38 +2230,38 @@
   },
   {
    "u": "/countries/the-united-states-minor-outlying-islands.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
    "crawl": "2026-11-11",
-   "at": "2026-12-17"
-  },
-  {
-   "u": "/countries/bahrain.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/togo.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/countries/oman.html",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
+   "crawl": "2026-11-11",
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/aruba.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
    "crawl": "2026-11-12",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/guyana.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/yemen.html",
@@ -2268,56 +2275,49 @@
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-11",
-   "at": "2026-12-17"
-  },
-  {
-   "u": "/countries/oman.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/barbados.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/mozambique.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/the-holy-see.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
    "crawl": "2026-11-25",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/armenia.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-13",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/grenada.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-12",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/kosovo.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
    "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/saint-lucia.html",
@@ -2328,73 +2328,66 @@
   },
   {
    "u": "/countries/the-cayman-islands.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
    "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/the-faroe-islands.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
    "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/guam.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
    "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/mongolia.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
    "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/saint-vincent-and-the-grenadines.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
    "crawl": "2026-12-09",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/the-bahamas.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
+   "crawl": "2026-12-23",
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/cambodia.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/uzbekistan.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/bermuda.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
    "crawl": "2026-11-11",
-   "at": "2026-12-17"
-  },
-  {
-   "u": "/countries/the-democratic-peoples-republic-of-korea.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/bonaire.html",
@@ -2405,283 +2398,276 @@
   },
   {
    "u": "/countries/american-samoa.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
    "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/countries/the-democratic-peoples-republic-of-korea.html",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
+   "crawl": "2026-11-11",
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/isle-of-man.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
    "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/state-of-palestine.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-03",
-   "at": "2026-12-17"
-  },
-  {
-   "u": "/countries/liberia.html",
    "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
+   "st": "Crawled - currently not indexed",
+   "crawl": "2026-12-03",
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/kyrgyzstan.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-30",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/antarctica.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
    "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/botswana.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/andorra.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
-   "u": "/countries/us-virgin-islands.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-11-11",
-   "at": "2026-12-17"
-  },
-  {
-   "u": "/countries/myanmar.html",
+   "u": "/countries/liberia.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/countries/us-virgin-islands.html",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
+   "crawl": "2026-11-11",
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/guinea.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/countries/libya.html",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
+   "crawl": "2026-11-11",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/countries/myanmar.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/new-caledonia.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
    "crawl": "2026-11-25",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/burundi.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/the-comoros.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/countries/greenland.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/countries/gibraltar.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-11-26",
-   "at": "2026-12-17"
-  },
-  {
-   "u": "/countries/seychelles.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/french-polynesia.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/eritrea.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
    "crawl": "2026-12-09",
-   "at": "2026-12-17"
-  },
-  {
-   "u": "/countries/libya.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/liechtenstein.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/countries/greenland.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/countries/gibraltar.html",
+   "v": "PASS",
+   "st": "Submitted and indexed",
+   "crawl": "2026-11-26",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/countries/seychelles.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/the-congo.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/tajikistan.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/antigua-and-barbuda.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
    "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/san-marino.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-11",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/anguilla.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-11-11",
-   "at": "2026-12-17"
-  },
-  {
-   "u": "/countries/maldives.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/countries/french-guiana.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/somalia.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/vanuatu.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/the-niger.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/burkina-faso.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/belize.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/countries/maldives.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/countries/french-guiana.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/the-falkland-islands-malvinas.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/saint-kitts-and-nevis.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/countries/tonga.html",
-   "v": "NEUTRAL",
-   "st": "Crawled - currently not indexed",
-   "crawl": "2026-12-07",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/countries/lesotho.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/gabon.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/the-central-african-republic.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/the-lao-peoples-democratic-republic.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/chad.html",
@@ -2695,427 +2681,1988 @@
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
-   "u": "/countries/sierra-leone.html",
+   "u": "/countries/tonga.html",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
+   "crawl": "2026-12-07",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/countries/lesotho.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/mayotte.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/countries/british-virgin-islands.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/countries/sierra-leone.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/stations.html",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
+   "crawl": "2026-12-11",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/the-united-states-of-america.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/germany.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/france.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/brazil.html",
+   "v": "PASS",
+   "st": "Submitted and indexed",
+   "crawl": "2026-12-09",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/china.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/the-russian-federation.html",
+   "v": "PASS",
+   "st": "Submitted and indexed",
+   "crawl": "2026-12-07",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/the-united-kingdom-of-great-britain-and-northern-ireland.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/greece.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/mexico.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/italy.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/spain.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/australia.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/canada.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/colombia.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/the-netherlands.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/argentina.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/poland.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/india.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/romania.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/turkiye.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/chile.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/switzerland.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/the-philippines.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/the-united-arab-emirates.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/indonesia.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/belgium.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/portugal.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/peru.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/bolivarian-republic-of-venezuela.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/serbia.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/austria.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/bulgaria.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/hungary.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/ukraine.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/czechia.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/uruguay.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/ecuador.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/croatia.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/denmark.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/sweden.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/south-africa.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/new-zealand.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/ireland.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/kuwait.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/uganda.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/norway.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/ghana.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/bosnia-and-herzegovina.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/israel.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/taiwan-republic-of-china.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/latvia.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/the-dominican-republic.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/nepal.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/slovakia.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/finland.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/bolivia.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/paraguay.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/thailand.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/kenya.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/japan.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/slovenia.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/honduras.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/estonia.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/lebanon.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/lithuania.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/albania.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/nigeria.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/the-republic-of-moldova.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/the-republic-of-korea.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/algeria.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/afghanistan.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/malaysia.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/el-salvador.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/guatemala.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/cyprus.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/sri-lanka.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/zambia.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/panama.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/pakistan.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/morocco.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/egypt.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/united-republic-of-tanzania.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/nicaragua.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/angola.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/hong-kong.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/singapore.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/jamaica.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/malawi.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/senegal.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/belarus.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/tunisia.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/coted-ivoire.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/costa-rica.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/haiti.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/republic-of-north-macedonia.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/montenegro.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/kazakhstan.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/cameroon.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/azerbaijan.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/reunion.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/saudi-arabia.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/luxembourg.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/puerto-rico.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/iceland.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/vietnam.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/georgia.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/bangladesh.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/ethiopia.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/jordan.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/malta.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/cuba.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/suriname.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/guadeloupe.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/zimbabwe.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/madagascar.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/martinique.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/the-democratic-republic-of-the-congo.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/islamic-republic-of-iran.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/cabo-verde.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/iraq.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/curacao.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/macao.html",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
+   "crawl": "2026-12-09",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/syrian-arab-republic.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/mali.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/trinidad-and-tobago.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/namibia.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/rwanda.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/qatar.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/bahrain.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/aruba.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/benin.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/monaco.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/fiji.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/the-united-states-minor-outlying-islands.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/the-sudan.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/guyana.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/mauritius.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/barbados.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/kosovo.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/togo.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/oman.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/yemen.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/dominica.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/mozambique.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/the-holy-see.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/saint-lucia.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/armenia.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/grenada.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/cambodia.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/mongolia.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/uzbekistan.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/bermuda.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/the-cayman-islands.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/the-faroe-islands.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/guam.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/bonaire.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/saint-vincent-and-the-grenadines.html",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
+   "crawl": "2026-12-09",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/american-samoa.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/the-bahamas.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/the-democratic-peoples-republic-of-korea.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/isle-of-man.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/state-of-palestine.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/us-virgin-islands.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/kyrgyzstan.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/antarctica.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/botswana.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/andorra.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/liberia.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/new-caledonia.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/burundi.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/the-comoros.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/guinea.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/libya.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/myanmar.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/french-polynesia.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/antigua-and-barbuda.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/eritrea.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/liechtenstein.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/greenland.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/gibraltar.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/seychelles.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/san-marino.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/anguilla.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/the-congo.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/tajikistan.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/somalia.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/the-falkland-islands-malvinas.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/vanuatu.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/saint-kitts-and-nevis.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/the-niger.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/burkina-faso.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/belize.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/maldives.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/french-guiana.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/gabon.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/mayotte.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/british-virgin-islands.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/the-central-african-republic.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/the-lao-peoples-democratic-republic.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/chad.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/brunei-darussalam.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/tonga.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/sierra-leone.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/ar/countries/lesotho.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/articles/pakistani-airstrike-afghanistan-paktika-12-killed-taliban-19-militants-islamabad-kabul-retaliates-north-waziristan-december-2026.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/articles/ethiopia-demands-22-5-billion-compensation-egypt-nile-projects-gerd-habtamu-itefa-december-2026.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/articles/zamalek-five-demands-egyptian-fa-referees-committee-el-ghazy-motamed-gamal-chico-banza-pyramids-december-24-2026.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/articles/singapore-police-shoot-bus-driver-dead-21-injured-45-vehicles-two-hour-chase-bukit-timah-expressway-december-2026.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/articles/morocco-minimum-pension-1700-dirhams-january-2027-widows-100-percent-557472-retirees-parliament.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/articles/us-china-trade-truce-extended-six-months-july-10-2027-busan-agreement-bessent-greer-tariffs-rare-earths.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/articles/as-far-2-0-amal-tiznit-botola-ait-ourkhan-marmouk-okello-red-card-third-place-17-points.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/articles/princess-mishaal-bint-abdulaziz-dies-daughter-king-abdulaziz-sister-king-salman-funeral-riyadh-december-24-2026.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/articles/mers-virus-china-three-cases-one-death-urumqi-first-since-2015-who-source-unknown.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/articles/hilal-ferdaoussi-dies-27-car-accident-settat-fus-rabat-raja-moghreb-tetouan-december-23-2026.html",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
+   "crawl": "2026-12-23",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/articles/assala-songs-banned-egyptian-radio-mohamed-mounir-video-musicians-syndicate-apology-december-23-2026.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/articles/egyptian-premier-league-standings-pyramids-34-al-ahly-zamalek-26-smouha-draw-december-23-2026.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/articles/al-nassr-win-saudi-super-cup-3-1-al-ahli-ronaldo-992-mane-december-23-2026.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/articles/spain-boycott-eurovision-2027-second-year-rtve-board-vote-10-5-israel-gaza-burgas.html",
+   "v": "NEUTRAL",
+   "st": "URL is unknown to Google",
+   "crawl": "",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/articles/quincy-promes-jailed-eight-years-cocaine-smuggling-stabbing-appeal-amsterdam-december-23-2026.html",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
+   "crawl": "2026-12-23",
+   "at": "2026-12-24"
+  },
+  {
+   "u": "/articles/cairo-airport-departure-fee-30-dollars-january-2027-egypt-decision-1040.html",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
+   "crawl": "2026-12-23",
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/saudi-arabia-host-eisenkot-abbas-talks-riyadh-two-state-normalization-december-23-2026.html",
    "v": "NEUTRAL",
    "st": "Crawled - currently not indexed",
    "crawl": "2026-12-23",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/morocco-eid-al-adha-2027-ramid-benkirane-sacrifice-9-million-sheep-shortage.html",
    "v": "NEUTRAL",
    "st": "Crawled - currently not indexed",
    "crawl": "2026-12-23",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/total-solar-eclipse-egypt-august-2-2027-luxor-6-minutes-22-seconds-darkness-222-days.html",
    "v": "NEUTRAL",
    "st": "Crawled - currently not indexed",
    "crawl": "2026-12-23",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/texas-tornado-buna-evadale-kills-1-damages-150-homes-christmas-storm-update-december-22-2026.html",
    "v": "NEUTRAL",
    "st": "Crawled - currently not indexed",
    "crawl": "2026-12-23",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/diego-maradona-doctor-leopoldo-luque-sentenced-10-years-six-medical-team-convicted-san-isidro.html",
    "v": "NEUTRAL",
    "st": "Crawled - currently not indexed",
    "crawl": "2026-12-23",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/al-nassr-al-ahli-saudi-super-cup-final-ronaldo-toney-kuwait-december-23-2026.html",
    "v": "NEUTRAL",
    "st": "Crawled - currently not indexed",
    "crawl": "2026-12-23",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/sherine-abdel-wahab-beirut-concert-december-26-2026-congress-arena-mohamed-mounir.html",
    "v": "NEUTRAL",
    "st": "Crawled - currently not indexed",
    "crawl": "2026-12-23",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/egypt-air-quality-warning-december-23-24-2026-poor-ventilation-pollutants-cairo.html",
    "v": "NEUTRAL",
    "st": "Crawled - currently not indexed",
    "crawl": "2026-12-23",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/madrasati-platform-saudi-student-absence-over-10-percent-8-measures-ministry-education.html",
    "v": "NEUTRAL",
    "st": "Crawled - currently not indexed",
    "crawl": "2026-12-23",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/apple-iphone-zero-day-ios-27-3-1-update-extremely-sophisticated-attack-cve-2026-145459.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/badr-banoun-raja-captain-instagram-message-criticism-casablanca-derby-wydad-december-24-2026.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/four-oil-tankers-hit-iraq-uae-basra-khor-fakkan-lng-trident-9-ophelia1-december-22-2026.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/iran-painful-revenge-dhi-qar-strike-three-iranians-kataib-hezbollah-commander-killed-iraq.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/noussair-mazraoui-manchester-united-fenerbahce-swap-archie-brown-january-transfer.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/trump-eisenkot-mar-a-lago-no-immediate-plan-iran-hamas-gaza-syria-us-aid-december-22-2026.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/clint-eastwood-dies-96-dirty-harry-unforgiven-million-dollar-baby-carmel-december-22-2026.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/cold-supermoon-december-23-24-2026-closest-full-moon-since-2018.html",
    "v": "NEUTRAL",
-   "st": "Discovered - currently not indexed",
+   "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/inter-1-2-lazio-gustav-isaksen-brace-supercoppa-italiana-final-san-siro-gattuso-belahyane.html",
    "v": "NEUTRAL",
    "st": "Crawled - currently not indexed",
    "crawl": "2026-12-22",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/morocco-dgsn-2026-annual-report-790028-cases-94-5-percent-clearance-755032-arrests-drugs-cybercrime.html",
    "v": "NEUTRAL",
    "st": "Crawled - currently not indexed",
    "crawl": "2026-12-22",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/elon-musk-spacex-trump-accounts-9-2-million-children-two-shares-2-8-billion-20-billion.html",
    "v": "NEUTRAL",
    "st": "Crawled - currently not indexed",
    "crawl": "2026-12-22",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/x-down-twitter-outage-december-22-2026-timeline-not-loading-downdetector-reports.html",
    "v": "NEUTRAL",
    "st": "Crawled - currently not indexed",
    "crawl": "2026-12-22",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/legend-of-zelda-movie-first-trailer-sam-neill-king-rhoam-cast-release-date-april-30-2027.html",
    "v": "NEUTRAL",
-   "st": "Discovered - currently not indexed",
+   "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/alzheimers-dementia-jab-aro-mapt-tau-73-percent-uclh-trial-early-alzheimers.html",
    "v": "NEUTRAL",
    "st": "Crawled - currently not indexed",
    "crawl": "2026-12-22",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/spain-christmas-lottery-2026-el-gordo-11076-400000-euros-decimo-aranda-duero-cadiz-malaga-plasencia.html",
    "v": "NEUTRAL",
    "st": "Crawled - currently not indexed",
    "crawl": "2026-12-22",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/greece-mieza-mosaic-150-square-metres-aristotle-alexander-the-great-royal-gymnasium.html",
    "v": "NEUTRAL",
    "st": "Crawled - currently not indexed",
    "crawl": "2026-12-22",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/richarlison-tottenham-trabzonspor-10m-deal-wants-stay-premier-league-crystal-palace.html",
    "v": "NEUTRAL",
    "st": "Crawled - currently not indexed",
    "crawl": "2026-12-22",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/us-approves-12-billion-saudi-ballistic-missile-warning-satellite-system-houthis.html",
    "v": "NEUTRAL",
    "st": "Crawled - currently not indexed",
    "crawl": "2026-12-22",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/egypt-saqqara-discovery-khaemwaset-isetnofret-three-sarcophagi-sealed-chamber-ramses-ii-son.html",
    "v": "NEUTRAL",
    "st": "Crawled - currently not indexed",
    "crawl": "2026-12-22",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/spacex-starship-flight-16-booster-catch-24-starlink-v3-brazil-sky-double-catch-december-2026.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/arsenal-3-2-manchester-united-tzolis-hincapie-havertz-bruno-fernandes-double-bottom-christmas-premier-league.html",
    "v": "NEUTRAL",
-   "st": "Discovered - currently not indexed",
+   "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/iran-irgc-strikes-us-patriot-system-ali-al-salem-kuwait-sirens-jask-retaliation-december-2026.html",
    "v": "NEUTRAL",
    "st": "Crawled - currently not indexed",
    "crawl": "2026-12-22",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/hmrc-data-breach-8-5-million-names-addresses-ico-reprimand-unpatched-flaw-2023-hack.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/ecb-keep-cash-at-home-bank-cyberattacks-double-90-incidents-anneli-tuominen.html",
    "v": "NEUTRAL",
-   "st": "Discovered - currently not indexed",
+   "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/anthropic-claude-opus-5-6-sonnet-5-6-launch-price-benchmarks-safeguards-3d-builds.html",
    "v": "NEUTRAL",
-   "st": "Discovered - currently not indexed",
+   "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/famalicao-3-4-porto-samu-brace-bicycle-kick-aranda-hat-trick-rosario-winner-liga-portugal.html",
    "v": "NEUTRAL",
-   "st": "Discovered - currently not indexed",
+   "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/athletic-bilbao-2-1-real-betis-nico-williams-navarro-inaki-williams-red-card-la-liga.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/chelsea-0-2-aston-villa-alysson-brace-manzambi-assists-joao-gomes-sent-off-var-premier-league.html",
    "v": "NEUTRAL",
-   "st": "Discovered - currently not indexed",
+   "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/al-ittihad-4-4-al-shabab-carrasco-brace-ilenikhena-94th-minute-en-nesyri-saudi-pro-league.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/home-alone-sequel-macaulay-culkin-adult-kevin-mccallister-son-disney-seth-rogen.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/israel-first-ambassador-morocco-meir-cohen-essaouira-lapid-rabat-summer-2027.html",
    "v": "NEUTRAL",
    "st": "Crawled - currently not indexed",
    "crawl": "2026-12-21",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/mohamed-mounir-dies-72-king-nubian-singer-egypt-funeral-sheikh-zayed-december-21-2026.html",
    "v": "NEUTRAL",
    "st": "Crawled - currently not indexed",
    "crawl": "2026-12-21",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/saddam-haftar-replaces-father-khalifa-haftar-libyan-national-army-commander-benghazi-december-2026.html",
    "v": "NEUTRAL",
    "st": "Crawled - currently not indexed",
    "crawl": "2026-12-21",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/jazan-port-houthi-attack-filipino-worker-killed-two-injured-saudi-arabia-december-2026.html",
    "v": "NEUTRAL",
    "st": "Crawled - currently not indexed",
    "crawl": "2026-12-21",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/potsdam-ice-train-crash-victims-identified-woman-20-man-24-line-closed-christmas-travel.html",
    "v": "NEUTRAL",
    "st": "Crawled - currently not indexed",
    "crawl": "2026-12-21",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/walid-regragui-rennes-first-match-6-0-sable-lepaul-hat-trick-coupe-de-france.html",
    "v": "NEUTRAL",
-   "st": "Discovered - currently not indexed",
+   "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/uk-weather-met-office-yellow-ice-warning-scotland-northern-england-warmest-christmas-record-15c.html",
    "v": "NEUTRAL",
-   "st": "Discovered - currently not indexed",
+   "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/openai-halts-eim1-ai-agents-group-wedding-daughter-chip-optimisation-december-2026.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/frankie-valli-dies-92-four-seasons-sherry-big-girls-dont-cry-jersey-boys-december-20-2026.html",
    "v": "NEUTRAL",
-   "st": "Discovered - currently not indexed",
+   "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/hassania-agadir-2-1-cod-meknes-doumbia-sahd-botola-pro-leaders.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/carlos-tevez-farewell-match-messi-hat-trick-four-goals-boca-juniors-7-5-bombonera-adios-apache.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/eurostar-cyber-attack-supplier-app-passenger-data-booking-references-december-2026.html",
    "v": "NEUTRAL",
-   "st": "Discovered - currently not indexed",
+   "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/atalanta-2-2-napoli-hojlund-mctominay-kessie-penalty-krstovic-var-serie-a.html",
    "v": "NEUTRAL",
    "st": "Crawled - currently not indexed",
    "crawl": "2026-12-21",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/deportivo-la-coruna-0-3-real-madrid-mbappe-brace-birthday-bellingham-la-liga.html",
    "v": "NEUTRAL",
-   "st": "Discovered - currently not indexed",
+   "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/mohamed-mounir-health-update-death-rumour-denied-ventilator-icu-nadia-mostafa-december-20-2026.html",
    "v": "NEUTRAL",
    "st": "Crawled - currently not indexed",
    "crawl": "2026-12-21",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/joseph-azar-dies-84-lebanese-singer-biktub-ismak-ya-baladi-rajeh-bayaa-al-khawatim-december-20-2026.html",
    "v": "NEUTRAL",
-   "st": "Discovered - currently not indexed",
+   "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/mohamed-aouzal-dies-84-raja-casablanca-former-president-1989-african-cup-frmf-december-20-2026.html",
    "v": "NEUTRAL",
-   "st": "Discovered - currently not indexed",
+   "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/stellenbosch-sundowns-postponed-arthur-sales-head-injury-two-surgeries-icu-dhl-stadium-betway-premiership.html",
    "v": "NEUTRAL",
    "st": "Crawled - currently not indexed",
    "crawl": "2026-12-20",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/tehran-car-explosions-safadasht-two-killed-knowledge-based-company-manager-driver-nissan-samand-december-20-2026.html",
@@ -3129,21 +4676,21 @@
    "v": "NEUTRAL",
    "st": "Crawled - currently not indexed",
    "crawl": "2026-12-20",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/tom-cleverley-rosenborg-head-coach-plymouth-argyle-leaves-three-year-contract-2029.html",
    "v": "NEUTRAL",
    "st": "Crawled - currently not indexed",
    "crawl": "2026-12-20",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/cuba-diaz-canel-hell-on-earth-trump-marines-guantanamo-bay-sanctions-rubio-update-december-20-2026.html",
    "v": "NEUTRAL",
    "st": "Crawled - currently not indexed",
    "crawl": "2026-12-20",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/iran-demands-compensation-five-arab-countries-saudi-qatar-uae-bahrain-jordan-us-naval-blockade-baghaei.html",
@@ -3190,156 +4737,156 @@
   {
    "u": "/articles/protect-college-sports-act-senate-71-27-trump-ncaa-antitrust-international-athletes-20-percent-cap.html",
    "v": "NEUTRAL",
-   "st": "Discovered - currently not indexed",
+   "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/lakers-114-106-nuggets-reaves-27-grimes-25-doncic-out-kessler-block-murray-jokic.html",
    "v": "NEUTRAL",
-   "st": "Discovered - currently not indexed",
+   "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/lampedusa-migrant-shipwreck-19-dead-nine-children-dinghy-rocks-cala-maluk-libya.html",
    "v": "NEUTRAL",
-   "st": "Discovered - currently not indexed",
+   "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/india-coal-mine-army-divers-chinakuri-50-dead-eight-missing-deadliest-since-1995-update.html",
    "v": "NEUTRAL",
-   "st": "Discovered - currently not indexed",
+   "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/jordan-executes-nine-terrorism-sawaqa-prison-karak-church-attack-rukban-karak-castle-december-20-2026.html",
    "v": "NEUTRAL",
-   "st": "Discovered - currently not indexed",
+   "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/cooper-flagg-48-points-mavericks-128-107-bulls-final-teen-game-lebron-james-record.html",
    "v": "NEUTRAL",
    "st": "Crawled - currently not indexed",
    "crawl": "2026-12-21",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/liverpool-2-1-tottenham-gakpo-brace-maddison-equaliser-solanke-misses-premier-league-third.html",
    "v": "NEUTRAL",
-   "st": "Discovered - currently not indexed",
+   "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/barcelona-3-0-real-sociedad-raphinha-brace-cancelo-11-points-clear-la-liga-update.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/us-intelligence-russia-gru-serbia-explosives-factory-blast-prva-iskra-16-killed-update.html",
    "v": "NEUTRAL",
-   "st": "Discovered - currently not indexed",
+   "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/saint-pierre-milizac-0-6-psg-akliouche-brace-ndjantou-ferran-torres-idder-mayulu-coupe-de-france-last-32.html",
    "v": "NEUTRAL",
-   "st": "Discovered - currently not indexed",
+   "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/prince-william-earthshot-prize-sydney-2027-australia-kylie-minogue-cate-blanchett-robert-irwin.html",
    "v": "NEUTRAL",
-   "st": "Discovered - currently not indexed",
+   "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/william-sheller-dies-80-un-homme-heureux-french-singer-december-17-2026-macron-obispo-tributes.html",
    "v": "NEUTRAL",
-   "st": "Discovered - currently not indexed",
+   "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/as-far-1-0-azam-united-ait-ourkhane-header-90-2-caf-confederation-cup-group-c-second-ahli-tripoli.html",
    "v": "NEUTRAL",
-   "st": "Discovered - currently not indexed",
+   "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/van-earthquake-turkey-magnitude-5-7-muradiye-december-20-2026-afad-aftershocks-no-casualties.html",
    "v": "NEUTRAL",
-   "st": "Discovered - currently not indexed",
+   "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/roma-0-3-juventus-kolo-muani-woltemade-penalty-conceicao-third-straight-defeat-serie-a.html",
    "v": "NEUTRAL",
-   "st": "Discovered - currently not indexed",
+   "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/mas-fes-4-0-horoya-el-mahraoui-brace-caf-champions-league-group-d-second-berkane-simba.html",
    "v": "NEUTRAL",
-   "st": "Discovered - currently not indexed",
+   "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/barcelona-2-0-real-sociedad-half-time-raphinha-34-seconds-brace-gerard-martin-red-card.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/rb-leipzig-2-0-borussia-dortmund-nkunku-brace-anton-ryerson-red-cards-bundesliga-title-race.html",
    "v": "NEUTRAL",
-   "st": "Discovered - currently not indexed",
+   "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/ac-milan-1-1-como-pulisic-50th-goal-nico-paz-equaliser-gila-stretchered-off-serie-a.html",
    "v": "NEUTRAL",
-   "st": "Discovered - currently not indexed",
+   "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/four-oil-tankers-explode-strait-hormuz-saturday-december-19-2026-iran-irgc-shipping-halted-winds.html",
    "v": "NEUTRAL",
-   "st": "Discovered - currently not indexed",
+   "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/leeds-3-0-fulham-calvert-lewin-brace-daniel-james-robinson-red-card-fourth-premier-league.html",
    "v": "NEUTRAL",
    "st": "Crawled - currently not indexed",
    "crawl": "2026-12-21",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/manchester-city-2-1-hull-city-haaland-brace-15-premier-league-goals-donnarumma-error-bouaddi.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/india-314-1-sri-lanka-gill-172-kohli-107-273-partnership-odi-series-2-1-ahmedabad.html",
@@ -3365,9 +4912,9 @@
   {
    "u": "/articles/princess-eugenie-jack-brooksbank-move-dubai-discovery-land-golf-community-children-august-ernest-adelaide.html",
    "v": "NEUTRAL",
-   "st": "Discovered - currently not indexed",
+   "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/egypt-uae-condemn-houthi-attack-jazan-al-madaya-power-station-second-three-days-saudi-arabia.html",
@@ -3379,9 +4926,9 @@
   {
    "u": "/articles/morocco-education-ministry-rerun-assistant-teacher-exams-five-specialities-complaints-600-posts.html",
    "v": "NEUTRAL",
-   "st": "Discovered - currently not indexed",
+   "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/un-caretaker-secretary-general-catherine-pollard-security-council-fails-guterres-successor-first-time-since-1961.html",
@@ -3407,114 +4954,114 @@
   {
    "u": "/articles/morocco-snow-orange-alert-sunday-december-20-2026-25-cm-ifrane-midelt-boulemane-85-kmh-winds.html",
    "v": "NEUTRAL",
-   "st": "Discovered - currently not indexed",
+   "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/marco-rubio-deport-4400-somali-refugees-without-green-cards-dhs-removal-proceedings-trump.html",
    "v": "NEUTRAL",
-   "st": "Discovered - currently not indexed",
+   "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/uae-envoy-somaliland-hargeisa-credentials-mohammed-al-mehairi-somalia-null-and-void-condemnation.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/travis-head-fifth-consecutive-adelaide-oval-century-australia-new-zealand-second-test-121-not-out-5000-runs.html",
    "v": "NEUTRAL",
-   "st": "Discovered - currently not indexed",
+   "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/byu-31-21-indiana-college-football-playoff-bear-bachmeier-100-yard-pick-six-satuala-peach-bowl-georgia.html",
    "v": "NEUTRAL",
-   "st": "Discovered - currently not indexed",
+   "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/vancouver-whitecaps-1-0-new-england-revolution-first-mls-cup-title-laborda-goal-bc-place-54620.html",
    "v": "NEUTRAL",
-   "st": "Discovered - currently not indexed",
+   "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/pau-earthquake-france-magnitude-4-0-lacq-bearn-friday-night-december-18-2026-no-damage-reported.html",
    "v": "NEUTRAL",
-   "st": "Discovered - currently not indexed",
+   "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/al-taawoun-2-0-al-faisaly-hamdallah-throw-in-assist-187-contributions-161-goals-omar-al-somah-record-al-ittihad.html",
    "v": "NEUTRAL",
-   "st": "Discovered - currently not indexed",
+   "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/storm-diane-france-saturday-december-19-2026-100-kmh-gusts-yellow-alert-paris-rain-waves.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/lecce-1-5-inter-milan-barella-brace-esposito-thuram-bonny-serie-a-37-points-lazio.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/bayern-munich-2-0-werder-bremen-luis-diaz-upamecano-captain-bundesliga-second-dortmund.html",
    "v": "NEUTRAL",
-   "st": "Discovered - currently not indexed",
+   "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/sudan-asks-fifa-exceptional-direct-qualification-2030-world-cup-humanitarian-war.html",
    "v": "NEUTRAL",
-   "st": "Discovered - currently not indexed",
+   "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/luigi-mangione-sentenced-35-years-federal-prison-brian-thompson-unitedhealthcare-killing.html",
    "v": "NEUTRAL",
-   "st": "Discovered - currently not indexed",
+   "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/frosinone-2-6-lazio-rovella-brace-gattuso-42-points-eight-clear-serie-a-leaders-unbeaten.html",
    "v": "NEUTRAL",
-   "st": "Discovered - currently not indexed",
+   "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/abdellah-boussouf-1-million-dirham-bail-travel-ban-said-fekkak-idriss-farhane-case-morocco.html",
    "v": "NEUTRAL",
    "st": "Crawled - currently not indexed",
    "crawl": "2026-12-21",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/elton-john-cmat-step-into-christmas-number-one-53-years-uk-chart-record-kate-bush.html",
    "v": "NEUTRAL",
-   "st": "Discovered - currently not indexed",
+   "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/copa-del-rey-last-16-draw-barcelona-sporting-gijon-real-madrid-ce-europa-atletico-majadahonda.html",
@@ -3549,7 +5096,7 @@
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/al-riyadh-0-2-al-ittihad-en-nesyri-brace-trezeguet-red-card-var-saudi-pro-league-12-goals.html",
@@ -3561,9 +5108,9 @@
   {
    "u": "/articles/ecb-raises-interest-rate-2-75-percent-third-hike-2026-inflation-3-7-lagarde-energy-shock.html",
    "v": "NEUTRAL",
-   "st": "Discovered - currently not indexed",
+   "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/taiz-suicide-drones-first-time-yemen-government-forces-houthis-western-front-sabr-mountain.html",
@@ -3612,77 +5159,77 @@
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/bank-of-japan-raises-interest-rate-1-5-percent-31-year-high-yen-inflation-ueda.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/49ers-31-21-chargers-purdy-three-touchdowns-mccaffrey-evans-achilles-13-1-nfl.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/76ers-111-108-mavericks-maxey-31-embiid-30-cooper-flagg-first-triple-double-jaylen-brown-return.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/ibrahim-adel-hat-trick-nordsjaelland-5-1-kups-conference-league-top-scorer-egypt.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/carabao-cup-semi-final-draw-everton-man-city-liverpool-crystal-palace-dates-wembley-final.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/endrick-wants-leave-real-madrid-january-transfer-mourinho-ac-milan-80-million.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/real-avila-1-3-real-madrid-dumfries-first-goal-espi-vinicius-copa-del-rey-last-16.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/al-hilal-vs-abha-live-watkins-misses-penalty-0-0-bounou-martinelli-saudi-pro-league-december-17-2026.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/al-riyadh-vs-al-ittihad-live-lineups-trezeguet-en-nesyri-bergwijn-saudi-pro-league-december-17-2026.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/cas-rejects-morocco-challenge-ulrich-haas-senegal-afcon-2025-title-no-evidence-phone-call.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/israel-approves-3028-west-bank-settlement-homes-first-eisenkot-government-lieberman-talmon-har-gilo-efrat.html",
@@ -3696,119 +5243,119 @@
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/india-eu-free-trade-agreement-signed-brussels-modi-von-der-leyen-mother-of-all-deals-two-billion-people.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/hezbollah-rejects-lebanon-sovereignty-initiative-private-security-companies-unifil-resolution-1701.html",
    "v": "NEUTRAL",
    "st": "Crawled - currently not indexed",
    "crawl": "2026-12-21",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/egypt-schools-open-thursday-december-17-2026-no-closure-rain-cairo-alexandria-universities.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
    "crawl": "2026-12-17",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/dean-huijsen-injury-real-madrid-right-knee-ligament-sprain-out-until-2027-avila-deportivo-getafe-return.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
    "crawl": "2026-12-17",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/bayern-munich-women-4-2-barcelona-buhl-brace-tanikawa-imade-champions-league-quarter-finals.html",
    "v": "PASS",
    "st": "Submitted and indexed",
    "crawl": "2026-12-17",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/houthi-projectile-hits-jazan-power-plant-no-injuries-electricity-restored-most-customers-saudi-arabia.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/roma-1-6-real-madrid-women-athenea-brace-schroder-caruso-champions-league-play-offs.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
    "crawl": "2026-12-17",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/napoli-1-1-fiorentina-4-5-penalties-de-gea-saves-coppa-italia-quarter-finals.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/arosa-0-5-atletico-madrid-arnau-ortiz-four-goals-romero-copa-del-rey-last-16.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
+   "v": "NEUTRAL",
+   "st": "Crawled - currently not indexed",
    "crawl": "2026-12-16",
-   "at": "2026-12-17"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/liverpool-4-2-bournemouth-munoz-brace-nyoni-mcconnell-carabao-cup-semi-finals.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/nba-las-vegas-seattle-expansion-185-billion-walton-laurie-holloway-supersonics-2029.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/israeli-shell-kills-nepalese-un-peacekeepers-undof-golan-syria-investigation.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/christmas-week-snow-storm-us-forecast-blizzard-plains-midwest-heavy-rain-east-121-million-travel.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/ronaldo-991-goals-al-fayha-2-4-al-nassr-brace-nine-away-1000-saudi-pro-league-top.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/algeria-will-not-host-afcon-2027-2028-womens-tebboune-caf-motsepe.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/psg-2-0-mamelodi-sundowns-intercontinental-cup-final-torres-ndjantou-retain-title-hakimi.html",
    "v": "NEUTRAL",
    "st": "URL is unknown to Google",
    "crawl": "",
-   "at": "2026-12-23"
+   "at": "2026-12-24"
   },
   {
    "u": "/articles/fifa-confirms-morocco-2030-world-cup-automatic-qualification-africa-nine-direct-slots-two-playoffs.html",
@@ -3928,1568 +5475,21 @@
    "st": "URL is unknown to Google",
    "crawl": "",
    "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/al-ahli-3-1-al-ettifaq-ivan-toney-20th-goal-galeno-goncalves-var-saudi-pro-league.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/fda-approves-galleri-first-multi-cancer-blood-test-100-cancers-799-dollars.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/lamine-yamal-250-million-euros-transfermarkt-record-haaland-mbappe-bellingham-zabiri.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/morocco-sheep-shortage-eid-al-adha-3-million-gap-imports-1-million-ceiling.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/tesla-assisted-driving-eu-approval-hands-free-99-euros-full-self-driving-renamed.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/javier-tebas-infantino-clearly-backed-morocco-2030-world-cup-final-spain-very-difficult.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/morocco-fuel-prices-afriquia-diesel-15-20-dirhams-69-centimes-gap-gas-stations-closure-warning.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/sainsburys-cyberattack-food-to-order-customer-data-names-emails-addresses-phone-numbers.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/trent-alexander-arnold-real-madrid-january-exit-liverpool-comeback-mourinho-valverde-dumfries.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/avengers-doomsday-first-reactions-robert-downey-jr-doctor-doom-russo-brothers-premiere.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/putin-g20-video-address-ukraine-peace-european-leaders-trump-two-to-tango.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/mtg-commander-brackets-griselbrand-sylvan-primordial-unbanned-game-changers.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/fouzi-lekjaa-morocco-tax-revenues-35-7-billion-dirhams-november-deficit-3-percent-gdp-2026.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/rima-hassan-european-parliament-sanction-israeli-flag-october-7-exhibition-metsola.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/jfk-airport-el-al-boeing-787-delta-connection-crj900-collide-tarmac-three-injured-new-york.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-15",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/yasmine-aboudrar-casablanca-finance-city-hicham-zouanat-ofppt-omar-lahlou-credit-agricole-morocco-appointments.html",
-   "v": "NEUTRAL",
-   "st": "Crawled - currently not indexed",
-   "crawl": "2026-12-16",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/saudi-arabia-intercepts-houthi-ballistic-missile-riyadh-civil-defence-alert-eastern-province.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-15",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/cooper-flagg-35-points-11-assists-breaks-lebron-james-teenage-record-mavericks-119-104-bucks.html",
-   "v": "NEUTRAL",
-   "st": "Crawled - currently not indexed",
-   "crawl": "2026-12-15",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/jacksonville-jaguars-27-9-pittsburgh-steelers-travis-hunter-interception-tuten-dobbins-monday-night-football.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-15",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/benfica-3-2-braga-palhinha-stoppage-time-winner-schjelderup-echeverri-liga-portugal-37-points.html",
-   "v": "NEUTRAL",
-   "st": "Crawled - currently not indexed",
-   "crawl": "2026-12-15",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/pyramids-2-0-national-bank-egypt-zico-magdi-11th-win-33-points-egyptian-premier-league.html",
-   "v": "NEUTRAL",
-   "st": "Crawled - currently not indexed",
-   "crawl": "2026-12-15",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/al-ahly-4-1-petrol-asyut-bencharki-ali-mahmoud-emam-ashour-hany-egyptian-premier-league-second.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-15",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/espanyol-1-1-celta-vigo-moriba-equaliser-puado-missed-penalty-la-liga.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/openai-skydive-launch-chatgpt-voice-control-mac-17x-faster-pro-business-premium.html",
-   "v": "NEUTRAL",
-   "st": "Crawled - currently not indexed",
-   "crawl": "2026-12-14",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/hull-city-2-0-tottenham-kinsky-own-goal-mcburnie-penalty-premier-league-sixth-marmoush.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-15",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/zineb-bentahila-morocco-first-ambassador-israel-king-mohammed-vi-17-ambassadors.html",
-   "v": "NEUTRAL",
-   "st": "Crawled - currently not indexed",
-   "crawl": "2026-12-15",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/atalanta-3-0-genoa-elmas-krstovic-scamacca-serie-a-ninth-bologna-22-points.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/google-gemini-agent-launch-free-gmail-calendar-calls-shopping-gemini-live.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/cnews-arcom-record-fines-650000-euros-gaza-ukraine-saint-denis-on-air-statement.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/supreme-court-ten-commandments-public-schools-texas-louisiana-laws-stand.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/ayyoub-bouaddi-golden-boy-2027-cubarsi-maresca-manchester-city-captain-morocco.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/fred-vasseur-resigns-ferrari-team-principal-benedetto-vigna-interim-hamilton-leclerc-f1.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/rangers-3-1-hibernian-kim-min-su-gassama-naderi-scottish-league-cup-final-mcinnes.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/uk-accuses-russia-fsb-centre-16-cyberattack-energy-sector-sanctions-burnham.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/netherlands-fine-350-euros-racist-abuse-kluivert-timber-summerville-morocco-bounou-world-cup.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/ivanka-trump-declines-un-ambassador-role-melania-mike-waltz.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/india-coal-mine-explosion-chinakuri-57-workers-trapped-one-dead-asansol-west-bengal.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/trump-khalid-bin-salman-miami-abraham-accords-houthi-attacks-saudi-arabia-g20.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/iran-irgc-attack-kuwait-ali-al-salem-us-drone-centre-hengam-trump-offensive.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/hoffenheim-3-1-bayern-munich-hlozek-double-unbeaten-run-ends-bundesliga.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/pelicans-122-110-kings-michael-porter-jr-28-points-debut-zion-williamson-nba.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/cruz-azul-beat-chivas-penalties-5-4-back-to-back-liga-mx-title-alvarado-miss-ebere.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/buffalo-bills-40-37-green-bay-packers-josh-allen-comeback-jim-kelly-record-nfl.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/whatsapp-instagram-facebook-down-meta-outage-downdetector-32900-instagram-reports.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/pasqual-maragall-dies-85-barcelona-olympic-mayor-1992-games-catalonia-alzheimer.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/china-earthquake-gansu-39-dead-88-injured-41-trapped-huining-magnitude-5-8.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/lyon-1-2-marseille-gouiri-double-ligue-1-psg-second-place.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/von-der-leyen-eisenkot-eu-israel-reset-relations-sanctions-kallas.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/crystal-palace-2-1-manchester-united-mateta-double-relegation-premier-league.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/porto-3-2-estrela-amadora-samu-winner-froholdt-double-six-points-clear-liga-portugal.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/napoli-1-1-ac-milan-pulisic-volley-mctominay-equaliser-de-bruyne-serie-a.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/microsoft-azure-outage-storage-host-agent-37-regions-indigo-disruption.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-14",
-   "at": "2026-12-21"
-  },
-  {
-   "u": "/articles/real-madrid-5-0-osasuna-mbappe-459-goals-breaks-messi-record-guler-vinicius-laliga.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-14",
-   "at": "2026-12-21"
-  },
-  {
-   "u": "/articles/iran-five-tankers-naval-mines-strait-of-hormuz-us-centcom-disputes.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-14",
-   "at": "2026-12-21"
-  },
-  {
-   "u": "/articles/fenerbahce-3-1-trabzonspor-greenwood-skriniar-muriqi-comeback-super-lig.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-14",
-   "at": "2026-12-21"
-  },
-  {
-   "u": "/articles/arsenal-4-1-bournemouth-odegaard-double-50th-goal-six-points-clear-premier-league.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-14",
-   "at": "2026-12-21"
-  },
-  {
-   "u": "/articles/atletico-madrid-2-2-valencia-grimaldo-free-kick-sadiq-danjuma-laliga.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/lee-majors-dies-87-six-million-dollar-man-fall-guy-steve-austin-colt-seavers.html",
-   "v": "NEUTRAL",
-   "st": "Crawled - currently not indexed",
-   "crawl": "2026-12-21",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/bilal-el-khannouss-goal-assist-stuttgart-2-1-union-berlin-man-of-the-match-bundesliga.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-14",
-   "at": "2026-12-21"
-  },
-  {
-   "u": "/articles/eisenkot-october-7-state-commission-inquiry-cabinet-approve-monday-israel.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-14",
-   "at": "2026-12-21"
-  },
-  {
-   "u": "/articles/egypt-weather-thunderstorms-heavy-rain-alexandria-cairo-mediterranean-waves.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-14",
-   "at": "2026-12-21"
-  },
-  {
-   "u": "/articles/virat-kohli-136-breaks-tendulkar-list-a-centuries-record-india-sri-lanka-odi.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-14",
-   "at": "2026-12-21"
-  },
-  {
-   "u": "/articles/putin-joins-g20-summit-zoom-trump-zelensky-not-invited-florida.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/kingdom-holding-17-percent-riyad-bank-pif-14-28-billion-alwaleed.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/egypt-imf-final-2-3-billion-last-reviews-four-year-loan-programme-ends.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/fouzi-lekjaa-re-elected-frmf-president-fourth-term-2030-world-cup.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/florida-flood-watch-el-nino-storms-tornado-threat-orlando-tampa.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/diego-lopes-knocks-out-charles-oliveira-58-seconds-ufc-335-bmf-title.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/uk-atomic-energy-authority-cyber-attack-contained-culham-fusion-microsoft.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/jeremiah-smith-wins-2026-heisman-trophy-ohio-state-wide-receiver.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/belgium-government-collapses-bart-de-wever-resigns-king-philippe-budget-deadlock.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/new-england-revolution-2-0-charlotte-fc-mls-cup-final-harrison-yusuf-miller.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/shana-mendes-miss-france-2027-crowned-futuroscope-nord-pas-de-calais.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/como-2-1-bologna-comeback-ramon-valle-fabregas-serie-a.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/real-betis-1-1-racing-santander-zabiri-13th-goal-isco-100th-appearance-laliga.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/codm-meknes-3-2-raja-casablanca-botola-top-bahrou-razko-el-janati.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-13",
-   "at": "2026-12-20"
-  },
-  {
-   "u": "/articles/manchester-city-3-3-chelsea-haaland-colwill-own-goal-premier-league.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-13",
-   "at": "2026-12-20"
-  },
-  {
-   "u": "/articles/psg-2-0-paris-fc-paris-derby-vitinha-ndjantou-hakimi-ligue-1.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-13",
-   "at": "2026-12-20"
-  },
-  {
-   "u": "/articles/malaga-vs-barcelona-lineups-yamal-pedri-out-raphinha-la-rosaleda-laliga.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-13",
-   "at": "2026-12-20"
-  },
-  {
-   "u": "/articles/al-nassr-vs-al-shabab-lineups-ronaldo-988-goals-riyadh-derby-saudi-pro-league.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/liverpool-vs-leeds-united-lineups-van-dijk-out-calvert-lewin-anfield-premier-league.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/gta-6-wins-game-of-the-year-game-awards-2026-eight-trophies-rockstar.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-13",
-   "at": "2026-12-20"
-  },
-  {
-   "u": "/articles/morocco-new-license-plates-narsa-december-31-deadline-ma-unified.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-13",
-   "at": "2026-12-20"
-  },
-  {
-   "u": "/articles/punch-monkey-dies-16-months-ichikawa-zoo-stuffed-orangutan-parasite.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-13",
-   "at": "2026-12-20"
-  },
-  {
-   "u": "/articles/france-pensions-lecornu-tax-allowance-1000-euros-national-rally-budget-2027.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-13",
-   "at": "2026-12-20"
-  },
-  {
-   "u": "/articles/boston-celtics-beat-san-antonio-spurs-94-84-nba-cup-final-tatum-mvp-wembanyama.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-13",
-   "at": "2026-12-20"
-  },
-  {
-   "u": "/articles/ethel-caterham-worlds-oldest-person-dies-117-naomi-whitehead.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-13",
-   "at": "2026-12-20"
-  },
-  {
-   "u": "/articles/russia-zaporizhzhia-bus-strikes-25-killed-kyiv-car-bomb-general-holiday-ceasefire.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/lana-nusseibeh-un-secretary-general-britain-blocks-uae-sudan-guterres.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/morocco-teachers-500-dirham-allowance-preschool-remote-areas-january-2027.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/trump-cuba-leaders-exile-turkey-military-action-diaz-canel-raul-castro.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/serbia-explosives-factory-explosion-belgrade-baric-300-injured-prva-iskra.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/houthis-warn-evacuate-jeddah-port-riyadh-towers-saudi-intercepts-missiles.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/anthony-joshua-beats-tyson-fury-majority-decision-cardiff-wba-title.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/dr-congo-ebola-13037-cases-6495-deaths-who-truce-bundibugyo.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/martin-bakole-knocks-out-deontay-wilder-round-three-cardiff-fury-joshua.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/morocco-investment-24-5-billion-dirhams-6000-jobs-mansouri-rabat.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/morocco-womens-world-cup-2027-draw-england-colombia-denmark-group-b.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-12",
-   "at": "2026-12-19"
-  },
-  {
-   "u": "/articles/al-ittihad-1-1-al-ahli-jeddah-derby-toney-bergwijn-penalties-saudi-pro-league.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-12",
-   "at": "2026-12-19"
-  },
-  {
-   "u": "/articles/milwaukee-islamic-dawah-center-shooting-multiple-victims-friday-prayer.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-12",
-   "at": "2026-12-19"
-  },
-  {
-   "u": "/articles/openai-gpt-6-3-astra-launch-persistent-mode-video-audio-chatgpt.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/hugo-lloris-retires-39-france-tottenham-lafc-world-cup-winner.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-12",
-   "at": "2026-12-19"
-  },
-  {
-   "u": "/articles/netflix-wins-world-cup-2030-2034-us-rights-4-billion-fox-paywall.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-12",
-   "at": "2026-12-19"
-  },
-  {
-   "u": "/articles/passport-leak-harry-meghan-sam-altman-bill-gates-six-countries-immigration-hack.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-12",
-   "at": "2026-12-19"
-  },
-  {
-   "u": "/articles/infantino-fifa-sacked-world-cup-official-trump-orders-415000-settlement-congress.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/egypt-visa-fee-33-dollars-january-2027-qr-code-airports-paper-sticker.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-12",
-   "at": "2026-12-19"
-  },
-  {
-   "u": "/articles/2030-world-cup-final-spain-morocco-de-la-fuente-blatter-bernabeu-hassan-ii-stadium.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-12",
-   "at": "2026-12-19"
-  },
-  {
-   "u": "/articles/morocco-futsal-fifa-ranking-fifth-world-best-ever-1517-points.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-12",
-   "at": "2026-12-19"
-  },
-  {
-   "u": "/articles/celine-dion-bst-hyde-park-2027-three-nights-tickets-on-sale.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/mohammed-bin-salman-cancels-g20-florida-summit-houthi-attacks-riyadh.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/abde-ezzalzouli-psg-60-million-release-clause-real-betis-barcelona.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/ac-milan-3-0-sunderland-camarda-first-goal-europa-league.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/keanu-reeves-cyberpunk-night-city-stories-netflix-2027-johnny-silverhand.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/lady-gaga-the-witcher-4-aurelia-game-awards-2026-release-2028.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/walid-regragui-rennes-head-coach-agreement-ligue-1.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-10",
-   "at": "2026-12-18"
-  },
-  {
-   "u": "/articles/don-mclean-dies-81-american-pie-singer-songwriter.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-11",
-   "at": "2026-12-18"
-  },
-  {
-   "u": "/articles/eisenkot-sworn-in-israel-prime-minister-knesset-58-50-netanyahu-ousted.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-15",
-   "at": "2026-12-18"
-  },
-  {
-   "u": "/articles/al-ahly-2-1-ghazl-el-mahalla-zizo-winner-egyptian-premier-league.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-11",
-   "at": "2026-12-18"
-  },
-  {
-   "u": "/articles/ufc-fight-fixing-indictment-krause-minner-molina-dulgarian.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-11",
-   "at": "2026-12-18"
-  },
-  {
-   "u": "/articles/dollar-price-egypt-today-december-10-2026-banque-misr-54-29.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-11",
-   "at": "2026-12-18"
-  },
-  {
-   "u": "/articles/eamonn-holmes-dies-aged-67-this-morning-gmtv-presenter.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-15",
-   "at": "2026-12-18"
-  },
-  {
-   "u": "/articles/morocco-ride-hailing-apps-regulation-taxi-casablanca-indrive.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-15",
-   "at": "2026-12-18"
-  },
-  {
-   "u": "/articles/morocco-water-highway-40-billion-dirhams-al-massira-dam-278km.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-11",
-   "at": "2026-12-18"
-  },
-  {
-   "u": "/articles/dow-drops-1000-points-stock-market-down-december-10-2026-cpi-fed.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-11",
-   "at": "2026-12-18"
-  },
-  {
-   "u": "/articles/luigi-mangione-state-murder-trial-double-jeopardy-rejected-february-2027.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-11",
-   "at": "2026-12-18"
-  },
-  {
-   "u": "/articles/morocco-cloud-seeding-9-5-million-dirhams-al-ghaith-dams.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/rivian-point-to-point-hands-free-driving-claude-ai-d2-uber-robotaxi.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/egypt-electricity-prices-no-increase-madbouly-remote-work-fuel-hike.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/putin-annual-press-conference-2026-donetsk-nuclear-nato.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-10",
-   "at": "2026-12-17"
-  },
-  {
-   "u": "/articles/kash-patel-secret-moscow-visit-fbi-director-first-since-2013.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/uk-bans-eritrean-visit-visas-first-blanket-ban-mahmood.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-10",
-   "at": "2026-12-17"
-  },
-  {
-   "u": "/articles/spain-andalusia-rail-link-morocco-gibraltar-tunnel-study.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-10",
-   "at": "2026-12-17"
-  },
-  {
-   "u": "/articles/chatgpt-down-outage-december-10-2026-openai-fix.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-10",
-   "at": "2026-12-17"
-  },
-  {
-   "u": "/articles/morocco-teaching-concours-2026-oral-lists-wolouj-december-14-23.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-10",
-   "at": "2026-12-17"
-  },
-  {
-   "u": "/articles/egypt-schools-closed-4-governorates-heavy-rain-december-10-2026.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-10",
-   "at": "2026-12-17"
-  },
-  {
-   "u": "/articles/nvidia-jensen-huang-salary-1-dollar-forfeits-189-million.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-10",
-   "at": "2026-12-17"
-  },
-  {
-   "u": "/articles/hamza-igamane-lille-return-delayed-january-2027.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-10",
-   "at": "2026-12-17"
-  },
-  {
-   "u": "/articles/psv-1-1-atletico-madrid-pepi-85th-minute-equaliser.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-10",
-   "at": "2026-12-17"
-  },
-  {
-   "u": "/articles/arsenal-2-4-real-madrid-mbappe-breaks-messi-record.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-10",
-   "at": "2026-12-17"
-  },
-  {
-   "u": "/articles/liverpool-1-2-porto-sainz-89th-minute-first-win-england.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/federal-reserve-raises-rates-gulf-central-banks-follow.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/two-oil-tankers-explode-fire-east-strait-of-hormuz-iran.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/gamestop-sells-all-bitcoin-3858-btc-328-million.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/emi-martinez-birmingham-cemetery-horrible-chelsea-aston-villa.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/christian-eriksen-retires-34-denmark-record-caps.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/amadeus-outage-jal-ana-flights-cancelled-japan.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/afd-ulrich-siegmund-saxony-anhalt-premier.html",
-   "v": "NEUTRAL",
-   "st": "Crawled - currently not indexed",
-   "crawl": "2026-12-09",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/us-senate-clears-trump-saudi-nuclear-deal-50-49.html",
-   "v": "NEUTRAL",
-   "st": "Crawled - currently not indexed",
-   "crawl": "2026-12-09",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/amy-klobuchar-farewell-senate-speech-minnesota-governor.html",
-   "v": "NEUTRAL",
-   "st": "Crawled - currently not indexed",
-   "crawl": "2026-12-09",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/projectile-hits-kingdom-tower-riyadh-houthi-warning.html",
-   "v": "NEUTRAL",
-   "st": "Crawled - currently not indexed",
-   "crawl": "2026-12-08",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/slavia-prague-stun-bayern-5-3-barcelona-beat-man-city-2-1.html",
-   "v": "NEUTRAL",
-   "st": "Crawled - currently not indexed",
-   "crawl": "2026-12-09",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/messi-lost-joy-football-father-death.html",
-   "v": "NEUTRAL",
-   "st": "Crawled - currently not indexed",
-   "crawl": "2026-12-09",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/us-navy-14-sailors-suicide-carrier-strike-groups-iran-war.html",
-   "v": "NEUTRAL",
-   "st": "Crawled - currently not indexed",
-   "crawl": "2026-12-09",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/houthi-ballistic-missile-intercepted-over-riyadh.html",
-   "v": "NEUTRAL",
-   "st": "Crawled - currently not indexed",
-   "crawl": "2026-12-09",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/frehiwot-gesese-dies-20-ethiopia-steeplechase-star.html",
-   "v": "NEUTRAL",
-   "st": "Crawled - currently not indexed",
-   "crawl": "2026-12-09",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/qatari-lng-tanker-ablaze-strait-of-hormuz.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/us-state-department-shifts-payment-system-hacked-shut-down.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-08",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/nasa-roman-telescope-first-images.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-08",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/egypt-warns-sudan-eastern-border-escalation.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/bezos-consortium-liverpool-38-percent-stake-approved.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/trump-warns-shutdown-troop-withdrawals-ukraine-aid.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-07",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/liang-jie-cai-subway-killing-new-york.html",
-   "v": "NEUTRAL",
-   "st": "Crawled - currently not indexed",
-   "crawl": "2026-12-07",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/tesla-spacex-merger-talks-called-off.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-08",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/mh370-search-resumes-malaysia-12-years.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/winter-storm-qasim-egypt-morocco-orange-alert.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/sam-altman-eve-of-the-singularity-openai.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/ef3-tornado-siloam-springs-arkansas-36-injured-state-of-emergency.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/lg-energy-solution-halts-global-production-cyberattack.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/f-16-friendly-fire-strait-of-hormuz-centcom-confirms.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/china-space-weapon-intercepted-missile-test-paparo.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-07",
-   "at": "2026-12-21"
-  },
-  {
-   "u": "/articles/taiwan-stocks-tumble-nvidia-chip-shipment-review.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-07",
-   "at": "2026-12-21"
-  },
-  {
-   "u": "/articles/houthi-drone-strikes-al-faisaliah-tower-riyadh.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-07",
-   "at": "2026-12-21"
-  },
-  {
-   "u": "/articles/atletico-madrid-5-6-real-betis-ezzalzouli-99th-minute-winner.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-07",
-   "at": "2026-12-21"
-  },
-  {
-   "u": "/articles/tottenham-1-1-arsenal-kudus-gabriel-north-london-derby.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-06",
-   "at": "2026-12-21"
-  },
-  {
-   "u": "/articles/eisenkot-forms-new-government-ousting-netanyahu.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-08",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/chuck-schumer-wont-seek-reelection-2028-retire.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-06",
-   "at": "2026-12-21"
-  },
-  {
-   "u": "/articles/athletic-bilbao-1-1-real-madrid-tchouameni-red-card.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-06",
-   "at": "2026-12-21"
-  },
-  {
-   "u": "/articles/manchester-city-guilty-verdict-full-ruling-published.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/verstappen-wins-abu-dhabi-gp-2026-season-finale.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-06",
-   "at": "2026-12-21"
-  },
-  {
-   "u": "/articles/israel-kills-hamas-military-chief-nafez-sabih-gaza-strike.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/bondi-beach-one-year-anniversary-memorial-arrest.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/ryan-cornelius-freed-18-years-dubai-prison.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/openai-anthropic-ai-found-crypto-flaws-post-quantum-2027.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/coalition-decisive-military-response-houthis-sanaa.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/morocco-11-flights-repatriate-2800-senegalese-dakhla.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/brentford-hold-man-city-1-1-thiago-late-equaliser.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/raphinha-100th-goal-barcelona-beat-celta-vigo-4-1.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/kopylov-beats-adesanya-ufc-saudi-arabia-riyadh.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/bitcoin-crashes-below-42000-lowest-since-january-2024.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/ai-safety-london-march-openai-anthropic-safeguards.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-07",
-   "at": "2026-12-20"
-  },
-  {
-   "u": "/articles/mohamed-mounir-health-icu-egypt.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-05",
-   "at": "2026-12-20"
-  },
-  {
-   "u": "/articles/warren-buffett-dies-96-oracle-of-omaha-berkshire-hathaway.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-05",
-   "at": "2026-12-20"
-  },
-  {
-   "u": "/articles/zaporizhzhia-christmas-tree-drone-strike-five-injured.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-05",
-   "at": "2026-12-20"
-  },
-  {
-   "u": "/articles/drake-fortnite-out-of-time-concert-december-5-2026.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-05",
-   "at": "2026-12-20"
-  },
-  {
-   "u": "/articles/yassir-zabiri-la-liga-player-of-the-month-november-2026.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-05",
-   "at": "2026-12-20"
-  },
-  {
-   "u": "/articles/isack-hadjar-maiden-f1-pole-abu-dhabi-gp-2026.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-05",
-   "at": "2026-12-20"
-  },
-  {
-   "u": "/articles/chelsea-beat-liverpool-3-0-caicedo-emegha-estevao.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/man-utd-coventry-delayed-fans-block-team-bus-carrington.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-05",
-   "at": "2026-12-20"
-  },
-  {
-   "u": "/articles/indian-tanker-desh-viraat-attacked-fujairah-uae.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-05",
-   "at": "2026-12-20"
-  },
-  {
-   "u": "/articles/fury-vs-joshua-finally-cardiff-december-11-2026.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/perijove-covid-variant-pj21-spreading-us-47-states.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/houthi-missile-drone-intercepted-riyadh-farasan-port.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/trump-names-mike-waltz-white-house-press-secretary.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/judd-trump-beats-ronnie-osullivan-uk-championship-2026.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/nidal-hasan-fort-hood-execution-firing-squad.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/cooper-flagg-2000-points-lebron-james-nba-cup.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/sarov-nuclear-centre-blast-five-killed-russia.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/ronaldo-988-al-nassr-beat-al-qadsiah-1-0-1000-goal-chase.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/reko-diq-mine-attack-hostages-balochistan-pakistan.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/john-bolton-sentenced-six-months-classified-documents.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/morocco-pension-reform-widows-minimum-1700-dirhams-2027.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/china-fujian-tunnel-fire-26-killed-jikeng.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/f-16-down-strait-of-hormuz-pilot-rescued-drone-boat.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/china-space-interceptor-test-shiyan-33.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/china-ai-hack-us-agencies-artex-cia-fbi.html",
-   "v": "NEUTRAL",
-   "st": "URL is unknown to Google",
-   "crawl": "",
-   "at": "2026-12-23"
-  },
-  {
-   "u": "/articles/bitcoin-below-50000-ai-encryption-fears.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-04",
-   "at": "2026-12-20"
-  },
-  {
-   "u": "/articles/galatasaray-vs-rizespor-super-lig-lead-on-the-line.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-04",
-   "at": "2026-12-20"
-  },
-  {
-   "u": "/articles/senegal-caf-awards-protest-morocco-sweep.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-04",
-   "at": "2026-12-20"
-  },
-  {
-   "u": "/articles/three-tankers-hit-mines-strait-of-hormuz.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-04",
-   "at": "2026-12-20"
-  },
-  {
-   "u": "/articles/al-nassr-vs-al-qadsiah-ronaldo-saudi-pro-league.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-04",
-   "at": "2026-12-20"
-  },
-  {
-   "u": "/articles/al-khaleej-2-2-al-ittihad-ennesyri-brace-saudi-pro-league.html",
-   "v": "PASS",
-   "st": "Submitted and indexed",
-   "crawl": "2026-12-04",
-   "at": "2026-12-20"
   }
  ],
  "stations": {
   "failed": [
    {
     "n": "Radio Mars",
-    "fails": 3,
+    "fails": 4,
     "reports": 0,
-    "plays": 99
+    "plays": 102
    },
    {
     "n": "ACHKID FM",
     "fails": 2,
     "reports": 0,
-    "plays": 4
+    "plays": 2
    },
    {
     "n": "Adwaafm",
@@ -5531,13 +5531,13 @@
     "n": "Radio Atbir",
     "fails": 1,
     "reports": 0,
-    "plays": 37
+    "plays": 35
    },
    {
     "n": "Radio plus",
     "fails": 1,
     "reports": 0,
-    "plays": 20
+    "plays": 19
    },
    {
     "n": "Rap Lbeldi Maroc - Hip Hop Music from Morocco FR AR",
@@ -5549,37 +5549,37 @@
     "n": "radio yan plus",
     "fails": 1,
     "reports": 0,
-    "plays": 26
+    "plays": 24
    }
   ],
   "played": [
    {
     "n": "Radio Mars",
-    "c": 99
+    "c": 102
    },
    {
     "n": "Radio Atbir",
-    "c": 37
+    "c": 35
    },
    {
     "n": "radio yan plus",
-    "c": 26
+    "c": 24
    },
    {
     "n": "Radio plus",
-    "c": 20
+    "c": 19
    },
    {
     "n": "MFM RADIO",
     "c": 17
    },
    {
-    "n": "Radio R",
-    "c": 12
+    "n": "Radio Azawan",
+    "c": 14
    },
    {
-    "n": "Radio Azawan",
-    "c": 11
+    "n": "Radio R",
+    "c": 12
    },
    {
     "n": "Radio Azrou Live",
@@ -5591,7 +5591,7 @@
    },
    {
     "n": "Radio Plus Agadir FM 92.4",
-    "c": 8
+    "c": 7
    },
    {
     "n": "DiscoParty.pl - Disco Impreza",
@@ -5610,10 +5610,6 @@
     "c": 5
    },
    {
-    "n": "ACHKID FM",
-    "c": 4
-   },
-   {
     "n": "Bollywood Gaane Purane",
     "c": 4
    },
@@ -5628,6 +5624,10 @@
    {
     "n": "The Breeze 93.4",
     "c": 4
+   },
+   {
+    "n": "Chada FM",
+    "c": 3
    },
    {
     "n": "M-1 Radio",
