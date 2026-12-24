@@ -542,6 +542,8 @@ async function generatePages() {
   const before = OLD;
   const stRes = await writeStationPages(root);
   const ldUrls = await writeLandingPages(root, stRes.pool);
+  bakeCountryStationLinks(root, stRes.pool, pages);
+  bakeHomeAndArticleLinks(root, pages);
   const after = buildSitemap(root, pages, OLD, stRes.urls.concat(ldUrls, arUrls, arArtUrls));
   writeNewsSitemap(root);
   await writeTopWeek(root);
@@ -1513,6 +1515,82 @@ function preloadArticlesPage() {
   let h = fs.readFileSync(f, 'utf8');
   const nh = h.includes('<!--lcp:start-->') ? h.replace(/<!--lcp:start-->[\s\S]*?<!--lcp:end-->/, tags) : h.replace('</head>', tags + '\n</head>');
   if (nh !== h) { fs.writeFileSync(f, nh); console.log('articles.html: preload ' + urls.length + ' image(s)'); }
+}
+
+/* ===== روابط داخلية ثابتة في HTML (مرحلة الفهرسة 2، 2026-12-24) =====
+   شبكات المحطات والدول والمقالات تُبنى بالجافاسكربت، فلا يجد الزاحف في HTML
+   أي رابط لصفحة محطة أو دولة أو مقال — آلاف الصفحات «مكتشفة» بلا زحف.
+   الحل: خبز روابط حقيقية في HTML نفسه عند كل بناء. */
+
+/* صفحات الدول ← صفحات محطاتها: تُحقن بعد توليد صفحات المحطات حتى لا نشير
+   إلا لصفحات موجودة فعلاً في هذا البناء (لا تحويلات ولا 404). القالب يحمل
+   العلامة <!--station-links--> وتُستبدل هنا في النسختين EN وAR. */
+function bakeCountryStationLinks(root, pool, pages) {
+  if (!pool || !pool.size) { console.log('station links: لا محطات في هذا البناء، تُركت العلامة فارغة'); }
+  const byCc = new Map();
+  if (pool) for (const s of pool.values()) {
+    const cc = (s.countrycode || '').toUpperCase();
+    if (!byCc.has(cc)) byCc.set(cc, []);
+    byCc.get(cc).push(s);
+  }
+  byCc.forEach(l => l.sort((a, b) => (b.clickcount || 0) - (a.clickcount || 0)));
+  let done = 0, total = 0, maxN = 0;
+  for (const p of pages) {
+    const list = byCc.get(p.cc) || [];
+    const section = prefix => list.length
+      ? '<div class="sec" id="stLinksSec"><h2 data-en="' + esc(p.en) + ' radio stations on LiveRadio (' + list.length + ')" data-ar="محطات ' + esc(p.ar) + ' على LiveRadio (' + list.length + ')">' +
+        esc(p.en) + ' radio stations on LiveRadio (' + list.length + ')</h2><nav class="stlinks">' +
+        list.map(s => '<a href="' + prefix + 'stations/' + stationFile(s) + '">' + esc(s.name.trim()) + '</a>').join('') +
+        '</nav></div>'
+      : '';
+    for (const [file, prefix] of [
+      [path.join(root, 'countries', p.slug + '.html'), '../'],
+      [path.join(root, 'ar', 'countries', p.slug + '.html'), '../../']
+    ]) {
+      if (!fs.existsSync(file)) continue;
+      const h = fs.readFileSync(file, 'utf8');
+      if (!h.includes('<!--station-links-->')) continue;
+      fs.writeFileSync(file, h.replace('<!--station-links-->', () => section(prefix)));
+    }
+    if (list.length) { done++; total += list.length; if (list.length > maxN) maxN = list.length; }
+  }
+  console.log('station links: ' + total + ' رابط محطة في ' + done + ' دولة (الأكبر ' + maxN + ')');
+}
+
+/* الرئيسية ← كل صفحات الدول (تذييل) + أحدث 6 مقالات بطاقات ثابتة في #artList
+   (الجافاسكربت يعيد رسمها بلغة الزائر)؛ وarticles.html ← أحدث 100 مقال في
+   #list (يُستبدل عند الرسم). العلامات في الملفات نفسها كما في ticker/lcp. */
+function bakeHomeAndArticleLinks(root, pages) {
+  let arts = [];
+  try { arts = JSON.parse(fs.readFileSync(path.join(root, 'articles.json'), 'utf8')); } catch (e) {}
+  const latest = arts.slice().sort((x, y) => (y.date || '').localeCompare(x.date || ''));
+  const card = (a, i, withThumb) => {
+    const tag = esc((a.tag && (a.tag.en || a.tag)) || '');
+    const title = esc((a.title && (a.title.en || a.title)) || '');
+    const desc = esc(plain((a.desc && (a.desc.en || a.desc)) || '', 110));
+    const inner = '<div class="tag">' + tag + '</div><h3>' + title + '</h3><p>' + desc + '</p><div class="when">' + esc(a.date || '') + '</div>';
+    if (withThumb && a.thumb) {
+      return '<a class="art has-thumb" href="./articles/' + a.slug + '.html"><img class="thumb" width="720" height="401" ' +
+        (i === 0 ? 'fetchpriority="high"' : 'loading="lazy"') + ' alt="" src="' + esc(a.thumb) + '"><div class="inner">' + inner + '</div></a>';
+    }
+    return '<a class="art" href="./articles/' + a.slug + '.html">' + inner + '</a>';
+  };
+  const put = (file, name, html) => {
+    const fp = path.join(root, file);
+    if (!fs.existsSync(fp)) return;
+    const h = fs.readFileSync(fp, 'utf8');
+    const re = new RegExp('<!--' + name + ':start-->[\\s\\S]*?<!--' + name + ':end-->');
+    if (!re.test(h)) { console.log(file + ': علامة ' + name + ' غير موجودة'); return; }
+    const nh = h.replace(re, () => '<!--' + name + ':start-->' + html + '<!--' + name + ':end-->');
+    if (nh !== h) fs.writeFileSync(fp, nh);
+  };
+  const clinks = pages.slice().sort((a, b) => (b.n || 0) - (a.n || 0))
+    .map(p => '<a href="./countries/' + p.slug + '.html" data-en="' + esc(flagEmoji(p.cc) + ' ' + p.en) +
+      '" data-ar="' + esc(flagEmoji(p.cc) + ' ' + p.ar) + '">' + esc(flagEmoji(p.cc) + ' ' + p.en) + '</a>').join('');
+  put('index.html', 'clinks', clinks);
+  put('index.html', 'hart', latest.slice(0, 6).map((a, i) => card(a, i, true)).join(''));
+  put('articles.html', 'alist', latest.slice(0, 100).map((a, i) => card(a, i, false)).join(''));
+  console.log('home links: ' + pages.length + ' دولة + 6 مقالات؛ articles.html: ' + Math.min(100, latest.length) + ' مقالاً');
 }
 
 
