@@ -246,6 +246,11 @@ function injectArticles(root) {
     if (html.includes('<!--ld:start-->')) out = html.replace(/<!--ld:start-->[\s\S]*?<!--ld:end-->/, () => block);
     else if (html.includes('</head>')) out = html.replace('</head>', () => block + '\n</head>');
     else return;
+    /* إزالة Adsterra نهائياً (قرار 2026-12-24 قبل التقدم لـAdSense) */
+    out = out.replace(/[ \t]*<script src="\/adsterra\.js" defer><\/script>\n?/g, '');
+    /* كود AdSense في رأس كل مقال لمراجعة القبول */
+    if (!out.includes('adsbygoogle.js?client=ca-pub-9924679070395401') && out.includes('</head>'))
+      out = out.replace('</head>', () => '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9924679070395401" crossorigin="anonymous"></script>\n</head>');
     /* محرك الإعلانات (مطفأ حتى يُشغَّل ads.json) */
     out = out.replace('<script src="/assets/ads.js" defer></script>', '<script src="/ads.js" defer></script>');
     if (!out.includes('/ads.js"') && out.includes('</body>'))

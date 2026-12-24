@@ -865,6 +865,7 @@ var st=document.createElement('style');st.textContent='html.preAr body{visibilit
 setTimeout(function(){d.classList.remove('preAr');},1500);}
 }catch(e){}})();
 </script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9924679070395401" crossorigin="anonymous"></script>
 </head>
 <body>
 <div id="prog"></div>
@@ -904,7 +905,6 @@ setTimeout(function(){d.classList.remove('preAr');},1500);}
 
   <!-- ===== default home view ===== -->
   <div id="homeMain">
-    <div data-adx="leaderboard"></div>
     <section class="sec" id="localSec">
       <div class="sechead">
         <h2 id="localTitle">Stations near you</h2>
@@ -931,7 +931,6 @@ setTimeout(function(){d.classList.remove('preAr');},1500);}
       <button class="bigbtn" id="allCountries2" data-i="allCountriesBtn">Browse all countries &rarr;</button>
     </section>
     <div data-ad-spot="home-1"></div>
-    <div data-adx="rect"></div>
     <section class="sec" id="recentSec" style="display:none">
       <div class="sechead"><h2 data-i="recent">Recently played</h2></div>
       <div class="row" id="recent"></div>
@@ -1003,7 +1002,6 @@ setTimeout(function(){d.classList.remove('preAr');},1500);}
   </div>
 
   <div data-ad-spot="home-2"></div>
-  <div data-adx="native"></div>
   <section class="sec" id="articles">
     <div class="sechead">
       <h2 data-i="guides">Radio guides &amp; articles</h2>
@@ -3090,7 +3088,6 @@ function loadPage(url,push,sy){
     if(inType==='station'&&inUUID)initStationPage(inUUID);
     if(inType==='landing')initLandingPage(inMode,inKey);
     if(window.lrAds)window.lrAds.scan(pageEl);
-    if(window.lrAdx)window.lrAdx.scan(pageEl,inType);
     if(window.lrSoc)window.lrSoc.scan(pageEl,inType);
     tickerSync();
     if(!push)jumpTo(sy||0);
@@ -3783,7 +3780,6 @@ Promise.race([loadBlock(),new Promise(function(r){setTimeout(r,2500);})]).then(f
 </script>
 <script src="/consent.js" defer></script>
 <script src="/ads.js" defer></script>
-<script src="/adsterra.js" defer></script>
 <script src="/art.js" defer></script>
 <script src="/social.js" defer></script>
 <script src="/ticker.js" defer></script>
