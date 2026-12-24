@@ -58,7 +58,12 @@ async function search(t) {
 async function index(t, site) {
   let urls = [];
   try {
-    const x = fs.readFileSync('sitemap.xml', 'utf8');
+    /* sitemap.xml فهرس منذ 2026-12-24: نقرأ الخرائط الفرعية، ونرجع للملف الواحد إن غابت */
+    let x = '';
+    for (const f of ['sitemap-pages.xml', 'sitemap-countries.xml', 'sitemap-articles.xml', 'sitemap-articles-ar.xml', 'sitemap-stations.xml']) {
+      try { x += fs.readFileSync(f, 'utf8'); } catch (e) {}
+    }
+    if (!x) x = fs.readFileSync('sitemap.xml', 'utf8');
     const re = /<loc>([^<]+)<\/loc>[\s\S]*?<priority>([\d.]+)<\/priority>/g; let m;
     /* كل صفحات الخريطة، والأهم أولاً: إن ضاق الوقت يوماً، تُفحص المقالات وصفحات الدول ذات المقالات قبل غيرها */
     const all = []; while ((m = re.exec(x))) all.push({ u: m[1], p: Number(m[2]) });

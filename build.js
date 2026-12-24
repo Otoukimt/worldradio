@@ -491,8 +491,8 @@ async function generatePages() {
       .replace('</head>', '<script>window.__AR=1;</script></head>')
       .replace(/(["'])\.\.\//g, '$1../../');
     fs.writeFileSync(path.join(arDir, slug + '.html'), arHtml);
-    arUrls.push({ loc: 'https://worldliveradio.com/ar/countries/' + slug + '.html', mod: date, pr: '0.7' });
-    pages.push({ cc, slug, en, ar, n: (cc in playableCounts ? playableCounts[cc] : c.stationcount), hasArticle: !!(artEn || artAr), hasIntro: !!intro, date });
+    arUrls.push({ loc: 'https://worldliveradio.com/ar/countries/' + slug + '.html', mod: my.date || undefined, pr: '0.7' });
+    pages.push({ cc, slug, en, ar, n: (cc in playableCounts ? playableCounts[cc] : c.stationcount), hasArticle: !!(artEn || artAr), hasIntro: !!intro, date, mod: my.date || undefined });
     const legacy = oldSlugify(en);
     if (legacy && legacy !== slug) fs.writeFileSync(path.join(outDir, legacy + '.html'), redirectPage(slug, en));
   });
@@ -530,14 +530,28 @@ async function generatePages() {
   console.log('منها ' + pages.filter(p => p.hasArticle).length + ' صفحة تحمل مقالاً.');
 }
 
+/* خرائط فرعية حسب النوع (إصلاح فهرسة 2026-12-24): sitemap.xml صارت فهرساً يشير إليها */
+const SITEMAP_FILES = {
+  pages: 'sitemap-pages.xml',
+  countries: 'sitemap-countries.xml',
+  articles: 'sitemap-articles.xml',
+  'articles-ar': 'sitemap-articles-ar.xml',
+  stations: 'sitemap-stations.xml'
+};
 function readOldSitemap(root) {
   const map = {};
-  try {
-    const x = fs.readFileSync(path.join(root, 'sitemap.xml'), 'utf8');
-    const re = /<loc>([^<]+)<\/loc>\s*<lastmod>([^<]+)<\/lastmod>/g;
+  const parse = x => {
+    const re = /<url>\s*<loc>([^<]+)<\/loc>(?:\s*<lastmod>([^<]+)<\/lastmod>)?/g;
     let m;
-    while ((m = re.exec(x))) map[m[1]] = m[2];
-  } catch (e) {}
+    while ((m = re.exec(x))) map[m[1]] = m[2] || '';
+  };
+  let found = false;
+  for (const f of Object.values(SITEMAP_FILES)) {
+    try { parse(fs.readFileSync(path.join(root, f), 'utf8')); found = true; } catch (e) {}
+  }
+  if (!found) {
+    try { parse(fs.readFileSync(path.join(root, 'sitemap.xml'), 'utf8')); } catch (e) {}
+  }
   return map;
 }
 
@@ -567,37 +581,65 @@ function writeNewsSitemap(root) {
 
 function buildSitemap(root, pages, OLD, extra) {
   const SITE = 'https://worldliveradio.com';
-  const today = new Date().toISOString().split('T')[0];
   let arts = [];
   try { arts = JSON.parse(fs.readFileSync(path.join(root, 'articles.json'), 'utf8')); } catch (e) {}
 
   /* الرئيسية وصفحة المقالات تتغيّران حين يُنشر مقال أو مقال دولة */
   const dates = arts.map(a => a.date).concat(pages.filter(p => p.hasArticle).map(p => p.date))
     .filter(d => /^\d{4}-\d{2}-\d{2}$/.test(d || '')).sort();
-  const newest = dates.length ? dates[dates.length - 1] : today;
+  const newest = dates.length ? dates[dates.length - 1] : undefined;
 
-  const rows = [], out = {};
+  /* lastmod صادق فقط (إصلاح 2026-12-24): تاريخ نشر المقال أو تاريخ مقال الدولة من
+     البيانات، ولا شيء غيره — المحطات والأنواع والمدن والصفحات الثابتة بلا lastmod
+     بدل ختم «اليوم» في كل بناء، الذي كان يُفقد الإشارة معناها ويعيد إرسال آلاف
+     الروابط إلى IndexNow يومياً. */
+  const groups = { pages: [], countries: [], articles: [], 'articles-ar': [], stations: [] };
+  const out = {}, seen = new Set();
+  const kindOf = loc =>
+    loc.includes('/ar/articles/') ? 'articles-ar' :
+    loc.includes('/articles/') ? 'articles' :
+    (loc.includes('/countries/') || loc.includes('/ar/countries/')) ? 'countries' :
+    loc.includes('/stations/') ? 'stations' : 'pages';
   const add = (loc, mod, pr) => {
-    out[loc] = mod;
-    rows.push(`  <url>\n    <loc>${loc}</loc>\n    <lastmod>${mod}</lastmod>\n    <priority>${pr}</priority>\n  </url>`);
+    if (seen.has(loc)) return;
+    seen.add(loc);
+    const m = /^\d{4}-\d{2}-\d{2}$/.test(mod || '') ? mod : undefined;
+    out[loc] = m || '';
+    groups[kindOf(loc)].push({ loc, mod: m, pr });
   };
 
   add(SITE + '/', newest, '1.0');
   add(SITE + '/articles.html', newest, '0.9');
   ['about', 'privacy', 'contact', 'broadcasters', 'terms', 'editorial', 'top'].forEach(p => {
-    const u = `${SITE}/${p}.html`; add(u, OLD[u] || today, '0.3');
+    add(`${SITE}/${p}.html`, undefined, '0.3');
   });
-  pages.forEach(p => add(`${SITE}/countries/${p.slug}.html`, p.date, p.hasArticle ? '0.8' : '0.6'));
-  arts.forEach(a => {
-    const u = `${SITE}/articles/${a.slug}.html`; add(u, a.date || OLD[u] || today, '0.7');
-  });
-  (extra || []).forEach(e => add(e.loc, e.mod || OLD[e.loc] || today, e.pr));
+  pages.forEach(p => add(`${SITE}/countries/${p.slug}.html`, p.mod, p.hasArticle ? '0.8' : '0.6'));
+  arts.forEach(a => add(`${SITE}/articles/${a.slug}.html`, a.date, '0.7'));
+  (extra || []).forEach(e => add(e.loc, e.mod, e.pr));
 
+  const indexRows = [];
+  let total = 0;
+  for (const [kind, file] of Object.entries(SITEMAP_FILES)) {
+    const rows = groups[kind].map(e =>
+      '  <url>\n    <loc>' + e.loc + '</loc>\n' +
+      (e.mod ? '    <lastmod>' + e.mod + '</lastmod>\n' : '') +
+      '    <priority>' + e.pr + '</priority>\n  </url>');
+    fs.writeFileSync(path.join(root, file),
+      '<?xml version="1.0" encoding="UTF-8"?>\n' +
+      '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
+      rows.join('\n') + (rows.length ? '\n' : '') + '</urlset>\n');
+    total += rows.length;
+    const mods = groups[kind].map(e => e.mod).filter(Boolean).sort();
+    indexRows.push('  <sitemap>\n    <loc>' + SITE + '/' + file + '</loc>\n' +
+      (mods.length ? '    <lastmod>' + mods[mods.length - 1] + '</lastmod>\n' : '') +
+      '  </sitemap>');
+    console.log(file + ': ' + rows.length + ' رابطاً.');
+  }
   fs.writeFileSync(path.join(root, 'sitemap.xml'),
     '<?xml version="1.0" encoding="UTF-8"?>\n' +
-    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
-    rows.join('\n') + '\n</urlset>\n');
-  console.log('خريطة الموقع: ' + rows.length + ' رابطاً.');
+    '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
+    indexRows.join('\n') + '\n</sitemapindex>\n');
+  console.log('خريطة الموقع (فهرس): ' + total + ' رابطاً في ' + indexRows.length + ' خرائط فرعية.');
   return out;
 }
 
@@ -1050,7 +1092,7 @@ async function writeStationPages(root) {
       if (!countrySlugOk(cslug)) html = html.split('../countries/' + cslug + '.html').join('../stations.html');
       html = putTicker(html, tk.countries[cc] || tk.global);
       fs.writeFileSync(path.join(dir, file), html);
-      out.urls.push({ loc: 'https://worldliveradio.com/stations/' + file, mod: today, pr: '0.5' });
+      out.urls.push({ loc: 'https://worldliveradio.com/stations/' + file, pr: '0.5' });
     }
     /* صفحة فهرس المحطات stations.html: قائمة الـ500 كلها بروابط لصفحاتها */
     try {
@@ -1089,7 +1131,7 @@ async function writeStationPages(root) {
         .split('https://worldliveradio.com/x/stations.html').join('https://worldliveradio.com/stations.html');
       idx = putTicker(idx, tk.global);
       fs.writeFileSync(path.join(root, 'stations.html'), idx);
-      out.urls.push({ loc: 'https://worldliveradio.com/stations.html', mod: today, pr: '0.7' });
+      out.urls.push({ loc: 'https://worldliveradio.com/stations.html', pr: '0.7' });
       console.log('stations.html: فهرس كامل — ' + totalN + ' محطة');
     } catch (e) { console.log('stations.html: تعذّر — ' + e.message); }
     /* صفحات تحويل للروابط القديمة: محطة تغيّر اسم ملفها، أو سقطت تحت سقف
@@ -1266,7 +1308,7 @@ async function writeLandingPages(root, pool) {
         .replace(/\{\{crosslinks\}\}/g, () => cross);
       html = putTicker(html, tk.global);
       fs.writeFileSync(path.join(gdir, file), html);
-      urls.push({ loc: 'https://worldliveradio.com/genres/' + file, mod: today, pr: '0.6' });
+      urls.push({ loc: 'https://worldliveradio.com/genres/' + file, pr: '0.6' });
     }
     for (const f of fs.readdirSync(gdir)) if (f.endsWith('.html') && !gOk.some(g => g.tag + '.html' === f)) fs.unlinkSync(path.join(gdir, f));
     console.log('genres: ' + gOk.length + ' صفحة');
@@ -1305,7 +1347,7 @@ async function writeLandingPages(root, pool) {
         .replace(/\{\{crosslinks\}\}/g, () => cross);
       html = putTicker(html, tk.global);
       fs.writeFileSync(path.join(cdir, file), html);
-      urls.push({ loc: 'https://worldliveradio.com/cities/' + file, mod: today, pr: '0.6' });
+      urls.push({ loc: 'https://worldliveradio.com/cities/' + file, pr: '0.6' });
     }
     for (const f of fs.readdirSync(cdir)) if (f.endsWith('.html') && !cOk.some(c => stationFile({ name: c.en, stationuuid: 'city0000' }).replace(/-city0000\.html$/, '.html') === f)) fs.unlinkSync(path.join(cdir, f));
     console.log('cities: ' + cOk.length + ' صفحة');
@@ -1382,8 +1424,20 @@ function writeArabicArticles(root) {
         const en2 = en.replace(/(<link rel="canonical" href="[^"]*">)/, '$1' + trio);
         if (en2 !== en) { fs.writeFileSync(srcPath, en2); en = en2; }
       }
+      /* تطبيع ثلاثية hreflang في النسخة الإنجليزية نفسها إن كانت روابطها خاطئة،
+         حتى يكون التبادل مع النسخة العربية صحيحاً في الاتجاهين */
+      const fixTrio = h => h
+        .replace(/(<link rel="alternate" hreflang="en" href=")[^"]*(")/, '$1' + enUrl + '$2')
+        .replace(/(<link rel="alternate" hreflang="ar" href=")[^"]*(")/, '$1' + arUrl + '$2')
+        .replace(/(<link rel="alternate" hreflang="x-default" href=")[^"]*(")/, '$1' + enUrl + '$2');
+      const enFixed = fixTrio(en);
+      if (enFixed !== en) { fs.writeFileSync(srcPath, enFixed); en = enFixed; }
       const tAr = (a.title && a.title.ar) || '', dAr = (a.desc && a.desc.ar) || '';
-      const h = en
+      /* split(enUrl).join(arUrl) أدناه يحوّل canonical وog والبيانات المنظمة للرابط
+         العربي، لكنه يحوّل ثلاثية hreflang أيضاً فتصير كلها للعربي ويتجاهل جوجل
+         العنقود كله (خلل 2026-12-24) — fixTrio يعيدها: en→الإنجليزي، ar→العربي،
+         x-default→الإنجليزي، مطابقة لما في الصفحة الإنجليزية. */
+      const h = fixTrio(en
         .replace('<html lang="en" dir="ltr">', '<html lang="ar" dir="rtl">')
         .replace(/<title>[\s\S]*?<\/title>/, '<title>' + esc(tAr) + ' | LiveRadio</title>')
         .replace(/(<meta name="description" content=")[^"]*(")/, (m, p1, p2) => p1 + esc(dAr) + p2)
@@ -1392,7 +1446,7 @@ function writeArabicArticles(root) {
         .split(enUrl).join(arUrl)
         .replace('</head>', '<script>window.__AR=1;</script></head>')
         .replace("if(s==='ar'||s==='en')return s;", "if(s==='ar'||s==='en')return s;\n  if(window.__AR)return 'ar';")
-        .replace(/(["'])\.\.\//g, '$1../../');
+        .replace(/(["'])\.\.\//g, '$1../../'));
       fs.writeFileSync(path.join(dir, a.slug + '.html'), h);
       keep.add(a.slug + '.html');
       urls.push({ loc: arUrl, mod: a.date || undefined, pr: '0.6' });
