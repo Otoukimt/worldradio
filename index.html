@@ -865,6 +865,7 @@ var st=document.createElement('style');st.textContent='html.preAr body{visibilit
 setTimeout(function(){d.classList.remove('preAr');},1500);}
 }catch(e){}})();
 </script>
+<link rel="preconnect" href="https://pagead2.googlesyndication.com">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9924679070395401" crossorigin="anonymous"></script>
 </head>
 <body>
@@ -2071,11 +2072,11 @@ function drawFav(){
 function drawArticles(){
   var l=$('artList');if(!l)return;l.innerHTML='';
   posts.slice().sort(function(a,b){return (b.date||'').localeCompare(a.date||'');}).slice(0,6)
-   .forEach(function(p){
+   .forEach(function(p,pi){
     var a=document.createElement('a');a.className='art';a.href='./articles/'+p.slug+'.html';
     if(p.thumb){
       a.className='art has-thumb';
-      a.innerHTML='<img class="thumb" loading="lazy" alt="" src="'+p.thumb+'">'+
+      a.innerHTML='<img class="thumb" width="720" height="401" '+(pi===0?'fetchpriority="high"':'loading="lazy"')+' alt="" src="'+p.thumb+'">'+
         '<div class="inner"><div class="tag"></div><h3></h3><p></p><div class="when"></div></div>';
       a.querySelector('.thumb').onerror=function(){this.style.display='none';};
     }else{
@@ -2155,7 +2156,8 @@ function applyCfg(d){
   applyLang();drawFeatured();
 }
 
-fetch('./articles.json',{cache:'no-cache'}).then(function(r){return r.json();})
+fetch('./articles-lite.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json();})
+  .catch(function(){return fetch('./articles.json',{cache:'no-cache'}).then(function(r){return r.json();});})
   .then(function(d){posts=d||[];drawArticles();}).catch(function(){});
 
 /* القارة لكل رمز دولة: لعرض بلد الزائر وجيرانه في قارته */

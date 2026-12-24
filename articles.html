@@ -234,6 +234,7 @@ var st=document.createElement('style');st.textContent='html.preAr body{visibilit
 setTimeout(function(){d.classList.remove('preAr');},1500);}
 }catch(e){}})();
 </script>
+<link rel="preconnect" href="https://pagead2.googlesyndication.com">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9924679070395401" crossorigin="anonymous"></script>
 </head>
 <body>
@@ -640,7 +641,9 @@ topBtn.onclick=function(){window.scrollTo({top:0,behavior:'smooth'});};
 applyTheme();
 
 Promise.all([
-  fetch('./articles.json',{cache:'no-cache'}).then(function(r){return r.json();}).catch(function(){return [];}),
+  fetch('./articles-lite.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json();})
+    .catch(function(){return fetch('./articles.json',{cache:'no-cache'}).then(function(r){return r.json();});})
+    .catch(function(){return [];}),
   fetch('./site.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null;}).catch(function(){return null;}),
   fetch('./stats.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null;}).catch(function(){return null;})
 ]).then(function(res){

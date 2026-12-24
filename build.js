@@ -235,6 +235,22 @@ function articleLd(a) {
 function injectArticles(root) {
   let arts = [];
   try { arts = JSON.parse(fs.readFileSync(path.join(root, 'articles.json'), 'utf8')); } catch (e) { return 0; }
+  /* نسخة خفيفة للرئيسية وقائمة المقالات: بلا كلمات مفتاحية ووصف مقتطع،
+     توفّر ~160 ك.ب مضغوطة من أول تحميل (فحص PageSpeed 2026-12-24) */
+  try {
+    const lite = arts.map(a => {
+      if (!a || typeof a !== 'object') return a;
+      const d = Object.assign({}, a);
+      delete d.kw;
+      if (d.desc && typeof d.desc === 'object') {
+        const nd = {};
+        for (const k of Object.keys(d.desc)) nd[k] = typeof d.desc[k] === 'string' ? d.desc[k].slice(0, 180) : d.desc[k];
+        d.desc = nd;
+      }
+      return d;
+    });
+    fs.writeFileSync(path.join(root, 'articles-lite.json'), JSON.stringify(lite));
+  } catch (e) {}
   let n = 0;
   arts.forEach(a => {
     if (!a || !a.slug || !/^[a-z0-9-]+$/.test(a.slug)) return;
@@ -250,7 +266,10 @@ function injectArticles(root) {
     out = out.replace(/[ \t]*<script src="\/adsterra\.js" defer><\/script>\n?/g, '');
     /* كود AdSense في رأس كل مقال لمراجعة القبول */
     if (!out.includes('adsbygoogle.js?client=ca-pub-9924679070395401') && out.includes('</head>'))
-      out = out.replace('</head>', () => '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9924679070395401" crossorigin="anonymous"></script>\n</head>');
+      out = out.replace('</head>', () => '<link rel="preconnect" href="https://pagead2.googlesyndication.com">\n<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9924679070395401" crossorigin="anonymous"></script>\n</head>');
+    else if (!out.includes('preconnect" href="https://pagead2.googlesyndication.com"'))
+      out = out.replace('<script async src="https://pagead2.googlesyndication.com',
+        '<link rel="preconnect" href="https://pagead2.googlesyndication.com">\n<script async src="https://pagead2.googlesyndication.com');
     /* محرك الإعلانات (مطفأ حتى يُشغَّل ads.json) */
     out = out.replace('<script src="/assets/ads.js" defer></script>', '<script src="/ads.js" defer></script>');
     if (!out.includes('/ads.js"') && out.includes('</body>'))
@@ -267,13 +286,20 @@ function injectArticles(root) {
     /* أزرار المشاركة، زر محطات الدولة، الكلمات المفتاحية، والصورة كاملة */
     if (!out.includes('/art.js"') && out.includes('</body>'))
       out = out.replace('</body>', () => '<script src="/art.js" defer></script>\n</body>');
-    /* صورة الرأس: الهاتف يأخذ النسخة المصغّرة (720 بكسل) بدل 1400، فيوفّر أكثر من 100 ك.ب */
-    out = out.replace(/<img class="heroimg" src="([^"]*?)-hero\.(webp|jpg|png)"(?![^>]*srcset)([^>]*)>/, (m, base, ext, rest) => {
+    /* صورة الرأس (LCP): الهاتف يأخذ النسخة المصغّرة (720 بكسل) بدل 1376،
+       بلا lazy (يؤخر الـLCP) ومع أبعاد صريحة ضد إزاحة التخطيط.
+       الوسم يُطابَق بأي ترتيب للسمات — المقالات الحديثة تضع fetchpriority قبل src. */
+    out = out.replace(/<img class="heroimg"[^>]*>/, (m) => {
+      const sm = m.match(/src="([^"]*?)-hero\.(webp|jpg|png)"/);
+      if (!sm) return m;
+      const base = sm[1], ext = sm[2];
+      const alt = (m.match(/alt="[^"]*"/) || ['alt=""'])[0];
       const thumb = base + '-thumb.' + ext;
-      const local = path.join(root, thumb.replace(/^(\.\.\/|\/)+/, ''));
-      if (!fs.existsSync(local)) return m.replace('<img class="heroimg"', '<img class="heroimg" fetchpriority="high"');
-      return '<img class="heroimg" fetchpriority="high" src="' + base + '-hero.' + ext + '" srcset="' + thumb + ' 720w, ' + base + '-hero.' + ext +
-        ' 1400w" sizes="(max-width: 800px) 100vw, 760px"' + rest + '>';
+      const local = path.join(root, thumb.replace(/^(https?:\/\/[^/]+\/|\.\.\/|\/)+/, ''));
+      const srcset = fs.existsSync(local)
+        ? ' srcset="' + thumb + ' 720w, ' + base + '-hero.' + ext + ' 1376w" sizes="(max-width: 800px) 100vw, 760px"'
+        : '';
+      return '<img class="heroimg" fetchpriority="high" width="1376" height="768" src="' + base + '-hero.' + ext + '"' + srcset + ' ' + alt + '>';
     });
     if (!out.includes('/social.js"') && out.includes('</body>'))
       out = out.replace('</body>', () => '<script src="/social.js" defer></script>\n</body>');
