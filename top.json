@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T17:40:21.813Z",
+ "updated": "2026-12-25T17:49:12.989Z",
  "stations": [
   {
    "stationuuid": "961e3b9a-0601-11e8-ae97-52543be04c81",
@@ -15,8 +15,8 @@
    "homepage": "http://www.nporadio2.nl/",
    "url": "http://icecast.omroep.nl/radio2-sb-aac",
    "url_resolved": "http://icecast.omroep.nl/radio2-sb-aac",
-   "clickcount": 1223,
-   "clicktrend": 594
+   "clickcount": 1235,
+   "clicktrend": 596
   },
   {
    "stationuuid": "99a26a24-9b70-4c61-9e24-a705ac1ac6b7",
@@ -32,8 +32,8 @@
    "homepage": "https://zeno.fm/",
    "url": "https://stream.zeno.fm/ooaqxeogpfdvv",
    "url_resolved": "https://stream.zeno.fm/ooaqxeogpfdvv",
-   "clickcount": 3766,
-   "clicktrend": 525
+   "clickcount": 3796,
+   "clicktrend": 522
   },
   {
    "stationuuid": "7c3927d0-f5c2-4295-82d9-3db0f54fe219",
@@ -49,8 +49,8 @@
    "homepage": "https://zeno.fm/",
    "url": "https://stream.zeno.fm/hiut6cwfoneuv",
    "url_resolved": "https://stream.zeno.fm/hiut6cwfoneuv",
-   "clickcount": 1925,
-   "clicktrend": 343
+   "clickcount": 1943,
+   "clicktrend": 336
   },
   {
    "stationuuid": "d1a54d2e-623e-4970-ab11-35f7b56c5ec3",
@@ -66,8 +66,8 @@
    "homepage": "https://walmradio.com/classic",
    "url": "https://icecast.walmradio.com:8443/classic",
    "url_resolved": "https://icecast.walmradio.com:8443/classic",
-   "clickcount": 4596,
-   "clicktrend": 316
+   "clickcount": 4632,
+   "clicktrend": 269
   },
   {
    "stationuuid": "7dd71b85-139b-4362-81b1-4206133a517c",
@@ -83,8 +83,8 @@
    "homepage": "",
    "url": "https://azuracast.vibesounds.in:8010/radio.mp3",
    "url_resolved": "https://azuracast.vibesounds.in:8010/radio.mp3",
-   "clickcount": 1854,
-   "clicktrend": 228
+   "clickcount": 1864,
+   "clicktrend": 229
   },
   {
    "stationuuid": "6675d9a2-382f-46c3-a894-ada62e688ddc",
@@ -100,8 +100,8 @@
    "homepage": "https://walmradio.com/christmas",
    "url": "https://icecast.walmradio.com:8443/christmas",
    "url_resolved": "https://icecast.walmradio.com:8443/christmas",
-   "clickcount": 1444,
-   "clicktrend": 189
+   "clickcount": 1454,
+   "clicktrend": 182
   },
   {
    "stationuuid": "d28420a4-eccf-47a2-ace1-088c7e7cb7e0",
@@ -113,12 +113,12 @@
    "bitrate": 192,
    "codec": "MP3",
    "language": "english",
-   "votes": 286,
+   "votes": 287,
    "homepage": "http://101smoothjazz.com/",
    "url": "http://www.101smoothjazz.com/101-smoothjazz.m3u",
    "url_resolved": "http://jking.cdnstream1.com/b22139_128mp3",
-   "clickcount": 2574,
-   "clicktrend": 162
+   "clickcount": 2597,
+   "clicktrend": 146
   },
   {
    "stationuuid": "2b01f54c-3e79-4bda-b1f5-eb7563f81362",
@@ -134,8 +134,8 @@
    "homepage": "https://pulselinks.pro/pulse-1027fm-official-hub",
    "url": "https://a10.asurahosting.com:7100/radio.mp3",
    "url_resolved": "https://a10.asurahosting.com:7100/radio.mp3",
-   "clickcount": 911,
-   "clicktrend": 141
+   "clickcount": 923,
+   "clicktrend": 142
   },
   {
    "stationuuid": "4e84e0ca-3f2b-4376-9448-16124ca2c732",
@@ -151,8 +151,8 @@
    "homepage": "https://www.nporadio2.nl/",
    "url": "http://icecast.omroep.nl/radio2-bb-mp3",
    "url_resolved": "http://icecast.omroep.nl/radio2-bb-mp3",
-   "clickcount": 552,
-   "clicktrend": 140
+   "clickcount": 556,
+   "clicktrend": 142
   },
   {
    "stationuuid": "9eb3eafc-5e10-4a79-9d22-256d6d3fce39",
@@ -168,25 +168,8 @@
    "homepage": "https://stream-159.zeno.fm/rm4i9pdex3cuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJybTRpOXBkZXgzY3V2IiwiaG9zdCI6InN0cmVhbS0xNTkuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IlMzMHdNYU40UUZtNml2WnR3UFRhSmciLCJpYXQiOjE",
    "url": "https://stream-159.zeno.fm/rm4i9pdex3cuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJybTRpOXBkZXgzY3V2IiwiaG9zdCI6InN0cmVhbS0xNTkuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IlMzMHdNYU40UUZtNml2WnR3UFRhSmciLCJpYXQiOjE",
    "url_resolved": "https://stream-159.zeno.fm/rm4i9pdex3cuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJybTRpOXBkZXgzY3V2IiwiaG9zdCI6InN0cmVhbS0xNTkuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IlMzMHdNYU40UUZtNml2WnR3UFRhSmciLCJpYXQiOjE",
-   "clickcount": 795,
-   "clicktrend": 135
-  },
-  {
-   "stationuuid": "c0c02d01-f94e-11e8-a97a-52543be04c81",
-   "name": "SomaFM Christmas Lounge 256k",
-   "country": "The United States Of America",
-   "countrycode": "US",
-   "favicon": "https://somafm.com/img3/christmas-400.jpg",
-   "tags": "chillout,christmas",
-   "bitrate": 256,
-   "codec": "MP3",
-   "language": "english",
-   "votes": 26,
-   "homepage": "https://somafm.com/christmas/",
-   "url": "https://somafm.com/christmas256.pls",
-   "url_resolved": "https://ice6.somafm.com/christmas-256-mp3",
-   "clickcount": 813,
-   "clicktrend": 118
+   "clickcount": 801,
+   "clicktrend": 134
   },
   {
    "stationuuid": "29c8c2aa-06e5-414f-ae4a-b15dc5589186",
@@ -202,7 +185,24 @@
    "homepage": "https://radio.rklab.co.in/",
    "url": "https://radio.rklab.co.in/stream.mp3",
    "url_resolved": "https://radio.rklab.co.in/stream.mp3",
-   "clickcount": 543,
+   "clickcount": 548,
+   "clicktrend": 115
+  },
+  {
+   "stationuuid": "c0c02d01-f94e-11e8-a97a-52543be04c81",
+   "name": "SomaFM Christmas Lounge 256k",
+   "country": "The United States Of America",
+   "countrycode": "US",
+   "favicon": "https://somafm.com/img3/christmas-400.jpg",
+   "tags": "chillout,christmas",
+   "bitrate": 256,
+   "codec": "MP3",
+   "language": "english",
+   "votes": 26,
+   "homepage": "https://somafm.com/christmas/",
+   "url": "https://somafm.com/christmas256.pls",
+   "url_resolved": "https://ice6.somafm.com/christmas-256-mp3",
+   "clickcount": 818,
    "clicktrend": 114
   },
   {
@@ -219,24 +219,7 @@
    "homepage": "https://radio.foxnews.com/",
    "url": "https://live.amperwave.net/direct/foxnewsradio-foxnewsradioaac-imc?source=fnr.web",
    "url_resolved": "https://live.amperwave.net/direct/foxnewsradio-foxnewsradioaac-imc?source=fnr.web",
-   "clickcount": 1560,
-   "clicktrend": 112
-  },
-  {
-   "stationuuid": "1fdc8bd2-a8a9-11e8-a907-52543be04c81",
-   "name": "1000 HITS 80s",
-   "country": "Spain",
-   "countrycode": "ES",
-   "favicon": "",
-   "tags": "1970s,1980s,1990s,italo,italo dance,italo disco,oldies",
-   "bitrate": 128,
-   "codec": "MP3",
-   "language": "english",
-   "votes": 119,
-   "homepage": "http://www.1000hits80s.eu/",
-   "url": "http://c2.auracast.net:8048/stream",
-   "url_resolved": "http://c2.auracast.net:8048/stream",
-   "clickcount": 562,
+   "clickcount": 1569,
    "clicktrend": 108
   },
   {
@@ -253,25 +236,25 @@
    "homepage": "https://superradio.cc/",
    "url": "https://piccpndali.v.myalicdn.com/audio/cctv13_2.m3u8",
    "url_resolved": "https://piccpndali.v.myalicdn.com/audio/cctv13_2.m3u8",
-   "clickcount": 1087,
-   "clicktrend": 104
+   "clickcount": 1090,
+   "clicktrend": 107
   },
   {
-   "stationuuid": "61e807d9-2cce-4d1a-bf12-33f0fa2a36ef",
-   "name": "GeGar Muzik FM",
-   "country": "Malaysia",
-   "countrycode": "MY",
-   "favicon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEie__OgjMEpFaTgcnehruvZX0UvTWmnEQr1JWK4MJ2HewULVmoSLWT_iRv8v008duMvIIvDD5a-egT6iKOSTmeXhe_Grabae9GUpgvKJBAbu6sW9_wnTRjTgvCmlom_UHeg5Hw5r5WcxCY/s72-c/received_2119351704769153.png",
-   "tags": "",
+   "stationuuid": "1fdc8bd2-a8a9-11e8-a907-52543be04c81",
+   "name": "1000 HITS 80s",
+   "country": "Spain",
+   "countrycode": "ES",
+   "favicon": "",
+   "tags": "1970s,1980s,1990s,italo,italo dance,italo disco,oldies",
    "bitrate": 128,
-   "codec": "AAC+",
-   "language": "",
-   "votes": 0,
-   "homepage": "http://gegarmuzikfm.blogspot.com/?m=1",
-   "url": "https://usa3.fastcast4u.com/proxy/gegarmuzikfm?mp=/1",
-   "url_resolved": "https://usa3.fastcast4u.com/proxy/gegarmuzikfm?mp=/1",
-   "clickcount": 734,
-   "clicktrend": 100
+   "codec": "MP3",
+   "language": "english",
+   "votes": 119,
+   "homepage": "http://www.1000hits80s.eu/",
+   "url": "http://c2.auracast.net:8048/stream",
+   "url_resolved": "http://c2.auracast.net:8048/stream",
+   "clickcount": 567,
+   "clicktrend": 101
   },
   {
    "stationuuid": "a09db942-832d-4932-8c05-494e17dc37e0",
@@ -287,24 +270,24 @@
    "homepage": "http://www.cnr.cn/",
    "url": "https://ngcdn001.cnr.cn/live/yyzs/index.m3u8",
    "url_resolved": "https://ngcdn001.cnr.cn/live/yyzs/index.m3u8",
-   "clickcount": 662,
-   "clicktrend": 95
+   "clickcount": 664,
+   "clicktrend": 97
   },
   {
-   "stationuuid": "7fdd0fb3-9697-47a1-b36b-c3b84444ceec",
-   "name": "Radio Rosak",
+   "stationuuid": "61e807d9-2cce-4d1a-bf12-33f0fa2a36ef",
+   "name": "GeGar Muzik FM",
    "country": "Malaysia",
    "countrycode": "MY",
-   "favicon": "",
-   "tags": "alternative rock,jazz,pop dance",
-   "bitrate": 48,
+   "favicon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEie__OgjMEpFaTgcnehruvZX0UvTWmnEQr1JWK4MJ2HewULVmoSLWT_iRv8v008duMvIIvDD5a-egT6iKOSTmeXhe_Grabae9GUpgvKJBAbu6sW9_wnTRjTgvCmlom_UHeg5Hw5r5WcxCY/s72-c/received_2119351704769153.png",
+   "tags": "",
+   "bitrate": 128,
    "codec": "AAC+",
-   "language": "malay",
+   "language": "",
    "votes": 0,
-   "homepage": "http://radiorosak.com/",
-   "url": "https://radiorosak.radioca.st/stream",
-   "url_resolved": "https://radiorosak.radioca.st/stream",
-   "clickcount": 610,
+   "homepage": "http://gegarmuzikfm.blogspot.com/?m=1",
+   "url": "https://usa3.fastcast4u.com/proxy/gegarmuzikfm?mp=/1",
+   "url_resolved": "https://usa3.fastcast4u.com/proxy/gegarmuzikfm?mp=/1",
+   "clickcount": 737,
    "clicktrend": 93
   },
   {
@@ -317,63 +300,12 @@
    "bitrate": 192,
    "codec": "MP3",
    "language": "english,japanese",
-   "votes": 12,
+   "votes": 13,
    "homepage": "https://www.retro-ko.com/",
    "url": "https://radio.retroko.com/listen/retroko/radio.mp3",
    "url_resolved": "https://radio.retroko.com/listen/retroko/radio.mp3",
-   "clickcount": 670,
-   "clicktrend": 92
-  },
-  {
-   "stationuuid": "598c4d0e-6b06-43fb-bff4-717c591213a9",
-   "name": "BBC World Service",
-   "country": "The United Kingdom Of Great Britain And Northern Ireland",
-   "countrycode": "GB",
-   "favicon": "https://rmp.files.bbci.co.uk/rmp-shared-assets/1.4.0/img/network-logos/national/bbc_world_service_colour.svg",
-   "tags": "bbc",
-   "bitrate": 56,
-   "codec": "MP3",
-   "language": "english",
-   "votes": 94,
-   "homepage": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service",
-   "url": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service",
-   "url_resolved": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service",
-   "clickcount": 1506,
-   "clicktrend": 91
-  },
-  {
-   "stationuuid": "c6c669a7-6db3-42e2-a38d-02405e882699",
-   "name": "Chillhouse Live",
-   "country": "Germany",
-   "countrycode": "DE",
-   "favicon": "https://chillhouse-live.com/chillhouse-radio-logo.png",
-   "tags": "24/7,background music,cafe,chill,chill house,chillhouse,chillout,deep house,deephouse,downtempo,easy listening,focus,house,lounge,relax,rooftop,sunset,waiting room",
-   "bitrate": 320,
-   "codec": "MP3",
-   "language": "english",
-   "votes": 95,
-   "homepage": "https://chillhouse-live.com/",
-   "url": "https://stream.chillhouse-live.com/live",
-   "url_resolved": "https://stream.chillhouse-live.com/live",
-   "clickcount": 548,
-   "clicktrend": 85
-  },
-  {
-   "stationuuid": "3bf95cf7-69fd-4ae6-b30a-d833ab3ae77c",
-   "name": "BIG 92.7 FM",
-   "country": "India",
-   "countrycode": "IN",
-   "favicon": "https://bigfmindia.com/wp-content/themes/big-fm/assets/images/favicon.png",
-   "tags": "",
-   "bitrate": 128,
-   "codec": "MP3",
-   "language": "hindi,kashmiri,urdu",
-   "votes": 26,
-   "homepage": "https://bigfmindia.com/",
-   "url": "https://stream.zeno.fm/dbstwo3dvhhtv",
-   "url_resolved": "https://stream.zeno.fm/dbstwo3dvhhtv",
-   "clickcount": 1184,
-   "clicktrend": 84
+   "clickcount": 676,
+   "clicktrend": 93
   },
   {
    "stationuuid": "dc7e3511-79b2-41f5-8b1f-a6e8098fcda4",
@@ -389,25 +321,93 @@
    "homepage": "http://www.my-radios.com/es/radio/escuchar/30420/ROCK-FM-CLASSIC-ROCK",
    "url": "https://audiotainment-sw.streamabc.net/atsw-classicrock-mp3-128-2538548?",
    "url_resolved": "https://audiotainment-sw.streamabc.net/atsw-classicrock-mp3-128-2538548?",
-   "clickcount": 765,
-   "clicktrend": 78
+   "clickcount": 769,
+   "clicktrend": 88
   },
   {
-   "stationuuid": "c6a3534f-d974-4990-a53b-609614066163",
-   "name": "kishorekumarradio",
+   "stationuuid": "3bf95cf7-69fd-4ae6-b30a-d833ab3ae77c",
+   "name": "BIG 92.7 FM",
    "country": "India",
    "countrycode": "IN",
-   "favicon": "https://radiosindia.com/images/kishorekumarradio.jpg",
+   "favicon": "https://bigfmindia.com/wp-content/themes/big-fm/assets/images/favicon.png",
+   "tags": "",
+   "bitrate": 128,
+   "codec": "MP3",
+   "language": "hindi,kashmiri,urdu",
+   "votes": 26,
+   "homepage": "https://bigfmindia.com/",
+   "url": "https://stream.zeno.fm/dbstwo3dvhhtv",
+   "url_resolved": "https://stream.zeno.fm/dbstwo3dvhhtv",
+   "clickcount": 1194,
+   "clicktrend": 82
+  },
+  {
+   "stationuuid": "7fdd0fb3-9697-47a1-b36b-c3b84444ceec",
+   "name": "Radio Rosak",
+   "country": "Malaysia",
+   "countrycode": "MY",
+   "favicon": "",
+   "tags": "alternative rock,jazz,pop dance",
+   "bitrate": 48,
+   "codec": "AAC+",
+   "language": "malay",
+   "votes": 0,
+   "homepage": "http://radiorosak.com/",
+   "url": "https://radiorosak.radioca.st/stream",
+   "url_resolved": "https://radiorosak.radioca.st/stream",
+   "clickcount": 617,
+   "clicktrend": 82
+  },
+  {
+   "stationuuid": "598c4d0e-6b06-43fb-bff4-717c591213a9",
+   "name": "BBC World Service",
+   "country": "The United Kingdom Of Great Britain And Northern Ireland",
+   "countrycode": "GB",
+   "favicon": "https://rmp.files.bbci.co.uk/rmp-shared-assets/1.4.0/img/network-logos/national/bbc_world_service_colour.svg",
+   "tags": "bbc",
+   "bitrate": 56,
+   "codec": "MP3",
+   "language": "english",
+   "votes": 94,
+   "homepage": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service",
+   "url": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service",
+   "url_resolved": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service",
+   "clickcount": 1513,
+   "clicktrend": 81
+  },
+  {
+   "stationuuid": "0e54935f-bdef-4c90-9e76-0be87465a8f2",
+   "name": "MY RADIO DJ",
+   "country": "India",
+   "countrycode": "IN",
+   "favicon": "http://zeno.fm/favicon.ico",
    "tags": "",
    "bitrate": 128,
    "codec": "MP3",
    "language": "hindi",
-   "votes": 25,
+   "votes": 57,
+   "homepage": "http://zeno.fm/myradiodj",
+   "url": "http://stream.zeno.fm/84h97t3ewg0uv",
+   "url_resolved": "http://stream.zeno.fm/84h97t3ewg0uv",
+   "clickcount": 973,
+   "clicktrend": 75
+  },
+  {
+   "stationuuid": "5b7687b7-7bef-40ac-b854-81a89c011610",
+   "name": "Diverse FM",
+   "country": "India",
+   "countrycode": "IN",
+   "favicon": "https://onlineradiohub.com/wp-content/uploads/2023/05/diverse-fm-hindi.jpg",
+   "tags": "",
+   "bitrate": 64,
+   "codec": "AAC+",
+   "language": "hindi",
+   "votes": 41,
    "homepage": "",
-   "url": "https://stream.zeno.fm/0ghtfp8ztm0uv",
-   "url_resolved": "https://stream.zeno.fm/0ghtfp8ztm0uv",
-   "clickcount": 994,
-   "clicktrend": 73
+   "url": "https://carol.epichosts.co.uk:8570/;",
+   "url_resolved": "https://carol.epichosts.co.uk:8570/;",
+   "clickcount": 1093,
+   "clicktrend": 72
   }
  ]
 }
