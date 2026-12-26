@@ -15,7 +15,7 @@
     "en": "Germany",
     "ar": "ألمانيا",
     "date": "2026-11-11",
-    "n": 6340,
+    "n": 6344,
     "descEn": "German radio is the only major broadcasting system in the world designed, quite deliberately, to be hard to control. To understand why, you have to st",
     "descAr": "الإذاعة الألمانية هي النظام الإذاعي الكبير الوحيد في العالم الذي صُمّم عمداً ليكون صعب السيطرة. ولفهم السبب يجب أن نبدأ من عليّة في برلين ومن جهاز است"
   },
@@ -260,16 +260,6 @@
     "descAr": "في الحادية عشرة إلا خمس دقائق من ليلة 24 أبريل 1974، بثّت محطة إذاعية في لشبونة أغنية حب كانت قد مثّلت البرتغال للتوّ في مسابقة الأغنية الأوروبية. ولم"
   },
   {
-    "cc": "PH",
-    "slug": "the-philippines",
-    "en": "The Philippines",
-    "ar": "الفلبين",
-    "date": "2026-12-04",
-    "n": 481,
-    "descEn": "Radio in the Philippines is over a century old, and it still reaches places television and mobile data do not. To hear Philippines radio live today is",
-    "descAr": "يزيد عمر الإذاعة في الفلبين على قرن كامل، وما زالت تصل إلى أماكن لا يبلغها التلفزيون ولا بيانات الهاتف. حين تستمع إلى إذاعة الفلبين مباشر اليوم، فأنت "
-  },
-  {
     "cc": "PE",
     "slug": "peru",
     "en": "Peru",
@@ -288,6 +278,16 @@
     "n": 481,
     "descEn": "Venezuelan radio is a century old, and political from its first night. Here you can find Venezuela radio live from Caracas, Maracaibo, Valencia and ev",
     "descAr": "يبلغ عمر الإذاعة في فنزويلا قرناً كاملاً، وكانت سياسية منذ ليلتها الأولى. في هذه الصفحة تجد إذاعة فنزويلا مباشر من كراكاس وماراكايبو وفالنسيا وكل ولاي"
+  },
+  {
+    "cc": "PH",
+    "slug": "the-philippines",
+    "en": "The Philippines",
+    "ar": "الفلبين",
+    "date": "2026-12-04",
+    "n": 480,
+    "descEn": "Radio in the Philippines is over a century old, and it still reaches places television and mobile data do not. To hear Philippines radio live today is",
+    "descAr": "يزيد عمر الإذاعة في الفلبين على قرن كامل، وما زالت تصل إلى أماكن لا يبلغها التلفزيون ولا بيانات الهاتف. حين تستمع إلى إذاعة الفلبين مباشر اليوم، فأنت "
   },
   {
     "cc": "RS",
@@ -645,7 +645,7 @@
     "en": "Nigeria",
     "ar": "نيجيريا",
     "date": "2026-11-11",
-    "n": 101,
+    "n": 102,
     "descEn": "Nigeria is Africa's most populous country and one of its loudest radio markets. Its broadcasting began as a wired relay of programmes from London, and",
     "descAr": "نيجيريا أكثر بلدان إفريقيا سكاناً، ومن أكثر أسواقها الإذاعية صخباً. بدأ البثّ فيها نقلاً سلكياً لبرامج قادمة من لندن، واليوم تتكلم أكثر محطاتها استماع"
   },
@@ -655,7 +655,7 @@
     "en": "Lithuania",
     "ar": "ليتوانيا",
     "date": "2026-12-04",
-    "n": 97,
+    "n": 98,
     "descEn": "Lithuanian radio began with a question. On 12 June 1926, in Kaunas, then the temporary capital, the first announcer opened the microphone: \"Alio alio,",
     "descAr": "بدأ الراديو الليتواني بسؤال. ففي مساء 12 يونيو 1926، في كاوناس التي كانت العاصمة المؤقتة للبلاد، فتح أول مذيع الميكروفون وقال: «أليو أليو – راديو ليتو"
   },
@@ -1280,16 +1280,6 @@
     "descAr": "إذاعة البحرين مباشر تصل إلى المستمعين من موجة تبث منذ الحرب العالمية الثانية، واليوم يمكنك الاستماع إلى إذاعات البحرين أونلاين بالعربية والإنجليزية وا"
   },
   {
-    "cc": "BJ",
-    "slug": "benin",
-    "en": "Benin",
-    "ar": "بنين",
-    "date": "2026-12-04",
-    "n": 16,
-    "descEn": "Benin radio live brings you one of West Africa's most dramatic media stories — and you can listen to Beninese radio online today, from the state netwo",
-    "descAr": "إذاعة بنين مباشر تضعك أمام موجة تحمل واحدة من أكثر قصص الإعلام درامية في غرب أفريقيا، ويمكنك الاستماع إلى إذاعات بنين أونلاين اليوم، من الشبكة الرسمية"
-  },
-  {
     "cc": "MC",
     "slug": "monaco",
     "en": "Monaco",
@@ -1308,6 +1298,16 @@
     "n": 16,
     "descEn": "Fiji's airwaves began in a two-room studio in Suva. In 1935 Amalgamated Wireless (Australasia) opened station ZJV: a 500-watt transmitter and a studio",
     "descAr": "بدأت إذاعة فيجي في استوديو صغير من غرفتين في العاصمة سوفا. ففي عام 1935 افتتحت شركة «أمالغاميتد وايرلس» الأسترالية محطة ZJV عبر شركة فيجي للبث، بجهاز "
+  },
+  {
+    "cc": "BJ",
+    "slug": "benin",
+    "en": "Benin",
+    "ar": "بنين",
+    "date": "2026-12-04",
+    "n": 16,
+    "descEn": "Benin radio live brings you one of West Africa's most dramatic media stories — and you can listen to Beninese radio online today, from the state netwo",
+    "descAr": "إذاعة بنين مباشر تضعك أمام موجة تحمل واحدة من أكثر قصص الإعلام درامية في غرب أفريقيا، ويمكنك الاستماع إلى إذاعات بنين أونلاين اليوم، من الشبكة الرسمية"
   },
   {
     "cc": "MU",
@@ -1400,6 +1400,16 @@
     "descAr": "رغم صغر حجمها، تملك بربادوس قصة إذاعية كبيرة. إذاعة بربادوس مباشر اليوم تعني موجة FM مزدحمة — برامج حوارية وكاليبسو وسوكا وإنجيل وكريكيت واتصالات المس"
   },
   {
+    "cc": "YE",
+    "slug": "yemen",
+    "en": "Yemen",
+    "ar": "اليمن",
+    "date": "2026-12-04",
+    "n": 13,
+    "descEn": "For listeners in Yemen, Yemen radio live still means two old voices — Sana'a Radio in the north and Aden Radio in the south — and to listen to Yemeni ",
+    "descAr": "بالنسبة إلى مستمعي اليمن، ما زال إذاعة اليمن مباشر يعني صوتين قديمين — إذاعة صنعاء في الشمال وإذاعة عدن في الجنوب — ومن يريد الاستماع إلى إذاعات اليمن"
+  },
+  {
     "cc": "MZ",
     "slug": "mozambique",
     "en": "Mozambique",
@@ -1418,16 +1428,6 @@
     "n": 13,
     "descEn": "Togo radio live brings you a story that starts before broadcasting itself: a giant German wireless station whose destruction helped open the First Wor",
     "descAr": "إذاعة توغو مباشر تحكي قصة تبدأ قبل البث الإذاعي نفسه: محطة لاسلكية ألمانية ضخمة كان تدميرها من شرارات الحرب العالمية الأولى، ثم إذاعة استعمارية تأسست "
-  },
-  {
-    "cc": "YE",
-    "slug": "yemen",
-    "en": "Yemen",
-    "ar": "اليمن",
-    "date": "2026-12-04",
-    "n": 13,
-    "descEn": "For listeners in Yemen, Yemen radio live still means two old voices — Sana'a Radio in the north and Aden Radio in the south — and to listen to Yemeni ",
-    "descAr": "بالنسبة إلى مستمعي اليمن، ما زال إذاعة اليمن مباشر يعني صوتين قديمين — إذاعة صنعاء في الشمال وإذاعة عدن في الجنوب — ومن يريد الاستماع إلى إذاعات اليمن"
   },
   {
     "cc": "VA",
@@ -1580,16 +1580,6 @@
     "descAr": "جزيرة مان صغيرة بعدد سكانها الذي لا يتجاوز تسعين ألف نسمة، لكن مكانها في تاريخ الإذاعة البريطانية أكبر من حجمها بكثير. من يبحث عن إذاعة جزيرة مان مباش"
   },
   {
-    "cc": "AS",
-    "slug": "american-samoa",
-    "en": "American Samoa",
-    "ar": "ساموا الأمريكية",
-    "date": "2026-12-04",
-    "n": 8,
-    "descEn": "American Samoa is a small US territory in the South Pacific, and its radio dial matches its size: a handful of stations serving Tutuila and the Manu'a",
-    "descAr": "ساموا الأمريكية إقليم صغير تابع للولايات المتحدة في جنوب المحيط الهادئ، وموجاتها الإذاعية على قدر حجمها: بضع محطات تخدم جزيرة توتويلا وجزر مانوا باللغ"
-  },
-  {
     "cc": "KP",
     "slug": "the-democratic-peoples-republic-of-korea",
     "en": "The Democratic Peoples Republic Of Korea",
@@ -1598,6 +1588,16 @@
     "n": 8,
     "descEn": "In North Korea, radio has only one legal voice: the state's. Anyone sampling North Korea radio live hears KCBS, the speaker network in homes, and the ",
     "descAr": "للإذاعة في كوريا الشمالية صوت قانوني واحد فقط: صوت الدولة. من يتابع إذاعة كوريا الشمالية مباشر يسمع محطة البث المركزية الكورية (KCBS)، وشبكة مكبرات ال"
+  },
+  {
+    "cc": "AS",
+    "slug": "american-samoa",
+    "en": "American Samoa",
+    "ar": "ساموا الأمريكية",
+    "date": "2026-12-04",
+    "n": 8,
+    "descEn": "American Samoa is a small US territory in the South Pacific, and its radio dial matches its size: a handful of stations serving Tutuila and the Manu'a",
+    "descAr": "ساموا الأمريكية إقليم صغير تابع للولايات المتحدة في جنوب المحيط الهادئ، وموجاتها الإذاعية على قدر حجمها: بضع محطات تخدم جزيرة توتويلا وجزر مانوا باللغ"
   },
   {
     "cc": "PS",
@@ -1880,6 +1880,16 @@
     "descAr": "تُعدّ الإذاعة الوسيلة التي تصل إلى كل بيت تقريباً في بوركينا فاسو، والمشهد لا يقتصر على الشبكة الرسمية. فإلى جانب «راديو بوركينا»، المحطة الوطنية التا"
   },
   {
+    "cc": "BZ",
+    "slug": "belize",
+    "en": "Belize",
+    "ar": "بليز",
+    "date": "2026-12-04",
+    "n": 3,
+    "descEn": "For most of the twentieth century, Belize had one radio station, and everybody listened to it. That monopoly ended only in 1989. Today you can hear Be",
+    "descAr": "طوال معظم القرن العشرين لم يكن في بليز سوى محطة إذاعية واحدة يستمع إليها الجميع، ولم ينكسر هذا الاحتكار إلا عام 1989، وبعدها امتلأ مؤشر الراديو بسرعة."
+  },
+  {
     "cc": "SO",
     "slug": "somalia",
     "en": "Somalia",
@@ -1920,14 +1930,14 @@
     "descAr": "في بلد لا يستطيع فيه نحو سبعة من كل عشرة بالغين قراءة صحيفة، ليست الإذاعة في النيجر وسيلة إعلام بين أخرى، بل هي الوسيلة الأولى. أجهزة تعمل بالبطاريات "
   },
   {
-    "cc": "BZ",
-    "slug": "belize",
-    "en": "Belize",
-    "ar": "بليز",
+    "cc": "BN",
+    "slug": "brunei-darussalam",
+    "en": "Brunei Darussalam",
+    "ar": "بروناي",
     "date": "2026-12-04",
     "n": 3,
-    "descEn": "For most of the twentieth century, Belize had one radio station, and everybody listened to it. That monopoly ended only in 1989. Today you can hear Be",
-    "descAr": "طوال معظم القرن العشرين لم يكن في بليز سوى محطة إذاعية واحدة يستمع إليها الجميع، ولم ينكسر هذا الاحتكار إلا عام 1989، وبعدها امتلأ مؤشر الراديو بسرعة."
+    "descEn": "Radio in Brunei has always spoken with one main voice: the state's. Broadcasting in this small sultanate on the north coast of Borneo has been governm",
+    "descAr": "للإذاعة في بروناي صوت رئيسي واحد منذ البداية: صوت الدولة. فالبث في هذه السلطنة الصغيرة الواقعة على الساحل الشمالي لجزيرة بورنيو تديره الحكومة منذ عام "
   },
   {
     "cc": "CF",
@@ -1950,16 +1960,6 @@
     "descAr": "تشكّلت الإذاعة في لاوس على وقع الحرب. ففي عام 1960 ظهرت محطتان متنافستان، واحدة للحكومة الملكية في فينتيان وأخرى لمقاتلي الباثيت لاو في الشمال الشرقي،"
   },
   {
-    "cc": "BN",
-    "slug": "brunei-darussalam",
-    "en": "Brunei Darussalam",
-    "ar": "بروناي",
-    "date": "2026-12-04",
-    "n": 3,
-    "descEn": "Radio in Brunei has always spoken with one main voice: the state's. Broadcasting in this small sultanate on the north coast of Borneo has been governm",
-    "descAr": "للإذاعة في بروناي صوت رئيسي واحد منذ البداية: صوت الدولة. فالبث في هذه السلطنة الصغيرة الواقعة على الساحل الشمالي لجزيرة بورنيو تديره الحكومة منذ عام "
-  },
-  {
     "cc": "VU",
     "slug": "vanuatu",
     "en": "Vanuatu",
@@ -1968,6 +1968,16 @@
     "n": 2,
     "descEn": "For a country scattered across more than 80 Pacific islands, radio is not background entertainment. It is the national noticeboard, the weather servic",
     "descAr": "في بلد يتوزع سكانه على أكثر من ثمانين جزيرة في المحيط الهادئ، ليست الإذاعة مجرد وسيلة ترفيه، بل هي لوحة الإعلانات الوطنية ونشرة الطقس، وفي موسم الأعاص"
+  },
+  {
+    "cc": "TO",
+    "slug": "tonga",
+    "en": "Tonga",
+    "ar": "تونغا",
+    "date": "2026-12-04",
+    "n": 2,
+    "descEn": "Tonga is a kingdom of more than 150 islands spread across the South Pacific, and one voice has linked them together for decades. Radio Tonga, the stat",
+    "descAr": "تونغا مملكة تضم أكثر من 150 جزيرة متناثرة في مساحة واسعة من جنوب المحيط الهادئ، وظل صوت واحد يجمع بينها طوال معظم تاريخها الحديث. إذاعة تونغا، وهي الم"
   },
   {
     "cc": "SL",
@@ -2018,16 +2028,6 @@
     "n": 2,
     "descEn": "Chad is one of Africa's largest countries, and for most of its people radio is still the first source of news. A 2011 survey by Intermedia found that ",
     "descAr": "تشاد من أكبر بلدان إفريقيا مساحة، وبالنسبة لمعظم سكانها تبقى الإذاعة المصدر الأول للأخبار. فقد أظهر استطلاع أجرته مؤسسة إنترميديا عام 2011 أن 88 في ال"
-  },
-  {
-    "cc": "TO",
-    "slug": "tonga",
-    "en": "Tonga",
-    "ar": "تونغا",
-    "date": "2026-12-04",
-    "n": 2,
-    "descEn": "Tonga is a kingdom of more than 150 islands spread across the South Pacific, and one voice has linked them together for decades. Radio Tonga, the stat",
-    "descAr": "تونغا مملكة تضم أكثر من 150 جزيرة متناثرة في مساحة واسعة من جنوب المحيط الهادئ، وظل صوت واحد يجمع بينها طوال معظم تاريخها الحديث. إذاعة تونغا، وهي الم"
   },
   {
     "cc": "GA",
