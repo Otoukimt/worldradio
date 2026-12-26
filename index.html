@@ -2081,7 +2081,7 @@ function drawFav(){
 /* ---------- articles preview ---------- */
 function drawArticles(){
   var l=$('artList');if(!l)return;l.innerHTML='';
-  posts.slice().sort(function(a,b){return (b.date||'').localeCompare(a.date||'');}).slice(0,6)
+  posts.slice().sort(function(a,b){return (b.pub||b.date||'').localeCompare(a.pub||a.date||'');}).slice(0,6)
    .forEach(function(p,pi){
     var a=document.createElement('a');a.className='art';a.href='./articles/'+p.slug+'.html';
     if(p.thumb){
@@ -2611,7 +2611,7 @@ function drawPicks(){
   var want=(CFG&&CFG.picks&&CFG.picks.length)?CFG.picks:((CFG&&CFG.featuredArticle)?[CFG.featuredArticle]:[]);
   var list=[];
   want.forEach(function(s){for(var i=0;i<posts.length;i++)if(posts[i].slug===s){list.push(posts[i]);break;}});
-  if(!list.length)list=[posts.slice().sort(function(a,b){return (b.date||'').localeCompare(a.date||'');})[0]];
+  if(!list.length)list=[posts.slice().sort(function(a,b){return (b.pub||b.date||'').localeCompare(a.pub||a.date||'');})[0]];
   list=list.slice(0,3);
   var g=document.createElement('div');g.className='picks n'+list.length;
   list.forEach(function(p){
@@ -2736,7 +2736,7 @@ function magFiltered(){
     var hay=((p.title.en||'')+' '+(p.title.ar||'')+' '+(p.desc.en||'')+' '+
              (p.desc.ar||'')+' '+p.slug).toLowerCase();
     return hay.indexOf(q)>-1;
-  }).sort(function(a,b){return (b.date||'').localeCompare(a.date||'');});
+  }).sort(function(a,b){return (b.pub||b.date||'').localeCompare(a.pub||a.date||'');});
 }
 function initMagazine(){
   var E=function(sel){return pageEl.querySelector(sel);};
@@ -2745,13 +2745,13 @@ function initMagazine(){
   /* الترويسة */
   if(E('#nArts'))E('#nArts').textContent=posts.length;
   if(E('#nCats'))E('#nCats').textContent=SITECATS.length||6;
-  var last=posts.slice().sort(function(a,b){return (b.date||'').localeCompare(a.date||'');})[0];
+  var last=posts.slice().sort(function(a,b){return (b.pub||b.date||'').localeCompare(a.pub||a.date||'');})[0];
   if(E('#lastUp'))E('#lastUp').textContent=last?magDate(last.date):'—';
 
   /* الشريط المتحرك: نسخة واحدة */
   var tr=E('#track'),mq=E('#marq');
   if(tr&&posts.length){
-    var latest=posts.slice().sort(function(a,b){return (b.date||'').localeCompare(a.date||'');}).slice(0,10);
+    var latest=posts.slice().sort(function(a,b){return (b.pub||b.date||'').localeCompare(a.pub||a.date||'');}).slice(0,10);
     tr.innerHTML='';
     latest.forEach(function(p){
       var a=document.createElement('a');a.className='mcard';
