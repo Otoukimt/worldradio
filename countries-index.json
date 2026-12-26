@@ -55,7 +55,7 @@
     "en": "China",
     "ar": "الصين",
     "date": "2026-11-11",
-    "n": 2284,
+    "n": 2282,
     "descEn": "Chinese radio has two histories that rarely meet in the same article. One is the story of a few foreign-run stations in 1920s Shanghai. The other is t",
     "descAr": "للإذاعة الصينية تاريخان نادراً ما يلتقيان في مقال واحد. الأول قصة بضع محطات يديرها أجانب في شنغهاي العشرينيات. والثاني قصة مرسل حُمل إلى بلدة كهوف في "
   },
@@ -65,7 +65,7 @@
     "en": "Greece",
     "ar": "اليونان",
     "date": "2026-11-11",
-    "n": 1946,
+    "n": 1945,
     "descEn": "Only twice in its history has Greece's national radio gone completely silent. The first time was in 1941, when German troops occupied the station in A",
     "descAr": "لم تصمت الإذاعة الوطنية اليونانية صمتاً تاماً إلا مرتين في تاريخها. الأولى سنة 1941، حين احتلت القوات الألمانية المحطة في أثينا. والثانية مساء 11 يوني"
   },
@@ -95,7 +95,7 @@
     "en": "Italy",
     "ar": "إيطاليا",
     "date": "2026-11-11",
-    "n": 1646,
+    "n": 1644,
     "descEn": "Italy has one of the most crowded radio dials in Europe, and the reason is a court ruling and a generation of young people with transmitters in their ",
     "descAr": "تملك إيطاليا واحداً من أكثر المؤشرات الإذاعية ازدحاماً في أوروبا، والسبب حكم قضائي وجيل من الشباب وضعوا مرسلات في مرائبهم. وما زالت تلك الطاقة تحدّد ش"
   },
@@ -105,7 +105,7 @@
     "en": "The Russian Federation",
     "ar": "روسيا",
     "date": "2026-11-11",
-    "n": 1630,
+    "n": 1629,
     "descEn": "Few countries have asked as much of radio as Russia. It had to reach villages across eleven time zones, speak to dozens of nations in their own langua",
     "descAr": "قلّما طلب بلد من الراديو ما طلبته روسيا. فقد كان عليه أن يصل إلى قرى موزّعة على إحدى عشرة منطقة زمنية، وأن يخاطب عشرات الشعوب بلغاتها، وأن يحمل صوت ال"
   },
@@ -255,7 +255,7 @@
     "en": "Portugal",
     "ar": "البرتغال",
     "date": "2026-11-11",
-    "n": 513,
+    "n": 512,
     "descEn": "At five to eleven on the night of 24 April 1974, a Lisbon radio station played a love song that had just represented Portugal at Eurovision. Most list",
     "descAr": "في الحادية عشرة إلا خمس دقائق من ليلة 24 أبريل 1974، بثّت محطة إذاعية في لشبونة أغنية حب كانت قد مثّلت البرتغال للتوّ في مسابقة الأغنية الأوروبية. ولم"
   },
@@ -285,7 +285,7 @@
     "en": "Bolivarian Republic Of Venezuela",
     "ar": "فنزويلا",
     "date": "2026-12-04",
-    "n": 485,
+    "n": 484,
     "descEn": "Venezuelan radio is a century old, and political from its first night. Here you can find Venezuela radio live from Caracas, Maracaibo, Valencia and ev",
     "descAr": "يبلغ عمر الإذاعة في فنزويلا قرناً كاملاً، وكانت سياسية منذ ليلتها الأولى. في هذه الصفحة تجد إذاعة فنزويلا مباشر من كراكاس وماراكايبو وفالنسيا وكل ولاي"
   },
@@ -565,19 +565,9 @@
     "en": "Honduras",
     "ar": "هندوراس",
     "date": "2026-12-04",
-    "n": 132,
+    "n": 131,
     "descEn": "Radio came to Honduras with the banana trade. In 1928 the Tela Railroad Company, a North Coast fruit enterprise, put HRB, La Voz del Trópico , on air ",
     "descAr": "وصلت الإذاعة إلى هندوراس مع تجارة الموز. ففي عام 1928 أطلقت شركة سكك حديد تيلا، إحدى كبريات شركات الفاكهة على الساحل الشمالي، محطة HRB المعروفة باسم «"
-  },
-  {
-    "cc": "PY",
-    "slug": "paraguay",
-    "en": "Paraguay",
-    "ar": "باراغواي",
-    "date": "2026-12-04",
-    "n": 131,
-    "descEn": "Paraguay is a bilingual country where radio, not print, carries the news. Much of the population speaks Guaraní more readily than Spanish, and the rad",
-    "descAr": "باراغواي بلد ثنائي اللغة تحمل فيه الإذاعة الأخبار لا الصحافة المكتوبة. فجزء كبير من السكان يتحدث الغواراني بطلاقة تفوق الإسبانية، وظلت الصحف محدودة ال"
   },
   {
     "cc": "SK",
@@ -588,6 +578,16 @@
     "n": 130,
     "descEn": "Radio came to Slovakia as part of a shared Czechoslovak service, then spent a century being split, censored and rebuilt. To hear it today, tune in to ",
     "descAr": "وصلت الإذاعة إلى سلوفاكيا جزءا من خدمة تشيكوسلوفاكية مشتركة، ثم أمضت قرنا بين الانقسام والرقابة وإعادة البناء حتى نالت حريتها. لمتابعة هذه القصة مباشر"
+  },
+  {
+    "cc": "PY",
+    "slug": "paraguay",
+    "en": "Paraguay",
+    "ar": "باراغواي",
+    "date": "2026-12-04",
+    "n": 130,
+    "descEn": "Paraguay is a bilingual country where radio, not print, carries the news. Much of the population speaks Guaraní more readily than Spanish, and the rad",
+    "descAr": "باراغواي بلد ثنائي اللغة تحمل فيه الإذاعة الأخبار لا الصحافة المكتوبة. فجزء كبير من السكان يتحدث الغواراني بطلاقة تفوق الإسبانية، وظلت الصحف محدودة ال"
   },
   {
     "cc": "TW",
@@ -615,7 +615,7 @@
     "en": "Estonia",
     "ar": "إستونيا",
     "date": "2026-12-04",
-    "n": 122,
+    "n": 121,
     "descEn": "Estonia took to the airwaves early, and radio has carried its story ever since — through independence, two occupations and a revolution conducted larg",
     "descAr": "دخلت إستونيا عصر البث الإذاعي مبكراً، وظل الراديو منذ ذلك الحين يحمل قصة هذا البلد الصغير: عبر الاستقلال الأول، ثم احتلالين متعاقبين، ثم ثورة جرت وقائ"
   },
@@ -625,7 +625,7 @@
     "en": "Lebanon",
     "ar": "لبنان",
     "date": "2026-11-11",
-    "n": 120,
+    "n": 119,
     "descEn": "Somewhere in the archives of Radio Liban in Beirut are some of the first recordings ever made by Fairuz, by Wadih El Safi and by other giants of Arab ",
     "descAr": "في مكان ما من أرشيف «إذاعة لبنان» في بيروت تقبع بعض أولى التسجيلات التي صنعتها فيروز ووديع الصافي وعمالقة آخرون من الغناء العربي. وقلّة من الإذاعات في"
   },
@@ -795,7 +795,7 @@
     "en": "Angola",
     "ar": "أنغولا",
     "date": "2026-12-04",
-    "n": 69,
+    "n": 68,
     "descEn": "Radio has long been Angola's main news source, reaching villages that newspapers and television never touched. Whether you are looking for Angola radi",
     "descAr": "ظلّت الإذاعة طوال معظم تاريخ أنغولا الحديث المصدر الرئيسي للأخبار، إذ تصل إلى قرى لم تبلغها الصحف ولا التلفزيون. سواء كنت تبحث عن إذاعة أنغولا مباشر م"
   },
@@ -830,16 +830,6 @@
     "descAr": "لسريلانكا واحدة من أقدم تقاليد البث الإذاعي في آسيا. تروي هذه الصفحة قصة المحطات التي تسمعها عبر إذاعة سريلانكا مباشر اليوم، من المحطة التي اشتهرت في "
   },
   {
-    "cc": "SG",
-    "slug": "singapore",
-    "en": "Singapore",
-    "ar": "سنغافورة",
-    "date": "2026-12-04",
-    "n": 65,
-    "descEn": "For eighty years, Singapore radio had one home address: Caldecott Hill, where its broadcasters worked from 1937 to 2017. Today three groups - Mediacor",
-    "descAr": "على مدى ثمانين عاماً كان للإذاعة في سنغافورة عنوان واحد: تلة كالديكوت، حيث عملت هيئات البث من عام 1937 حتى 2017. أما اليوم فتتوزع موجات FM بين ثلاث مج"
-  },
-  {
     "cc": "JM",
     "slug": "jamaica",
     "en": "Jamaica",
@@ -858,6 +848,16 @@
     "n": 64,
     "descEn": "For much of the twentieth century, three words meant radio across the Arab world: Huna al-Qahira , \"This is Cairo.\" Egyptian radio did not just serve ",
     "descAr": "طوال معظم القرن العشرين، كانت ثلاث كلمات تعني الراديو في العالم العربي كله: «هنا القاهرة». لم تخدم الإذاعة المصرية بلداً واحداً، بل صنعت صوت المنطقة و"
+  },
+  {
+    "cc": "SG",
+    "slug": "singapore",
+    "en": "Singapore",
+    "ar": "سنغافورة",
+    "date": "2026-12-04",
+    "n": 64,
+    "descEn": "For eighty years, Singapore radio had one home address: Caldecott Hill, where its broadcasters worked from 1937 to 2017. Today three groups - Mediacor",
+    "descAr": "على مدى ثمانين عاماً كان للإذاعة في سنغافورة عنوان واحد: تلة كالديكوت، حيث عملت هيئات البث من عام 1937 حتى 2017. أما اليوم فتتوزع موجات FM بين ثلاث مج"
   },
   {
     "cc": "TN",
@@ -1005,7 +1005,7 @@
     "en": "Cameroon",
     "ar": "الكاميرون",
     "date": "2026-12-04",
-    "n": 45,
+    "n": 44,
     "descEn": "Radio in Cameroon was born in wartime, and people called it the Child of War. The French government opened the first radio station in Douala in 1940, ",
     "descAr": "وُلد الراديو في الكاميرون في زمن الحرب، فسمّاه الناس «طفل الحرب». فقد فتحت الحكومة الفرنسية أول محطة إذاعية في دوالا عام 1940، بمرسل قوته 150 واط فقط،"
   },
@@ -1360,16 +1360,6 @@
     "descAr": "إذاعة عمان مباشر قصة حديثة نسبياً، فهي لا تتجاوز خمسين عاماً بقليل، ما يجعلها من أصغر قصص الإذاعة الوطنية في العالم العربي. فقبل عام 1970 لم تكن في عم"
   },
   {
-    "cc": "TG",
-    "slug": "togo",
-    "en": "Togo",
-    "ar": "توغو",
-    "date": "2026-12-04",
-    "n": 15,
-    "descEn": "Togo radio live brings you a story that starts before broadcasting itself: a giant German wireless station whose destruction helped open the First Wor",
-    "descAr": "إذاعة توغو مباشر تحكي قصة تبدأ قبل البث الإذاعي نفسه: محطة لاسلكية ألمانية ضخمة كان تدميرها من شرارات الحرب العالمية الأولى، ثم إذاعة استعمارية تأسست "
-  },
-  {
     "cc": "AW",
     "slug": "aruba",
     "en": "Aruba",
@@ -1388,6 +1378,16 @@
     "n": 14,
     "descEn": "To listen to Guyanese radio online is to hear a country in many voices: English news and call-ins, Indian chutney and Bollywood, soca and reggae, and ",
     "descAr": "الاستماع إلى إذاعات غيانا أونلاين يعني أن تسمع بلداً يخاطب نفسه بأصوات كثيرة في آن واحد: أخبار وبرامج حوارية بالإنجليزية، وموسيقى تشاتني وبوليوود الهن"
+  },
+  {
+    "cc": "TG",
+    "slug": "togo",
+    "en": "Togo",
+    "ar": "توغو",
+    "date": "2026-12-04",
+    "n": 14,
+    "descEn": "Togo radio live brings you a story that starts before broadcasting itself: a giant German wireless station whose destruction helped open the First Wor",
+    "descAr": "إذاعة توغو مباشر تحكي قصة تبدأ قبل البث الإذاعي نفسه: محطة لاسلكية ألمانية ضخمة كان تدميرها من شرارات الحرب العالمية الأولى، ثم إذاعة استعمارية تأسست "
   },
   {
     "cc": "DM",
@@ -1580,16 +1580,6 @@
     "descAr": "بونير جزيرة صغيرة في الكاريبي الهولندي قبالة سواحل فنزويلا، لكن اسمها يصل عبر موجات الراديو إلى أبعد مما تصل إليه أماكن أكبر منها بمئة مرة. فمن يبحث ا"
   },
   {
-    "cc": "AS",
-    "slug": "american-samoa",
-    "en": "American Samoa",
-    "ar": "ساموا الأمريكية",
-    "date": "2026-12-04",
-    "n": 9,
-    "descEn": "American Samoa is a small US territory in the South Pacific, and its radio dial matches its size: a handful of stations serving Tutuila and the Manu'a",
-    "descAr": "ساموا الأمريكية إقليم صغير تابع للولايات المتحدة في جنوب المحيط الهادئ، وموجاتها الإذاعية على قدر حجمها: بضع محطات تخدم جزيرة توتويلا وجزر مانوا باللغ"
-  },
-  {
     "cc": "BS",
     "slug": "the-bahamas",
     "en": "The Bahamas",
@@ -1608,6 +1598,16 @@
     "n": 9,
     "descEn": "The Isle of Man, home to under 90,000 people, holds an outsized place in British radio history. Anyone searching for Isle of Man radio live today can ",
     "descAr": "جزيرة مان صغيرة بعدد سكانها الذي لا يتجاوز تسعين ألف نسمة، لكن مكانها في تاريخ الإذاعة البريطانية أكبر من حجمها بكثير. من يبحث عن إذاعة جزيرة مان مباش"
+  },
+  {
+    "cc": "AS",
+    "slug": "american-samoa",
+    "en": "American Samoa",
+    "ar": "ساموا الأمريكية",
+    "date": "2026-12-04",
+    "n": 8,
+    "descEn": "American Samoa is a small US territory in the South Pacific, and its radio dial matches its size: a handful of stations serving Tutuila and the Manu'a",
+    "descAr": "ساموا الأمريكية إقليم صغير تابع للولايات المتحدة في جنوب المحيط الهادئ، وموجاتها الإذاعية على قدر حجمها: بضع محطات تخدم جزيرة توتويلا وجزر مانوا باللغ"
   },
   {
     "cc": "PS",
@@ -1650,16 +1650,6 @@
     "descAr": "لا مدن في القارة القطبية الجنوبية ولا محطات تجارية، وعدد من يقضون الشتاء فيها لا يتجاوز ألف شخص تقريباً، لكن تاريخها الإذاعي يمتد من شفرة مورس تُبث من"
   },
   {
-    "cc": "LR",
-    "slug": "liberia",
-    "en": "Liberia",
-    "ar": "ليبيريا",
-    "date": "2026-12-04",
-    "n": 7,
-    "descEn": "Radio is how Liberia talks to itself. Literacy rates are low, newspapers reach only part of the country, and television has never had national reach, ",
-    "descAr": "الراديو هو الوسيلة التي تخاطب بها ليبيريا نفسها. فمعدلات الإلمام بالقراءة منخفضة، والصحف لا تصل إلا إلى جزء من البلاد، والتلفزيون لم يحقق يوماً انتشار"
-  },
-  {
     "cc": "VI",
     "slug": "us-virgin-islands",
     "en": "US Virgin Islands",
@@ -1690,14 +1680,14 @@
     "descAr": "رغم أن عدد سكان أندورا لا يتجاوز ثمانين ألف نسمة، فقد كان لهذا البلد الصغير في يوم من الأيام أحد أقوى الأصوات الإذاعية في أوروبا. واليوم يمكنك سماع إذ"
   },
   {
-    "cc": "MM",
-    "slug": "myanmar",
-    "en": "Myanmar",
-    "ar": "ميانمار",
+    "cc": "LR",
+    "slug": "liberia",
+    "en": "Liberia",
+    "ar": "ليبيريا",
     "date": "2026-12-04",
-    "n": 7,
-    "descEn": "Radio has spent most of its life in Myanmar under state control, and that history explains the listening habits you still see today. Battery-powered s",
-    "descAr": "قضت الإذاعة في ميانمار معظم عمرها تحت سيطرة الدولة، وهذا التاريخ يفسّر عادات الاستماع حتى اليوم. فأجهزة الراديو الصغيرة التي تعمل بالبطاريات تصل إلى ق"
+    "n": 6,
+    "descEn": "Radio is how Liberia talks to itself. Literacy rates are low, newspapers reach only part of the country, and television has never had national reach, ",
+    "descAr": "الراديو هو الوسيلة التي تخاطب بها ليبيريا نفسها. فمعدلات الإلمام بالقراءة منخفضة، والصحف لا تصل إلا إلى جزء من البلاد، والتلفزيون لم يحقق يوماً انتشار"
   },
   {
     "cc": "NC",
@@ -1708,6 +1698,16 @@
     "n": 6,
     "descEn": "To listen to New Caledonian radio online is to hear a Pacific territory argue about its future. Anyone searching for New Caledonia radio live finds a ",
     "descAr": "من يبحث عن إذاعة كاليدونيا الجديدة مباشر يجد اليوم موجة قصيرة لكنها حادة الانقسام، تختصر نقاش الإقليم كله حول مستقبله. فحين تقرر الاستماع إلى إذاعات ك"
+  },
+  {
+    "cc": "MM",
+    "slug": "myanmar",
+    "en": "Myanmar",
+    "ar": "ميانمار",
+    "date": "2026-12-04",
+    "n": 6,
+    "descEn": "Radio has spent most of its life in Myanmar under state control, and that history explains the listening habits you still see today. Battery-powered s",
+    "descAr": "قضت الإذاعة في ميانمار معظم عمرها تحت سيطرة الدولة، وهذا التاريخ يفسّر عادات الاستماع حتى اليوم. فأجهزة الراديو الصغيرة التي تعمل بالبطاريات تصل إلى ق"
   },
   {
     "cc": "BI",
