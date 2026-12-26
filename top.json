@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T13:32:39.130Z",
+ "updated": "2026-12-26T13:40:04.614Z",
  "stations": [
   {
    "stationuuid": "961e3b9a-0601-11e8-ae97-52543be04c81",
@@ -15,8 +15,8 @@
    "homepage": "http://www.nporadio2.nl/",
    "url": "http://icecast.omroep.nl/radio2-sb-aac",
    "url_resolved": "http://icecast.omroep.nl/radio2-sb-aac",
-   "clickcount": 1801,
-   "clicktrend": 179
+   "clickcount": 1805,
+   "clicktrend": 172
   },
   {
    "stationuuid": "1328e18b-ab1a-4471-a7c4-99bf68d34dbc",
@@ -32,8 +32,8 @@
    "homepage": "https://www.radiotaiwan.tw/asia-fm-ya-zhou-dian-tai-wei-xing-liu-xing-yin-le-tai",
    "url": "https://live.xmcdn.com/live/764/64.m3u8",
    "url_resolved": "https://live.xmcdn.com/live/764/64.m3u8",
-   "clickcount": 533,
-   "clicktrend": 135
+   "clickcount": 537,
+   "clicktrend": 139
   },
   {
    "stationuuid": "984551df-e095-4ace-aa81-d86580f12749",
@@ -49,8 +49,8 @@
    "homepage": "https://superradio.cc/",
    "url": "https://piccpndali.v.myalicdn.com/audio/cctv13_2.m3u8",
    "url_resolved": "https://piccpndali.v.myalicdn.com/audio/cctv13_2.m3u8",
-   "clickcount": 1254,
-   "clicktrend": 94
+   "clickcount": 1261,
+   "clicktrend": 97
   },
   {
    "stationuuid": "ab0cc7f6-df03-4923-ac83-f4a7d8c55916",
@@ -66,7 +66,7 @@
    "homepage": "http://www.ajmide.com/",
    "url": "https://lhttp.qtfm.cn/live/20500172/64k.mp3",
    "url_resolved": "https://lhttp.qtfm.cn/live/20500172/64k.mp3",
-   "clickcount": 541,
+   "clickcount": 546,
    "clicktrend": 81
   },
   {
@@ -84,7 +84,7 @@
    "url": "https://a10.asurahosting.com:7100/radio.mp3",
    "url_resolved": "https://a10.asurahosting.com:7100/radio.mp3",
    "clickcount": 1139,
-   "clicktrend": 70
+   "clicktrend": 72
   },
   {
    "stationuuid": "794cc597-df09-49e6-959c-2dfe1ffa98ff",
@@ -100,8 +100,8 @@
    "homepage": "https://www.powerapp.com.tr/powerfm/",
    "url": "https://live.powerapp.com.tr/powerfmadver/mpeg/icecast.audio",
    "url_resolved": "https://live.powerapp.com.tr/powerfmadver/mpeg/icecast.audio",
-   "clickcount": 655,
-   "clicktrend": 67
+   "clickcount": 656,
+   "clicktrend": 64
   },
   {
    "stationuuid": "33128b7d-e1b9-46e3-be4d-8515b186a9a2",
@@ -113,28 +113,45 @@
    "bitrate": 128,
    "codec": "MP3",
    "language": "turkish",
-   "votes": 19,
+   "votes": 20,
    "homepage": "https://radyohome.com/radyolar/90lar",
    "url": "http://37.247.98.8/stream/166/",
    "url_resolved": "http://37.247.98.8/stream/166/",
-   "clickcount": 792,
-   "clicktrend": 49
+   "clickcount": 798,
+   "clicktrend": 58
   },
   {
-   "stationuuid": "835070cd-bf45-4e48-88a4-e9f9a0d7dd9e",
-   "name": "CNR-1 中国之声",
-   "country": "China",
-   "countrycode": "CN",
-   "favicon": "",
-   "tags": "news",
-   "bitrate": 0,
+   "stationuuid": "4e84e0ca-3f2b-4376-9448-16124ca2c732",
+   "name": "NPO 2",
+   "country": "The Netherlands",
+   "countrycode": "NL",
+   "favicon": "https://www.nporadio2.nl/svg/npo_radio2_logo.svg",
+   "tags": "",
+   "bitrate": 192,
    "codec": "MP3",
-   "language": "chinese",
-   "votes": 17,
-   "homepage": "http://www.cnr.cn/",
-   "url": "https://lhttp.qtfm.cn/live/15318317/64k.mp3",
-   "url_resolved": "https://lhttp.qtfm.cn/live/15318317/64k.mp3",
-   "clickcount": 785,
+   "language": "dutch",
+   "votes": 34,
+   "homepage": "https://www.nporadio2.nl/",
+   "url": "http://icecast.omroep.nl/radio2-bb-mp3",
+   "url_resolved": "http://icecast.omroep.nl/radio2-bb-mp3",
+   "clickcount": 725,
+   "clicktrend": 47
+  },
+  {
+   "stationuuid": "3bf95cf7-69fd-4ae6-b30a-d833ab3ae77c",
+   "name": "BIG 92.7 FM",
+   "country": "India",
+   "countrycode": "IN",
+   "favicon": "https://bigfmindia.com/wp-content/themes/big-fm/assets/images/favicon.png",
+   "tags": "",
+   "bitrate": 128,
+   "codec": "MP3",
+   "language": "hindi,kashmiri,urdu",
+   "votes": 33,
+   "homepage": "https://bigfmindia.com/",
+   "url": "https://stream.zeno.fm/dbstwo3dvhhtv",
+   "url_resolved": "https://stream.zeno.fm/dbstwo3dvhhtv",
+   "clickcount": 1305,
    "clicktrend": 44
   },
   {
@@ -151,25 +168,42 @@
    "homepage": "https://einslive.de/",
    "url": "https://wdr-1live-live.icecastssl.wdr.de/wdr/1live/live/mp3/128/stream.mp3",
    "url_resolved": "https://wdr-1live-live.icecastssl.wdr.de/wdr/1live/live/mp3/128/stream.mp3",
-   "clickcount": 775,
-   "clicktrend": 42
+   "clickcount": 777,
+   "clicktrend": 44
   },
   {
-   "stationuuid": "4e84e0ca-3f2b-4376-9448-16124ca2c732",
-   "name": "NPO 2",
-   "country": "The Netherlands",
-   "countrycode": "NL",
-   "favicon": "https://www.nporadio2.nl/svg/npo_radio2_logo.svg",
+   "stationuuid": "c6a3534f-d974-4990-a53b-609614066163",
+   "name": "kishorekumarradio",
+   "country": "India",
+   "countrycode": "IN",
+   "favicon": "https://radiosindia.com/images/kishorekumarradio.jpg",
    "tags": "",
-   "bitrate": 192,
+   "bitrate": 128,
    "codec": "MP3",
-   "language": "dutch",
-   "votes": 34,
-   "homepage": "https://www.nporadio2.nl/",
-   "url": "http://icecast.omroep.nl/radio2-bb-mp3",
-   "url_resolved": "http://icecast.omroep.nl/radio2-bb-mp3",
-   "clickcount": 720,
-   "clicktrend": 41
+   "language": "hindi",
+   "votes": 30,
+   "homepage": "",
+   "url": "https://stream.zeno.fm/0ghtfp8ztm0uv",
+   "url_resolved": "https://stream.zeno.fm/0ghtfp8ztm0uv",
+   "clickcount": 1038,
+   "clicktrend": 39
+  },
+  {
+   "stationuuid": "2a372113-4b74-41aa-a1e8-3dcb5d66de61",
+   "name": "JOY TÜRK TURKEY",
+   "country": "Türkiye",
+   "countrycode": "TR",
+   "favicon": "",
+   "tags": "",
+   "bitrate": 64,
+   "codec": "MP3",
+   "language": "",
+   "votes": 14,
+   "homepage": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK_SC?/",
+   "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK_SC?/",
+   "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK_SC?/",
+   "clickcount": 910,
+   "clicktrend": 39
   },
   {
    "stationuuid": "a09db942-832d-4932-8c05-494e17dc37e0",
@@ -185,8 +219,25 @@
    "homepage": "http://www.cnr.cn/",
    "url": "https://ngcdn001.cnr.cn/live/yyzs/index.m3u8",
    "url_resolved": "https://ngcdn001.cnr.cn/live/yyzs/index.m3u8",
-   "clickcount": 752,
-   "clicktrend": 37
+   "clickcount": 759,
+   "clicktrend": 39
+  },
+  {
+   "stationuuid": "835070cd-bf45-4e48-88a4-e9f9a0d7dd9e",
+   "name": "CNR-1 中国之声",
+   "country": "China",
+   "countrycode": "CN",
+   "favicon": "",
+   "tags": "news",
+   "bitrate": 0,
+   "codec": "MP3",
+   "language": "chinese",
+   "votes": 17,
+   "homepage": "http://www.cnr.cn/",
+   "url": "https://lhttp.qtfm.cn/live/15318317/64k.mp3",
+   "url_resolved": "https://lhttp.qtfm.cn/live/15318317/64k.mp3",
+   "clickcount": 787,
+   "clicktrend": 36
   },
   {
    "stationuuid": "77f888ca-f6fd-464b-8f87-3dec255f65c6",
@@ -202,59 +253,8 @@
    "homepage": "https://www.qtfm.cn/radios/4915/",
    "url": "https://ls-hw.qtfm.cn/live/4915/64k.m3u8?format=aac",
    "url_resolved": "https://ls-hw.qtfm.cn/live/4915/64k.m3u8?format=aac",
-   "clickcount": 582,
-   "clicktrend": 37
-  },
-  {
-   "stationuuid": "3bf95cf7-69fd-4ae6-b30a-d833ab3ae77c",
-   "name": "BIG 92.7 FM",
-   "country": "India",
-   "countrycode": "IN",
-   "favicon": "https://bigfmindia.com/wp-content/themes/big-fm/assets/images/favicon.png",
-   "tags": "",
-   "bitrate": 128,
-   "codec": "MP3",
-   "language": "hindi,kashmiri,urdu",
-   "votes": 31,
-   "homepage": "https://bigfmindia.com/",
-   "url": "https://stream.zeno.fm/dbstwo3dvhhtv",
-   "url_resolved": "https://stream.zeno.fm/dbstwo3dvhhtv",
-   "clickcount": 1296,
-   "clicktrend": 36
-  },
-  {
-   "stationuuid": "2a372113-4b74-41aa-a1e8-3dcb5d66de61",
-   "name": "JOY TÜRK TURKEY",
-   "country": "Türkiye",
-   "countrycode": "TR",
-   "favicon": "",
-   "tags": "",
-   "bitrate": 64,
-   "codec": "MP3",
-   "language": "",
-   "votes": 13,
-   "homepage": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK_SC?/",
-   "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK_SC?/",
-   "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK_SC?/",
-   "clickcount": 907,
+   "clickcount": 586,
    "clicktrend": 35
-  },
-  {
-   "stationuuid": "42c0308b-908d-4243-92e5-05d658ecb781",
-   "name": "KEXP",
-   "country": "The United States Of America",
-   "countrycode": "US",
-   "favicon": "https://www.kexp.org/static/assets/img/logo-header.svg",
-   "tags": "afrobeats,alternative,alternative rock,ambient,dj mixes,dj remix,djs,electronic,folk,highlife,hip hop,indie,indie rock,jazz,live sessions,local music,mrcrosby,punk,rock,talk",
-   "bitrate": 162,
-   "codec": "AAC",
-   "language": "english",
-   "votes": 6,
-   "homepage": "https://www.kexp.org/",
-   "url": "https://kexp.streamguys1.com/kexp160.aac?listenerid=f4bcb5c771d830fbdd4195088a946ea6&awparams=companionAds%3Atrue",
-   "url_resolved": "https://kexp.streamguys1.com/kexp160.aac?listenerid=f4bcb5c771d830fbdd4195088a946ea6&awparams=companionAds%3Atrue",
-   "clickcount": 523,
-   "clicktrend": 30
   },
   {
    "stationuuid": "8c01f241-6fe8-42b1-afd3-d6abf90ec78e",
@@ -270,8 +270,42 @@
    "homepage": "",
    "url": "http://37.247.98.8/listen.pls?sid=30",
    "url_resolved": "http://37.247.98.8/stream/30/;",
-   "clickcount": 593,
-   "clicktrend": 29
+   "clickcount": 596,
+   "clicktrend": 33
+  },
+  {
+   "stationuuid": "42c0308b-908d-4243-92e5-05d658ecb781",
+   "name": "KEXP",
+   "country": "The United States Of America",
+   "countrycode": "US",
+   "favicon": "https://www.kexp.org/static/assets/img/logo-header.svg",
+   "tags": "afrobeats,alternative,alternative rock,ambient,dj mixes,dj remix,djs,electronic,folk,highlife,hip hop,indie,indie rock,jazz,live sessions,local music,mrcrosby,punk,rock,talk",
+   "bitrate": 162,
+   "codec": "AAC",
+   "language": "english",
+   "votes": 6,
+   "homepage": "https://www.kexp.org/",
+   "url": "https://kexp.streamguys1.com/kexp160.aac?listenerid=f4bcb5c771d830fbdd4195088a946ea6&awparams=companionAds%3Atrue",
+   "url_resolved": "https://kexp.streamguys1.com/kexp160.aac?listenerid=f4bcb5c771d830fbdd4195088a946ea6&awparams=companionAds%3Atrue",
+   "clickcount": 524,
+   "clicktrend": 33
+  },
+  {
+   "stationuuid": "31074f8a-e6f4-11e9-a96c-52543be04c81",
+   "name": "France Info",
+   "country": "France",
+   "countrycode": "FR",
+   "favicon": "https://www.francetvinfo.fr/assets/common/images/pwa/ios/120-0cfbd6d4.png",
+   "tags": "information,public radio,radio france",
+   "bitrate": 192,
+   "codec": "AAC",
+   "language": "french",
+   "votes": 198,
+   "homepage": "https://www.franceinfo.fr/",
+   "url": "http://icecast.radiofrance.fr/franceinfo-hifi.aac",
+   "url_resolved": "http://icecast.radiofrance.fr/franceinfo-hifi.aac",
+   "clickcount": 1904,
+   "clicktrend": 30
   },
   {
    "stationuuid": "71ab8906-a508-4f98-a498-8840b41b79d5",
@@ -287,25 +321,8 @@
    "homepage": "https://www.radiofrance.fr/franceinter",
    "url": "http://direct.franceinter.fr/live/franceinter-midfi.mp3",
    "url_resolved": "http://direct.franceinter.fr/live/franceinter-midfi.mp3",
-   "clickcount": 730,
-   "clicktrend": 28
-  },
-  {
-   "stationuuid": "c6a3534f-d974-4990-a53b-609614066163",
-   "name": "kishorekumarradio",
-   "country": "India",
-   "countrycode": "IN",
-   "favicon": "https://radiosindia.com/images/kishorekumarradio.jpg",
-   "tags": "",
-   "bitrate": 128,
-   "codec": "MP3",
-   "language": "hindi",
-   "votes": 28,
-   "homepage": "",
-   "url": "https://stream.zeno.fm/0ghtfp8ztm0uv",
-   "url_resolved": "https://stream.zeno.fm/0ghtfp8ztm0uv",
-   "clickcount": 1029,
-   "clicktrend": 27
+   "clickcount": 733,
+   "clicktrend": 30
   },
   {
    "stationuuid": "cf14b5ee-f03e-4468-8ce1-379f171fd8c4",
@@ -322,7 +339,7 @@
    "url": "https://cast1.torontocast.com:1830/stream",
    "url_resolved": "https://cast1.torontocast.com:1830/stream",
    "clickcount": 537,
-   "clicktrend": 22
+   "clicktrend": 25
   },
   {
    "stationuuid": "60ceaabd-4efd-4f47-b961-0dab6f475731",
@@ -334,46 +351,29 @@
    "bitrate": 128,
    "codec": "MP3",
    "language": "french",
-   "votes": 306,
+   "votes": 307,
    "homepage": "https://eurodance90.fr/",
    "url": "https://stream-eurodance90.fr/radio/8000/128.mp3?1627933323",
    "url_resolved": "https://stream-eurodance90.fr/radio/8000/128.mp3?1627933323",
-   "clickcount": 875,
-   "clicktrend": 20
+   "clickcount": 878,
+   "clicktrend": 24
   },
   {
-   "stationuuid": "31074f8a-e6f4-11e9-a96c-52543be04c81",
-   "name": "France Info",
-   "country": "France",
-   "countrycode": "FR",
-   "favicon": "https://www.francetvinfo.fr/assets/common/images/pwa/ios/120-0cfbd6d4.png",
-   "tags": "information,public radio,radio france",
-   "bitrate": 192,
-   "codec": "AAC",
-   "language": "french",
-   "votes": 198,
-   "homepage": "https://www.franceinfo.fr/",
-   "url": "http://icecast.radiofrance.fr/franceinfo-hifi.aac",
-   "url_resolved": "http://icecast.radiofrance.fr/franceinfo-hifi.aac",
-   "clickcount": 1899,
-   "clicktrend": 19
-  },
-  {
-   "stationuuid": "a96f83d1-d225-4eda-91cd-1a99dc230032",
-   "name": "Alem Fm",
-   "country": "Türkiye",
-   "countrycode": "TR",
-   "favicon": "https://www.alemfm.com/assets/img/alemfm-apple-touch-icon.png",
-   "tags": "classical",
+   "stationuuid": "9eb3eafc-5e10-4a79-9d22-256d6d3fce39",
+   "name": "bollywood 90s radio",
+   "country": "India",
+   "countrycode": "IN",
+   "favicon": "null",
+   "tags": "",
    "bitrate": 128,
-   "codec": "AAC",
-   "language": "",
-   "votes": 5,
-   "homepage": "https://www.alemfm.com/",
-   "url": "https://turkmedya.radyotvonline.net/alemfmaac",
-   "url_resolved": "https://turkmedya.radyotvonline.net/alemfmaac",
-   "clickcount": 609,
-   "clicktrend": 18
+   "codec": "MP3",
+   "language": "hindi",
+   "votes": 50,
+   "homepage": "https://stream-159.zeno.fm/rm4i9pdex3cuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJybTRpOXBkZXgzY3V2IiwiaG9zdCI6InN0cmVhbS0xNTkuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IlMzMHdNYU40UUZtNml2WnR3UFRhSmciLCJpYXQiOjE",
+   "url": "https://stream-159.zeno.fm/rm4i9pdex3cuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJybTRpOXBkZXgzY3V2IiwiaG9zdCI6InN0cmVhbS0xNTkuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IlMzMHdNYU40UUZtNml2WnR3UFRhSmciLCJpYXQiOjE",
+   "url_resolved": "https://stream-159.zeno.fm/rm4i9pdex3cuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJybTRpOXBkZXgzY3V2IiwiaG9zdCI6InN0cmVhbS0xNTkuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IlMzMHdNYU40UUZtNml2WnR3UFRhSmciLCJpYXQiOjE",
+   "clickcount": 855,
+   "clicktrend": 19
   },
   {
    "stationuuid": "159e4625-43d8-4cda-b98c-819edfad8667",
@@ -389,25 +389,25 @@
    "homepage": "",
    "url": "http://provisioning.streamtheworld.com/pls/SUPER_FMAAC.pls",
    "url_resolved": "http://25243.live.streamtheworld.com/SUPER_FMAAC_SC",
-   "clickcount": 820,
-   "clicktrend": 15
+   "clickcount": 826,
+   "clicktrend": 18
   },
   {
-   "stationuuid": "9eb3eafc-5e10-4a79-9d22-256d6d3fce39",
-   "name": "bollywood 90s radio",
+   "stationuuid": "0db90d9a-4ecc-450c-b8fa-695405b24587",
+   "name": "Bollywood 2010's",
    "country": "India",
    "countrycode": "IN",
-   "favicon": "null",
-   "tags": "",
+   "favicon": "",
+   "tags": "bollywood,hindi",
    "bitrate": 128,
    "codec": "MP3",
    "language": "hindi",
-   "votes": 49,
-   "homepage": "https://stream-159.zeno.fm/rm4i9pdex3cuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJybTRpOXBkZXgzY3V2IiwiaG9zdCI6InN0cmVhbS0xNTkuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IlMzMHdNYU40UUZtNml2WnR3UFRhSmciLCJpYXQiOjE",
-   "url": "https://stream-159.zeno.fm/rm4i9pdex3cuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJybTRpOXBkZXgzY3V2IiwiaG9zdCI6InN0cmVhbS0xNTkuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IlMzMHdNYU40UUZtNml2WnR3UFRhSmciLCJpYXQiOjE",
-   "url_resolved": "https://stream-159.zeno.fm/rm4i9pdex3cuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJybTRpOXBkZXgzY3V2IiwiaG9zdCI6InN0cmVhbS0xNTkuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IlMzMHdNYU40UUZtNml2WnR3UFRhSmciLCJpYXQiOjE",
-   "clickcount": 843,
-   "clicktrend": 13
+   "votes": 20,
+   "homepage": "https://drive.uber.radio/",
+   "url": "https://drive.uber.radio/uber/bollywood2010s/icecast.audio",
+   "url_resolved": "https://drive.uber.radio/uber/bollywood2010s/icecast.audio",
+   "clickcount": 623,
+   "clicktrend": 16
   }
  ]
 }
