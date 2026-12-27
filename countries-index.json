@@ -225,7 +225,7 @@
     "en": "The United Arab Emirates",
     "ar": "الإمارات",
     "date": "2026-11-11",
-    "n": 605,
+    "n": 606,
     "descEn": "Scan the FM band in Dubai and you will hear Arabic, English, Hindi, Urdu, Malayalam, Tamil, Tagalog, Persian and Russian within a few minutes. Few pla",
     "descAr": "أدِر موجة FM في دبي وستسمع العربية والإنجليزية والهندية والأردية والمالايالامية والتاميلية والتاغالوغية والفارسية والروسية في دقائق قليلة. قلّة من الأ"
   },
@@ -780,16 +780,6 @@
     "descAr": "ظلّت الإذاعة في نيكاراغوا ساحة صراع منذ قرن. فقد كانت الوسيلة الأكثر استهلاكاً في البلاد بين عامي 1948 و1980، وحاولت كل حكومة تعاقبت منذ ذلك الحين الس"
   },
   {
-    "cc": "HK",
-    "slug": "hong-kong",
-    "en": "Hong Kong",
-    "ar": "هونغ كونغ",
-    "date": "2026-12-04",
-    "n": 67,
-    "descEn": "Hong Kong radio began as a government service run from the General Post Office, and the dial has stayed small ever since: one public broadcaster and t",
-    "descAr": "بدأت الإذاعة في هونغ كونغ خدمة حكومية تُدار من مبنى البريد العام، وبقيت موجاتها محدودة العدد طوال قرن تقريباً: هيئة بث عامة واحدة وشركتان تجاريتان. وا"
-  },
-  {
     "cc": "AO",
     "slug": "angola",
     "en": "Angola",
@@ -798,6 +788,16 @@
     "n": 67,
     "descEn": "Radio has long been Angola's main news source, reaching villages that newspapers and television never touched. Whether you are looking for Angola radi",
     "descAr": "ظلّت الإذاعة طوال معظم تاريخ أنغولا الحديث المصدر الرئيسي للأخبار، إذ تصل إلى قرى لم تبلغها الصحف ولا التلفزيون. سواء كنت تبحث عن إذاعة أنغولا مباشر م"
+  },
+  {
+    "cc": "HK",
+    "slug": "hong-kong",
+    "en": "Hong Kong",
+    "ar": "هونغ كونغ",
+    "date": "2026-12-04",
+    "n": 67,
+    "descEn": "Hong Kong radio began as a government service run from the General Post Office, and the dial has stayed small ever since: one public broadcaster and t",
+    "descAr": "بدأت الإذاعة في هونغ كونغ خدمة حكومية تُدار من مبنى البريد العام، وبقيت موجاتها محدودة العدد طوال قرن تقريباً: هيئة بث عامة واحدة وشركتان تجاريتان. وا"
   },
   {
     "cc": "LK",
@@ -1080,16 +1080,6 @@
     "descAr": "قليلة هي الدول التي أُعلن قيامها عبر أثير الراديو، وبنغلاديش واحدة منها. اليوم يمكنك سماع إذاعة بنغلاديش مباشر عبر عشرات محطات إف إم، كما يمكنك الاستم"
   },
   {
-    "cc": "SR",
-    "slug": "suriname",
-    "en": "Suriname",
-    "ar": "سورينام",
-    "date": "2026-12-04",
-    "n": 27,
-    "descEn": "Suriname's dial is small but crowded with history. Tune in to Suriname radio live and you hear Dutch, Sranan Tongo, Hindi and Javanese from Paramaribo",
-    "descAr": "موجات سورينام صغيرة العدد لكنها مزدحمة بالتاريخ. حين تستمع إلى إذاعة سورينام مباشر تسمع الهولندية والسرانان تونغو والهندية والجاوية من العاصمة بارامار"
-  },
-  {
     "cc": "GP",
     "slug": "guadeloupe",
     "en": "Guadeloupe",
@@ -1098,6 +1088,16 @@
     "n": 27,
     "descEn": "Guadeloupe packs some forty radio stations into one small archipelago, and radio is still the medium islanders turn to first — in hurricanes, strikes ",
     "descAr": "تضم غوادلوب نحو أربعين محطة إذاعية في أرخبيل كاريبي صغير، وما يزال الراديو الوسيلة الأولى التي يلجأ إليها السكان، في الأعاصير والإضرابات والانتخابات ع"
+  },
+  {
+    "cc": "SR",
+    "slug": "suriname",
+    "en": "Suriname",
+    "ar": "سورينام",
+    "date": "2026-12-04",
+    "n": 27,
+    "descEn": "Suriname's dial is small but crowded with history. Tune in to Suriname radio live and you hear Dutch, Sranan Tongo, Hindi and Javanese from Paramaribo",
+    "descAr": "موجات سورينام صغيرة العدد لكنها مزدحمة بالتاريخ. حين تستمع إلى إذاعة سورينام مباشر تسمع الهولندية والسرانان تونغو والهندية والجاوية من العاصمة بارامار"
   },
   {
     "cc": "JO",
@@ -1400,6 +1400,16 @@
     "descAr": "رغم صغر حجمها، تملك بربادوس قصة إذاعية كبيرة. إذاعة بربادوس مباشر اليوم تعني موجة FM مزدحمة — برامج حوارية وكاليبسو وسوكا وإنجيل وكريكيت واتصالات المس"
   },
   {
+    "cc": "YE",
+    "slug": "yemen",
+    "en": "Yemen",
+    "ar": "اليمن",
+    "date": "2026-12-04",
+    "n": 13,
+    "descEn": "For listeners in Yemen, Yemen radio live still means two old voices — Sana'a Radio in the north and Aden Radio in the south — and to listen to Yemeni ",
+    "descAr": "بالنسبة إلى مستمعي اليمن، ما زال إذاعة اليمن مباشر يعني صوتين قديمين — إذاعة صنعاء في الشمال وإذاعة عدن في الجنوب — ومن يريد الاستماع إلى إذاعات اليمن"
+  },
+  {
     "cc": "TG",
     "slug": "togo",
     "en": "Togo",
@@ -1418,16 +1428,6 @@
     "n": 13,
     "descEn": "Mozambique radio live reaches listeners from the Rovuma river to Maputo, and listen to Mozambican radio online keeps the country's large diaspora in t",
     "descAr": "تصل إذاعة موزمبيق مباشر إلى المستمعين من نهر روفوما شمالاً حتى مابوتو جنوباً، وأصبح الاستماع إلى إذاعات موزمبيق أونلاين أسهل وسيلة للجالية الموزمبيقية"
-  },
-  {
-    "cc": "YE",
-    "slug": "yemen",
-    "en": "Yemen",
-    "ar": "اليمن",
-    "date": "2026-12-04",
-    "n": 13,
-    "descEn": "For listeners in Yemen, Yemen radio live still means two old voices — Sana'a Radio in the north and Aden Radio in the south — and to listen to Yemeni ",
-    "descAr": "بالنسبة إلى مستمعي اليمن، ما زال إذاعة اليمن مباشر يعني صوتين قديمين — إذاعة صنعاء في الشمال وإذاعة عدن في الجنوب — ومن يريد الاستماع إلى إذاعات اليمن"
   },
   {
     "cc": "VA",
@@ -1520,6 +1520,16 @@
     "descAr": "ظلّت الإذاعة الصوت اليومي لسانت فنسنت والغرينادين طوال سبعين عاماً، رافقت البلاد من الحكم الاستعماري إلى الاستقلال، ومن ثورات البراكين إلى وصول محطات "
   },
   {
+    "cc": "UZ",
+    "slug": "uzbekistan",
+    "en": "Uzbekistan",
+    "ar": "أوزبكستان",
+    "date": "2026-12-04",
+    "n": 9,
+    "descEn": "Uzbekistan radio live reaches back further than most listeners realise: Tashkent had radio equipment as early as 1915, and regular broadcasting in Uzb",
+    "descAr": "تعود إذاعة أوزبكستان مباشر إلى أبعد مما يتصور معظم المستمعين: فقد وصلت معدات الراديو إلى طشقند منذ عام 1915، وبدأ البث المنتظم باللغة الأوزبكية في 11 "
+  },
+  {
     "cc": "MN",
     "slug": "mongolia",
     "en": "Mongolia",
@@ -1540,14 +1550,14 @@
     "descAr": "يبلغ عدد سكان برمودا نحو 60 ألف نسمة فقط، ومع ذلك تحمل موجاتها منذ أكثر من سبعين عاما الأخبار المحلية وبرامج الاتصالات الهاتفية والكريكت والبرامج الدي"
   },
   {
-    "cc": "UZ",
-    "slug": "uzbekistan",
-    "en": "Uzbekistan",
-    "ar": "أوزبكستان",
+    "cc": "BQ",
+    "slug": "bonaire",
+    "en": "Bonaire",
+    "ar": "بونير",
     "date": "2026-12-04",
     "n": 9,
-    "descEn": "Uzbekistan radio live reaches back further than most listeners realise: Tashkent had radio equipment as early as 1915, and regular broadcasting in Uzb",
-    "descAr": "تعود إذاعة أوزبكستان مباشر إلى أبعد مما يتصور معظم المستمعين: فقد وصلت معدات الراديو إلى طشقند منذ عام 1915، وبدأ البث المنتظم باللغة الأوزبكية في 11 "
+    "descEn": "Bonaire is a small Dutch Caribbean island off the coast of Venezuela, yet its name carries further on the radio dial than places a hundred times its s",
+    "descAr": "بونير جزيرة صغيرة في الكاريبي الهولندي قبالة سواحل فنزويلا، لكن اسمها يصل عبر موجات الراديو إلى أبعد مما تصل إليه أماكن أكبر منها بمئة مرة. فمن يبحث ا"
   },
   {
     "cc": "BS",
@@ -1560,16 +1570,6 @@
     "descAr": "من يبحث عن إذاعة جزر البهاما مباشر أو يريد الاستماع إلى إذاعات جزر البهاما أونلاين يجد اليوم موجة مزدحمة بالمحطات، لكنّ الوضع لم يكن كذلك دائماً؛ فأكث"
   },
   {
-    "cc": "BQ",
-    "slug": "bonaire",
-    "en": "Bonaire",
-    "ar": "بونير",
-    "date": "2026-12-04",
-    "n": 9,
-    "descEn": "Bonaire is a small Dutch Caribbean island off the coast of Venezuela, yet its name carries further on the radio dial than places a hundred times its s",
-    "descAr": "بونير جزيرة صغيرة في الكاريبي الهولندي قبالة سواحل فنزويلا، لكن اسمها يصل عبر موجات الراديو إلى أبعد مما تصل إليه أماكن أكبر منها بمئة مرة. فمن يبحث ا"
-  },
-  {
     "cc": "IM",
     "slug": "isle-of-man",
     "en": "Isle Of Man",
@@ -1578,6 +1578,16 @@
     "n": 9,
     "descEn": "The Isle of Man, home to under 90,000 people, holds an outsized place in British radio history. Anyone searching for Isle of Man radio live today can ",
     "descAr": "جزيرة مان صغيرة بعدد سكانها الذي لا يتجاوز تسعين ألف نسمة، لكن مكانها في تاريخ الإذاعة البريطانية أكبر من حجمها بكثير. من يبحث عن إذاعة جزيرة مان مباش"
+  },
+  {
+    "cc": "KP",
+    "slug": "the-democratic-peoples-republic-of-korea",
+    "en": "The Democratic Peoples Republic Of Korea",
+    "ar": "كوريا الشمالية",
+    "date": "2026-12-04",
+    "n": 8,
+    "descEn": "In North Korea, radio has only one legal voice: the state's. Anyone sampling North Korea radio live hears KCBS, the speaker network in homes, and the ",
+    "descAr": "للإذاعة في كوريا الشمالية صوت قانوني واحد فقط: صوت الدولة. من يتابع إذاعة كوريا الشمالية مباشر يسمع محطة البث المركزية الكورية (KCBS)، وشبكة مكبرات ال"
   },
   {
     "cc": "AS",
@@ -1598,16 +1608,6 @@
     "n": 8,
     "descEn": "To listen to New Caledonian radio online is to hear a Pacific territory argue about its future. Anyone searching for New Caledonia radio live finds a ",
     "descAr": "من يبحث عن إذاعة كاليدونيا الجديدة مباشر يجد اليوم موجة قصيرة لكنها حادة الانقسام، تختصر نقاش الإقليم كله حول مستقبله. فحين تقرر الاستماع إلى إذاعات ك"
-  },
-  {
-    "cc": "KP",
-    "slug": "the-democratic-peoples-republic-of-korea",
-    "en": "The Democratic Peoples Republic Of Korea",
-    "ar": "كوريا الشمالية",
-    "date": "2026-12-04",
-    "n": 8,
-    "descEn": "In North Korea, radio has only one legal voice: the state's. Anyone sampling North Korea radio live hears KCBS, the speaker network in homes, and the ",
-    "descAr": "للإذاعة في كوريا الشمالية صوت قانوني واحد فقط: صوت الدولة. من يتابع إذاعة كوريا الشمالية مباشر يسمع محطة البث المركزية الكورية (KCBS)، وشبكة مكبرات ال"
   },
   {
     "cc": "PS",
@@ -1680,16 +1680,6 @@
     "descAr": "لأخبار الجزر وأغانيها وتحذيرات الأعاصير في سانت توماس وسانت كروا وسانت جون، يعتمد السكان على إذاعة جزر العذراء الأمريكية مباشر ، ويمكن لأبناء الجزر في"
   },
   {
-    "cc": "AD",
-    "slug": "andorra",
-    "en": "Andorra",
-    "ar": "أندورا",
-    "date": "2026-12-04",
-    "n": 6,
-    "descEn": "For a country of fewer than 80,000 people, Andorra once had one of the loudest voices in European radio. Today you can hear Andorra radio live from th",
-    "descAr": "رغم أن عدد سكان أندورا لا يتجاوز ثمانين ألف نسمة، فقد كان لهذا البلد الصغير في يوم من الأيام أحد أقوى الأصوات الإذاعية في أوروبا. واليوم يمكنك سماع إذ"
-  },
-  {
     "cc": "LR",
     "slug": "liberia",
     "en": "Liberia",
@@ -1698,6 +1688,16 @@
     "n": 6,
     "descEn": "Radio is how Liberia talks to itself. Literacy rates are low, newspapers reach only part of the country, and television has never had national reach, ",
     "descAr": "الراديو هو الوسيلة التي تخاطب بها ليبيريا نفسها. فمعدلات الإلمام بالقراءة منخفضة، والصحف لا تصل إلا إلى جزء من البلاد، والتلفزيون لم يحقق يوماً انتشار"
+  },
+  {
+    "cc": "AD",
+    "slug": "andorra",
+    "en": "Andorra",
+    "ar": "أندورا",
+    "date": "2026-12-04",
+    "n": 6,
+    "descEn": "For a country of fewer than 80,000 people, Andorra once had one of the loudest voices in European radio. Today you can hear Andorra radio live from th",
+    "descAr": "رغم أن عدد سكان أندورا لا يتجاوز ثمانين ألف نسمة، فقد كان لهذا البلد الصغير في يوم من الأيام أحد أقوى الأصوات الإذاعية في أوروبا. واليوم يمكنك سماع إذ"
   },
   {
     "cc": "MM",
@@ -1820,6 +1820,16 @@
     "descAr": "ليختنشتاين من أصغر دول أوروبا، وعلى مدى معظم تاريخها لم تملك محطة إذاعية خاصة بها، فكبر المستمعون في فادوز وشان وتريزن على البرامج السويسرية والنمساوي"
   },
   {
+    "cc": "CG",
+    "slug": "the-congo",
+    "en": "The Congo",
+    "ar": "الكونغو",
+    "date": "2026-12-04",
+    "n": 4,
+    "descEn": "Radio is the main source of news for most people in the Republic of Congo, and anyone who wants to listen to Congo radio online is tuning in to a trad",
+    "descAr": "تُعدّ الإذاعة مصدر الأخبار الأول لدى معظم سكان جمهورية الكونغو، ومن يختار الاستماع إلى إذاعات الكونغو أونلاين إنما يتصل بتقليد إذاعي له ماضٍ غير عادي؛"
+  },
+  {
     "cc": "SM",
     "slug": "san-marino",
     "en": "San Marino",
@@ -1840,14 +1850,14 @@
     "descAr": "لا يتجاوز عدد سكان أنغويلا 15 ألف نسمة، لكن تاريخها الإذاعي أكبر بكثير من حجمها. فمن يبحث اليوم عن إذاعة أنغويلا مباشر سيجد محطة حكومية وُلدت على متن "
   },
   {
-    "cc": "CG",
-    "slug": "the-congo",
-    "en": "The Congo",
-    "ar": "الكونغو",
+    "cc": "MV",
+    "slug": "maldives",
+    "en": "Maldives",
+    "ar": "المالديف",
     "date": "2026-12-04",
     "n": 4,
-    "descEn": "Radio is the main source of news for most people in the Republic of Congo, and anyone who wants to listen to Congo radio online is tuning in to a trad",
-    "descAr": "تُعدّ الإذاعة مصدر الأخبار الأول لدى معظم سكان جمهورية الكونغو، ومن يختار الاستماع إلى إذاعات الكونغو أونلاين إنما يتصل بتقليد إذاعي له ماضٍ غير عادي؛"
+    "descEn": "In the Maldives, radio has always had to cross water. The country is a chain of roughly 1,200 coral islands spread over 800 kilometres of ocean, and f",
+    "descAr": "في المالديف، كان على الإذاعة دائماً أن تعبر الماء. فالبلد سلسلة من نحو 1200 جزيرة مرجانية تمتد على مسافة 800 كيلومتر في المحيط الهندي، وظل المرسل المو"
   },
   {
     "cc": "BF",
@@ -1868,16 +1878,6 @@
     "n": 4,
     "descEn": "To hear French Guiana radio live is, most of the time, to hear one station: Guyane La Première, the public broadcaster on air in France's South Americ",
     "descAr": "من يبحث عن إذاعة غويانا الفرنسية مباشر سيصل في الغالب إلى محطة واحدة: «غويان لا بروميير»، الإذاعة العامة التي تبث في هذا الإقليم الفرنسي الواقع في أمي"
-  },
-  {
-    "cc": "MV",
-    "slug": "maldives",
-    "en": "Maldives",
-    "ar": "المالديف",
-    "date": "2026-12-04",
-    "n": 4,
-    "descEn": "In the Maldives, radio has always had to cross water. The country is a chain of roughly 1,200 coral islands spread over 800 kilometres of ocean, and f",
-    "descAr": "في المالديف، كان على الإذاعة دائماً أن تعبر الماء. فالبلد سلسلة من نحو 1200 جزيرة مرجانية تمتد على مسافة 800 كيلومتر في المحيط الهندي، وظل المرسل المو"
   },
   {
     "cc": "SO",
@@ -1970,6 +1970,26 @@
     "descAr": "في بلد يتوزع سكانه على أكثر من ثمانين جزيرة في المحيط الهادئ، ليست الإذاعة مجرد وسيلة ترفيه، بل هي لوحة الإعلانات الوطنية ونشرة الطقس، وفي موسم الأعاص"
   },
   {
+    "cc": "LS",
+    "slug": "lesotho",
+    "en": "Lesotho",
+    "ar": "ليسوتو",
+    "date": "2026-12-04",
+    "n": 2,
+    "descEn": "Lesotho is a mountain kingdom completely surrounded by South Africa, and for over three decades one station spoke to the whole country. Radio Lesotho ",
+    "descAr": "ليسوتو مملكة جبلية تحيط بها جنوب أفريقيا من كل الجهات، وعلى مدى أكثر من ثلاثة عقود كانت محطة واحدة تخاطب البلاد بأكملها. تلك المحطة هي راديو ليسوتو، و"
+  },
+  {
+    "cc": "YT",
+    "slug": "mayotte",
+    "en": "Mayotte",
+    "ar": "مايوت",
+    "date": "2026-12-04",
+    "n": 2,
+    "descEn": "Radio came to Mayotte as part of a shared Comoros service, and it took the island's decision to stay French to give it a station of its own. Today you",
+    "descAr": "وصلت الإذاعة إلى مايوت في إطار خدمة مشتركة مع جزر القمر، ولم تحصل الجزيرة على محطتها الخاصة إلا بعد قرارها البقاء فرنسية. واليوم يمكنك سماع إذاعة مايو"
+  },
+  {
     "cc": "SL",
     "slug": "sierra-leone",
     "en": "Sierra Leone",
@@ -2008,26 +2028,6 @@
     "n": 2,
     "descEn": "Tonga is a kingdom of more than 150 islands spread across the South Pacific, and one voice has linked them together for decades. Radio Tonga, the stat",
     "descAr": "تونغا مملكة تضم أكثر من 150 جزيرة متناثرة في مساحة واسعة من جنوب المحيط الهادئ، وظل صوت واحد يجمع بينها طوال معظم تاريخها الحديث. إذاعة تونغا، وهي الم"
-  },
-  {
-    "cc": "LS",
-    "slug": "lesotho",
-    "en": "Lesotho",
-    "ar": "ليسوتو",
-    "date": "2026-12-04",
-    "n": 2,
-    "descEn": "Lesotho is a mountain kingdom completely surrounded by South Africa, and for over three decades one station spoke to the whole country. Radio Lesotho ",
-    "descAr": "ليسوتو مملكة جبلية تحيط بها جنوب أفريقيا من كل الجهات، وعلى مدى أكثر من ثلاثة عقود كانت محطة واحدة تخاطب البلاد بأكملها. تلك المحطة هي راديو ليسوتو، و"
-  },
-  {
-    "cc": "YT",
-    "slug": "mayotte",
-    "en": "Mayotte",
-    "ar": "مايوت",
-    "date": "2026-12-04",
-    "n": 2,
-    "descEn": "Radio came to Mayotte as part of a shared Comoros service, and it took the island's decision to stay French to give it a station of its own. Today you",
-    "descAr": "وصلت الإذاعة إلى مايوت في إطار خدمة مشتركة مع جزر القمر، ولم تحصل الجزيرة على محطتها الخاصة إلا بعد قرارها البقاء فرنسية. واليوم يمكنك سماع إذاعة مايو"
   },
   {
     "cc": "GA",
