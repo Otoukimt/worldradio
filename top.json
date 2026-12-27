@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T15:51:46.067Z",
+ "updated": "2026-12-27T16:01:35.469Z",
  "stations": [
   {
    "stationuuid": "d1a54d2e-623e-4970-ab11-35f7b56c5ec3",
@@ -11,12 +11,12 @@
    "bitrate": 320,
    "codec": "MP3",
    "language": "english",
-   "votes": 733,
+   "votes": 737,
    "homepage": "https://walmradio.com/classic",
    "url": "https://icecast.walmradio.com:8443/classic",
    "url_resolved": "https://icecast.walmradio.com:8443/classic",
-   "clickcount": 5079,
-   "clicktrend": 285
+   "clickcount": 4992,
+   "clicktrend": 280
   },
   {
    "stationuuid": "b1201e74-2979-44d8-866e-02f74347a8d0",
@@ -28,12 +28,12 @@
    "bitrate": 0,
    "codec": "MP3",
    "language": "english,italian",
-   "votes": 2083,
+   "votes": 2088,
    "homepage": "https://armisa.it/",
    "url": "https://onair.armisa.it/listen/armisa/radio.mp3",
    "url_resolved": "https://onair.armisa.it/listen/armisa/radio.mp3",
-   "clickcount": 2107,
-   "clicktrend": 132
+   "clickcount": 2079,
+   "clicktrend": 125
   },
   {
    "stationuuid": "7dd71b85-139b-4362-81b1-4206133a517c",
@@ -49,8 +49,8 @@
    "homepage": "",
    "url": "https://azuracast.vibesounds.in:8010/radio.mp3",
    "url_resolved": "https://azuracast.vibesounds.in:8010/radio.mp3",
-   "clickcount": 2040,
-   "clicktrend": 117
+   "clickcount": 1989,
+   "clicktrend": 121
   },
   {
    "stationuuid": "d28420a4-eccf-47a2-ace1-088c7e7cb7e0",
@@ -62,12 +62,12 @@
    "bitrate": 192,
    "codec": "MP3",
    "language": "english",
-   "votes": 424,
+   "votes": 427,
    "homepage": "http://101smoothjazz.com/",
    "url": "http://www.101smoothjazz.com/101-smoothjazz.m3u",
    "url_resolved": "http://jking.cdnstream1.com/b22139_128mp3",
-   "clickcount": 2654,
-   "clicktrend": 109
+   "clickcount": 2614,
+   "clicktrend": 114
   },
   {
    "stationuuid": "0de82079-04e7-407b-b616-e0726eba5244",
@@ -83,8 +83,8 @@
    "homepage": "https://www.bayern3.de/",
    "url": "https://dispatcher.rndfnk.com/br/br3/live/mp3/mid",
    "url_resolved": "https://dispatcher.rndfnk.com/br/br3/live/mp3/mid",
-   "clickcount": 919,
-   "clicktrend": 107
+   "clickcount": 905,
+   "clicktrend": 105
   },
   {
    "stationuuid": "dc7e3511-79b2-41f5-8b1f-a6e8098fcda4",
@@ -96,28 +96,28 @@
    "bitrate": 0,
    "codec": "MP3",
    "language": "english",
-   "votes": 31,
+   "votes": 32,
    "homepage": "http://www.my-radios.com/es/radio/escuchar/30420/ROCK-FM-CLASSIC-ROCK",
    "url": "https://audiotainment-sw.streamabc.net/atsw-classicrock-mp3-128-2538548?",
    "url_resolved": "https://audiotainment-sw.streamabc.net/atsw-classicrock-mp3-128-2538548?",
-   "clickcount": 913,
-   "clicktrend": 91
+   "clickcount": 903,
+   "clicktrend": 95
   },
   {
-   "stationuuid": "c6c669a7-6db3-42e2-a38d-02405e882699",
-   "name": "Chillhouse Live",
-   "country": "Germany",
-   "countrycode": "DE",
-   "favicon": "https://chillhouse-live.com/chillhouse-radio-logo.png",
-   "tags": "24/7,background music,cafe,chill,chill house,chillhouse,chillout,deep house,deephouse,downtempo,easy listening,focus,house,lounge,relax,rooftop,sunset,waiting room",
-   "bitrate": 320,
+   "stationuuid": "b6fa9d93-97bf-48b0-8624-e8f84b817823",
+   "name": "Anon.FM",
+   "country": "The Russian Federation",
+   "countrycode": "RU",
+   "favicon": "https://icecast.anon.fm/favicon.png",
+   "tags": "anime,dnb,downtempo,experimental,jazz,psychedelic,rock,trance",
+   "bitrate": 192,
    "codec": "MP3",
-   "language": "english",
-   "votes": 167,
-   "homepage": "https://chillhouse-live.com/",
-   "url": "https://stream.chillhouse-live.com/live",
-   "url_resolved": "https://stream.chillhouse-live.com/live",
-   "clickcount": 700,
+   "language": "english,russian,ukrainian",
+   "votes": 1105,
+   "homepage": "https://anon.radio.fm/",
+   "url": "https://icecast.anon.fm/radio",
+   "url_resolved": "https://icecast.anon.fm/radio",
+   "clickcount": 2454,
    "clicktrend": 90
   },
   {
@@ -134,8 +134,25 @@
    "homepage": "http://www.nporadio2.nl/",
    "url": "http://icecast.omroep.nl/radio2-sb-aac",
    "url_resolved": "http://icecast.omroep.nl/radio2-sb-aac",
-   "clickcount": 2105,
-   "clicktrend": 86
+   "clickcount": 2080,
+   "clicktrend": 88
+  },
+  {
+   "stationuuid": "c6c669a7-6db3-42e2-a38d-02405e882699",
+   "name": "Chillhouse Live",
+   "country": "Germany",
+   "countrycode": "DE",
+   "favicon": "https://chillhouse-live.com/chillhouse-radio-logo.png",
+   "tags": "24/7,background music,cafe,chill,chill house,chillhouse,chillout,deep house,deephouse,downtempo,easy listening,focus,house,lounge,relax,rooftop,sunset,waiting room",
+   "bitrate": 320,
+   "codec": "MP3",
+   "language": "english",
+   "votes": 168,
+   "homepage": "https://chillhouse-live.com/",
+   "url": "https://stream.chillhouse-live.com/live",
+   "url_resolved": "https://stream.chillhouse-live.com/live",
+   "clickcount": 691,
+   "clicktrend": 85
   },
   {
    "stationuuid": "1b762b21-2ec6-412a-a231-fa34a96f4f99",
@@ -147,29 +164,12 @@
    "bitrate": 0,
    "codec": "MP3",
    "language": "",
-   "votes": 260,
+   "votes": 263,
    "homepage": "https://www.80s80s.de/streams/80s80s",
    "url": "http://streams.80s80s.de/web/mp3-192/play.m3u",
    "url_resolved": "http://regiocast.streamabc.net/regc-80s80smweb2517500-mp3-192-1672667?sABC=6o2s2496%230%23815p2o5642oq6o530n6pqop2582r6rnq%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1798251670",
-   "clickcount": 1741,
-   "clicktrend": 86
-  },
-  {
-   "stationuuid": "b6fa9d93-97bf-48b0-8624-e8f84b817823",
-   "name": "Anon.FM",
-   "country": "The Russian Federation",
-   "countrycode": "RU",
-   "favicon": "https://icecast.anon.fm/favicon.png",
-   "tags": "anime,dnb,downtempo,experimental,jazz,psychedelic,rock,trance",
-   "bitrate": 192,
-   "codec": "MP3",
-   "language": "english,russian,ukrainian",
-   "votes": 1105,
-   "homepage": "https://anon.radio.fm/",
-   "url": "https://icecast.anon.fm/radio",
-   "url_resolved": "https://icecast.anon.fm/radio",
-   "clickcount": 2523,
-   "clicktrend": 82
+   "clickcount": 1704,
+   "clicktrend": 84
   },
   {
    "stationuuid": "e928bf7b-7de2-4447-87ec-369d1be1b9f5",
@@ -181,12 +181,29 @@
    "bitrate": 128,
    "codec": "MP3",
    "language": "",
-   "votes": 105,
+   "votes": 106,
    "homepage": "https://gaanepurane.my-free.website/",
    "url": "https://stream.zeno.fm/6n6ewddtad0uv",
    "url_resolved": "https://stream.zeno.fm/6n6ewddtad0uv",
-   "clickcount": 1276,
-   "clicktrend": 79
+   "clickcount": 1230,
+   "clicktrend": 80
+  },
+  {
+   "stationuuid": "37acc36e-e070-4225-9d9f-d3c3610470fd",
+   "name": "Iran International (HTTPS stream)",
+   "country": "Islamic Republic Of Iran",
+   "countrycode": "IR",
+   "favicon": "https://www.iranintl.com/favicon.ico",
+   "tags": "",
+   "bitrate": 0,
+   "codec": "MP3",
+   "language": "persian",
+   "votes": 713,
+   "homepage": "https://www.iranintl.com/",
+   "url": "https://stream.radiojar.com/iintl_c",
+   "url_resolved": "https://stream.radiojar.com/iintl_c",
+   "clickcount": 739,
+   "clicktrend": 75
   },
   {
    "stationuuid": "cf14b5ee-f03e-4468-8ce1-379f171fd8c4",
@@ -202,8 +219,8 @@
    "homepage": "https://radiodimensionemix.torontocast.stream/",
    "url": "https://cast1.torontocast.com:1830/stream",
    "url_resolved": "https://cast1.torontocast.com:1830/stream",
-   "clickcount": 634,
-   "clicktrend": 73
+   "clickcount": 618,
+   "clicktrend": 74
   },
   {
    "stationuuid": "960cf833-0601-11e8-ae97-52543be04c81",
@@ -219,25 +236,8 @@
    "homepage": "https://somafm.com/groovesalad/",
    "url": "https://somafm.com/groovesalad.pls",
    "url_resolved": "https://ice6.somafm.com/groovesalad-128-mp3",
-   "clickcount": 851,
-   "clicktrend": 72
-  },
-  {
-   "stationuuid": "37acc36e-e070-4225-9d9f-d3c3610470fd",
-   "name": "Iran International (HTTPS stream)",
-   "country": "Islamic Republic Of Iran",
-   "countrycode": "IR",
-   "favicon": "https://www.iranintl.com/favicon.ico",
-   "tags": "",
-   "bitrate": 0,
-   "codec": "MP3",
-   "language": "persian",
-   "votes": 711,
-   "homepage": "https://www.iranintl.com/",
-   "url": "https://stream.radiojar.com/iintl_c",
-   "url_resolved": "https://stream.radiojar.com/iintl_c",
-   "clickcount": 743,
-   "clicktrend": 66
+   "clickcount": 828,
+   "clicktrend": 62
   },
   {
    "stationuuid": "96185693-0601-11e8-ae97-52543be04c81",
@@ -253,25 +253,8 @@
    "homepage": "http://www.radio1.rai.it/",
    "url": "http://icestreaming.rai.it/1.mp3",
    "url_resolved": "http://icestreaming.rai.it/1.mp3",
-   "clickcount": 498,
-   "clicktrend": 66
-  },
-  {
-   "stationuuid": "2e53ff8e-1d21-4e04-b0e9-f68257c4e7e9",
-   "name": "Only Hits K-Pop",
-   "country": "The United States Of America",
-   "countrycode": "US",
-   "favicon": "https://cdn.onlyhitsradio.net/logo/kpop.png",
-   "tags": "k-pop,korean,korean pop,kpop",
-   "bitrate": 128,
-   "codec": "MP3",
-   "language": "english,korean",
-   "votes": 15,
-   "homepage": "https://onlyhit.us/en/radio/kpop",
-   "url": "https://kpop.onlyhit.us/play",
-   "url_resolved": "https://kpop.onlyhit.us/play",
-   "clickcount": 614,
-   "clicktrend": 52
+   "clickcount": 493,
+   "clicktrend": 59
   },
   {
    "stationuuid": "2b01f54c-3e79-4bda-b1f5-eb7563f81362",
@@ -283,46 +266,12 @@
    "bitrate": 192,
    "codec": "MP3",
    "language": "english",
-   "votes": 144,
+   "votes": 145,
    "homepage": "https://pulselinks.pro/pulse-1027fm-official-hub",
    "url": "https://a10.asurahosting.com:7100/radio.mp3",
    "url_resolved": "https://a10.asurahosting.com:7100/radio.mp3",
-   "clickcount": 1275,
-   "clicktrend": 50
-  },
-  {
-   "stationuuid": "229ec077-34c5-4b12-8213-a08eb66b0828",
-   "name": "Air Vividh Bharti",
-   "country": "India",
-   "countrycode": "IN",
-   "favicon": "null",
-   "tags": "",
-   "bitrate": 93,
-   "codec": "AAC",
-   "language": "hindi",
-   "votes": 36,
-   "homepage": "http://allindiaradio.gov.in/Default.aspx",
-   "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio001/playlist.m3u8",
-   "url_resolved": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio001/playlist.m3u8",
-   "clickcount": 574,
-   "clicktrend": 48
-  },
-  {
-   "stationuuid": "64bb1467-2585-4454-a96f-34cfbc864d41",
-   "name": "WALM 2 HD",
-   "country": "The United States Of America",
-   "countrycode": "US",
-   "favicon": "https://icecast.walmradio.com:8443/walm.jpg",
-   "tags": "choral,christian,christian music,classical music,hymns,orchestral,talk,talk radio,traditional christian",
-   "bitrate": 320,
-   "codec": "MP3",
-   "language": "english",
-   "votes": 187,
-   "homepage": "https://walmradio.com/walm2",
-   "url": "https://icecast.walmradio.com:8443/walm2",
-   "url_resolved": "https://icecast.walmradio.com:8443/walm2",
-   "clickcount": 521,
-   "clicktrend": 48
+   "clickcount": 1259,
+   "clicktrend": 47
   },
   {
    "stationuuid": "51775b57-e11a-40ef-8894-38b07d80bb73",
@@ -338,25 +287,8 @@
    "homepage": "https://www.europe1.fr/",
    "url": "https://europe1.lmn.fm/europe1.mp3",
    "url_resolved": "https://europe1.lmn.fm/europe1.mp3",
-   "clickcount": 1105,
-   "clicktrend": 46
-  },
-  {
-   "stationuuid": "31074f8a-e6f4-11e9-a96c-52543be04c81",
-   "name": "France Info",
-   "country": "France",
-   "countrycode": "FR",
-   "favicon": "https://www.francetvinfo.fr/assets/common/images/pwa/ios/120-0cfbd6d4.png",
-   "tags": "information,public radio,radio france",
-   "bitrate": 192,
-   "codec": "AAC",
-   "language": "french",
-   "votes": 242,
-   "homepage": "https://www.franceinfo.fr/",
-   "url": "http://icecast.radiofrance.fr/franceinfo-hifi.aac",
-   "url_resolved": "http://icecast.radiofrance.fr/franceinfo-hifi.aac",
-   "clickcount": 1933,
-   "clicktrend": 42
+   "clickcount": 1093,
+   "clicktrend": 47
   },
   {
    "stationuuid": "8e63e8b6-4e70-4bc0-9f5d-07e8477a4480",
@@ -372,8 +304,25 @@
    "homepage": "http://n12.radiojar.com/8s5u5tpdtwzuv?listening-from-radio-garden=1620219571863&rj-tok=AAABeTyl2zYARSWbLVnrEOlqGw&rj-ttl=5",
    "url": "http://n12.radiojar.com/8s5u5tpdtwzuv?listening-from-radio-garden=1620219571863&rj-tok=AAABeTyl2zYARSWbLVnrEOlqGw&rj-ttl=5",
    "url_resolved": "http://n12.radiojar.com/8s5u5tpdtwzuv?listening-from-radio-garden=1620219571863&rj-tok=AAABeTyl2zYARSWbLVnrEOlqGw&rj-ttl=5",
-   "clickcount": 865,
-   "clicktrend": 42
+   "clickcount": 855,
+   "clicktrend": 47
+  },
+  {
+   "stationuuid": "2e53ff8e-1d21-4e04-b0e9-f68257c4e7e9",
+   "name": "Only Hits K-Pop",
+   "country": "The United States Of America",
+   "countrycode": "US",
+   "favicon": "https://cdn.onlyhitsradio.net/logo/kpop.png",
+   "tags": "k-pop,korean,korean pop,kpop",
+   "bitrate": 128,
+   "codec": "MP3",
+   "language": "english,korean",
+   "votes": 15,
+   "homepage": "https://onlyhit.us/en/radio/kpop",
+   "url": "https://kpop.onlyhit.us/play",
+   "url_resolved": "https://kpop.onlyhit.us/play",
+   "clickcount": 607,
+   "clicktrend": 47
   },
   {
    "stationuuid": "60ceaabd-4efd-4f47-b961-0dab6f475731",
@@ -385,12 +334,29 @@
    "bitrate": 128,
    "codec": "MP3",
    "language": "french",
-   "votes": 382,
+   "votes": 385,
    "homepage": "https://eurodance90.fr/",
    "url": "https://stream-eurodance90.fr/radio/8000/128.mp3?1627933323",
    "url_resolved": "https://stream-eurodance90.fr/radio/8000/128.mp3?1627933323",
-   "clickcount": 937,
-   "clicktrend": 40
+   "clickcount": 924,
+   "clicktrend": 46
+  },
+  {
+   "stationuuid": "64bb1467-2585-4454-a96f-34cfbc864d41",
+   "name": "WALM 2 HD",
+   "country": "The United States Of America",
+   "countrycode": "US",
+   "favicon": "https://icecast.walmradio.com:8443/walm.jpg",
+   "tags": "choral,christian,christian music,classical music,hymns,orchestral,talk,talk radio,traditional christian",
+   "bitrate": 320,
+   "codec": "MP3",
+   "language": "english",
+   "votes": 187,
+   "homepage": "https://walmradio.com/walm2",
+   "url": "https://icecast.walmradio.com:8443/walm2",
+   "url_resolved": "https://icecast.walmradio.com:8443/walm2",
+   "clickcount": 507,
+   "clicktrend": 45
   },
   {
    "stationuuid": "960ac54b-0601-11e8-ae97-52543be04c81",
@@ -406,8 +372,42 @@
    "homepage": "http://www.yourclassical.org/",
    "url": "http://relax.stream.publicradio.org/relax.mp3",
    "url_resolved": "http://relax.stream.publicradio.org/relax.mp3",
-   "clickcount": 723,
+   "clickcount": 704,
    "clicktrend": 40
+  },
+  {
+   "stationuuid": "229ec077-34c5-4b12-8213-a08eb66b0828",
+   "name": "Air Vividh Bharti",
+   "country": "India",
+   "countrycode": "IN",
+   "favicon": "null",
+   "tags": "",
+   "bitrate": 93,
+   "codec": "AAC",
+   "language": "hindi",
+   "votes": 37,
+   "homepage": "http://allindiaradio.gov.in/Default.aspx",
+   "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio001/playlist.m3u8",
+   "url_resolved": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio001/playlist.m3u8",
+   "clickcount": 554,
+   "clicktrend": 40
+  },
+  {
+   "stationuuid": "de39fc19-0636-4d05-acbb-2aba2c0d1f7a",
+   "name": "LOS40 Classic",
+   "country": "Spain",
+   "countrycode": "ES",
+   "favicon": "https://los40es00.epimg.net/estaticos/recursosgraficos/v1/img/app/los40_192.png",
+   "tags": "pop rock",
+   "bitrate": 128,
+   "codec": "MP3",
+   "language": "spanish",
+   "votes": 104,
+   "homepage": "https://play.los40.com/emisora/los40_classic/",
+   "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_CLASSIC.mp3",
+   "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_CLASSIC.mp3",
+   "clickcount": 715,
+   "clicktrend": 37
   }
  ]
 }
