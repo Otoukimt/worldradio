@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T15:25:37.213Z",
+ "updated": "2026-12-27T15:35:46.607Z",
  "stations": [
   {
    "stationuuid": "d1a54d2e-623e-4970-ab11-35f7b56c5ec3",
@@ -15,25 +15,8 @@
    "homepage": "https://walmradio.com/classic",
    "url": "https://icecast.walmradio.com:8443/classic",
    "url_resolved": "https://icecast.walmradio.com:8443/classic",
-   "clickcount": 5030,
-   "clicktrend": 262
-  },
-  {
-   "stationuuid": "b1201e74-2979-44d8-866e-02f74347a8d0",
-   "name": "Radio Armisa",
-   "country": "Italy",
-   "countrycode": "IT",
-   "favicon": "https://armisa.it/assets/favicon/android-chrome-512x512.png",
-   "tags": "1980s,1990s,balera,dance,folk,italiana,liscio,oldies,pop,popolare,tradizione",
-   "bitrate": 0,
-   "codec": "MP3",
-   "language": "english,italian",
-   "votes": 2077,
-   "homepage": "https://armisa.it/",
-   "url": "https://onair.armisa.it/listen/armisa/radio.mp3",
-   "url_resolved": "https://onair.armisa.it/listen/armisa/radio.mp3",
-   "clickcount": 2081,
-   "clicktrend": 129
+   "clickcount": 5044,
+   "clicktrend": 268
   },
   {
    "stationuuid": "7dd71b85-139b-4362-81b1-4206133a517c",
@@ -49,8 +32,25 @@
    "homepage": "",
    "url": "https://azuracast.vibesounds.in:8010/radio.mp3",
    "url_resolved": "https://azuracast.vibesounds.in:8010/radio.mp3",
-   "clickcount": 2022,
-   "clicktrend": 125
+   "clickcount": 2026,
+   "clicktrend": 124
+  },
+  {
+   "stationuuid": "b1201e74-2979-44d8-866e-02f74347a8d0",
+   "name": "Radio Armisa",
+   "country": "Italy",
+   "countrycode": "IT",
+   "favicon": "https://armisa.it/assets/favicon/android-chrome-512x512.png",
+   "tags": "1980s,1990s,balera,dance,folk,italiana,liscio,oldies,pop,popolare,tradizione",
+   "bitrate": 0,
+   "codec": "MP3",
+   "language": "english,italian",
+   "votes": 2080,
+   "homepage": "https://armisa.it/",
+   "url": "https://onair.armisa.it/listen/armisa/radio.mp3",
+   "url_resolved": "https://onair.armisa.it/listen/armisa/radio.mp3",
+   "clickcount": 2084,
+   "clicktrend": 123
   },
   {
    "stationuuid": "d28420a4-eccf-47a2-ace1-088c7e7cb7e0",
@@ -62,12 +62,12 @@
    "bitrate": 192,
    "codec": "MP3",
    "language": "english",
-   "votes": 422,
+   "votes": 423,
    "homepage": "http://101smoothjazz.com/",
    "url": "http://www.101smoothjazz.com/101-smoothjazz.m3u",
    "url_resolved": "http://jking.cdnstream1.com/b22139_128mp3",
-   "clickcount": 2634,
-   "clicktrend": 107
+   "clickcount": 2637,
+   "clicktrend": 101
   },
   {
    "stationuuid": "0de82079-04e7-407b-b616-e0726eba5244",
@@ -83,8 +83,8 @@
    "homepage": "https://www.bayern3.de/",
    "url": "https://dispatcher.rndfnk.com/br/br3/live/mp3/mid",
    "url_resolved": "https://dispatcher.rndfnk.com/br/br3/live/mp3/mid",
-   "clickcount": 911,
-   "clicktrend": 99
+   "clickcount": 912,
+   "clicktrend": 101
   },
   {
    "stationuuid": "961e3b9a-0601-11e8-ae97-52543be04c81",
@@ -100,25 +100,8 @@
    "homepage": "http://www.nporadio2.nl/",
    "url": "http://icecast.omroep.nl/radio2-sb-aac",
    "url_resolved": "http://icecast.omroep.nl/radio2-sb-aac",
-   "clickcount": 2085,
-   "clicktrend": 93
-  },
-  {
-   "stationuuid": "1b762b21-2ec6-412a-a231-fa34a96f4f99",
-   "name": "80s80s Radio",
-   "country": "Germany",
-   "countrycode": "DE",
-   "favicon": "https://upload.80s80s.de/production/static/1697296555757/icons/icon_512.ewwAEi8A30w.png",
-   "tags": "1980s,new wave,pop,rock",
-   "bitrate": 0,
-   "codec": "MP3",
-   "language": "",
-   "votes": 258,
-   "homepage": "https://www.80s80s.de/streams/80s80s",
-   "url": "http://streams.80s80s.de/web/mp3-192/play.m3u",
-   "url_resolved": "http://regiocast.streamabc.net/regc-80s80smweb2517500-mp3-192-1672667?sABC=6o2s2496%230%23815p2o5642oq6o530n6pqop2582r6rnq%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1798251670",
-   "clickcount": 1730,
-   "clicktrend": 90
+   "clickcount": 2095,
+   "clicktrend": 94
   },
   {
    "stationuuid": "dc7e3511-79b2-41f5-8b1f-a6e8098fcda4",
@@ -134,42 +117,8 @@
    "homepage": "http://www.my-radios.com/es/radio/escuchar/30420/ROCK-FM-CLASSIC-ROCK",
    "url": "https://audiotainment-sw.streamabc.net/atsw-classicrock-mp3-128-2538548?",
    "url_resolved": "https://audiotainment-sw.streamabc.net/atsw-classicrock-mp3-128-2538548?",
-   "clickcount": 905,
+   "clickcount": 907,
    "clicktrend": 89
-  },
-  {
-   "stationuuid": "b6fa9d93-97bf-48b0-8624-e8f84b817823",
-   "name": "Anon.FM",
-   "country": "The Russian Federation",
-   "countrycode": "RU",
-   "favicon": "https://icecast.anon.fm/favicon.png",
-   "tags": "anime,dnb,downtempo,experimental,jazz,psychedelic,rock,trance",
-   "bitrate": 192,
-   "codec": "MP3",
-   "language": "english,russian,ukrainian",
-   "votes": 1105,
-   "homepage": "https://anon.radio.fm/",
-   "url": "https://icecast.anon.fm/radio",
-   "url_resolved": "https://icecast.anon.fm/radio",
-   "clickcount": 2506,
-   "clicktrend": 86
-  },
-  {
-   "stationuuid": "cf14b5ee-f03e-4468-8ce1-379f171fd8c4",
-   "name": "# 70s 80s 90s RdMix Network",
-   "country": "Canada",
-   "countrycode": "CA",
-   "favicon": "",
-   "tags": "1970s,1980s,1990s,2000s,charts,classic hits,classic rock,dance,entretenimiento,high quality audio,hits,local news,local radio,misc,news,oldies,ontario,pop,pop rock,public radio,rock,talk,top 100,top 40,top hits,toronto,webradio",
-   "bitrate": 192,
-   "codec": "MP3",
-   "language": "english",
-   "votes": 98,
-   "homepage": "https://radiodimensionemix.torontocast.stream/",
-   "url": "https://cast1.torontocast.com:1830/stream",
-   "url_resolved": "https://cast1.torontocast.com:1830/stream",
-   "clickcount": 629,
-   "clicktrend": 85
   },
   {
    "stationuuid": "c6c669a7-6db3-42e2-a38d-02405e882699",
@@ -185,25 +134,59 @@
    "homepage": "https://chillhouse-live.com/",
    "url": "https://stream.chillhouse-live.com/live",
    "url_resolved": "https://stream.chillhouse-live.com/live",
-   "clickcount": 692,
+   "clickcount": 695,
+   "clicktrend": 89
+  },
+  {
+   "stationuuid": "1b762b21-2ec6-412a-a231-fa34a96f4f99",
+   "name": "80s80s Radio",
+   "country": "Germany",
+   "countrycode": "DE",
+   "favicon": "https://upload.80s80s.de/production/static/1697296555757/icons/icon_512.ewwAEi8A30w.png",
+   "tags": "1980s,new wave,pop,rock",
+   "bitrate": 0,
+   "codec": "MP3",
+   "language": "",
+   "votes": 259,
+   "homepage": "https://www.80s80s.de/streams/80s80s",
+   "url": "http://streams.80s80s.de/web/mp3-192/play.m3u",
+   "url_resolved": "http://regiocast.streamabc.net/regc-80s80smweb2517500-mp3-192-1672667?sABC=6o2s2496%230%23815p2o5642oq6o530n6pqop2582r6rnq%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1798251670",
+   "clickcount": 1733,
    "clicktrend": 84
   },
   {
-   "stationuuid": "37acc36e-e070-4225-9d9f-d3c3610470fd",
-   "name": "Iran International (HTTPS stream)",
-   "country": "Islamic Republic Of Iran",
-   "countrycode": "IR",
-   "favicon": "https://www.iranintl.com/favicon.ico",
-   "tags": "",
-   "bitrate": 0,
+   "stationuuid": "b6fa9d93-97bf-48b0-8624-e8f84b817823",
+   "name": "Anon.FM",
+   "country": "The Russian Federation",
+   "countrycode": "RU",
+   "favicon": "https://icecast.anon.fm/favicon.png",
+   "tags": "anime,dnb,downtempo,experimental,jazz,psychedelic,rock,trance",
+   "bitrate": 192,
    "codec": "MP3",
-   "language": "persian",
-   "votes": 707,
-   "homepage": "https://www.iranintl.com/",
-   "url": "https://stream.radiojar.com/iintl_c",
-   "url_resolved": "https://stream.radiojar.com/iintl_c",
-   "clickcount": 735,
-   "clicktrend": 73
+   "language": "english,russian,ukrainian",
+   "votes": 1105,
+   "homepage": "https://anon.radio.fm/",
+   "url": "https://icecast.anon.fm/radio",
+   "url_resolved": "https://icecast.anon.fm/radio",
+   "clickcount": 2508,
+   "clicktrend": 80
+  },
+  {
+   "stationuuid": "cf14b5ee-f03e-4468-8ce1-379f171fd8c4",
+   "name": "# 70s 80s 90s RdMix Network",
+   "country": "Canada",
+   "countrycode": "CA",
+   "favicon": "",
+   "tags": "1970s,1980s,1990s,2000s,charts,classic hits,classic rock,dance,entretenimiento,high quality audio,hits,local news,local radio,misc,news,oldies,ontario,pop,pop rock,public radio,rock,talk,top 100,top 40,top hits,toronto,webradio",
+   "bitrate": 192,
+   "codec": "MP3",
+   "language": "english",
+   "votes": 98,
+   "homepage": "https://radiodimensionemix.torontocast.stream/",
+   "url": "https://cast1.torontocast.com:1830/stream",
+   "url_resolved": "https://cast1.torontocast.com:1830/stream",
+   "clickcount": 631,
+   "clicktrend": 77
   },
   {
    "stationuuid": "e928bf7b-7de2-4447-87ec-369d1be1b9f5",
@@ -219,8 +202,25 @@
    "homepage": "https://gaanepurane.my-free.website/",
    "url": "https://stream.zeno.fm/6n6ewddtad0uv",
    "url_resolved": "https://stream.zeno.fm/6n6ewddtad0uv",
-   "clickcount": 1265,
-   "clicktrend": 72
+   "clickcount": 1267,
+   "clicktrend": 75
+  },
+  {
+   "stationuuid": "37acc36e-e070-4225-9d9f-d3c3610470fd",
+   "name": "Iran International (HTTPS stream)",
+   "country": "Islamic Republic Of Iran",
+   "countrycode": "IR",
+   "favicon": "https://www.iranintl.com/favicon.ico",
+   "tags": "",
+   "bitrate": 0,
+   "codec": "MP3",
+   "language": "persian",
+   "votes": 708,
+   "homepage": "https://www.iranintl.com/",
+   "url": "https://stream.radiojar.com/iintl_c",
+   "url_resolved": "https://stream.radiojar.com/iintl_c",
+   "clickcount": 735,
+   "clicktrend": 71
   },
   {
    "stationuuid": "96185693-0601-11e8-ae97-52543be04c81",
@@ -236,7 +236,7 @@
    "homepage": "http://www.radio1.rai.it/",
    "url": "http://icestreaming.rai.it/1.mp3",
    "url_resolved": "http://icestreaming.rai.it/1.mp3",
-   "clickcount": 494,
+   "clickcount": 496,
    "clicktrend": 71
   },
   {
@@ -253,25 +253,8 @@
    "homepage": "https://somafm.com/groovesalad/",
    "url": "https://somafm.com/groovesalad.pls",
    "url_resolved": "https://ice6.somafm.com/groovesalad-128-mp3",
-   "clickcount": 844,
-   "clicktrend": 67
-  },
-  {
-   "stationuuid": "99a26a24-9b70-4c61-9e24-a705ac1ac6b7",
-   "name": "DJ DUGEM",
-   "country": "Malaysia",
-   "countrycode": "MY",
-   "favicon": "https://zeno.fm/_next/image/?url=https%3A%2F%2Fimages.zeno.fm%2Fv0G0z5HIjhNybkdJzkLl4uSR_Fr72eWbKEvZ7eqiM6c%2Frs%3Afit%3A240%3A240%2Fg%3Ace%3A0%3A0%2FaHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zLzQ3YTM4MWQ0LWM2NjgtNGFiNC04NGFmLWU1MTgzZmM0ZTA2NC9pbWFnZS8_dXBkYXRlZD0xNzA0OTgzODcxMDAw.webp&w=750&q=100",
-   "tags": "dance,easy listening,general,local music,pop,pop rock",
-   "bitrate": 128,
-   "codec": "MP3",
-   "language": "malay",
-   "votes": 21,
-   "homepage": "https://zeno.fm/",
-   "url": "https://stream.zeno.fm/ooaqxeogpfdvv",
-   "url_resolved": "https://stream.zeno.fm/ooaqxeogpfdvv",
-   "clickcount": 4318,
-   "clicktrend": 56
+   "clickcount": 846,
+   "clicktrend": 63
   },
   {
    "stationuuid": "2b01f54c-3e79-4bda-b1f5-eb7563f81362",
@@ -287,8 +270,8 @@
    "homepage": "https://pulselinks.pro/pulse-1027fm-official-hub",
    "url": "https://a10.asurahosting.com:7100/radio.mp3",
    "url_resolved": "https://a10.asurahosting.com:7100/radio.mp3",
-   "clickcount": 1265,
-   "clicktrend": 53
+   "clickcount": 1270,
+   "clicktrend": 56
   },
   {
    "stationuuid": "2e53ff8e-1d21-4e04-b0e9-f68257c4e7e9",
@@ -308,23 +291,6 @@
    "clicktrend": 52
   },
   {
-   "stationuuid": "60ceaabd-4efd-4f47-b961-0dab6f475731",
-   "name": "EuroDance 90 radio",
-   "country": "France",
-   "countrycode": "FR",
-   "favicon": "https://eurodance90.fr/favicon.ico",
-   "tags": "dancefloor,electronic dance music,eurodance,pop,pop dance",
-   "bitrate": 128,
-   "codec": "MP3",
-   "language": "french",
-   "votes": 381,
-   "homepage": "https://eurodance90.fr/",
-   "url": "https://stream-eurodance90.fr/radio/8000/128.mp3?1627933323",
-   "url_resolved": "https://stream-eurodance90.fr/radio/8000/128.mp3?1627933323",
-   "clickcount": 934,
-   "clicktrend": 51
-  },
-  {
    "stationuuid": "51775b57-e11a-40ef-8894-38b07d80bb73",
    "name": "Europe 1",
    "country": "France",
@@ -339,24 +305,7 @@
    "url": "https://europe1.lmn.fm/europe1.mp3",
    "url_resolved": "https://europe1.lmn.fm/europe1.mp3",
    "clickcount": 1101,
-   "clicktrend": 49
-  },
-  {
-   "stationuuid": "64bb1467-2585-4454-a96f-34cfbc864d41",
-   "name": "WALM 2 HD",
-   "country": "The United States Of America",
-   "countrycode": "US",
-   "favicon": "https://icecast.walmradio.com:8443/walm.jpg",
-   "tags": "choral,christian,christian music,classical music,hymns,orchestral,talk,talk radio,traditional christian",
-   "bitrate": 320,
-   "codec": "MP3",
-   "language": "english",
-   "votes": 187,
-   "homepage": "https://walmradio.com/walm2",
-   "url": "https://icecast.walmradio.com:8443/walm2",
-   "url_resolved": "https://icecast.walmradio.com:8443/walm2",
-   "clickcount": 517,
-   "clicktrend": 49
+   "clicktrend": 50
   },
   {
    "stationuuid": "229ec077-34c5-4b12-8213-a08eb66b0828",
@@ -372,25 +321,59 @@
    "homepage": "http://allindiaradio.gov.in/Default.aspx",
    "url": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio001/playlist.m3u8",
    "url_resolved": "http://air.pc.cdn.bitgravity.com/air/live/pbaudio001/playlist.m3u8",
-   "clickcount": 571,
-   "clicktrend": 45
+   "clickcount": 572,
+   "clicktrend": 50
   },
   {
-   "stationuuid": "97f4ca7a-7571-4aeb-b325-d98166a76153",
-   "name": "Kumar Sanu Radio",
-   "country": "India",
-   "countrycode": "IN",
-   "favicon": "https://vividhbharati.in/uploads/kumar-sanu-songs.jpg",
-   "tags": "hindi bollywood",
+   "stationuuid": "64bb1467-2585-4454-a96f-34cfbc864d41",
+   "name": "WALM 2 HD",
+   "country": "The United States Of America",
+   "countrycode": "US",
+   "favicon": "https://icecast.walmradio.com:8443/walm.jpg",
+   "tags": "choral,christian,christian music,classical music,hymns,orchestral,talk,talk radio,traditional christian",
+   "bitrate": 320,
+   "codec": "MP3",
+   "language": "english",
+   "votes": 187,
+   "homepage": "https://walmradio.com/walm2",
+   "url": "https://icecast.walmradio.com:8443/walm2",
+   "url_resolved": "https://icecast.walmradio.com:8443/walm2",
+   "clickcount": 520,
+   "clicktrend": 48
+  },
+  {
+   "stationuuid": "99a26a24-9b70-4c61-9e24-a705ac1ac6b7",
+   "name": "DJ DUGEM",
+   "country": "Malaysia",
+   "countrycode": "MY",
+   "favicon": "https://zeno.fm/_next/image/?url=https%3A%2F%2Fimages.zeno.fm%2Fv0G0z5HIjhNybkdJzkLl4uSR_Fr72eWbKEvZ7eqiM6c%2Frs%3Afit%3A240%3A240%2Fg%3Ace%3A0%3A0%2FaHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zLzQ3YTM4MWQ0LWM2NjgtNGFiNC04NGFmLWU1MTgzZmM0ZTA2NC9pbWFnZS8_dXBkYXRlZD0xNzA0OTgzODcxMDAw.webp&w=750&q=100",
+   "tags": "dance,easy listening,general,local music,pop,pop rock",
    "bitrate": 128,
    "codec": "MP3",
-   "language": "",
-   "votes": 31,
-   "homepage": "",
-   "url": "https://stream-164.zeno.fm/shxt7qxapy8uv",
-   "url_resolved": "https://stream-164.zeno.fm/shxt7qxapy8uv",
-   "clickcount": 756,
-   "clicktrend": 44
+   "language": "malay",
+   "votes": 21,
+   "homepage": "https://zeno.fm/",
+   "url": "https://stream.zeno.fm/ooaqxeogpfdvv",
+   "url_resolved": "https://stream.zeno.fm/ooaqxeogpfdvv",
+   "clickcount": 4326,
+   "clicktrend": 47
+  },
+  {
+   "stationuuid": "60ceaabd-4efd-4f47-b961-0dab6f475731",
+   "name": "EuroDance 90 radio",
+   "country": "France",
+   "countrycode": "FR",
+   "favicon": "https://eurodance90.fr/favicon.ico",
+   "tags": "dancefloor,electronic dance music,eurodance,pop,pop dance",
+   "bitrate": 128,
+   "codec": "MP3",
+   "language": "french",
+   "votes": 381,
+   "homepage": "https://eurodance90.fr/",
+   "url": "https://stream-eurodance90.fr/radio/8000/128.mp3?1627933323",
+   "url_resolved": "https://stream-eurodance90.fr/radio/8000/128.mp3?1627933323",
+   "clickcount": 934,
+   "clicktrend": 46
   },
   {
    "stationuuid": "8e63e8b6-4e70-4bc0-9f5d-07e8477a4480",
@@ -406,8 +389,25 @@
    "homepage": "http://n12.radiojar.com/8s5u5tpdtwzuv?listening-from-radio-garden=1620219571863&rj-tok=AAABeTyl2zYARSWbLVnrEOlqGw&rj-ttl=5",
    "url": "http://n12.radiojar.com/8s5u5tpdtwzuv?listening-from-radio-garden=1620219571863&rj-tok=AAABeTyl2zYARSWbLVnrEOlqGw&rj-ttl=5",
    "url_resolved": "http://n12.radiojar.com/8s5u5tpdtwzuv?listening-from-radio-garden=1620219571863&rj-tok=AAABeTyl2zYARSWbLVnrEOlqGw&rj-ttl=5",
-   "clickcount": 857,
-   "clicktrend": 43
+   "clickcount": 858,
+   "clicktrend": 46
+  },
+  {
+   "stationuuid": "97f4ca7a-7571-4aeb-b325-d98166a76153",
+   "name": "Kumar Sanu Radio",
+   "country": "India",
+   "countrycode": "IN",
+   "favicon": "https://vividhbharati.in/uploads/kumar-sanu-songs.jpg",
+   "tags": "hindi bollywood",
+   "bitrate": 128,
+   "codec": "MP3",
+   "language": "",
+   "votes": 31,
+   "homepage": "",
+   "url": "https://stream-164.zeno.fm/shxt7qxapy8uv",
+   "url_resolved": "https://stream-164.zeno.fm/shxt7qxapy8uv",
+   "clickcount": 757,
+   "clicktrend": 40
   }
  ]
 }
