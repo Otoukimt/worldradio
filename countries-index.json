@@ -35,7 +35,7 @@
     "en": "Brazil",
     "ar": "البرازيل",
     "date": "2026-11-11",
-    "n": 2748,
+    "n": 2747,
     "descEn": "Brazilian radio was born as a national show and grew into the country's great storyteller. Long before television, Brazilians followed radio soap oper",
     "descAr": "وُلد الراديو البرازيلي عرضاً وطنياً، ثم صار الراوي الأكبر في البلاد. فقبل التلفزيون بزمن طويل، تابع البرازيليون المسلسلات الإذاعية حلقة بحلقة، واستمر "
   },
@@ -125,7 +125,7 @@
     "en": "Canada",
     "ar": "كندا",
     "date": "2026-11-11",
-    "n": 1598,
+    "n": 1599,
     "descEn": "Canada has a strong claim to one of the very first scheduled radio broadcasts in the world, and it built a radio system shaped by two languages and a ",
     "descAr": "لكندا ادّعاء قوي بأنها قدّمت واحداً من أول البرامج الإذاعية المجدولة في العالم، وقد بنت نظاماً إذاعياً شكّلته لغتان وجار قوي. والأمران معاً يفسّران ما"
   },
@@ -175,7 +175,7 @@
     "en": "Romania",
     "ar": "رومانيا",
     "date": "2026-12-04",
-    "n": 826,
+    "n": 827,
     "descEn": "Romania has one of the busiest radio markets in south-eastern Europe, and anyone looking for Romania radio live finds a public broadcaster founded in ",
     "descAr": "تملك رومانيا واحداً من أنشط أسواق الراديو في جنوب شرق أوروبا، فمن يبحث عن إذاعة رومانيا مباشر يجد هيئة إذاعية عامة تأسست عام 1928 في مواجهة عشرات الشب"
   },
@@ -215,7 +215,7 @@
     "en": "Switzerland",
     "ar": "سويسرا",
     "date": "2026-12-04",
-    "n": 659,
+    "n": 660,
     "descEn": "Switzerland runs radio on federal lines: one public broadcaster, four languages, and a household fee voters keep refusing to abolish. Anyone looking f",
     "descAr": "تُدير سويسرا إذاعتها على الطريقة الفيدرالية: هيئة عامة واحدة، أربع لغات، ورسم منزلي يرفض الناخبون إلغاءه مرة بعد مرة. فمن يبحث عن إذاعة سويسرا مباشر س"
   },
@@ -1400,16 +1400,6 @@
     "descAr": "رغم صغر حجمها، تملك بربادوس قصة إذاعية كبيرة. إذاعة بربادوس مباشر اليوم تعني موجة FM مزدحمة — برامج حوارية وكاليبسو وسوكا وإنجيل وكريكيت واتصالات المس"
   },
   {
-    "cc": "YE",
-    "slug": "yemen",
-    "en": "Yemen",
-    "ar": "اليمن",
-    "date": "2026-12-04",
-    "n": 13,
-    "descEn": "For listeners in Yemen, Yemen radio live still means two old voices — Sana'a Radio in the north and Aden Radio in the south — and to listen to Yemeni ",
-    "descAr": "بالنسبة إلى مستمعي اليمن، ما زال إذاعة اليمن مباشر يعني صوتين قديمين — إذاعة صنعاء في الشمال وإذاعة عدن في الجنوب — ومن يريد الاستماع إلى إذاعات اليمن"
-  },
-  {
     "cc": "TG",
     "slug": "togo",
     "en": "Togo",
@@ -1428,6 +1418,16 @@
     "n": 13,
     "descEn": "Mozambique radio live reaches listeners from the Rovuma river to Maputo, and listen to Mozambican radio online keeps the country's large diaspora in t",
     "descAr": "تصل إذاعة موزمبيق مباشر إلى المستمعين من نهر روفوما شمالاً حتى مابوتو جنوباً، وأصبح الاستماع إلى إذاعات موزمبيق أونلاين أسهل وسيلة للجالية الموزمبيقية"
+  },
+  {
+    "cc": "YE",
+    "slug": "yemen",
+    "en": "Yemen",
+    "ar": "اليمن",
+    "date": "2026-12-04",
+    "n": 13,
+    "descEn": "For listeners in Yemen, Yemen radio live still means two old voices — Sana'a Radio in the north and Aden Radio in the south — and to listen to Yemeni ",
+    "descAr": "بالنسبة إلى مستمعي اليمن، ما زال إذاعة اليمن مباشر يعني صوتين قديمين — إذاعة صنعاء في الشمال وإذاعة عدن في الجنوب — ومن يريد الاستماع إلى إذاعات اليمن"
   },
   {
     "cc": "VA",
@@ -1530,6 +1530,16 @@
     "descAr": "ظلّت الإذاعة الصوت اليومي لسانت فنسنت والغرينادين طوال سبعين عاماً، رافقت البلاد من الحكم الاستعماري إلى الاستقلال، ومن ثورات البراكين إلى وصول محطات "
   },
   {
+    "cc": "MN",
+    "slug": "mongolia",
+    "en": "Mongolia",
+    "ar": "منغوليا",
+    "date": "2026-12-04",
+    "n": 9,
+    "descEn": "For news and music across the steppe, Mongolia radio live still matters more than in most countries, and anyone who wants to listen to Mongolian radio",
+    "descAr": "في بلد شاسع يتنقل فيه الرعاة عبر السهوب، ما تزال الإذاعة أهم وسيلة إعلامية، ومن يبحث عن إذاعة منغوليا مباشر أو يريد الاستماع إلى إذاعات منغوليا أونلاي"
+  },
+  {
     "cc": "BM",
     "slug": "bermuda",
     "en": "Bermuda",
@@ -1548,16 +1558,6 @@
     "n": 9,
     "descEn": "Uzbekistan radio live reaches back further than most listeners realise: Tashkent had radio equipment as early as 1915, and regular broadcasting in Uzb",
     "descAr": "تعود إذاعة أوزبكستان مباشر إلى أبعد مما يتصور معظم المستمعين: فقد وصلت معدات الراديو إلى طشقند منذ عام 1915، وبدأ البث المنتظم باللغة الأوزبكية في 11 "
-  },
-  {
-    "cc": "MN",
-    "slug": "mongolia",
-    "en": "Mongolia",
-    "ar": "منغوليا",
-    "date": "2026-12-04",
-    "n": 9,
-    "descEn": "For news and music across the steppe, Mongolia radio live still matters more than in most countries, and anyone who wants to listen to Mongolian radio",
-    "descAr": "في بلد شاسع يتنقل فيه الرعاة عبر السهوب، ما تزال الإذاعة أهم وسيلة إعلامية، ومن يبحث عن إذاعة منغوليا مباشر أو يريد الاستماع إلى إذاعات منغوليا أونلاي"
   },
   {
     "cc": "BQ",
@@ -1590,16 +1590,6 @@
     "descAr": "من يبحث عن إذاعة كاليدونيا الجديدة مباشر يجد اليوم موجة قصيرة لكنها حادة الانقسام، تختصر نقاش الإقليم كله حول مستقبله. فحين تقرر الاستماع إلى إذاعات ك"
   },
   {
-    "cc": "AS",
-    "slug": "american-samoa",
-    "en": "American Samoa",
-    "ar": "ساموا الأمريكية",
-    "date": "2026-12-04",
-    "n": 8,
-    "descEn": "American Samoa is a small US territory in the South Pacific, and its radio dial matches its size: a handful of stations serving Tutuila and the Manu'a",
-    "descAr": "ساموا الأمريكية إقليم صغير تابع للولايات المتحدة في جنوب المحيط الهادئ، وموجاتها الإذاعية على قدر حجمها: بضع محطات تخدم جزيرة توتويلا وجزر مانوا باللغ"
-  },
-  {
     "cc": "PS",
     "slug": "state-of-palestine",
     "en": "State Of Palestine",
@@ -1618,6 +1608,16 @@
     "n": 8,
     "descEn": "In North Korea, radio has only one legal voice: the state's. Anyone sampling North Korea radio live hears KCBS, the speaker network in homes, and the ",
     "descAr": "للإذاعة في كوريا الشمالية صوت قانوني واحد فقط: صوت الدولة. من يتابع إذاعة كوريا الشمالية مباشر يسمع محطة البث المركزية الكورية (KCBS)، وشبكة مكبرات ال"
+  },
+  {
+    "cc": "AS",
+    "slug": "american-samoa",
+    "en": "American Samoa",
+    "ar": "ساموا الأمريكية",
+    "date": "2026-12-04",
+    "n": 8,
+    "descEn": "American Samoa is a small US territory in the South Pacific, and its radio dial matches its size: a handful of stations serving Tutuila and the Manu'a",
+    "descAr": "ساموا الأمريكية إقليم صغير تابع للولايات المتحدة في جنوب المحيط الهادئ، وموجاتها الإذاعية على قدر حجمها: بضع محطات تخدم جزيرة توتويلا وجزر مانوا باللغ"
   },
   {
     "cc": "LY",
@@ -1730,6 +1730,16 @@
     "descAr": "من يبحث عن إذاعة بولينيزيا الفرنسية مباشر اليوم يجد عشرات المحطات، لكن الإقليم عاش ثلاثة عقود كاملة بصوت واحد لا غير. ومن يريد الاستماع إلى إذاعات بول"
   },
   {
+    "cc": "BI",
+    "slug": "burundi",
+    "en": "Burundi",
+    "ar": "بوروندي",
+    "date": "2026-12-04",
+    "n": 5,
+    "descEn": "In Burundi, radio is the medium that reaches people. A 2014 IMMAR survey found radio was the main news source for at least 85 percent of the populatio",
+    "descAr": "في بوروندي، الإذاعة هي الوسيلة التي تصل إلى الناس فعلاً. فقد أظهر استطلاع أجرته شركة IMMAR سنة 2014 أن الراديو كان مصدر الأخبار الرئيسي لما لا يقل عن "
+  },
+  {
     "cc": "KM",
     "slug": "the-comoros",
     "en": "The Comoros",
@@ -1748,16 +1758,6 @@
     "n": 5,
     "descEn": "Radio is the only medium that reaches all of Guinea. Television barely gets beyond the big towns and newspapers rarely leave Conakry, so most Guineans",
     "descAr": "الراديو هو الوسيلة الوحيدة التي تصل إلى غينيا كلها. فالتلفزيون بالكاد يتجاوز المدن الكبيرة، والصحف نادراً ما تغادر كوناكري، ولذلك ما زال معظم الغينيين"
-  },
-  {
-    "cc": "BI",
-    "slug": "burundi",
-    "en": "Burundi",
-    "ar": "بوروندي",
-    "date": "2026-12-04",
-    "n": 5,
-    "descEn": "In Burundi, radio is the medium that reaches people. A 2014 IMMAR survey found radio was the main news source for at least 85 percent of the populatio",
-    "descAr": "في بوروندي، الإذاعة هي الوسيلة التي تصل إلى الناس فعلاً. فقد أظهر استطلاع أجرته شركة IMMAR سنة 2014 أن الراديو كان مصدر الأخبار الرئيسي لما لا يقل عن "
   },
   {
     "cc": "SC",
@@ -1850,6 +1850,16 @@
     "descAr": "كانت سان مارينو من آخر دول أوروبا حصولاً على محطة إذاعية خاصة بها. فهذه الجمهورية الصغيرة المحاطة بإيطاليا من كل الجهات، والتي تتكلم الإيطالية مثل جار"
   },
   {
+    "cc": "GF",
+    "slug": "french-guiana",
+    "en": "French Guiana",
+    "ar": "غويانا الفرنسية",
+    "date": "2026-12-04",
+    "n": 4,
+    "descEn": "To hear French Guiana radio live is, most of the time, to hear one station: Guyane La Première, the public broadcaster on air in France's South Americ",
+    "descAr": "من يبحث عن إذاعة غويانا الفرنسية مباشر سيصل في الغالب إلى محطة واحدة: «غويان لا بروميير»، الإذاعة العامة التي تبث في هذا الإقليم الفرنسي الواقع في أمي"
+  },
+  {
     "cc": "MV",
     "slug": "maldives",
     "en": "Maldives",
@@ -1868,16 +1878,6 @@
     "n": 4,
     "descEn": "Radio is the medium that reaches almost everyone in Burkina Faso, and the dial is far wider than the state network alone. Alongside Radio Burkina, the",
     "descAr": "تُعدّ الإذاعة الوسيلة التي تصل إلى كل بيت تقريباً في بوركينا فاسو، والمشهد لا يقتصر على الشبكة الرسمية. فإلى جانب «راديو بوركينا»، المحطة الوطنية التا"
-  },
-  {
-    "cc": "GF",
-    "slug": "french-guiana",
-    "en": "French Guiana",
-    "ar": "غويانا الفرنسية",
-    "date": "2026-12-04",
-    "n": 4,
-    "descEn": "To hear French Guiana radio live is, most of the time, to hear one station: Guyane La Première, the public broadcaster on air in France's South Americ",
-    "descAr": "من يبحث عن إذاعة غويانا الفرنسية مباشر سيصل في الغالب إلى محطة واحدة: «غويان لا بروميير»، الإذاعة العامة التي تبث في هذا الإقليم الفرنسي الواقع في أمي"
   },
   {
     "cc": "BZ",
