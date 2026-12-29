@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T09:18:34.306Z",
+ "updated": "2026-12-29T09:34:18.651Z",
  "stations": [
   {
    "stationuuid": "d1a54d2e-623e-4970-ab11-35f7b56c5ec3",
@@ -11,12 +11,12 @@
    "bitrate": 320,
    "codec": "MP3",
    "language": "english",
-   "votes": 949,
+   "votes": 951,
    "homepage": "https://walmradio.com/classic",
    "url": "https://icecast.walmradio.com:8443/classic",
    "url_resolved": "https://icecast.walmradio.com:8443/classic",
-   "clickcount": 7082,
-   "clicktrend": 1005
+   "clickcount": 7106,
+   "clicktrend": 983
   },
   {
    "stationuuid": "b6fa9d93-97bf-48b0-8624-e8f84b817823",
@@ -32,8 +32,8 @@
    "homepage": "https://anon.radio.fm/",
    "url": "https://icecast.anon.fm/radio",
    "url_resolved": "https://icecast.anon.fm/radio",
-   "clickcount": 3725,
-   "clicktrend": 709
+   "clickcount": 3749,
+   "clicktrend": 692
   },
   {
    "stationuuid": "b1201e74-2979-44d8-866e-02f74347a8d0",
@@ -45,12 +45,12 @@
    "bitrate": 0,
    "codec": "MP3",
    "language": "english,italian",
-   "votes": 2877,
+   "votes": 2884,
    "homepage": "https://armisa.it/",
    "url": "https://onair.armisa.it/listen/armisa/radio.mp3",
    "url_resolved": "https://onair.armisa.it/listen/armisa/radio.mp3",
-   "clickcount": 2668,
-   "clicktrend": 211
+   "clickcount": 2684,
+   "clicktrend": 213
   },
   {
    "stationuuid": "99a26a24-9b70-4c61-9e24-a705ac1ac6b7",
@@ -66,25 +66,8 @@
    "homepage": "https://zeno.fm/",
    "url": "https://stream.zeno.fm/ooaqxeogpfdvv",
    "url_resolved": "https://stream.zeno.fm/ooaqxeogpfdvv",
-   "clickcount": 4330,
-   "clicktrend": 184
-  },
-  {
-   "stationuuid": "12e68964-5928-4623-b82e-4bf9a4963780",
-   "name": "RMC Info Talk Sport",
-   "country": "France",
-   "countrycode": "FR",
-   "favicon": "https://rmc.bfmtv.com/android-icon-192x192.png",
-   "tags": "sports news",
-   "bitrate": 128,
-   "codec": "MP3",
-   "language": "french",
-   "votes": 213,
-   "homepage": "https://rmc.bfmtv.com/",
-   "url": "https://audio.bfmtv.com/rmcradio_128.mp3?aw_0_1st.playerId=RMC_audio_web&aggregator=RMC_audio_web",
-   "url_resolved": "https://audio.bfmtv.com/rmcradio_128.mp3?aw_0_1st.playerId=RMC_audio_web&aggregator=RMC_audio_web",
-   "clickcount": 1322,
-   "clicktrend": 176
+   "clickcount": 4354,
+   "clicktrend": 199
   },
   {
    "stationuuid": "ef07dbb2-1176-4b09-bb87-9e841300c3cf",
@@ -100,8 +83,25 @@
    "homepage": "https://www.vip-radios.fm/station/smooth-jazz-lounge",
    "url": "https://radio4.vip-radios.fm:18060/stream-128kmp3-SmoothJazzLounge",
    "url_resolved": "https://radio4.vip-radios.fm:18060/stream-128kmp3-SmoothJazzLounge",
-   "clickcount": 876,
-   "clicktrend": 173
+   "clickcount": 880,
+   "clicktrend": 176
+  },
+  {
+   "stationuuid": "12e68964-5928-4623-b82e-4bf9a4963780",
+   "name": "RMC Info Talk Sport",
+   "country": "France",
+   "countrycode": "FR",
+   "favicon": "https://rmc.bfmtv.com/android-icon-192x192.png",
+   "tags": "sports news",
+   "bitrate": 128,
+   "codec": "MP3",
+   "language": "french",
+   "votes": 213,
+   "homepage": "https://rmc.bfmtv.com/",
+   "url": "https://audio.bfmtv.com/rmcradio_128.mp3?aw_0_1st.playerId=RMC_audio_web&aggregator=RMC_audio_web",
+   "url_resolved": "https://audio.bfmtv.com/rmcradio_128.mp3?aw_0_1st.playerId=RMC_audio_web&aggregator=RMC_audio_web",
+   "clickcount": 1333,
+   "clicktrend": 160
   },
   {
    "stationuuid": "42c0308b-908d-4243-92e5-05d658ecb781",
@@ -117,8 +117,8 @@
    "homepage": "https://www.kexp.org/",
    "url": "https://kexp.streamguys1.com/kexp160.aac?listenerid=f4bcb5c771d830fbdd4195088a946ea6&awparams=companionAds%3Atrue",
    "url_resolved": "https://kexp.streamguys1.com/kexp160.aac?listenerid=f4bcb5c771d830fbdd4195088a946ea6&awparams=companionAds%3Atrue",
-   "clickcount": 805,
-   "clicktrend": 144
+   "clickcount": 807,
+   "clicktrend": 142
   },
   {
    "stationuuid": "c4077677-dc2f-11e9-a8ba-52543be04c81",
@@ -134,8 +134,8 @@
    "homepage": "https://www.heart.co.uk/80s",
    "url": "https://media-ssl.musicradio.com/Heart80sMP3",
    "url_resolved": "https://media-ssl.musicradio.com/Heart80sMP3",
-   "clickcount": 1248,
-   "clicktrend": 133
+   "clickcount": 1253,
+   "clicktrend": 132
   },
   {
    "stationuuid": "510aeeac-e7a0-41c2-aea2-e572e811ffe7",
@@ -151,25 +151,8 @@
    "homepage": "https://radio.foxnews.com/",
    "url": "https://live.amperwave.net/direct/foxnewsradio-foxnewsradioaac-imc?source=fnr.web",
    "url_resolved": "https://live.amperwave.net/direct/foxnewsradio-foxnewsradioaac-imc?source=fnr.web",
-   "clickcount": 1792,
-   "clicktrend": 123
-  },
-  {
-   "stationuuid": "31074f8a-e6f4-11e9-a96c-52543be04c81",
-   "name": "France Info",
-   "country": "France",
-   "countrycode": "FR",
-   "favicon": "https://www.francetvinfo.fr/assets/common/images/pwa/ios/120-0cfbd6d4.png",
-   "tags": "information,public radio,radio france",
-   "bitrate": 192,
-   "codec": "AAC",
-   "language": "french",
-   "votes": 317,
-   "homepage": "https://www.franceinfo.fr/",
-   "url": "http://icecast.radiofrance.fr/franceinfo-hifi.aac",
-   "url_resolved": "http://icecast.radiofrance.fr/franceinfo-hifi.aac",
-   "clickcount": 2542,
-   "clicktrend": 113
+   "clickcount": 1796,
+   "clicktrend": 121
   },
   {
    "stationuuid": "d377fdb9-9136-47de-a1f4-6b02a1bc7f72",
@@ -185,8 +168,8 @@
    "homepage": "https://radio357.pl/",
    "url": "https://n-11-21.dcs.redcdn.pl/sc/o2/radio357/live/radio357_pr.livx?preroll=0",
    "url_resolved": "https://n-11-21.dcs.redcdn.pl/sc/o2/radio357/live/radio357_pr.livx?preroll=0",
-   "clickcount": 697,
-   "clicktrend": 110
+   "clickcount": 705,
+   "clicktrend": 112
   },
   {
    "stationuuid": "960d9241-0601-11e8-ae97-52543be04c81",
@@ -202,8 +185,42 @@
    "homepage": "http://www.rmf.fm/",
    "url": "http://195.150.20.9/RMFFM48",
    "url_resolved": "http://195.150.20.9/RMFFM48",
-   "clickcount": 608,
-   "clicktrend": 105
+   "clickcount": 614,
+   "clicktrend": 102
+  },
+  {
+   "stationuuid": "31074f8a-e6f4-11e9-a96c-52543be04c81",
+   "name": "France Info",
+   "country": "France",
+   "countrycode": "FR",
+   "favicon": "https://www.francetvinfo.fr/assets/common/images/pwa/ios/120-0cfbd6d4.png",
+   "tags": "information,public radio,radio france",
+   "bitrate": 192,
+   "codec": "AAC",
+   "language": "french",
+   "votes": 317,
+   "homepage": "https://www.franceinfo.fr/",
+   "url": "http://icecast.radiofrance.fr/franceinfo-hifi.aac",
+   "url_resolved": "http://icecast.radiofrance.fr/franceinfo-hifi.aac",
+   "clickcount": 2559,
+   "clicktrend": 99
+  },
+  {
+   "stationuuid": "042d3140-227c-4fac-9387-4903b692d5f2",
+   "name": "RTL",
+   "country": "France",
+   "countrycode": "FR",
+   "favicon": "https://duckduckgo.com/i/035a5e15d396c67a.png",
+   "tags": "généraliste",
+   "bitrate": 64,
+   "codec": "AAC",
+   "language": "",
+   "votes": 135,
+   "homepage": "https://www.rtl.fr/",
+   "url": "https://live.m6radio.quortex.io/webM89Hc99XApzgfhXNX8ASN5/grouprtl/national/short/audio-64000/index.m3u8",
+   "url_resolved": "https://live.m6radio.quortex.io/webM89Hc99XApzgfhXNX8ASN5/grouprtl/national/short/audio-64000/index.m3u8",
+   "clickcount": 2369,
+   "clicktrend": 99
   },
   {
    "stationuuid": "033fe547-b71c-4ea0-8274-e6522444629c",
@@ -220,24 +237,7 @@
    "url": "https://rusradio.hostingradio.ru/rusradio96.aacp",
    "url_resolved": "https://rusradio.hostingradio.ru/rusradio96.aacp",
    "clickcount": 632,
-   "clicktrend": 91
-  },
-  {
-   "stationuuid": "042d3140-227c-4fac-9387-4903b692d5f2",
-   "name": "RTL",
-   "country": "France",
-   "countrycode": "FR",
-   "favicon": "https://duckduckgo.com/i/035a5e15d396c67a.png",
-   "tags": "généraliste",
-   "bitrate": 64,
-   "codec": "AAC",
-   "language": "",
-   "votes": 135,
-   "homepage": "https://www.rtl.fr/",
-   "url": "https://live.m6radio.quortex.io/webM89Hc99XApzgfhXNX8ASN5/grouprtl/national/short/audio-64000/index.m3u8",
-   "url_resolved": "https://live.m6radio.quortex.io/webM89Hc99XApzgfhXNX8ASN5/grouprtl/national/short/audio-64000/index.m3u8",
-   "clickcount": 2353,
-   "clicktrend": 84
+   "clicktrend": 89
   },
   {
    "stationuuid": "dc7e3511-79b2-41f5-8b1f-a6e8098fcda4",
@@ -253,76 +253,8 @@
    "homepage": "http://www.my-radios.com/es/radio/escuchar/30420/ROCK-FM-CLASSIC-ROCK",
    "url": "https://audiotainment-sw.streamabc.net/atsw-classicrock-mp3-128-2538548?",
    "url_resolved": "https://audiotainment-sw.streamabc.net/atsw-classicrock-mp3-128-2538548?",
-   "clickcount": 1178,
-   "clicktrend": 79
-  },
-  {
-   "stationuuid": "b2cbd1fd-275d-432a-8b20-37dcb3572315",
-   "name": "1LIVE",
-   "country": "Germany",
-   "countrycode": "DE",
-   "favicon": "https://www1.wdr.de/radio/1live/resources/img/favicon/apple-touch-icon.png",
-   "tags": "ard,pop,public radio,rock,wdr",
-   "bitrate": 128,
-   "codec": "MP3",
-   "language": "german",
-   "votes": 159,
-   "homepage": "https://einslive.de/",
-   "url": "https://wdr-1live-live.icecastssl.wdr.de/wdr/1live/live/mp3/128/stream.mp3",
-   "url_resolved": "https://wdr-1live-live.icecastssl.wdr.de/wdr/1live/live/mp3/128/stream.mp3",
-   "clickcount": 943,
-   "clicktrend": 74
-  },
-  {
-   "stationuuid": "598c4d0e-6b06-43fb-bff4-717c591213a9",
-   "name": "BBC World Service",
-   "country": "The United Kingdom Of Great Britain And Northern Ireland",
-   "countrycode": "GB",
-   "favicon": "https://rmp.files.bbci.co.uk/rmp-shared-assets/1.4.0/img/network-logos/national/bbc_world_service_colour.svg",
-   "tags": "bbc",
-   "bitrate": 56,
-   "codec": "MP3",
-   "language": "english",
-   "votes": 180,
-   "homepage": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service",
-   "url": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service",
-   "url_resolved": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service",
-   "clickcount": 1548,
-   "clicktrend": 69
-  },
-  {
-   "stationuuid": "63688c44-e90b-11e8-a471-52543be04c81",
-   "name": "РАДИО ВАНЯ",
-   "country": "The Russian Federation",
-   "countrycode": "RU",
-   "favicon": "",
-   "tags": "pop",
-   "bitrate": 64,
-   "codec": "AAC+",
-   "language": "russian",
-   "votes": 126,
-   "homepage": "http://www.radiovanya.ru/",
-   "url": "https://icecast-radiovanya.cdnvideo.ru/radiovanya",
-   "url_resolved": "https://icecast-radiovanya.cdnvideo.ru/radiovanya",
-   "clickcount": 503,
-   "clicktrend": 69
-  },
-  {
-   "stationuuid": "51775b57-e11a-40ef-8894-38b07d80bb73",
-   "name": "Europe 1",
-   "country": "France",
-   "countrycode": "FR",
-   "favicon": "https://db.radioline.fr/pictures/radio_fa64fea9b6ccd92e058ced3fa41f58f5/logo200.jpg",
-   "tags": "génaraliste",
-   "bitrate": 128,
-   "codec": "MP3",
-   "language": "french",
-   "votes": 51,
-   "homepage": "https://www.europe1.fr/",
-   "url": "https://europe1.lmn.fm/europe1.mp3",
-   "url_resolved": "https://europe1.lmn.fm/europe1.mp3",
-   "clickcount": 1411,
-   "clicktrend": 67
+   "clickcount": 1181,
+   "clicktrend": 77
   },
   {
    "stationuuid": "3bf95cf7-69fd-4ae6-b30a-d833ab3ae77c",
@@ -338,8 +270,76 @@
    "homepage": "https://bigfmindia.com/",
    "url": "https://stream.zeno.fm/dbstwo3dvhhtv",
    "url_resolved": "https://stream.zeno.fm/dbstwo3dvhhtv",
-   "clickcount": 1368,
-   "clicktrend": 64
+   "clickcount": 1378,
+   "clicktrend": 75
+  },
+  {
+   "stationuuid": "598c4d0e-6b06-43fb-bff4-717c591213a9",
+   "name": "BBC World Service",
+   "country": "The United Kingdom Of Great Britain And Northern Ireland",
+   "countrycode": "GB",
+   "favicon": "https://rmp.files.bbci.co.uk/rmp-shared-assets/1.4.0/img/network-logos/national/bbc_world_service_colour.svg",
+   "tags": "bbc",
+   "bitrate": 56,
+   "codec": "MP3",
+   "language": "english",
+   "votes": 180,
+   "homepage": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service",
+   "url": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service",
+   "url_resolved": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service",
+   "clickcount": 1550,
+   "clicktrend": 71
+  },
+  {
+   "stationuuid": "7c3927d0-f5c2-4295-82d9-3db0f54fe219",
+   "name": "Slow Rock 90'",
+   "country": "Malaysia",
+   "countrycode": "MY",
+   "favicon": "https://zeno.fm/_next/image/?url=https%3A%2F%2Fimages.zeno.fm%2FrKtC0NpB5ZmSBUWmZtAUn1sM1w_Owj9kNo-Xuc310Ak%2Frs%3Afit%3A240%3A240%2Fg%3Ace%3A0%3A0%2FaHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zLzg3MzhjNDA0LTMzODItNDgxMC04YWE3LTEwZjE3MjE2ZGRjZC9pbWFnZS8_dXBkYXRlZD0xNzAyNjMxMzU2MDAw.webp&w=750&q=100",
+   "tags": "1990s,classic rock,general,rock,slow rock",
+   "bitrate": 128,
+   "codec": "MP3",
+   "language": "malay",
+   "votes": 44,
+   "homepage": "https://zeno.fm/",
+   "url": "https://stream.zeno.fm/hiut6cwfoneuv",
+   "url_resolved": "https://stream.zeno.fm/hiut6cwfoneuv",
+   "clickcount": 2190,
+   "clicktrend": 66
+  },
+  {
+   "stationuuid": "b2cbd1fd-275d-432a-8b20-37dcb3572315",
+   "name": "1LIVE",
+   "country": "Germany",
+   "countrycode": "DE",
+   "favicon": "https://www1.wdr.de/radio/1live/resources/img/favicon/apple-touch-icon.png",
+   "tags": "ard,pop,public radio,rock,wdr",
+   "bitrate": 128,
+   "codec": "MP3",
+   "language": "german",
+   "votes": 159,
+   "homepage": "https://einslive.de/",
+   "url": "https://wdr-1live-live.icecastssl.wdr.de/wdr/1live/live/mp3/128/stream.mp3",
+   "url_resolved": "https://wdr-1live-live.icecastssl.wdr.de/wdr/1live/live/mp3/128/stream.mp3",
+   "clickcount": 945,
+   "clicktrend": 65
+  },
+  {
+   "stationuuid": "63688c44-e90b-11e8-a471-52543be04c81",
+   "name": "РАДИО ВАНЯ",
+   "country": "The Russian Federation",
+   "countrycode": "RU",
+   "favicon": "",
+   "tags": "pop",
+   "bitrate": 64,
+   "codec": "AAC+",
+   "language": "russian",
+   "votes": 126,
+   "homepage": "http://www.radiovanya.ru/",
+   "url": "https://icecast-radiovanya.cdnvideo.ru/radiovanya",
+   "url_resolved": "https://icecast-radiovanya.cdnvideo.ru/radiovanya",
+   "clickcount": 505,
+   "clicktrend": 65
   },
   {
    "stationuuid": "8e63e8b6-4e70-4bc0-9f5d-07e8477a4480",
@@ -355,42 +355,25 @@
    "homepage": "http://n12.radiojar.com/8s5u5tpdtwzuv?listening-from-radio-garden=1620219571863&rj-tok=AAABeTyl2zYARSWbLVnrEOlqGw&rj-ttl=5",
    "url": "http://n12.radiojar.com/8s5u5tpdtwzuv?listening-from-radio-garden=1620219571863&rj-tok=AAABeTyl2zYARSWbLVnrEOlqGw&rj-ttl=5",
    "url_resolved": "http://n12.radiojar.com/8s5u5tpdtwzuv?listening-from-radio-garden=1620219571863&rj-tok=AAABeTyl2zYARSWbLVnrEOlqGw&rj-ttl=5",
-   "clickcount": 840,
+   "clickcount": 842,
    "clicktrend": 64
   },
   {
-   "stationuuid": "9eb3eafc-5e10-4a79-9d22-256d6d3fce39",
-   "name": "bollywood 90s radio",
-   "country": "India",
-   "countrycode": "IN",
-   "favicon": "null",
-   "tags": "",
-   "bitrate": 128,
-   "codec": "MP3",
-   "language": "hindi",
-   "votes": 87,
-   "homepage": "https://stream-159.zeno.fm/rm4i9pdex3cuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJybTRpOXBkZXgzY3V2IiwiaG9zdCI6InN0cmVhbS0xNTkuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IlMzMHdNYU40UUZtNml2WnR3UFRhSmciLCJpYXQiOjE",
-   "url": "https://stream-159.zeno.fm/rm4i9pdex3cuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJybTRpOXBkZXgzY3V2IiwiaG9zdCI6InN0cmVhbS0xNTkuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IlMzMHdNYU40UUZtNml2WnR3UFRhSmciLCJpYXQiOjE",
-   "url_resolved": "https://stream-159.zeno.fm/rm4i9pdex3cuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJybTRpOXBkZXgzY3V2IiwiaG9zdCI6InN0cmVhbS0xNTkuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IlMzMHdNYU40UUZtNml2WnR3UFRhSmciLCJpYXQiOjE",
-   "clickcount": 794,
-   "clicktrend": 63
-  },
-  {
-   "stationuuid": "960cf833-0601-11e8-ae97-52543be04c81",
-   "name": "SomaFM Groove Salad (128k MP3)",
-   "country": "The United States Of America",
-   "countrycode": "US",
-   "favicon": "https://somafm.com/img3/groovesalad-400.jpg",
-   "tags": "ambient,chillout,downtempo,groove,lounge,sleep",
-   "bitrate": 128,
-   "codec": "MP3",
+   "stationuuid": "4ad5bdc7-01e5-47c9-a1f9-751671b4707e",
+   "name": "CAPITAL - The UK's No.1 Hit Music Station",
+   "country": "The United Kingdom Of Great Britain And Northern Ireland",
+   "countrycode": "GB",
+   "favicon": "https://cdn-profiles.tunein.com/s241396/images/logod.jpg",
+   "tags": "capital,capital fm,contemporary hits radio,dab+,entertainment,global radio,london,pop,top hits",
+   "bitrate": 48,
+   "codec": "AAC",
    "language": "english",
-   "votes": 33,
-   "homepage": "https://somafm.com/groovesalad/",
-   "url": "https://somafm.com/groovesalad.pls",
-   "url_resolved": "https://ice4.somafm.com/groovesalad-128-mp3",
-   "clickcount": 993,
-   "clicktrend": 61
+   "votes": 38,
+   "homepage": "https://www.capitalfm.com/",
+   "url": "https://media-ssl.musicradio.com/CapitalUK",
+   "url_resolved": "https://media-ssl.musicradio.com/CapitalUK",
+   "clickcount": 776,
+   "clicktrend": 64
   },
   {
    "stationuuid": "6f1c36f4-b02e-48d1-88d8-ffba2798d961",
@@ -406,8 +389,25 @@
    "homepage": "https://skyrock.fm/",
    "url": "http://icecast.skyrock.net/s/natio_mp3_128k",
    "url_resolved": "http://icecast.skyrock.net/s/natio_mp3_128k",
-   "clickcount": 589,
-   "clicktrend": 60
+   "clickcount": 596,
+   "clicktrend": 64
+  },
+  {
+   "stationuuid": "960cf833-0601-11e8-ae97-52543be04c81",
+   "name": "SomaFM Groove Salad (128k MP3)",
+   "country": "The United States Of America",
+   "countrycode": "US",
+   "favicon": "https://somafm.com/img3/groovesalad-400.jpg",
+   "tags": "ambient,chillout,downtempo,groove,lounge,sleep",
+   "bitrate": 128,
+   "codec": "MP3",
+   "language": "english",
+   "votes": 33,
+   "homepage": "https://somafm.com/groovesalad/",
+   "url": "https://somafm.com/groovesalad.pls",
+   "url_resolved": "https://ice4.somafm.com/groovesalad-128-mp3",
+   "clickcount": 996,
+   "clicktrend": 61
   }
  ]
 }
