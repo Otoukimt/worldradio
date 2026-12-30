@@ -1126,6 +1126,12 @@ async function writeStationPages(root) {
         .replace(/\{\{homerow\}\}/g, () => homerow)
         .replace(/\{\{faq\}\}/g, () => faq.html)
         .replace(/\{\{similar\}\}/g, () => simHtml);
+      /* عنوان الصفحة يحمل اسم الدولة دائماً: محطات كثيرة تتشارك الاسم نفسه
+         (Radio Plus في المغرب وبولندا مثلاً) فكانت عناوينها متطابقة في نتائج
+         البحث (تدقيق الفهرسة 2026-12-24: نحو 546 صفحة). og:title يحمل الدولة
+         أصلاً في القالب، فهذا يوحّد <title> معه. */
+      if (country) html = html.replace(/<title>[^<]*<\/title>/,
+        () => '<title>' + esc(s.name.trim()) + ' Live — ' + esc(country) + ' Radio Online Free | LiveRadio</title>');
       /* دولة بلا صفحة (slug فارغ أو تحت العتبة): لا رابط ../countries/.html معطّل */
       if (!countrySlugOk(cslug)) html = html.split('../countries/' + cslug + '.html').join('../stations.html');
       html = putTicker(html, tk.countries[cc] || tk.global);
