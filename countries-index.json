@@ -5,7 +5,7 @@
     "en": "Germany",
     "ar": "ألمانيا",
     "date": "2026-11-11",
-    "n": 14135,
+    "n": 14183,
     "descEn": "German radio is the only major broadcasting system in the world designed, quite deliberately, to be hard to control. To understand why, you have to st",
     "descAr": "الإذاعة الألمانية هي النظام الإذاعي الكبير الوحيد في العالم الذي صُمّم عمداً ليكون صعب السيطرة. ولفهم السبب يجب أن نبدأ من عليّة في برلين ومن جهاز است"
   },
@@ -155,7 +155,7 @@
     "en": "Argentina",
     "ar": "الأرجنتين",
     "date": "2026-11-11",
-    "n": 1189,
+    "n": 1191,
     "descEn": "Argentina celebrates a national Radio Day every 27 August, in honour of four young men who climbed onto a theatre roof in Buenos Aires in 1920 and put",
     "descAr": "تحتفل الأرجنتين بيوم وطني للراديو في 27 غشت من كل عام، تكريماً لأربعة شبان صعدوا إلى سطح مسرح في بوينس آيرس سنة 1920 وأذاعوا أوبرا على الأثير. ومغامرت"
   },
@@ -1180,16 +1180,6 @@
     "descAr": "وصلت الإذاعة إلى إثيوبيا مبكراً بمقاييس القارة الأفريقية، وبقيت في قلب الحياة العامة منذ ذلك الحين، فقد كانت لعقود الوسيلة الوحيدة القادرة على عبور ال"
   },
   {
-    "cc": "SR",
-    "slug": "suriname",
-    "en": "Suriname",
-    "ar": "سورينام",
-    "date": "2026-12-04",
-    "n": 26,
-    "descEn": "Suriname's dial is small but crowded with history. Tune in to Suriname radio live and you hear Dutch, Sranan Tongo, Hindi and Javanese from Paramaribo",
-    "descAr": "موجات سورينام صغيرة العدد لكنها مزدحمة بالتاريخ. حين تستمع إلى إذاعة سورينام مباشر تسمع الهولندية والسرانان تونغو والهندية والجاوية من العاصمة بارامار"
-  },
-  {
     "cc": "CW",
     "slug": "curacao",
     "en": "Curacao",
@@ -1208,6 +1198,16 @@
     "n": 26,
     "descEn": "For most of Zimbabwe's broadcasting history, one state corporation decided what the country could hear, and its opponents had to broadcast from outsid",
     "descAr": "طوال معظم تاريخ البث في زيمبابوي، كانت مؤسسة حكومية واحدة تقرر ما يسمعه الناس، بينما اضطر خصومها إلى البث من خارج الحدود. وهذا الصراع على الأثير يمتد "
+  },
+  {
+    "cc": "SR",
+    "slug": "suriname",
+    "en": "Suriname",
+    "ar": "سورينام",
+    "date": "2026-12-04",
+    "n": 26,
+    "descEn": "Suriname's dial is small but crowded with history. Tune in to Suriname radio live and you hear Dutch, Sranan Tongo, Hindi and Javanese from Paramaribo",
+    "descAr": "موجات سورينام صغيرة العدد لكنها مزدحمة بالتاريخ. حين تستمع إلى إذاعة سورينام مباشر تسمع الهولندية والسرانان تونغو والهندية والجاوية من العاصمة بارامار"
   },
   {
     "cc": "IQ",
@@ -1350,16 +1350,6 @@
     "descAr": "رغم صغر حجمها، تملك بربادوس قصة إذاعية كبيرة. إذاعة بربادوس مباشر اليوم تعني موجة FM مزدحمة — برامج حوارية وكاليبسو وسوكا وإنجيل وكريكيت واتصالات المس"
   },
   {
-    "cc": "OM",
-    "slug": "oman",
-    "en": "Oman",
-    "ar": "عُمان",
-    "date": "2026-12-04",
-    "n": 16,
-    "descEn": "Oman radio live is only a little over fifty years old, which makes it one of the youngest national radio stories in the Arab world. Before 1970 Oman h",
-    "descAr": "إذاعة عمان مباشر قصة حديثة نسبياً، فهي لا تتجاوز خمسين عاماً بقليل، ما يجعلها من أصغر قصص الإذاعة الوطنية في العالم العربي. فقبل عام 1970 لم تكن في عم"
-  },
-  {
     "cc": "FJ",
     "slug": "fiji",
     "en": "Fiji",
@@ -1368,6 +1358,16 @@
     "n": 16,
     "descEn": "Fiji's airwaves began in a two-room studio in Suva. In 1935 Amalgamated Wireless (Australasia) opened station ZJV: a 500-watt transmitter and a studio",
     "descAr": "بدأت إذاعة فيجي في استوديو صغير من غرفتين في العاصمة سوفا. ففي عام 1935 افتتحت شركة «أمالغاميتد وايرلس» الأسترالية محطة ZJV عبر شركة فيجي للبث، بجهاز "
+  },
+  {
+    "cc": "OM",
+    "slug": "oman",
+    "en": "Oman",
+    "ar": "عُمان",
+    "date": "2026-12-04",
+    "n": 16,
+    "descEn": "Oman radio live is only a little over fifty years old, which makes it one of the youngest national radio stories in the Arab world. Before 1970 Oman h",
+    "descAr": "إذاعة عمان مباشر قصة حديثة نسبياً، فهي لا تتجاوز خمسين عاماً بقليل، ما يجعلها من أصغر قصص الإذاعة الوطنية في العالم العربي. فقبل عام 1970 لم تكن في عم"
   },
   {
     "cc": "MU",
@@ -1710,16 +1710,6 @@
     "descAr": "من يبحث عن إذاعة كمبوديا مباشر اليوم سيجد موجاتٍ صنعتها عقود صعبة من تاريخ البلاد. فالإذاعة الوطنية الكمبودية (RNK) ما زالت تبثّ بإشارة قوية على الموج"
   },
   {
-    "cc": "VI",
-    "slug": "us-virgin-islands",
-    "en": "US Virgin Islands",
-    "ar": "جزر العذراء الأمريكية",
-    "date": "2026-12-04",
-    "n": 7,
-    "descEn": "For news, music and storm warnings across St. Thomas, St. Croix and St. John, listeners turn to US Virgin Islands radio live — and Virgin Islanders ab",
-    "descAr": "لأخبار الجزر وأغانيها وتحذيرات الأعاصير في سانت توماس وسانت كروا وسانت جون، يعتمد السكان على إذاعة جزر العذراء الأمريكية مباشر ، ويمكن لأبناء الجزر في"
-  },
-  {
     "cc": "GN",
     "slug": "guinea",
     "en": "Guinea",
@@ -1748,6 +1738,16 @@
     "n": 7,
     "descEn": "Radio has spent most of its life in Myanmar under state control, and that history explains the listening habits you still see today. Battery-powered s",
     "descAr": "قضت الإذاعة في ميانمار معظم عمرها تحت سيطرة الدولة، وهذا التاريخ يفسّر عادات الاستماع حتى اليوم. فأجهزة الراديو الصغيرة التي تعمل بالبطاريات تصل إلى ق"
+  },
+  {
+    "cc": "VI",
+    "slug": "us-virgin-islands",
+    "en": "US Virgin Islands",
+    "ar": "جزر العذراء الأمريكية",
+    "date": "2026-12-04",
+    "n": 7,
+    "descEn": "For news, music and storm warnings across St. Thomas, St. Croix and St. John, listeners turn to US Virgin Islands radio live — and Virgin Islanders ab",
+    "descAr": "لأخبار الجزر وأغانيها وتحذيرات الأعاصير في سانت توماس وسانت كروا وسانت جون، يعتمد السكان على إذاعة جزر العذراء الأمريكية مباشر ، ويمكن لأبناء الجزر في"
   },
   {
     "cc": "KM",
@@ -1800,16 +1800,6 @@
     "descAr": "رغم أن عدد سكان جبل طارق لا يتجاوز 34 ألف نسمة تقريباً، فإن له مشهداً إذاعياً متكاملاً خاصاً به. فمن يبحث عن إذاعة جبل طارق مباشر يجد أمامه خدمتي هيئة"
   },
   {
-    "cc": "GL",
-    "slug": "greenland",
-    "en": "Greenland",
-    "ar": "غرينلاند",
-    "date": "2026-12-04",
-    "n": 5,
-    "descEn": "Greenland is the world's largest island, with about 56,000 people spread across an area of more than two million square kilometres. No other country a",
-    "descAr": "غرينلاند أكبر جزيرة في العالم، يعيش فيها نحو 56 ألف نسمة موزعين على مساحة تتجاوز مليوني كيلومتر مربع. ولا يوجد بلد يعتمد على الإذاعة كما تعتمد عليها غ"
-  },
-  {
     "cc": "LI",
     "slug": "liechtenstein",
     "en": "Liechtenstein",
@@ -1828,6 +1818,16 @@
     "n": 5,
     "descEn": "For two small islands with barely 100,000 people, Antigua and Barbuda have a crowded, argumentative radio dial: the state broadcaster ABS, the Bird fa",
     "descAr": "رغم أن أنتيغوا وبربودا بلد صغير لا يتجاوز سكانه مئة ألف نسمة، فإن موجاته الإذاعية مزدحمة وصاخبة بالنقاش. يمكن اليوم سماع إذاعة أنتيغوا وبربودا مباشر ع"
+  },
+  {
+    "cc": "GL",
+    "slug": "greenland",
+    "en": "Greenland",
+    "ar": "غرينلاند",
+    "date": "2026-12-04",
+    "n": 5,
+    "descEn": "Greenland is the world's largest island, with about 56,000 people spread across an area of more than two million square kilometres. No other country a",
+    "descAr": "غرينلاند أكبر جزيرة في العالم، يعيش فيها نحو 56 ألف نسمة موزعين على مساحة تتجاوز مليوني كيلومتر مربع. ولا يوجد بلد يعتمد على الإذاعة كما تعتمد عليها غ"
   },
   {
     "cc": "ER",
