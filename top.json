@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T04:06:38.133Z",
+ "updated": "2026-12-31T04:12:09.491Z",
  "stations": [
   {
    "stationuuid": "b6fa9d93-97bf-48b0-8624-e8f84b817823",
@@ -11,12 +11,12 @@
    "bitrate": 192,
    "codec": "MP3",
    "language": "english,russian,ukrainian",
-   "votes": 1267,
+   "votes": 1268,
    "homepage": "https://anon.radio.fm/",
    "url": "https://icecast.anon.fm/radio",
    "url_resolved": "https://icecast.anon.fm/radio",
-   "clickcount": 6418,
-   "clicktrend": 2263
+   "clickcount": 6389,
+   "clicktrend": 2268
   },
   {
    "stationuuid": "ef07dbb2-1176-4b09-bb87-9e841300c3cf",
@@ -32,7 +32,7 @@
    "homepage": "https://www.vip-radios.fm/station/smooth-jazz-lounge",
    "url": "https://radio4.vip-radios.fm:18060/stream-128kmp3-SmoothJazzLounge",
    "url_resolved": "https://radio4.vip-radios.fm:18060/stream-128kmp3-SmoothJazzLounge",
-   "clickcount": 1300,
+   "clickcount": 1281,
    "clicktrend": 311
   },
   {
@@ -49,8 +49,8 @@
    "homepage": "https://www.damarturkfm.com/",
    "url": "https://live.radyositesihazir.com:10997/stream?type=http&nocache=99881",
    "url_resolved": "https://live.radyositesihazir.com:10997/stream?type=http&nocache=99881",
-   "clickcount": 1256,
-   "clicktrend": 301
+   "clickcount": 1253,
+   "clicktrend": 303
   },
   {
    "stationuuid": "2a372113-4b74-41aa-a1e8-3dcb5d66de61",
@@ -67,24 +67,7 @@
    "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK_SC?/",
    "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK_SC?/",
    "clickcount": 973,
-   "clicktrend": 271
-  },
-  {
-   "stationuuid": "42c0308b-908d-4243-92e5-05d658ecb781",
-   "name": "KEXP",
-   "country": "The United States Of America",
-   "countrycode": "US",
-   "favicon": "https://www.kexp.org/static/assets/img/logo-header.svg",
-   "tags": "afrobeats,alternative,alternative rock,ambient,dj mixes,dj remix,djs,electronic,folk,highlife,hip hop,indie,indie rock,jazz,live sessions,local music,mrcrosby,punk,rock,talk",
-   "bitrate": 168,
-   "codec": "AAC",
-   "language": "english",
-   "votes": 14,
-   "homepage": "https://www.kexp.org/",
-   "url": "https://kexp.streamguys1.com/kexp160.aac?listenerid=f4bcb5c771d830fbdd4195088a946ea6&awparams=companionAds%3Atrue",
-   "url_resolved": "https://kexp.streamguys1.com/kexp160.aac?listenerid=f4bcb5c771d830fbdd4195088a946ea6&awparams=companionAds%3Atrue",
-   "clickcount": 1110,
-   "clicktrend": 241
+   "clicktrend": 275
   },
   {
    "stationuuid": "c038a859-7be1-11e9-aa30-52543be04c81",
@@ -100,8 +83,25 @@
    "homepage": "http://www.kbs.co.kr/",
    "url": "http://serpent0.duckdns.org:8088/kbsfm.pls",
    "url_resolved": "https://1fm.gscdn.kbs.co.kr/1fm_192_2.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8xZm0uZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg3NjM5Mzd9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=AW~dUTyT8ZYD8q3FooekJ6siH6yamyl03hfnsZS~eV-JsktLeYy60KjUs4x0PGCEV~bz2lbxA5lSuUJNeXGeROfAD7fE2N2LxHQaa61imp~vT5iuAYyfEDJOMnnjYi1t3B03QVPT~vnlulaxzwwIpLwrVTLOoNBnT3y0GKimUi-XGmzndqUlZW45c1WJassUcHyP5zFEEpIjSlOxBPtwpsmtoaT~oHXLlyq7AHy1qTlYTYQazfeJSmI8NcrBxvLlwp-xdoJ1cfYh1PA6Db2Y0jdVDzulMF5M2AQmIHHYt95ph0Jp95N0WKzjOAVtCwDNLLTZoBLB-LI5qVoX6cTwtw__",
-   "clickcount": 764,
-   "clicktrend": 241
+   "clickcount": 765,
+   "clicktrend": 247
+  },
+  {
+   "stationuuid": "42c0308b-908d-4243-92e5-05d658ecb781",
+   "name": "KEXP",
+   "country": "The United States Of America",
+   "countrycode": "US",
+   "favicon": "https://www.kexp.org/static/assets/img/logo-header.svg",
+   "tags": "afrobeats,alternative,alternative rock,ambient,dj mixes,dj remix,djs,electronic,folk,highlife,hip hop,indie,indie rock,jazz,live sessions,local music,mrcrosby,punk,rock,talk",
+   "bitrate": 168,
+   "codec": "AAC",
+   "language": "english",
+   "votes": 14,
+   "homepage": "https://www.kexp.org/",
+   "url": "https://kexp.streamguys1.com/kexp160.aac?listenerid=f4bcb5c771d830fbdd4195088a946ea6&awparams=companionAds%3Atrue",
+   "url_resolved": "https://kexp.streamguys1.com/kexp160.aac?listenerid=f4bcb5c771d830fbdd4195088a946ea6&awparams=companionAds%3Atrue",
+   "clickcount": 1101,
+   "clicktrend": 235
   },
   {
    "stationuuid": "2b01f54c-3e79-4bda-b1f5-eb7563f81362",
@@ -117,8 +117,8 @@
    "homepage": "https://pulselinks.pro/pulse-1027fm-official-hub",
    "url": "https://a10.asurahosting.com:7100/radio.mp3",
    "url_resolved": "https://a10.asurahosting.com:7100/radio.mp3",
-   "clickcount": 1766,
-   "clicktrend": 192
+   "clickcount": 1753,
+   "clicktrend": 191
   },
   {
    "stationuuid": "6d3db8de-e677-46e2-9ffd-6b092524953a",
@@ -134,42 +134,8 @@
    "homepage": "https://novogodneeradio.ru/",
    "url": "https://s3.radiostreams.ru/novogodneeradio",
    "url_resolved": "https://s3.radiostreams.ru/novogodneeradio",
-   "clickcount": 965,
-   "clicktrend": 185
-  },
-  {
-   "stationuuid": "7dd71b85-139b-4362-81b1-4206133a517c",
-   "name": "Hindi Gold Radio",
-   "country": "India",
-   "countrycode": "IN",
-   "favicon": "https://onlineradiohub.com/wp-content/uploads/2023/07/hindi-gold-radio.jpg",
-   "tags": "",
-   "bitrate": 128,
-   "codec": "MP3",
-   "language": "hindi",
-   "votes": 145,
-   "homepage": "",
-   "url": "https://azuracast.vibesounds.in:8010/radio.mp3",
-   "url_resolved": "https://azuracast.vibesounds.in:8010/radio.mp3",
-   "clickcount": 2206,
-   "clicktrend": 158
-  },
-  {
-   "stationuuid": "ac15c045-6f16-4021-b35c-00b265b7201d",
-   "name": "Kameme FM",
-   "country": "Kenya",
-   "countrycode": "KE",
-   "favicon": "https://cdn.radiosphere.io/images/f6b2a79d-b842-40f7-993a-d0ec902b156f_1720863384.webp.90?type=medium&blocking=false",
-   "tags": "",
-   "bitrate": 128,
-   "codec": "AAC",
-   "language": "",
-   "votes": 81,
-   "homepage": "https://www.mediamax.app/kameme-fm",
-   "url": "https://kamemefm-atunwadigital.streamguys1.com/kamemefm",
-   "url_resolved": "https://kamemefm-atunwadigital.streamguys1.com/kamemefm",
-   "clickcount": 558,
-   "clicktrend": 154
+   "clickcount": 963,
+   "clicktrend": 181
   },
   {
    "stationuuid": "794cc597-df09-49e6-959c-2dfe1ffa98ff",
@@ -186,7 +152,7 @@
    "url": "https://live.powerapp.com.tr/powerfmadver/mpeg/icecast.audio",
    "url_resolved": "https://live.powerapp.com.tr/powerfmadver/mpeg/icecast.audio",
    "clickcount": 776,
-   "clicktrend": 153
+   "clicktrend": 158
   },
   {
    "stationuuid": "240d28b9-7858-48d2-a816-9cf8e1875fe8",
@@ -198,29 +164,29 @@
    "bitrate": 128,
    "codec": "MP3",
    "language": "german",
-   "votes": 458,
+   "votes": 460,
    "homepage": "https://swr3.de/",
    "url": "https://liveradio.swr.de/sw282p3/swr3/play.mp3",
    "url_resolved": "https://liveradio.swr.de/sw282p3/swr3/play.mp3",
-   "clickcount": 2217,
-   "clicktrend": 151
+   "clickcount": 2199,
+   "clicktrend": 155
   },
   {
-   "stationuuid": "510aeeac-e7a0-41c2-aea2-e572e811ffe7",
-   "name": "Fox News Radio",
-   "country": "The United States Of America",
-   "countrycode": "US",
-   "favicon": "https://static.foxnews.com/radio.foxnews.com/content/uploads/2017/10/default_logo-150x150.png",
-   "tags": "news",
-   "bitrate": 64,
-   "codec": "AAC+",
-   "language": "american english",
-   "votes": 184,
-   "homepage": "https://radio.foxnews.com/",
-   "url": "https://live.amperwave.net/direct/foxnewsradio-foxnewsradioaac-imc?source=fnr.web",
-   "url_resolved": "https://live.amperwave.net/direct/foxnewsradio-foxnewsradioaac-imc?source=fnr.web",
-   "clickcount": 2034,
-   "clicktrend": 129
+   "stationuuid": "7dd71b85-139b-4362-81b1-4206133a517c",
+   "name": "Hindi Gold Radio",
+   "country": "India",
+   "countrycode": "IN",
+   "favicon": "https://onlineradiohub.com/wp-content/uploads/2023/07/hindi-gold-radio.jpg",
+   "tags": "",
+   "bitrate": 128,
+   "codec": "MP3",
+   "language": "hindi",
+   "votes": 145,
+   "homepage": "",
+   "url": "https://azuracast.vibesounds.in:8010/radio.mp3",
+   "url_resolved": "https://azuracast.vibesounds.in:8010/radio.mp3",
+   "clickcount": 2182,
+   "clicktrend": 155
   },
   {
    "stationuuid": "7afae7e3-8d06-42f5-b59e-a52d6e09e60e",
@@ -236,7 +202,24 @@
    "homepage": "https://radiodimensionemix.torontocast.stream/",
    "url": "https://cast1.torontocast.com:4610/stream",
    "url_resolved": "https://cast1.torontocast.com:4610/stream",
-   "clickcount": 989,
+   "clickcount": 974,
+   "clicktrend": 133
+  },
+  {
+   "stationuuid": "510aeeac-e7a0-41c2-aea2-e572e811ffe7",
+   "name": "Fox News Radio",
+   "country": "The United States Of America",
+   "countrycode": "US",
+   "favicon": "https://static.foxnews.com/radio.foxnews.com/content/uploads/2017/10/default_logo-150x150.png",
+   "tags": "news",
+   "bitrate": 64,
+   "codec": "AAC+",
+   "language": "american english",
+   "votes": 185,
+   "homepage": "https://radio.foxnews.com/",
+   "url": "https://live.amperwave.net/direct/foxnewsradio-foxnewsradioaac-imc?source=fnr.web",
+   "url_resolved": "https://live.amperwave.net/direct/foxnewsradio-foxnewsradioaac-imc?source=fnr.web",
+   "clickcount": 2001,
    "clicktrend": 129
   },
   {
@@ -253,25 +236,8 @@
    "homepage": "https://www.alemfm.com/",
    "url": "https://turkmedya.radyotvonline.net/alemfmaac",
    "url_resolved": "https://turkmedya.radyotvonline.net/alemfmaac",
-   "clickcount": 627,
-   "clicktrend": 120
-  },
-  {
-   "stationuuid": "1c3e8be2-5b14-4933-bad3-87cbc227cba4",
-   "name": "Deutschlandfunk | DLF | MP3 128k",
-   "country": "Germany",
-   "countrycode": "DE",
-   "favicon": "https://www.deutschlandfunk.de/static/img/deutschlandfunk/icons/apple-touch-icon-128x128.png",
-   "tags": "culture,information,news,public service",
-   "bitrate": 128,
-   "codec": "MP3",
-   "language": "german",
-   "votes": 180,
-   "homepage": "https://www.deutschlandfunk.de/",
-   "url": "https://st01.sslstream.dlf.de/dlf/01/128/mp3/stream.mp3?aggregator=web",
-   "url_resolved": "https://st01.sslstream.dlf.de/dlf/01/128/mp3/stream.mp3?aggregator=web",
-   "clickcount": 1334,
-   "clicktrend": 117
+   "clickcount": 624,
+   "clicktrend": 122
   },
   {
    "stationuuid": "c6c669a7-6db3-42e2-a38d-02405e882699",
@@ -287,8 +253,25 @@
    "homepage": "https://chillhouse-live.com/",
    "url": "https://stream.chillhouse-live.com/live",
    "url_resolved": "https://stream.chillhouse-live.com/live",
-   "clickcount": 894,
-   "clicktrend": 115
+   "clickcount": 892,
+   "clicktrend": 118
+  },
+  {
+   "stationuuid": "1c3e8be2-5b14-4933-bad3-87cbc227cba4",
+   "name": "Deutschlandfunk | DLF | MP3 128k",
+   "country": "Germany",
+   "countrycode": "DE",
+   "favicon": "https://www.deutschlandfunk.de/static/img/deutschlandfunk/icons/apple-touch-icon-128x128.png",
+   "tags": "culture,information,news,public service",
+   "bitrate": 128,
+   "codec": "MP3",
+   "language": "german",
+   "votes": 180,
+   "homepage": "https://www.deutschlandfunk.de/",
+   "url": "https://st01.sslstream.dlf.de/dlf/01/128/mp3/stream.mp3?aggregator=web",
+   "url_resolved": "https://st01.sslstream.dlf.de/dlf/01/128/mp3/stream.mp3?aggregator=web",
+   "clickcount": 1326,
+   "clicktrend": 113
   },
   {
    "stationuuid": "961e3b9a-0601-11e8-ae97-52543be04c81",
@@ -304,8 +287,8 @@
    "homepage": "http://www.nporadio2.nl/",
    "url": "http://icecast.omroep.nl/radio2-sb-aac",
    "url_resolved": "http://icecast.omroep.nl/radio2-sb-aac",
-   "clickcount": 2655,
-   "clicktrend": 101
+   "clickcount": 2650,
+   "clicktrend": 102
   },
   {
    "stationuuid": "c4077677-dc2f-11e9-a8ba-52543be04c81",
@@ -321,25 +304,8 @@
    "homepage": "https://www.heart.co.uk/80s",
    "url": "https://media-ssl.musicradio.com/Heart80sMP3",
    "url_resolved": "https://media-ssl.musicradio.com/Heart80sMP3",
-   "clickcount": 1363,
+   "clickcount": 1350,
    "clicktrend": 100
-  },
-  {
-   "stationuuid": "c579ca5f-30b3-4ca7-8757-0f00dff96732",
-   "name": "Зимнее Любимое",
-   "country": "The Russian Federation",
-   "countrycode": "RU",
-   "favicon": "",
-   "tags": "поп-музыка",
-   "bitrate": 96,
-   "codec": "AAC+",
-   "language": "",
-   "votes": 2,
-   "homepage": "https://top-radio.ru/web/zimnee-lyubimoe-russkoe-radio",
-   "url": "https://rr-zimlub.hostingradio.ru/zimlub96.aacp",
-   "url_resolved": "https://rr-zimlub.hostingradio.ru/zimlub96.aacp",
-   "clickcount": 622,
-   "clicktrend": 99
   },
   {
    "stationuuid": "d39ab442-6c34-4097-afd0-e298ac21e50c",
@@ -355,8 +321,8 @@
    "homepage": "https://www.nostalgie.fr/",
    "url": "https://streaming.nrjaudio.fm/oua8a3w2dqao?origine=playernostalgie&aw_0_req.userConsentV2=&aw_0_1st.station=",
    "url_resolved": "https://streaming.nrjaudio.fm/oua8a3w2dqao?origine=playernostalgie&aw_0_req.userConsentV2=&aw_0_1st.station=",
-   "clickcount": 1529,
-   "clicktrend": 96
+   "clickcount": 1528,
+   "clicktrend": 94
   },
   {
    "stationuuid": "e928bf7b-7de2-4447-87ec-369d1be1b9f5",
@@ -372,25 +338,25 @@
    "homepage": "https://gaanepurane.my-free.website/",
    "url": "https://stream.zeno.fm/6n6ewddtad0uv",
    "url_resolved": "https://stream.zeno.fm/6n6ewddtad0uv",
-   "clickcount": 1230,
+   "clickcount": 1203,
    "clicktrend": 94
   },
   {
-   "stationuuid": "51775b57-e11a-40ef-8894-38b07d80bb73",
-   "name": "Europe 1",
-   "country": "France",
-   "countrycode": "FR",
-   "favicon": "https://db.radioline.fr/pictures/radio_fa64fea9b6ccd92e058ced3fa41f58f5/logo200.jpg",
-   "tags": "génaraliste",
-   "bitrate": 128,
-   "codec": "MP3",
-   "language": "french",
-   "votes": 68,
-   "homepage": "https://www.europe1.fr/",
-   "url": "https://europe1.lmn.fm/europe1.mp3",
-   "url_resolved": "https://europe1.lmn.fm/europe1.mp3",
-   "clickcount": 1585,
-   "clicktrend": 84
+   "stationuuid": "c579ca5f-30b3-4ca7-8757-0f00dff96732",
+   "name": "Зимнее Любимое",
+   "country": "The Russian Federation",
+   "countrycode": "RU",
+   "favicon": "",
+   "tags": "поп-музыка",
+   "bitrate": 96,
+   "codec": "AAC+",
+   "language": "",
+   "votes": 2,
+   "homepage": "https://top-radio.ru/web/zimnee-lyubimoe-russkoe-radio",
+   "url": "https://rr-zimlub.hostingradio.ru/zimlub96.aacp",
+   "url_resolved": "https://rr-zimlub.hostingradio.ru/zimlub96.aacp",
+   "clickcount": 620,
+   "clicktrend": 94
   },
   {
    "stationuuid": "b2cbd1fd-275d-432a-8b20-37dcb3572315",
@@ -406,8 +372,42 @@
    "homepage": "https://einslive.de/",
    "url": "https://wdr-1live-live.icecastssl.wdr.de/wdr/1live/live/mp3/128/stream.mp3",
    "url_resolved": "https://wdr-1live-live.icecastssl.wdr.de/wdr/1live/live/mp3/128/stream.mp3",
-   "clickcount": 984,
-   "clicktrend": 84
+   "clickcount": 979,
+   "clicktrend": 85
+  },
+  {
+   "stationuuid": "51775b57-e11a-40ef-8894-38b07d80bb73",
+   "name": "Europe 1",
+   "country": "France",
+   "countrycode": "FR",
+   "favicon": "https://db.radioline.fr/pictures/radio_fa64fea9b6ccd92e058ced3fa41f58f5/logo200.jpg",
+   "tags": "génaraliste",
+   "bitrate": 128,
+   "codec": "MP3",
+   "language": "french",
+   "votes": 68,
+   "homepage": "https://www.europe1.fr/",
+   "url": "https://europe1.lmn.fm/europe1.mp3",
+   "url_resolved": "https://europe1.lmn.fm/europe1.mp3",
+   "clickcount": 1572,
+   "clicktrend": 80
+  },
+  {
+   "stationuuid": "b17fe09a-96b0-46ef-9e2e-5c56faa9d0aa",
+   "name": "Radio Hungama Bollywood Dil Se",
+   "country": "India",
+   "countrycode": "IN",
+   "favicon": "https://onlineradiohub.com/wp-content/uploads/2023/02/bollywood-dilse.jpg",
+   "tags": "",
+   "bitrate": 128,
+   "codec": "MP3",
+   "language": "hindi",
+   "votes": 73,
+   "homepage": "",
+   "url": "https://stream.zeno.fm/143d7gty24zuv",
+   "url_resolved": "https://stream.zeno.fm/143d7gty24zuv",
+   "clickcount": 774,
+   "clicktrend": 80
   }
  ]
 }
