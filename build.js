@@ -968,6 +968,8 @@ async function writeStationPages(root) {
   /* معلومات حقيقية من ويكيبيديا (تاريخ/نشأة) إن وُجدت — يبنيها enrich_stations.py */
   let INFO = {};
   try { INFO = JSON.parse(fs.readFileSync(path.join(root, 'stations-info.json'), 'utf8')); } catch (e) {}
+  let INDEXABLE = null;
+  try { INDEXABLE = new Set(JSON.parse(fs.readFileSync(path.join(root, 'stations-indexable.json'), 'utf8')).uuids); } catch (e) {}
   try {
     const chartData = await rbFetch('/json/stations/topclick/600?hidebroken=true');
     if (!chartData || !chartData.length) { console.log('stations: لا بيانات جديدة، نبقي الموجود'); return out; }
@@ -1125,7 +1127,8 @@ async function writeStationPages(root) {
         .replace(/\{\{votes\}\}/g, String(s.votes || 0))
         .replace(/\{\{homerow\}\}/g, () => homerow)
         .replace(/\{\{faq\}\}/g, () => faq.html)
-        .replace(/\{\{similar\}\}/g, () => simHtml);
+        .replace(/\{\{similar\}\}/g, () => simHtml)
+        .replace(/\{\{robots\}\}/g, () => (INDEXABLE && !INDEXABLE.has(s.stationuuid)) ? '<meta name="robots" content="noindex,follow">' : '');
       /* عنوان الصفحة يحمل اسم الدولة دائماً: محطات كثيرة تتشارك الاسم نفسه
          (Radio Plus في المغرب وبولندا مثلاً) فكانت عناوينها متطابقة في نتائج
          البحث (تدقيق الفهرسة 2026-12-24: نحو 546 صفحة). og:title يحمل الدولة
@@ -1136,7 +1139,7 @@ async function writeStationPages(root) {
       if (!countrySlugOk(cslug)) html = html.split('../countries/' + cslug + '.html').join('../stations.html');
       html = putTicker(html, tk.countries[cc] || tk.global);
       fs.writeFileSync(path.join(dir, file), html);
-      out.urls.push({ loc: 'https://worldliveradio.com/stations/' + file, pr: '0.5' });
+      if (!INDEXABLE || INDEXABLE.has(s.stationuuid)) out.urls.push({ loc: 'https://worldliveradio.com/stations/' + file, pr: '0.5' });
     }
     /* صفحة فهرس المحطات stations.html: قائمة الـ500 كلها بروابط لصفحاتها */
     try {
