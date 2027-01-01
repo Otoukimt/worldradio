@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:14:45.027Z",
+ "updated": "2027-01-01T13:44:26.491Z",
  "stations": [
   {
    "stationuuid": "d1a54d2e-623e-4970-ab11-35f7b56c5ec3",
@@ -15,8 +15,8 @@
    "homepage": "https://walmradio.com/classic",
    "url": "https://icecast.walmradio.com:8443/classic",
    "url_resolved": "https://icecast.walmradio.com:8443/classic",
-   "clickcount": 640,
-   "clicktrend": 640
+   "clickcount": 682,
+   "clicktrend": 682
   },
   {
    "stationuuid": "1ca0c477-cdb5-4e7e-a6b2-db854e6b311d",
@@ -32,25 +32,8 @@
    "homepage": "https://www.damarturkfm.com/",
    "url": "https://live.radyositesihazir.com:10997/stream?type=http&nocache=99881",
    "url_resolved": "https://live.radyositesihazir.com:10997/stream?type=http&nocache=99881",
-   "clickcount": 1981,
-   "clicktrend": 231
-  },
-  {
-   "stationuuid": "d28420a4-eccf-47a2-ace1-088c7e7cb7e0",
-   "name": "101 SMOOTH JAZZ",
-   "country": "The United States Of America",
-   "countrycode": "US",
-   "favicon": "http://101smoothjazz.com/favicon.ico",
-   "tags": "easy listening,jazz,smooth jazz",
-   "bitrate": 192,
-   "codec": "MP3",
-   "language": "english",
-   "votes": 916,
-   "homepage": "http://101smoothjazz.com/",
-   "url": "http://www.101smoothjazz.com/101-smoothjazz.m3u",
-   "url_resolved": "http://jking.cdnstream1.com/b22139_128mp3",
-   "clickcount": 3380,
-   "clicktrend": 196
+   "clickcount": 2014,
+   "clicktrend": 238
   },
   {
    "stationuuid": "c781e30d-aa66-42ff-a83e-07451feaecd1",
@@ -66,8 +49,25 @@
    "homepage": "https://www.hellorayo.co.uk/kiss",
    "url": "https://live-bauerkiss.sharp-stream.com/kissnational.mp3?direct=true&aw_0_1st.skey=1602676850",
    "url_resolved": "https://live-bauerkiss.sharp-stream.com/kissnational.mp3?direct=true&aw_0_1st.skey=1602676850",
-   "clickcount": 523,
-   "clicktrend": 184
+   "clickcount": 525,
+   "clicktrend": 197
+  },
+  {
+   "stationuuid": "d28420a4-eccf-47a2-ace1-088c7e7cb7e0",
+   "name": "101 SMOOTH JAZZ",
+   "country": "The United States Of America",
+   "countrycode": "US",
+   "favicon": "http://101smoothjazz.com/favicon.ico",
+   "tags": "easy listening,jazz,smooth jazz",
+   "bitrate": 192,
+   "codec": "MP3",
+   "language": "english",
+   "votes": 919,
+   "homepage": "http://101smoothjazz.com/",
+   "url": "http://www.101smoothjazz.com/101-smoothjazz.m3u",
+   "url_resolved": "http://jking.cdnstream1.com/b22139_128mp3",
+   "clickcount": 3423,
+   "clicktrend": 189
   },
   {
    "stationuuid": "960969eb-0601-11e8-ae97-52543be04c81",
@@ -83,8 +83,8 @@
    "homepage": "http://www.virginradioturkiye.com/",
    "url": "http://provisioning.streamtheworld.com/pls/VIRGIN_RADIO.pls",
    "url_resolved": "http://20043.live.streamtheworld.com/VIRGIN_RADIO_SC",
-   "clickcount": 748,
-   "clicktrend": 141
+   "clickcount": 767,
+   "clicktrend": 127
   },
   {
    "stationuuid": "77ff4907-dc68-4d3b-8d98-89b3e32a66dd",
@@ -100,25 +100,8 @@
    "homepage": "https://live.radyositesihazir.com/8032/stream",
    "url": "https://live.radyositesihazir.com/8032/stream",
    "url_resolved": "https://live.radyositesihazir.com/8032/stream",
-   "clickcount": 599,
-   "clicktrend": 113
-  },
-  {
-   "stationuuid": "e723f7f8-0db1-4bc5-a64c-64d8377f9f9a",
-   "name": "ORF Hitradio Ö3 | HQ",
-   "country": "Austria",
-   "countrycode": "AT",
-   "favicon": "https://tubestatic.orf.at/mojo/1_3/storyserver//tube/common/images/apple-icons/oe3.png",
-   "tags": "orf,pop",
-   "bitrate": 192,
-   "codec": "MP3",
-   "language": "german",
-   "votes": 153,
-   "homepage": "http://oe3.orf.at/",
-   "url": "https://orf-live.ors-shoutcast.at/oe3-q2a",
-   "url_resolved": "https://orf-live.ors-shoutcast.at/oe3-q2a",
-   "clickcount": 825,
-   "clicktrend": 107
+   "clickcount": 610,
+   "clicktrend": 115
   },
   {
    "stationuuid": "9617a958-0601-11e8-ae97-52543be04c81",
@@ -130,12 +113,12 @@
    "bitrate": 320,
    "codec": "AAC",
    "language": "english",
-   "votes": 950,
+   "votes": 951,
    "homepage": "https://radioparadise.com/",
    "url": "http://stream-uk1.radioparadise.com/aac-320",
    "url_resolved": "http://stream-uk1.radioparadise.com/aac-320",
-   "clickcount": 1733,
-   "clicktrend": 104
+   "clickcount": 1742,
+   "clicktrend": 99
   },
   {
    "stationuuid": "37acc36e-e070-4225-9d9f-d3c3610470fd",
@@ -151,25 +134,25 @@
    "homepage": "https://www.iranintl.com/",
    "url": "https://stream.radiojar.com/iintl_c",
    "url_resolved": "https://stream.radiojar.com/iintl_c",
-   "clickcount": 966,
-   "clicktrend": 96
+   "clickcount": 980,
+   "clicktrend": 97
   },
   {
-   "stationuuid": "2a372113-4b74-41aa-a1e8-3dcb5d66de61",
-   "name": "JOY TÜRK TURKEY",
-   "country": "Türkiye",
-   "countrycode": "TR",
-   "favicon": "",
-   "tags": "",
-   "bitrate": 64,
+   "stationuuid": "e723f7f8-0db1-4bc5-a64c-64d8377f9f9a",
+   "name": "ORF Hitradio Ö3 | HQ",
+   "country": "Austria",
+   "countrycode": "AT",
+   "favicon": "https://tubestatic.orf.at/mojo/1_3/storyserver//tube/common/images/apple-icons/oe3.png",
+   "tags": "orf,pop",
+   "bitrate": 192,
    "codec": "MP3",
-   "language": "",
-   "votes": 33,
-   "homepage": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK_SC?/",
-   "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK_SC?/",
-   "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK_SC?/",
-   "clickcount": 1536,
-   "clicktrend": 92
+   "language": "german",
+   "votes": 153,
+   "homepage": "http://oe3.orf.at/",
+   "url": "https://orf-live.ors-shoutcast.at/oe3-q2a",
+   "url_resolved": "https://orf-live.ors-shoutcast.at/oe3-q2a",
+   "clickcount": 829,
+   "clicktrend": 96
   },
   {
    "stationuuid": "794cc597-df09-49e6-959c-2dfe1ffa98ff",
@@ -185,42 +168,8 @@
    "homepage": "https://www.powerapp.com.tr/powerfm/",
    "url": "https://live.powerapp.com.tr/powerfmadver/mpeg/icecast.audio",
    "url_resolved": "https://live.powerapp.com.tr/powerfmadver/mpeg/icecast.audio",
-   "clickcount": 1185,
-   "clicktrend": 89
-  },
-  {
-   "stationuuid": "d377fdb9-9136-47de-a1f4-6b02a1bc7f72",
-   "name": "Radio 357",
-   "country": "Poland",
-   "countrycode": "PL",
-   "favicon": "https://radio357.pl/wp-content/uploads/2022/04/c5399c0d-1b8e-43d5-b23b-e5cef1857856.png",
-   "tags": "adult contemporary",
-   "bitrate": 128,
-   "codec": "AAC",
-   "language": "polish",
-   "votes": 211,
-   "homepage": "https://radio357.pl/",
-   "url": "https://n-11-21.dcs.redcdn.pl/sc/o2/radio357/live/radio357_pr.livx?preroll=0",
-   "url_resolved": "https://n-11-21.dcs.redcdn.pl/sc/o2/radio357/live/radio357_pr.livx?preroll=0",
-   "clickcount": 848,
-   "clicktrend": 85
-  },
-  {
-   "stationuuid": "33128b7d-e1b9-46e3-be4d-8515b186a9a2",
-   "name": "90lar turkey",
-   "country": "Türkiye",
-   "countrycode": "TR",
-   "favicon": "https://onlineradio.com.tr/images/50_radio.png",
-   "tags": "1990s,turkish pop",
-   "bitrate": 128,
-   "codec": "MP3",
-   "language": "turkish",
-   "votes": 47,
-   "homepage": "https://radyohome.com/radyolar/90lar",
-   "url": "http://37.247.98.8/stream/166/",
-   "url_resolved": "http://37.247.98.8/stream/166/",
-   "clickcount": 842,
-   "clicktrend": 79
+   "clickcount": 1201,
+   "clicktrend": 76
   },
   {
    "stationuuid": "960c37c6-0601-11e8-ae97-52543be04c81",
@@ -236,25 +185,59 @@
    "homepage": "http://www.cadena100.es/",
    "url": "http://cadena100-streamers-mp3.flumotion.com/cope/cadena100.mp3",
    "url_resolved": "http://cadena100-streamers-mp3.flumotion.com/cope/cadena100.mp3",
-   "clickcount": 980,
+   "clickcount": 989,
    "clicktrend": 72
   },
   {
-   "stationuuid": "a413a04d-46b8-4a67-9690-a042fb95fb3d",
-   "name": "Super Fm",
+   "stationuuid": "33128b7d-e1b9-46e3-be4d-8515b186a9a2",
+   "name": "90lar turkey",
    "country": "Türkiye",
    "countrycode": "TR",
-   "favicon": "https://superfm.com.tr/favicon.ico",
-   "tags": "pop",
+   "favicon": "https://onlineradio.com.tr/images/50_radio.png",
+   "tags": "1990s,turkish pop",
+   "bitrate": 128,
+   "codec": "MP3",
+   "language": "turkish",
+   "votes": 47,
+   "homepage": "https://radyohome.com/radyolar/90lar",
+   "url": "http://37.247.98.8/stream/166/",
+   "url_resolved": "http://37.247.98.8/stream/166/",
+   "clickcount": 856,
+   "clicktrend": 72
+  },
+  {
+   "stationuuid": "2a372113-4b74-41aa-a1e8-3dcb5d66de61",
+   "name": "JOY TÜRK TURKEY",
+   "country": "Türkiye",
+   "countrycode": "TR",
+   "favicon": "",
+   "tags": "",
    "bitrate": 64,
    "codec": "MP3",
    "language": "",
-   "votes": 6,
-   "homepage": "https://superfm.com.tr/",
-   "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/SUPER_FM_SC",
-   "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/SUPER_FM_SC",
-   "clickcount": 546,
-   "clicktrend": 64
+   "votes": 33,
+   "homepage": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK_SC?/",
+   "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK_SC?/",
+   "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK_SC?/",
+   "clickcount": 1558,
+   "clicktrend": 69
+  },
+  {
+   "stationuuid": "d377fdb9-9136-47de-a1f4-6b02a1bc7f72",
+   "name": "Radio 357",
+   "country": "Poland",
+   "countrycode": "PL",
+   "favicon": "https://radio357.pl/wp-content/uploads/2022/04/c5399c0d-1b8e-43d5-b23b-e5cef1857856.png",
+   "tags": "adult contemporary",
+   "bitrate": 128,
+   "codec": "AAC",
+   "language": "polish",
+   "votes": 211,
+   "homepage": "https://radio357.pl/",
+   "url": "https://n-11-21.dcs.redcdn.pl/sc/o2/radio357/live/radio357_pr.livx?preroll=0",
+   "url_resolved": "https://n-11-21.dcs.redcdn.pl/sc/o2/radio357/live/radio357_pr.livx?preroll=0",
+   "clickcount": 858,
+   "clicktrend": 69
   },
   {
    "stationuuid": "9a7f14e6-2826-47e4-8008-d54af25cf0d8",
@@ -270,8 +253,25 @@
    "homepage": "http://babaradyo.com/",
    "url": "http://officialbabaradyo.radyotvonline.net/babaofficial",
    "url_resolved": "http://officialbabaradyo.radyotvonline.net/babaofficial",
-   "clickcount": 554,
-   "clicktrend": 61
+   "clickcount": 564,
+   "clicktrend": 65
+  },
+  {
+   "stationuuid": "a413a04d-46b8-4a67-9690-a042fb95fb3d",
+   "name": "Super Fm",
+   "country": "Türkiye",
+   "countrycode": "TR",
+   "favicon": "https://superfm.com.tr/favicon.ico",
+   "tags": "pop",
+   "bitrate": 64,
+   "codec": "MP3",
+   "language": "",
+   "votes": 6,
+   "homepage": "https://superfm.com.tr/",
+   "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/SUPER_FM_SC",
+   "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/SUPER_FM_SC",
+   "clickcount": 553,
+   "clicktrend": 64
   },
   {
    "stationuuid": "8c01f241-6fe8-42b1-afd3-d6abf90ec78e",
@@ -287,8 +287,25 @@
    "homepage": "",
    "url": "http://37.247.98.8/listen.pls?sid=30",
    "url_resolved": "http://37.247.98.8/stream/30/;",
-   "clickcount": 526,
-   "clicktrend": 58
+   "clickcount": 533,
+   "clicktrend": 61
+  },
+  {
+   "stationuuid": "6ce8da92-859f-4f96-a5e4-503c1ddfbfbf",
+   "name": "Classic Vinyl HD Opus",
+   "country": "The United States Of America",
+   "countrycode": "US",
+   "favicon": "https://icecast.walmradio.com:8443/classic.jpg",
+   "tags": "1930,1940,1950,1960,beautiful music,big band,classic hits,crooners,easy,easy listening,hd,jazz,light orchestral,lounge,oldies,opus,orchestral,otr,relaxation,strings,swing,unwind,walm",
+   "bitrate": 192,
+   "codec": "OGG",
+   "language": "english",
+   "votes": 312,
+   "homepage": "https://walmradio.com/classic",
+   "url": "https://icecast.walmradio.com:8443/classic_opus",
+   "url_resolved": "https://icecast.walmradio.com:8443/classic_opus",
+   "clickcount": 852,
+   "clicktrend": 43
   },
   {
    "stationuuid": "5bc44bcd-7481-40e1-b503-bb92b936f4cf",
@@ -304,41 +321,7 @@
    "homepage": "https://rm.fm/breakz",
    "url": "https://breakz-high.rautemusik.fm/?ref=radiobrowser-top100-djcharts",
    "url_resolved": "https://breakz-high.rautemusik.fm/?ref=radiobrowser-top100-djcharts",
-   "clickcount": 617,
-   "clicktrend": 55
-  },
-  {
-   "stationuuid": "6ce8da92-859f-4f96-a5e4-503c1ddfbfbf",
-   "name": "Classic Vinyl HD Opus",
-   "country": "The United States Of America",
-   "countrycode": "US",
-   "favicon": "https://icecast.walmradio.com:8443/classic.jpg",
-   "tags": "1930,1940,1950,1960,beautiful music,big band,classic hits,crooners,easy,easy listening,hd,jazz,light orchestral,lounge,oldies,opus,orchestral,otr,relaxation,strings,swing,unwind,walm",
-   "bitrate": 192,
-   "codec": "OGG",
-   "language": "english",
-   "votes": 311,
-   "homepage": "https://walmradio.com/classic",
-   "url": "https://icecast.walmradio.com:8443/classic_opus",
-   "url_resolved": "https://icecast.walmradio.com:8443/classic_opus",
-   "clickcount": 845,
-   "clicktrend": 43
-  },
-  {
-   "stationuuid": "1ef2e85e-7179-423f-9cf4-4eca982caf58",
-   "name": "Disco Magic - Новогоднее",
-   "country": "The Russian Federation",
-   "countrycode": "RU",
-   "favicon": "https://discomagic.ru/apple-touch-icon.png",
-   "tags": "christmas,disco,new year,pop",
-   "bitrate": 192,
-   "codec": "MP3",
-   "language": "russian",
-   "votes": 20,
-   "homepage": "https://discomagic.ru/radio",
-   "url": "https://radio.discomagic.ru/mood-novogodnee",
-   "url_resolved": "https://radio.discomagic.ru/mood-novogodnee",
-   "clickcount": 661,
+   "clickcount": 621,
    "clicktrend": 41
   },
   {
@@ -355,8 +338,8 @@
    "homepage": "http://www.cnr.cn/",
    "url": "https://ngcdn001.cnr.cn/live/yyzs/index.m3u8",
    "url_resolved": "https://ngcdn001.cnr.cn/live/yyzs/index.m3u8",
-   "clickcount": 583,
-   "clicktrend": 32
+   "clickcount": 591,
+   "clicktrend": 39
   },
   {
    "stationuuid": "960ac54b-0601-11e8-ae97-52543be04c81",
@@ -368,29 +351,12 @@
    "bitrate": 128,
    "codec": "MP3",
    "language": "english",
-   "votes": 293,
+   "votes": 294,
    "homepage": "http://www.yourclassical.org/",
    "url": "http://relax.stream.publicradio.org/relax.mp3",
    "url_resolved": "http://relax.stream.publicradio.org/relax.mp3",
-   "clickcount": 712,
+   "clickcount": 718,
    "clicktrend": 24
-  },
-  {
-   "stationuuid": "1b762b21-2ec6-412a-a231-fa34a96f4f99",
-   "name": "80s80s Radio",
-   "country": "Germany",
-   "countrycode": "DE",
-   "favicon": "https://upload.80s80s.de/production/static/1697296555757/icons/icon_512.ewwAEi8A30w.png",
-   "tags": "1980s,new wave,pop,rock",
-   "bitrate": 0,
-   "codec": "MP3",
-   "language": "",
-   "votes": 577,
-   "homepage": "https://www.80s80s.de/streams/80s80s",
-   "url": "http://streams.80s80s.de/web/mp3-192/play.m3u",
-   "url_resolved": "http://regiocast.streamabc.net/regc-80s80smweb2517500-mp3-192-1672667?sABC=6o371529%230%236q8s7o7o3p7411o9n0871834qs5r90so%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1798772009",
-   "clickcount": 2157,
-   "clicktrend": 23
   },
   {
    "stationuuid": "85e0f258-1f07-4dcb-a776-20287579d460",
@@ -406,8 +372,42 @@
    "homepage": "https://www.iheart.com/live/90s-dance-by-mix-8052/",
    "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR11_s01AAC.aac",
    "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR11_s01AAC.aac",
-   "clickcount": 541,
-   "clicktrend": 23
+   "clickcount": 544,
+   "clicktrend": 17
+  },
+  {
+   "stationuuid": "835070cd-bf45-4e48-88a4-e9f9a0d7dd9e",
+   "name": "CNR-1 中国之声",
+   "country": "China",
+   "countrycode": "CN",
+   "favicon": "",
+   "tags": "news",
+   "bitrate": 0,
+   "codec": "MP3",
+   "language": "chinese",
+   "votes": 44,
+   "homepage": "http://www.cnr.cn/",
+   "url": "https://lhttp.qtfm.cn/live/15318317/64k.mp3",
+   "url_resolved": "https://lhttp.qtfm.cn/live/15318317/64k.mp3",
+   "clickcount": 618,
+   "clicktrend": 15
+  },
+  {
+   "stationuuid": "2b01f54c-3e79-4bda-b1f5-eb7563f81362",
+   "name": "Pulse 102.7 FM (The Hits)",
+   "country": "The United States Of America",
+   "countrycode": "US",
+   "favicon": "https://lh3.googleusercontent.com/d/1EOvcpUDvnCzHE0D9fgaoxP-FgmVAYOil",
+   "tags": "club dance electronic house trance,hip hop,pop,rnb,top 40",
+   "bitrate": 192,
+   "codec": "MP3",
+   "language": "english",
+   "votes": 297,
+   "homepage": "https://pulselinks.pro/pulse-1027fm-official-hub",
+   "url": "https://a10.asurahosting.com:7100/radio.mp3",
+   "url_resolved": "https://a10.asurahosting.com:7100/radio.mp3",
+   "clickcount": 2117,
+   "clicktrend": 14
   }
  ]
 }
