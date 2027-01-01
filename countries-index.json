@@ -5,7 +5,7 @@
     "en": "Germany",
     "ar": "ألمانيا",
     "date": "2026-11-11",
-    "n": 15238,
+    "n": 15239,
     "descEn": "German radio is the only major broadcasting system in the world designed, quite deliberately, to be hard to control. To understand why, you have to st",
     "descAr": "الإذاعة الألمانية هي النظام الإذاعي الكبير الوحيد في العالم الذي صُمّم عمداً ليكون صعب السيطرة. ولفهم السبب يجب أن نبدأ من عليّة في برلين ومن جهاز است"
   },
@@ -25,7 +25,7 @@
     "en": "Brazil",
     "ar": "البرازيل",
     "date": "2026-11-11",
-    "n": 5355,
+    "n": 5354,
     "descEn": "Brazilian radio was born as a national show and grew into the country's great storyteller. Long before television, Brazilians followed radio soap oper",
     "descAr": "وُلد الراديو البرازيلي عرضاً وطنياً، ثم صار الراوي الأكبر في البلاد. فقبل التلفزيون بزمن طويل، تابع البرازيليون المسلسلات الإذاعية حلقة بحلقة، واستمر "
   },
@@ -415,7 +415,7 @@
     "en": "Ireland",
     "ar": "أيرلندا",
     "date": "2026-12-04",
-    "n": 331,
+    "n": 332,
     "descEn": "Radio has been part of daily life in Ireland for a hundred years. It grew from one state station, on air a few hours a night, into one of Europe's mos",
     "descAr": "الراديو جزء من الحياة اليومية في أيرلندا منذ مئة عام. بدأت البلاد بمحطة رسمية واحدة تبث ساعات قليلة في المساء، وصارت اليوم من أكثر دول أوروبا ازدحاماً"
   },
@@ -1230,16 +1230,6 @@
     "descAr": "بين أغاني الزوك وأخبار فور دو فرانس وتحذيرات الأعاصير، بالفرنسية والكريول، يبدأ معظم المستمعين من إذاعة مارتينيك مباشر . ويمكن اليوم الاستماع إلى إذاع"
   },
   {
-    "cc": "MC",
-    "slug": "monaco",
-    "en": "Monaco",
-    "ar": "موناكو",
-    "date": "2026-12-04",
-    "n": 23,
-    "descEn": "Monaco covers barely two square kilometres, yet its voice has carried far beyond the Riviera for more than eighty years. To listen to Monegasque radio",
-    "descAr": "لا تتجاوز مساحة موناكو كيلومترين مربعين، لكن صوتها على الموجات تجاوز الريفييرا الفرنسية منذ أكثر من ثمانين عاماً. فمن يريد الاستماع إلى إذاعات موناكو "
-  },
-  {
     "cc": "NA",
     "slug": "namibia",
     "en": "Namibia",
@@ -1258,6 +1248,16 @@
     "n": 23,
     "descEn": "Cabo Verde radio live carries the morna, funaná and coladeira of ten Atlantic islands to a diaspora larger than the population at home — listen to Cap",
     "descAr": "إذاعة الرأس الأخضر مباشر تحمل أنغام المورنا والفونانا والكولاديرا من عشر جزر أطلسية إلى جالية مهاجرة يفوق عددها سكان الأرخبيل أنفسهم — الاستماع إلى إذ"
+  },
+  {
+    "cc": "MC",
+    "slug": "monaco",
+    "en": "Monaco",
+    "ar": "موناكو",
+    "date": "2026-12-04",
+    "n": 23,
+    "descEn": "Monaco covers barely two square kilometres, yet its voice has carried far beyond the Riviera for more than eighty years. To listen to Monegasque radio",
+    "descAr": "لا تتجاوز مساحة موناكو كيلومترين مربعين، لكن صوتها على الموجات تجاوز الريفييرا الفرنسية منذ أكثر من ثمانين عاماً. فمن يريد الاستماع إلى إذاعات موناكو "
   },
   {
     "cc": "AW",
@@ -1430,16 +1430,6 @@
     "descAr": "دومينيكا جزيرة صغيرة يسكنها نحو 65 ألف نسمة في شرق الكاريبي، وكان الراديو طوال تاريخها الحديث الوسيلة التي تجمع شملها. الطرق الجبلية بطيئة والقرى متنا"
   },
   {
-    "cc": "GY",
-    "slug": "guyana",
-    "en": "Guyana",
-    "ar": "غيانا",
-    "date": "2026-12-04",
-    "n": 15,
-    "descEn": "To listen to Guyanese radio online is to hear a country in many voices: English news and call-ins, Indian chutney and Bollywood, soca and reggae, and ",
-    "descAr": "الاستماع إلى إذاعات غيانا أونلاين يعني أن تسمع بلداً يخاطب نفسه بأصوات كثيرة في آن واحد: أخبار وبرامج حوارية بالإنجليزية، وموسيقى تشاتني وبوليوود الهن"
-  },
-  {
     "cc": "UM",
     "slug": "the-united-states-minor-outlying-islands",
     "en": "The United States Minor Outlying Islands",
@@ -1448,6 +1438,16 @@
     "n": 15,
     "descEn": "The United States Minor Outlying Islands are nine specks of land in the Pacific and the Caribbean: Midway, Wake, Johnston Atoll, Palmyra, Jarvis, Howl",
     "descAr": "الجزر الصغيرة النائية للولايات المتحدة تسع بقع متناثرة من اليابسة في المحيط الهادئ والبحر الكاريبي: ميدواي، وويك، وجزيرة جونستون المرجانية، وبالميرا، "
+  },
+  {
+    "cc": "GY",
+    "slug": "guyana",
+    "en": "Guyana",
+    "ar": "غيانا",
+    "date": "2026-12-04",
+    "n": 15,
+    "descEn": "To listen to Guyanese radio online is to hear a country in many voices: English news and call-ins, Indian chutney and Bollywood, soca and reggae, and ",
+    "descAr": "الاستماع إلى إذاعات غيانا أونلاين يعني أن تسمع بلداً يخاطب نفسه بأصوات كثيرة في آن واحد: أخبار وبرامج حوارية بالإنجليزية، وموسيقى تشاتني وبوليوود الهن"
   },
   {
     "cc": "AM",
@@ -1830,16 +1830,6 @@
     "descAr": "رغم أن أنتيغوا وبربودا بلد صغير لا يتجاوز سكانه مئة ألف نسمة، فإن موجاته الإذاعية مزدحمة وصاخبة بالنقاش. يمكن اليوم سماع إذاعة أنتيغوا وبربودا مباشر ع"
   },
   {
-    "cc": "AI",
-    "slug": "anguilla",
-    "en": "Anguilla",
-    "ar": "أنغويلا",
-    "date": "2026-12-04",
-    "n": 5,
-    "descEn": "For an island of 15,000 people, Anguilla's radio history is out of proportion to its size. Anyone searching for Anguilla radio live finds a government",
-    "descAr": "لا يتجاوز عدد سكان أنغويلا 15 ألف نسمة، لكن تاريخها الإذاعي أكبر بكثير من حجمها. فمن يبحث اليوم عن إذاعة أنغويلا مباشر سيجد محطة حكومية وُلدت على متن "
-  },
-  {
     "cc": "SC",
     "slug": "seychelles",
     "en": "Seychelles",
@@ -1848,6 +1838,16 @@
     "n": 5,
     "descEn": "Seychelles has one of the smallest radio markets in the world: about 98,000 people, served by just four stations: two run by the public Seychelles Bro",
     "descAr": "تُعد سيشل من أصغر أسواق الإذاعة في العالم. فهذا الأرخبيل الذي لا يتجاوز عدد سكانه 98 ألف نسمة تخدمه أربع محطات فقط: اثنتان تديرهما هيئة إذاعة سيشل الع"
+  },
+  {
+    "cc": "AI",
+    "slug": "anguilla",
+    "en": "Anguilla",
+    "ar": "أنغويلا",
+    "date": "2026-12-04",
+    "n": 5,
+    "descEn": "For an island of 15,000 people, Anguilla's radio history is out of proportion to its size. Anyone searching for Anguilla radio live finds a government",
+    "descAr": "لا يتجاوز عدد سكان أنغويلا 15 ألف نسمة، لكن تاريخها الإذاعي أكبر بكثير من حجمها. فمن يبحث اليوم عن إذاعة أنغويلا مباشر سيجد محطة حكومية وُلدت على متن "
   },
   {
     "cc": "CF",
@@ -1918,26 +1918,6 @@
     "n": 4,
     "descEn": "Radio in Laos was shaped by war. Two rival stations went on air in 1960, one for the royal government in Vientiane and one for the Pathet Lao guerrill",
     "descAr": "تشكّلت الإذاعة في لاوس على وقع الحرب. ففي عام 1960 ظهرت محطتان متنافستان، واحدة للحكومة الملكية في فينتيان وأخرى لمقاتلي الباثيت لاو في الشمال الشرقي،"
-  },
-  {
-    "cc": "FK",
-    "slug": "the-falkland-islands-malvinas",
-    "en": "The Falkland Islands Malvinas",
-    "ar": "جزر فوكلاند",
-    "date": "2026-12-04",
-    "n": 3,
-    "descEn": "Radio has been part of daily life in the Falkland Islands for nearly a century, and it still matters in a place where the capital, Stanley, is small a",
-    "descAr": "للإذاعة مكانة خاصة في جزر فوكلاند منذ ما يقرب من قرن، فالعاصمة ستانلي صغيرة، ومزارع الريف المعروف باسم «الكامب» متناثرة على جزيرتين كبيرتين. المحطة ال"
-  },
-  {
-    "cc": "SO",
-    "slug": "somalia",
-    "en": "Somalia",
-    "ar": "الصومال",
-    "date": "2026-12-04",
-    "n": 3,
-    "descEn": "Radio fits Somali life in a way no other medium does. In a country with a strong oral culture, low incomes and patchy electricity, a cheap battery-pow",
-    "descAr": "تناسب الإذاعة حياة الصوماليين أكثر من أي وسيلة إعلام أخرى. ففي بلد ذي ثقافة شفوية قوية ودخل محدود وكهرباء متقطعة، يصل جهاز راديو رخيص يعمل بالبطاريات "
   },
   {
     "cc": "VG",
@@ -2020,14 +2000,24 @@
     "descAr": "وصلت الإذاعة إلى مايوت في إطار خدمة مشتركة مع جزر القمر، ولم تحصل الجزيرة على محطتها الخاصة إلا بعد قرارها البقاء فرنسية. واليوم يمكنك سماع إذاعة مايو"
   },
   {
-    "cc": "BN",
-    "slug": "brunei-darussalam",
-    "en": "Brunei Darussalam",
-    "ar": "بروناي",
+    "cc": "FK",
+    "slug": "the-falkland-islands-malvinas",
+    "en": "The Falkland Islands Malvinas",
+    "ar": "جزر فوكلاند",
     "date": "2026-12-04",
     "n": 3,
-    "descEn": "Radio in Brunei has always spoken with one main voice: the state's. Broadcasting in this small sultanate on the north coast of Borneo has been governm",
-    "descAr": "للإذاعة في بروناي صوت رئيسي واحد منذ البداية: صوت الدولة. فالبث في هذه السلطنة الصغيرة الواقعة على الساحل الشمالي لجزيرة بورنيو تديره الحكومة منذ عام "
+    "descEn": "Radio has been part of daily life in the Falkland Islands for nearly a century, and it still matters in a place where the capital, Stanley, is small a",
+    "descAr": "للإذاعة مكانة خاصة في جزر فوكلاند منذ ما يقرب من قرن، فالعاصمة ستانلي صغيرة، ومزارع الريف المعروف باسم «الكامب» متناثرة على جزيرتين كبيرتين. المحطة ال"
+  },
+  {
+    "cc": "SO",
+    "slug": "somalia",
+    "en": "Somalia",
+    "ar": "الصومال",
+    "date": "2026-12-04",
+    "n": 3,
+    "descEn": "Radio fits Somali life in a way no other medium does. In a country with a strong oral culture, low incomes and patchy electricity, a cheap battery-pow",
+    "descAr": "تناسب الإذاعة حياة الصوماليين أكثر من أي وسيلة إعلام أخرى. ففي بلد ذي ثقافة شفوية قوية ودخل محدود وكهرباء متقطعة، يصل جهاز راديو رخيص يعمل بالبطاريات "
   },
   {
     "cc": "TM",
@@ -2038,6 +2028,16 @@
     "n": 3,
     "descEn": "Radio in Turkmenistan means four national channels, all owned by the state and all broadcasting in Turkmen. If you want Turkmenistan radio live , the ",
     "descAr": "الإذاعة في تركمانستان تعني أربع قنوات وطنية فقط، تملكها الدولة كلها وتبث جميعها باللغة التركمانية. فمن يبحث عن إذاعة تركمانستان مباشر سيختار بين «وطن»"
+  },
+  {
+    "cc": "BN",
+    "slug": "brunei-darussalam",
+    "en": "Brunei Darussalam",
+    "ar": "بروناي",
+    "date": "2026-12-04",
+    "n": 3,
+    "descEn": "Radio in Brunei has always spoken with one main voice: the state's. Broadcasting in this small sultanate on the north coast of Borneo has been governm",
+    "descAr": "للإذاعة في بروناي صوت رئيسي واحد منذ البداية: صوت الدولة. فالبث في هذه السلطنة الصغيرة الواقعة على الساحل الشمالي لجزيرة بورنيو تديره الحكومة منذ عام "
   },
   {
     "cc": "TO",
