@@ -1735,10 +1735,26 @@ function bakeHomeAndArticleLinks(root, pages) {
     const nh = h.replace(re, () => '<!--' + name + ':start-->' + html + '<!--' + name + ':end-->');
     if (nh !== h) fs.writeFileSync(fp, nh);
   };
-  const clinks = pages.slice().sort((a, b) => (b.n || 0) - (a.n || 0))
-    .map(p => '<a href="./countries/' + p.slug + '.html" data-en="' + esc(flagEmoji(p.cc) + ' ' + p.en) +
-      '" data-ar="' + esc(flagEmoji(p.cc) + ' ' + p.ar) + '">' + esc(flagEmoji(p.cc) + ' ' + p.en) + '</a>').join('');
-  put('index.html', 'clinks', clinks);
+  const sortedPages = pages.slice().sort((a, b) => (b.n || 0) - (a.n || 0));
+  const clink = p => '<a href="./countries/' + p.slug + '.html" data-en="' + esc(flagEmoji(p.cc) + ' ' + p.en) +
+      '" data-ar="' + esc(flagEmoji(p.cc) + ' ' + p.ar) + '">' + esc(flagEmoji(p.cc) + ' ' + p.en) + '</a>';
+  put('index.html', 'clinks', sortedPages.slice(0, 12).map(clink).join('') +
+    '<a href="./countries.html" data-en="All countries" data-ar="كل الدول">All countries</a>');
+  try {
+    const all = sortedPages.map(p => '<a href="countries/' + p.slug + '.html">' + esc(flagEmoji(p.cc) + ' ' + p.en) + '</a>').join('');
+    fs.writeFileSync(path.join(root, 'countries.html'),
+      '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">' +
+      '<title>Radio Stations by Country | LiveRadio</title><meta name="description" content="Browse live radio stations from 205 countries.">' +
+      '<link rel="canonical" href="https://worldliveradio.com/countries.html"><link rel="icon" href="icons/logo.webp">' +
+      '<style>body{font:16px/1.6 system-ui,sans-serif;background:#0B1020;color:#F2F0E9;max-width:1000px;margin:auto;padding:20px}' +
+      'input{width:100%;padding:11px 16px;border-radius:999px;border:1px solid #263154;background:#141B31;color:#F2F0E9;font-size:15px}' +
+      '.grid{display:flex;flex-wrap:wrap;gap:7px;margin-top:18px}.grid a{border:1px solid #263154;background:#141B31;color:#F2F0E9;border-radius:999px;padding:6px 12px;font-size:13.5px;text-decoration:none}' +
+      '.grid a:hover{border-color:#F5B841;color:#F5B841}h1{font-size:28px}</style></head><body><main>' +
+      '<p><a href="index.html" style="color:#F5B841">LiveRadio</a></p><h1>Radio stations by country</h1>' +
+      '<input id="q" type="search" placeholder="Search a country" aria-label="Search a country">' +
+      '<nav class="grid" id="grid">' + all + '</nav></main>' +
+      '<script>document.getElementById("q").addEventListener("input",function(){var v=this.value.toLowerCase();document.querySelectorAll("#grid a").forEach(function(a){a.style.display=a.textContent.toLowerCase().includes(v)?"":"none"})})</' + 'script></body></html>');
+  } catch (e) {}
   put('index.html', 'hart', latest.slice(0, 6).map((a, i) => card(a, i, true)).join(''));
   put('articles.html', 'alist', latest.slice(0, 100).map((a, i) => card(a, i, false)).join(''));
   console.log('home links: ' + pages.length + ' دولة + 6 مقالات؛ articles.html: ' + Math.min(100, latest.length) + ' مقالاً');
