@@ -226,7 +226,7 @@ function articleLd(a) {
     headline: String(t.en || t.ar || a.slug).slice(0, 110),
     description: plain(d.en || d.ar, 160), inLanguage: ['en', 'ar'],
     datePublished: a.date, dateModified: a.updated || a.date,
-    author: { '@id': SITE_URL + '/#org' }, publisher: { '@id': SITE_URL + '/#org' },
+    author: { '@type': 'Person', name: 'Rachid Sayagh', url: SITE_URL + '/author.html' }, publisher: { '@id': SITE_URL + '/#org' },
     isPartOf: { '@id': SITE_URL + '/#website' }
   };
   if (t.ar && t.en) art.alternativeHeadline = String(t.ar);
@@ -313,6 +313,20 @@ function injectArticles(root) {
     });
     if (!out.includes('/social.js"') && out.includes('</body>'))
       out = out.replace('</body>', () => '<script src="/social.js" defer></script>\n</body>');
+
+    /* Byline + related articles baked (Phase1 2027-01-02); AR twin inherits */
+    const byline = '<!--byline:start--><p class="byline" data-en="By Rachid Sayagh, Editor" data-ar="بقلم رشيد الصياغ، محرر">By <a href="../author.html">Rachid Sayagh</a>, Editor</p><!--byline:end-->';
+    if (out.includes('<!--byline:start-->')) out = out.replace(/<!--byline:start-->[\s\S]*?<!--byline:end-->/, () => byline);
+    else if (out.includes('</h1>')) out = out.replace('</h1>', () => '</h1>\n' + byline);
+    const normCat = c => String(c || '').toLowerCase().replace(/^sports?$/, 'sport');
+    const rel = arts.filter(x => x && x.slug && x.slug !== a.slug && normCat(x.cat) === normCat(a.cat)).slice(0, 4);
+    if (rel.length) {
+      const relHtml = '<!--related:start--><nav class="related"><h2 data-en="Related articles" data-ar="مقالات ذات صلة">Related articles</h2><ul>' +
+        rel.map(x => '<li><a href="' + x.slug + '.html" data-en="' + esc((x.title && x.title.en) || x.slug) + '" data-ar="' + esc((x.title && x.title.ar) || (x.title && x.title.en) || x.slug) + '">' + esc((x.title && x.title.en) || x.slug) + '</a></li>').join('') +
+        '</ul></nav><!--related:end-->';
+      if (out.includes('<!--related:start-->')) out = out.replace(/<!--related:start-->[\s\S]*?<!--related:end-->/, () => relHtml);
+      else if (out.includes('</main>')) out = out.replace('</main>', () => relHtml + '\n</main>');
+    }
     if (out !== html) { fs.writeFileSync(f, out); n++; }
   });
   return n;
