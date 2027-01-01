@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T19:31:51.804Z",
+ "updated": "2027-01-01T19:55:09.912Z",
  "stations": [
   {
    "stationuuid": "d1a54d2e-623e-4970-ab11-35f7b56c5ec3",
@@ -11,29 +11,12 @@
    "bitrate": 320,
    "codec": "MP3",
    "language": "english",
-   "votes": 55,
+   "votes": 56,
    "homepage": "https://walmradio.com/classic",
    "url": "https://icecast.walmradio.com:8443/classic",
    "url_resolved": "https://icecast.walmradio.com:8443/classic",
-   "clickcount": 1430,
-   "clicktrend": 1430
-  },
-  {
-   "stationuuid": "77ff4907-dc68-4d3b-8d98-89b3e32a66dd",
-   "name": "KRAL TÜRK FM",
-   "country": "Türkiye",
-   "countrycode": "TR",
-   "favicon": "",
-   "tags": "",
-   "bitrate": 128,
-   "codec": "MP3",
-   "language": "",
-   "votes": 5,
-   "homepage": "https://live.radyositesihazir.com/8032/stream",
-   "url": "https://live.radyositesihazir.com/8032/stream",
-   "url_resolved": "https://live.radyositesihazir.com/8032/stream",
-   "clickcount": 731,
-   "clicktrend": 152
+   "clickcount": 1481,
+   "clicktrend": 1481
   },
   {
    "stationuuid": "d28420a4-eccf-47a2-ace1-088c7e7cb7e0",
@@ -49,8 +32,25 @@
    "homepage": "http://101smoothjazz.com/",
    "url": "http://www.101smoothjazz.com/101-smoothjazz.m3u",
    "url_resolved": "http://jking.cdnstream1.com/b22139_128mp3",
-   "clickcount": 3536,
-   "clicktrend": 131
+   "clickcount": 3568,
+   "clicktrend": 147
+  },
+  {
+   "stationuuid": "77ff4907-dc68-4d3b-8d98-89b3e32a66dd",
+   "name": "KRAL TÜRK FM",
+   "country": "Türkiye",
+   "countrycode": "TR",
+   "favicon": "",
+   "tags": "",
+   "bitrate": 128,
+   "codec": "MP3",
+   "language": "",
+   "votes": 5,
+   "homepage": "https://live.radyositesihazir.com/8032/stream",
+   "url": "https://live.radyositesihazir.com/8032/stream",
+   "url_resolved": "https://live.radyositesihazir.com/8032/stream",
+   "clickcount": 737,
+   "clicktrend": 138
   },
   {
    "stationuuid": "37acc36e-e070-4225-9d9f-d3c3610470fd",
@@ -62,29 +62,12 @@
    "bitrate": 0,
    "codec": "MP3",
    "language": "persian",
-   "votes": 1582,
+   "votes": 1583,
    "homepage": "https://www.iranintl.com/",
    "url": "https://stream.radiojar.com/iintl_c",
    "url_resolved": "https://stream.radiojar.com/iintl_c",
-   "clickcount": 992,
-   "clicktrend": 123
-  },
-  {
-   "stationuuid": "1ca0c477-cdb5-4e7e-a6b2-db854e6b311d",
-   "name": "DamarTurk FM",
-   "country": "Türkiye",
-   "countrycode": "TR",
-   "favicon": "https://www.damarturkfm.com/favicon.ico",
-   "tags": "",
-   "bitrate": 128,
-   "codec": "MP3",
-   "language": "",
-   "votes": 28,
-   "homepage": "https://www.damarturkfm.com/",
-   "url": "https://live.radyositesihazir.com:10997/stream?type=http&nocache=99881",
-   "url_resolved": "https://live.radyositesihazir.com:10997/stream?type=http&nocache=99881",
-   "clickcount": 2170,
-   "clicktrend": 89
+   "clickcount": 998,
+   "clicktrend": 120
   },
   {
    "stationuuid": "598c4d0e-6b06-43fb-bff4-717c591213a9",
@@ -100,7 +83,24 @@
    "homepage": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service",
    "url": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service",
    "url_resolved": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service",
-   "clickcount": 1651,
+   "clickcount": 1656,
+   "clicktrend": 74
+  },
+  {
+   "stationuuid": "1ca0c477-cdb5-4e7e-a6b2-db854e6b311d",
+   "name": "DamarTurk FM",
+   "country": "Türkiye",
+   "countrycode": "TR",
+   "favicon": "https://www.damarturkfm.com/favicon.ico",
+   "tags": "",
+   "bitrate": 128,
+   "codec": "MP3",
+   "language": "",
+   "votes": 28,
+   "homepage": "https://www.damarturkfm.com/",
+   "url": "https://live.radyositesihazir.com:10997/stream?type=http&nocache=99881",
+   "url_resolved": "https://live.radyositesihazir.com:10997/stream?type=http&nocache=99881",
+   "clickcount": 2194,
    "clicktrend": 66
   },
   {
@@ -117,8 +117,8 @@
    "homepage": "http://www.cnr.cn/",
    "url": "https://ngcdn001.cnr.cn/live/yyzs/index.m3u8",
    "url_resolved": "https://ngcdn001.cnr.cn/live/yyzs/index.m3u8",
-   "clickcount": 607,
-   "clicktrend": 65
+   "clickcount": 608,
+   "clicktrend": 63
   },
   {
    "stationuuid": "960c37c6-0601-11e8-ae97-52543be04c81",
@@ -134,8 +134,8 @@
    "homepage": "http://www.cadena100.es/",
    "url": "http://cadena100-streamers-mp3.flumotion.com/cope/cadena100.mp3",
    "url_resolved": "http://cadena100-streamers-mp3.flumotion.com/cope/cadena100.mp3",
-   "clickcount": 944,
-   "clicktrend": 60
+   "clickcount": 946,
+   "clicktrend": 54
   },
   {
    "stationuuid": "835070cd-bf45-4e48-88a4-e9f9a0d7dd9e",
@@ -151,8 +151,8 @@
    "homepage": "http://www.cnr.cn/",
    "url": "https://lhttp.qtfm.cn/live/15318317/64k.mp3",
    "url_resolved": "https://lhttp.qtfm.cn/live/15318317/64k.mp3",
-   "clickcount": 629,
-   "clicktrend": 55
+   "clickcount": 631,
+   "clicktrend": 51
   },
   {
    "stationuuid": "960969eb-0601-11e8-ae97-52543be04c81",
@@ -168,25 +168,8 @@
    "homepage": "http://www.virginradioturkiye.com/",
    "url": "http://provisioning.streamtheworld.com/pls/VIRGIN_RADIO.pls",
    "url_resolved": "http://20043.live.streamtheworld.com/VIRGIN_RADIO_SC",
-   "clickcount": 849,
-   "clicktrend": 54
-  },
-  {
-   "stationuuid": "82c18698-9cf7-4bf3-a737-998a47b02407",
-   "name": "VİRGİN RADYO",
-   "country": "Türkiye",
-   "countrycode": "TR",
-   "favicon": "",
-   "tags": "",
-   "bitrate": 128,
-   "codec": "MP3",
-   "language": "",
-   "votes": 0,
-   "homepage": "https://karnaval.com/virginradiodinle",
-   "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/VIRGIN_RADIO_ITUNES.mp3",
-   "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/VIRGIN_RADIO_ITUNES.mp3",
-   "clickcount": 533,
-   "clicktrend": 48
+   "clickcount": 857,
+   "clicktrend": 41
   },
   {
    "stationuuid": "a413a04d-46b8-4a67-9690-a042fb95fb3d",
@@ -202,8 +185,25 @@
    "homepage": "https://superfm.com.tr/",
    "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/SUPER_FM_SC",
    "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/SUPER_FM_SC",
-   "clickcount": 623,
-   "clicktrend": 45
+   "clickcount": 628,
+   "clicktrend": 35
+  },
+  {
+   "stationuuid": "82c18698-9cf7-4bf3-a737-998a47b02407",
+   "name": "VİRGİN RADYO",
+   "country": "Türkiye",
+   "countrycode": "TR",
+   "favicon": "",
+   "tags": "",
+   "bitrate": 128,
+   "codec": "MP3",
+   "language": "",
+   "votes": 0,
+   "homepage": "https://karnaval.com/virginradiodinle",
+   "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/VIRGIN_RADIO_ITUNES.mp3",
+   "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/VIRGIN_RADIO_ITUNES.mp3",
+   "clickcount": 539,
+   "clicktrend": 34
   },
   {
    "stationuuid": "794cc597-df09-49e6-959c-2dfe1ffa98ff",
@@ -219,8 +219,8 @@
    "homepage": "https://www.powerapp.com.tr/powerfm/",
    "url": "https://live.powerapp.com.tr/powerfmadver/mpeg/icecast.audio",
    "url_resolved": "https://live.powerapp.com.tr/powerfmadver/mpeg/icecast.audio",
-   "clickcount": 1306,
-   "clicktrend": 32
+   "clickcount": 1321,
+   "clicktrend": 27
   },
   {
    "stationuuid": "9617a958-0601-11e8-ae97-52543be04c81",
@@ -232,12 +232,12 @@
    "bitrate": 320,
    "codec": "AAC",
    "language": "english",
-   "votes": 982,
+   "votes": 983,
    "homepage": "https://radioparadise.com/",
    "url": "http://stream-uk1.radioparadise.com/aac-320",
    "url_resolved": "http://stream-uk1.radioparadise.com/aac-320",
-   "clickcount": 1702,
-   "clicktrend": 30
+   "clickcount": 1712,
+   "clicktrend": 22
   },
   {
    "stationuuid": "77f888ca-f6fd-464b-8f87-3dec255f65c6",
@@ -253,8 +253,8 @@
    "homepage": "https://www.qtfm.cn/radios/4915/",
    "url": "https://ls-hw.qtfm.cn/live/4915/64k.m3u8?format=aac",
    "url_resolved": "https://ls-hw.qtfm.cn/live/4915/64k.m3u8?format=aac",
-   "clickcount": 521,
-   "clicktrend": 23
+   "clickcount": 523,
+   "clicktrend": 21
   },
   {
    "stationuuid": "6ce8da92-859f-4f96-a5e4-503c1ddfbfbf",
@@ -270,93 +270,8 @@
    "homepage": "https://walmradio.com/classic",
    "url": "https://icecast.walmradio.com:8443/classic_opus",
    "url_resolved": "https://icecast.walmradio.com:8443/classic_opus",
-   "clickcount": 870,
-   "clicktrend": 20
-  },
-  {
-   "stationuuid": "9a7f14e6-2826-47e4-8008-d54af25cf0d8",
-   "name": "baba radyo",
-   "country": "Türkiye",
-   "countrycode": "TR",
-   "favicon": "https://www.babaradyo.com/wp-content/uploads/2025/01/cropped-baba-radyo-23-180x180.png",
-   "tags": "classic hits",
-   "bitrate": 128,
-   "codec": "MP3",
-   "language": "turkish",
-   "votes": 27,
-   "homepage": "http://babaradyo.com/",
-   "url": "http://officialbabaradyo.radyotvonline.net/babaofficial",
-   "url_resolved": "http://officialbabaradyo.radyotvonline.net/babaofficial",
-   "clickcount": 583,
-   "clicktrend": 18
-  },
-  {
-   "stationuuid": "33128b7d-e1b9-46e3-be4d-8515b186a9a2",
-   "name": "90lar turkey",
-   "country": "Türkiye",
-   "countrycode": "TR",
-   "favicon": "https://onlineradio.com.tr/images/50_radio.png",
-   "tags": "1990s,turkish pop",
-   "bitrate": 128,
-   "codec": "MP3",
-   "language": "turkish",
-   "votes": 47,
-   "homepage": "https://radyohome.com/radyolar/90lar",
-   "url": "http://37.247.98.8/stream/166/",
-   "url_resolved": "http://37.247.98.8/stream/166/",
-   "clickcount": 919,
-   "clicktrend": 13
-  },
-  {
-   "stationuuid": "960ac54b-0601-11e8-ae97-52543be04c81",
-   "name": "Your Classical - Relax",
-   "country": "The United States Of America",
-   "countrycode": "US",
-   "favicon": "http://www.yourclassical.org/apple-touch-icon.png",
-   "tags": "classical,relax",
-   "bitrate": 128,
-   "codec": "MP3",
-   "language": "english",
-   "votes": 304,
-   "homepage": "http://www.yourclassical.org/",
-   "url": "http://relax.stream.publicradio.org/relax.mp3",
-   "url_resolved": "http://relax.stream.publicradio.org/relax.mp3",
-   "clickcount": 738,
-   "clicktrend": 11
-  },
-  {
-   "stationuuid": "d377fdb9-9136-47de-a1f4-6b02a1bc7f72",
-   "name": "Radio 357",
-   "country": "Poland",
-   "countrycode": "PL",
-   "favicon": "https://radio357.pl/wp-content/uploads/2022/04/c5399c0d-1b8e-43d5-b23b-e5cef1857856.png",
-   "tags": "adult contemporary",
-   "bitrate": 128,
-   "codec": "AAC",
-   "language": "polish",
-   "votes": 218,
-   "homepage": "https://radio357.pl/",
-   "url": "https://n-11-21.dcs.redcdn.pl/sc/o2/radio357/live/radio357_pr.livx?preroll=0",
-   "url_resolved": "https://n-11-21.dcs.redcdn.pl/sc/o2/radio357/live/radio357_pr.livx?preroll=0",
-   "clickcount": 856,
-   "clicktrend": 10
-  },
-  {
-   "stationuuid": "e723f7f8-0db1-4bc5-a64c-64d8377f9f9a",
-   "name": "ORF Hitradio Ö3 | HQ",
-   "country": "Austria",
-   "countrycode": "AT",
-   "favicon": "https://tubestatic.orf.at/mojo/1_3/storyserver//tube/common/images/apple-icons/oe3.png",
-   "tags": "orf,pop",
-   "bitrate": 192,
-   "codec": "MP3",
-   "language": "german",
-   "votes": 155,
-   "homepage": "http://oe3.orf.at/",
-   "url": "https://orf-live.ors-shoutcast.at/oe3-q2a",
-   "url_resolved": "https://orf-live.ors-shoutcast.at/oe3-q2a",
-   "clickcount": 821,
-   "clicktrend": 9
+   "clickcount": 880,
+   "clicktrend": 19
   },
   {
    "stationuuid": "2b01f54c-3e79-4bda-b1f5-eb7563f81362",
@@ -372,7 +287,92 @@
    "homepage": "https://pulselinks.pro/pulse-1027fm-official-hub",
    "url": "https://a10.asurahosting.com:7100/radio.mp3",
    "url_resolved": "https://a10.asurahosting.com:7100/radio.mp3",
-   "clickcount": 2123,
+   "clickcount": 2150,
+   "clicktrend": 17
+  },
+  {
+   "stationuuid": "d377fdb9-9136-47de-a1f4-6b02a1bc7f72",
+   "name": "Radio 357",
+   "country": "Poland",
+   "countrycode": "PL",
+   "favicon": "https://radio357.pl/wp-content/uploads/2022/04/c5399c0d-1b8e-43d5-b23b-e5cef1857856.png",
+   "tags": "adult contemporary",
+   "bitrate": 128,
+   "codec": "AAC",
+   "language": "polish",
+   "votes": 218,
+   "homepage": "https://radio357.pl/",
+   "url": "https://n-11-21.dcs.redcdn.pl/sc/o2/radio357/live/radio357_pr.livx?preroll=0",
+   "url_resolved": "https://n-11-21.dcs.redcdn.pl/sc/o2/radio357/live/radio357_pr.livx?preroll=0",
+   "clickcount": 867,
+   "clicktrend": 16
+  },
+  {
+   "stationuuid": "960ac54b-0601-11e8-ae97-52543be04c81",
+   "name": "Your Classical - Relax",
+   "country": "The United States Of America",
+   "countrycode": "US",
+   "favicon": "http://www.yourclassical.org/apple-touch-icon.png",
+   "tags": "classical,relax",
+   "bitrate": 128,
+   "codec": "MP3",
+   "language": "english",
+   "votes": 304,
+   "homepage": "http://www.yourclassical.org/",
+   "url": "http://relax.stream.publicradio.org/relax.mp3",
+   "url_resolved": "http://relax.stream.publicradio.org/relax.mp3",
+   "clickcount": 746,
+   "clicktrend": 14
+  },
+  {
+   "stationuuid": "e723f7f8-0db1-4bc5-a64c-64d8377f9f9a",
+   "name": "ORF Hitradio Ö3 | HQ",
+   "country": "Austria",
+   "countrycode": "AT",
+   "favicon": "https://tubestatic.orf.at/mojo/1_3/storyserver//tube/common/images/apple-icons/oe3.png",
+   "tags": "orf,pop",
+   "bitrate": 192,
+   "codec": "MP3",
+   "language": "german",
+   "votes": 155,
+   "homepage": "http://oe3.orf.at/",
+   "url": "https://orf-live.ors-shoutcast.at/oe3-q2a",
+   "url_resolved": "https://orf-live.ors-shoutcast.at/oe3-q2a",
+   "clickcount": 824,
+   "clicktrend": 8
+  },
+  {
+   "stationuuid": "9a7f14e6-2826-47e4-8008-d54af25cf0d8",
+   "name": "baba radyo",
+   "country": "Türkiye",
+   "countrycode": "TR",
+   "favicon": "https://www.babaradyo.com/wp-content/uploads/2025/01/cropped-baba-radyo-23-180x180.png",
+   "tags": "classic hits",
+   "bitrate": 128,
+   "codec": "MP3",
+   "language": "turkish",
+   "votes": 27,
+   "homepage": "http://babaradyo.com/",
+   "url": "http://officialbabaradyo.radyotvonline.net/babaofficial",
+   "url_resolved": "http://officialbabaradyo.radyotvonline.net/babaofficial",
+   "clickcount": 588,
+   "clicktrend": 5
+  },
+  {
+   "stationuuid": "33128b7d-e1b9-46e3-be4d-8515b186a9a2",
+   "name": "90lar turkey",
+   "country": "Türkiye",
+   "countrycode": "TR",
+   "favicon": "https://onlineradio.com.tr/images/50_radio.png",
+   "tags": "1990s,turkish pop",
+   "bitrate": 128,
+   "codec": "MP3",
+   "language": "turkish",
+   "votes": 47,
+   "homepage": "https://radyohome.com/radyolar/90lar",
+   "url": "http://37.247.98.8/stream/166/",
+   "url_resolved": "http://37.247.98.8/stream/166/",
+   "clickcount": 924,
    "clicktrend": 4
   },
   {
@@ -389,8 +389,8 @@
    "homepage": "https://www.npr.org/2016/04/05/472557877/npr-program-stream",
    "url": "http://npr-ice.streamguys1.com/live.mp3",
    "url_resolved": "http://npr-ice.streamguys1.com/live.mp3",
-   "clickcount": 736,
-   "clicktrend": -2
+   "clickcount": 740,
+   "clicktrend": 4
   },
   {
    "stationuuid": "19621204-3051-48ea-ba58-1de4e02d034f",
@@ -406,8 +406,8 @@
    "homepage": "https://www.bbc.co.uk/sounds/play/live:bbc_radio_fourfm",
    "url": "http://as-hls-ww-live.akamaized.net/pool_55057080/live/ww/bbc_radio_fourfm/bbc_radio_fourfm.isml/bbc_radio_fourfm-audio=320000.norewind.m3u8",
    "url_resolved": "http://as-hls-ww-live.akamaized.net/pool_55057080/live/ww/bbc_radio_fourfm/bbc_radio_fourfm.isml/bbc_radio_fourfm-audio=320000.norewind.m3u8",
-   "clickcount": 619,
-   "clicktrend": -4
+   "clickcount": 622,
+   "clicktrend": 2
   }
  ]
 }
