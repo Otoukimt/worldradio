@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T04:33:34.019Z",
+ "updated": "2027-01-02T04:54:15.641Z",
  "stations": [
   {
    "stationuuid": "d1a54d2e-623e-4970-ab11-35f7b56c5ec3",
@@ -15,8 +15,8 @@
    "homepage": "https://walmradio.com/classic",
    "url": "https://icecast.walmradio.com:8443/classic",
    "url_resolved": "https://icecast.walmradio.com:8443/classic",
-   "clickcount": 2101,
-   "clicktrend": 1965
+   "clickcount": 2112,
+   "clicktrend": 1956
   },
   {
    "stationuuid": "77ff4907-dc68-4d3b-8d98-89b3e32a66dd",
@@ -32,8 +32,25 @@
    "homepage": "https://live.radyositesihazir.com/8032/stream",
    "url": "https://live.radyositesihazir.com/8032/stream",
    "url_resolved": "https://live.radyositesihazir.com/8032/stream",
-   "clickcount": 811,
-   "clicktrend": 184
+   "clickcount": 813,
+   "clicktrend": 186
+  },
+  {
+   "stationuuid": "d28420a4-eccf-47a2-ace1-088c7e7cb7e0",
+   "name": "101 SMOOTH JAZZ",
+   "country": "The United States Of America",
+   "countrycode": "US",
+   "favicon": "http://101smoothjazz.com/favicon.ico",
+   "tags": "easy listening,jazz,smooth jazz",
+   "bitrate": 192,
+   "codec": "MP3",
+   "language": "english",
+   "votes": 984,
+   "homepage": "http://101smoothjazz.com/",
+   "url": "http://www.101smoothjazz.com/101-smoothjazz.m3u",
+   "url_resolved": "http://jking.cdnstream1.com/b22139_128mp3",
+   "clickcount": 3757,
+   "clicktrend": 146
   },
   {
    "stationuuid": "598c4d0e-6b06-43fb-bff4-717c591213a9",
@@ -49,76 +66,8 @@
    "homepage": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service",
    "url": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service",
    "url_resolved": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service",
-   "clickcount": 1669,
-   "clicktrend": 137
-  },
-  {
-   "stationuuid": "d28420a4-eccf-47a2-ace1-088c7e7cb7e0",
-   "name": "101 SMOOTH JAZZ",
-   "country": "The United States Of America",
-   "countrycode": "US",
-   "favicon": "http://101smoothjazz.com/favicon.ico",
-   "tags": "easy listening,jazz,smooth jazz",
-   "bitrate": 192,
-   "codec": "MP3",
-   "language": "english",
-   "votes": 983,
-   "homepage": "http://101smoothjazz.com/",
-   "url": "http://www.101smoothjazz.com/101-smoothjazz.m3u",
-   "url_resolved": "http://jking.cdnstream1.com/b22139_128mp3",
-   "clickcount": 3738,
-   "clicktrend": 134
-  },
-  {
-   "stationuuid": "37acc36e-e070-4225-9d9f-d3c3610470fd",
-   "name": "Iran International (HTTPS stream)",
-   "country": "Islamic Republic Of Iran",
-   "countrycode": "IR",
-   "favicon": "https://www.iranintl.com/favicon.ico",
-   "tags": "",
-   "bitrate": 0,
-   "codec": "MP3",
-   "language": "persian",
-   "votes": 1640,
-   "homepage": "https://www.iranintl.com/",
-   "url": "https://stream.radiojar.com/iintl_c",
-   "url_resolved": "https://stream.radiojar.com/iintl_c",
-   "clickcount": 1080,
-   "clicktrend": 122
-  },
-  {
-   "stationuuid": "794cc597-df09-49e6-959c-2dfe1ffa98ff",
-   "name": "Power FM",
-   "country": "Türkiye",
-   "countrycode": "TR",
-   "favicon": "",
-   "tags": "hits,pop,top hits",
-   "bitrate": 250,
-   "codec": "MP3",
-   "language": "english,turkish,türkce",
-   "votes": 13,
-   "homepage": "https://www.powerapp.com.tr/powerfm/",
-   "url": "https://live.powerapp.com.tr/powerfmadver/mpeg/icecast.audio",
-   "url_resolved": "https://live.powerapp.com.tr/powerfmadver/mpeg/icecast.audio",
-   "clickcount": 1368,
-   "clicktrend": 103
-  },
-  {
-   "stationuuid": "a413a04d-46b8-4a67-9690-a042fb95fb3d",
-   "name": "Super Fm",
-   "country": "Türkiye",
-   "countrycode": "TR",
-   "favicon": "https://superfm.com.tr/favicon.ico",
-   "tags": "pop",
-   "bitrate": 64,
-   "codec": "MP3",
-   "language": "",
-   "votes": 6,
-   "homepage": "https://superfm.com.tr/",
-   "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/SUPER_FM_SC",
-   "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/SUPER_FM_SC",
-   "clickcount": 661,
-   "clicktrend": 100
+   "clickcount": 1677,
+   "clicktrend": 135
   },
   {
    "stationuuid": "1ca0c477-cdb5-4e7e-a6b2-db854e6b311d",
@@ -134,8 +83,59 @@
    "homepage": "https://www.damarturkfm.com/",
    "url": "https://live.radyositesihazir.com:10997/stream?type=http&nocache=99881",
    "url_resolved": "https://live.radyositesihazir.com:10997/stream?type=http&nocache=99881",
-   "clickcount": 2252,
-   "clicktrend": 99
+   "clickcount": 2256,
+   "clicktrend": 106
+  },
+  {
+   "stationuuid": "794cc597-df09-49e6-959c-2dfe1ffa98ff",
+   "name": "Power FM",
+   "country": "Türkiye",
+   "countrycode": "TR",
+   "favicon": "",
+   "tags": "hits,pop,top hits",
+   "bitrate": 250,
+   "codec": "MP3",
+   "language": "english,turkish,türkce",
+   "votes": 13,
+   "homepage": "https://www.powerapp.com.tr/powerfm/",
+   "url": "https://live.powerapp.com.tr/powerfmadver/mpeg/icecast.audio",
+   "url_resolved": "https://live.powerapp.com.tr/powerfmadver/mpeg/icecast.audio",
+   "clickcount": 1373,
+   "clicktrend": 106
+  },
+  {
+   "stationuuid": "37acc36e-e070-4225-9d9f-d3c3610470fd",
+   "name": "Iran International (HTTPS stream)",
+   "country": "Islamic Republic Of Iran",
+   "countrycode": "IR",
+   "favicon": "https://www.iranintl.com/favicon.ico",
+   "tags": "",
+   "bitrate": 0,
+   "codec": "MP3",
+   "language": "persian",
+   "votes": 1641,
+   "homepage": "https://www.iranintl.com/",
+   "url": "https://stream.radiojar.com/iintl_c",
+   "url_resolved": "https://stream.radiojar.com/iintl_c",
+   "clickcount": 1081,
+   "clicktrend": 105
+  },
+  {
+   "stationuuid": "a413a04d-46b8-4a67-9690-a042fb95fb3d",
+   "name": "Super Fm",
+   "country": "Türkiye",
+   "countrycode": "TR",
+   "favicon": "https://superfm.com.tr/favicon.ico",
+   "tags": "pop",
+   "bitrate": 64,
+   "codec": "MP3",
+   "language": "",
+   "votes": 6,
+   "homepage": "https://superfm.com.tr/",
+   "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/SUPER_FM_SC",
+   "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/SUPER_FM_SC",
+   "clickcount": 663,
+   "clicktrend": 105
   },
   {
    "stationuuid": "960969eb-0601-11e8-ae97-52543be04c81",
@@ -151,8 +151,8 @@
    "homepage": "http://www.virginradioturkiye.com/",
    "url": "http://provisioning.streamtheworld.com/pls/VIRGIN_RADIO.pls",
    "url_resolved": "http://20043.live.streamtheworld.com/VIRGIN_RADIO_SC",
-   "clickcount": 932,
-   "clicktrend": 91
+   "clickcount": 937,
+   "clicktrend": 99
   },
   {
    "stationuuid": "960c37c6-0601-11e8-ae97-52543be04c81",
@@ -169,24 +169,7 @@
    "url": "http://cadena100-streamers-mp3.flumotion.com/cope/cadena100.mp3",
    "url_resolved": "http://cadena100-streamers-mp3.flumotion.com/cope/cadena100.mp3",
    "clickcount": 965,
-   "clicktrend": 77
-  },
-  {
-   "stationuuid": "2b01f54c-3e79-4bda-b1f5-eb7563f81362",
-   "name": "Pulse 102.7 FM (The Hits)",
-   "country": "The United States Of America",
-   "countrycode": "US",
-   "favicon": "https://lh3.googleusercontent.com/d/1EOvcpUDvnCzHE0D9fgaoxP-FgmVAYOil",
-   "tags": "club dance electronic house trance,hip hop,pop,rnb,top 40",
-   "bitrate": 192,
-   "codec": "MP3",
-   "language": "english",
-   "votes": 322,
-   "homepage": "https://pulselinks.pro/pulse-1027fm-official-hub",
-   "url": "https://a10.asurahosting.com:7100/radio.mp3",
-   "url_resolved": "https://a10.asurahosting.com:7100/radio.mp3",
-   "clickcount": 2137,
-   "clicktrend": 58
+   "clicktrend": 80
   },
   {
    "stationuuid": "835070cd-bf45-4e48-88a4-e9f9a0d7dd9e",
@@ -202,8 +185,42 @@
    "homepage": "http://www.cnr.cn/",
    "url": "https://lhttp.qtfm.cn/live/15318317/64k.mp3",
    "url_resolved": "https://lhttp.qtfm.cn/live/15318317/64k.mp3",
-   "clickcount": 645,
-   "clicktrend": 58
+   "clickcount": 651,
+   "clicktrend": 57
+  },
+  {
+   "stationuuid": "33128b7d-e1b9-46e3-be4d-8515b186a9a2",
+   "name": "90lar turkey",
+   "country": "Türkiye",
+   "countrycode": "TR",
+   "favicon": "https://onlineradio.com.tr/images/50_radio.png",
+   "tags": "1990s,turkish pop",
+   "bitrate": 128,
+   "codec": "MP3",
+   "language": "turkish",
+   "votes": 47,
+   "homepage": "https://radyohome.com/radyolar/90lar",
+   "url": "http://37.247.98.8/stream/166/",
+   "url_resolved": "http://37.247.98.8/stream/166/",
+   "clickcount": 998,
+   "clicktrend": 52
+  },
+  {
+   "stationuuid": "8e63e8b6-4e70-4bc0-9f5d-07e8477a4480",
+   "name": "إذاعة القرآن الكريم من القاهرة",
+   "country": "Egypt",
+   "countrycode": "EG",
+   "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLDeG4UfceNKx39_KEr8RQhM3QX5kSdpK6zQ&usqp=CAU",
+   "tags": "اسلامي,دين",
+   "bitrate": 0,
+   "codec": "MP3",
+   "language": "arabic,عربي",
+   "votes": 250,
+   "homepage": "http://n12.radiojar.com/8s5u5tpdtwzuv?listening-from-radio-garden=1620219571863&rj-tok=AAABeTyl2zYARSWbLVnrEOlqGw&rj-ttl=5",
+   "url": "http://n12.radiojar.com/8s5u5tpdtwzuv?listening-from-radio-garden=1620219571863&rj-tok=AAABeTyl2zYARSWbLVnrEOlqGw&rj-ttl=5",
+   "url_resolved": "http://n12.radiojar.com/8s5u5tpdtwzuv?listening-from-radio-garden=1620219571863&rj-tok=AAABeTyl2zYARSWbLVnrEOlqGw&rj-ttl=5",
+   "clickcount": 774,
+   "clicktrend": 52
   },
   {
    "stationuuid": "82c18698-9cf7-4bf3-a737-998a47b02407",
@@ -220,7 +237,7 @@
    "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/VIRGIN_RADIO_ITUNES.mp3",
    "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/VIRGIN_RADIO_ITUNES.mp3",
    "clickcount": 558,
-   "clicktrend": 49
+   "clicktrend": 50
   },
   {
    "stationuuid": "a09db942-832d-4932-8c05-494e17dc37e0",
@@ -236,42 +253,25 @@
    "homepage": "http://www.cnr.cn/",
    "url": "https://ngcdn001.cnr.cn/live/yyzs/index.m3u8",
    "url_resolved": "https://ngcdn001.cnr.cn/live/yyzs/index.m3u8",
-   "clickcount": 618,
-   "clicktrend": 48
+   "clickcount": 621,
+   "clicktrend": 43
   },
   {
-   "stationuuid": "8e63e8b6-4e70-4bc0-9f5d-07e8477a4480",
-   "name": "إذاعة القرآن الكريم من القاهرة",
-   "country": "Egypt",
-   "countrycode": "EG",
-   "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLDeG4UfceNKx39_KEr8RQhM3QX5kSdpK6zQ&usqp=CAU",
-   "tags": "اسلامي,دين",
-   "bitrate": 0,
+   "stationuuid": "2b01f54c-3e79-4bda-b1f5-eb7563f81362",
+   "name": "Pulse 102.7 FM (The Hits)",
+   "country": "The United States Of America",
+   "countrycode": "US",
+   "favicon": "https://lh3.googleusercontent.com/d/1EOvcpUDvnCzHE0D9fgaoxP-FgmVAYOil",
+   "tags": "club dance electronic house trance,hip hop,pop,rnb,top 40",
+   "bitrate": 192,
    "codec": "MP3",
-   "language": "arabic,عربي",
-   "votes": 250,
-   "homepage": "http://n12.radiojar.com/8s5u5tpdtwzuv?listening-from-radio-garden=1620219571863&rj-tok=AAABeTyl2zYARSWbLVnrEOlqGw&rj-ttl=5",
-   "url": "http://n12.radiojar.com/8s5u5tpdtwzuv?listening-from-radio-garden=1620219571863&rj-tok=AAABeTyl2zYARSWbLVnrEOlqGw&rj-ttl=5",
-   "url_resolved": "http://n12.radiojar.com/8s5u5tpdtwzuv?listening-from-radio-garden=1620219571863&rj-tok=AAABeTyl2zYARSWbLVnrEOlqGw&rj-ttl=5",
-   "clickcount": 767,
-   "clicktrend": 46
-  },
-  {
-   "stationuuid": "33128b7d-e1b9-46e3-be4d-8515b186a9a2",
-   "name": "90lar turkey",
-   "country": "Türkiye",
-   "countrycode": "TR",
-   "favicon": "https://onlineradio.com.tr/images/50_radio.png",
-   "tags": "1990s,turkish pop",
-   "bitrate": 128,
-   "codec": "MP3",
-   "language": "turkish",
-   "votes": 47,
-   "homepage": "https://radyohome.com/radyolar/90lar",
-   "url": "http://37.247.98.8/stream/166/",
-   "url_resolved": "http://37.247.98.8/stream/166/",
-   "clickcount": 996,
-   "clicktrend": 44
+   "language": "english",
+   "votes": 322,
+   "homepage": "https://pulselinks.pro/pulse-1027fm-official-hub",
+   "url": "https://a10.asurahosting.com:7100/radio.mp3",
+   "url_resolved": "https://a10.asurahosting.com:7100/radio.mp3",
+   "clickcount": 2145,
+   "clicktrend": 38
   },
   {
    "stationuuid": "984551df-e095-4ace-aa81-d86580f12749",
@@ -287,8 +287,8 @@
    "homepage": "https://superradio.cc/",
    "url": "https://piccpndali.v.myalicdn.com/audio/cctv13_2.m3u8",
    "url_resolved": "https://piccpndali.v.myalicdn.com/audio/cctv13_2.m3u8",
-   "clickcount": 1109,
-   "clicktrend": 41
+   "clickcount": 1116,
+   "clicktrend": 29
   },
   {
    "stationuuid": "7dd71b85-139b-4362-81b1-4206133a517c",
@@ -304,8 +304,8 @@
    "homepage": "",
    "url": "https://azuracast.vibesounds.in:8010/radio.mp3",
    "url_resolved": "https://azuracast.vibesounds.in:8010/radio.mp3",
-   "clickcount": 2317,
-   "clicktrend": 24
+   "clickcount": 2328,
+   "clicktrend": 26
   },
   {
    "stationuuid": "96185693-0601-11e8-ae97-52543be04c81",
@@ -321,7 +321,24 @@
    "homepage": "http://www.radio1.rai.it/",
    "url": "http://icestreaming.rai.it/1.mp3",
    "url_resolved": "http://icestreaming.rai.it/1.mp3",
-   "clickcount": 623,
+   "clickcount": 625,
+   "clicktrend": 23
+  },
+  {
+   "stationuuid": "960ac54b-0601-11e8-ae97-52543be04c81",
+   "name": "Your Classical - Relax",
+   "country": "The United States Of America",
+   "countrycode": "US",
+   "favicon": "http://www.yourclassical.org/apple-touch-icon.png",
+   "tags": "classical,relax",
+   "bitrate": 128,
+   "codec": "MP3",
+   "language": "english",
+   "votes": 312,
+   "homepage": "http://www.yourclassical.org/",
+   "url": "http://relax.stream.publicradio.org/relax.mp3",
+   "url_resolved": "http://relax.stream.publicradio.org/relax.mp3",
+   "clickcount": 759,
    "clicktrend": 21
   },
   {
@@ -338,8 +355,8 @@
    "homepage": "https://radiodimensionemix.torontocast.stream/",
    "url": "https://cast1.torontocast.com:1830/stream",
    "url_resolved": "https://cast1.torontocast.com:1830/stream",
-   "clickcount": 661,
-   "clicktrend": 20
+   "clickcount": 664,
+   "clicktrend": 21
   },
   {
    "stationuuid": "f3bc042d-938c-4e63-97c9-9e4ce8ed20b4",
@@ -355,42 +372,25 @@
    "homepage": "https://www.bcc.com.tw/",
    "url": "https://n03.rcs.revma.com/78fm9wyy2tzuv",
    "url_resolved": "https://n03.rcs.revma.com/78fm9wyy2tzuv",
-   "clickcount": 542,
-   "clicktrend": 18
+   "clickcount": 547,
+   "clicktrend": 19
   },
   {
-   "stationuuid": "77f888ca-f6fd-464b-8f87-3dec255f65c6",
-   "name": "清晨音乐台(AAC)",
-   "country": "China",
-   "countrycode": "CN",
-   "favicon": "https://pic.qtfm.cn/2022/0211/20220211102019.jpeg",
-   "tags": "pop",
-   "bitrate": 0,
-   "codec": "AAC",
-   "language": "chinese",
-   "votes": 35,
-   "homepage": "https://www.qtfm.cn/radios/4915/",
-   "url": "https://ls-hw.qtfm.cn/live/4915/64k.m3u8?format=aac",
-   "url_resolved": "https://ls-hw.qtfm.cn/live/4915/64k.m3u8?format=aac",
-   "clickcount": 538,
-   "clicktrend": 17
-  },
-  {
-   "stationuuid": "960ac54b-0601-11e8-ae97-52543be04c81",
-   "name": "Your Classical - Relax",
-   "country": "The United States Of America",
-   "countrycode": "US",
-   "favicon": "http://www.yourclassical.org/apple-touch-icon.png",
-   "tags": "classical,relax",
+   "stationuuid": "3bf95cf7-69fd-4ae6-b30a-d833ab3ae77c",
+   "name": "BIG 92.7 FM",
+   "country": "India",
+   "countrycode": "IN",
+   "favicon": "https://bigfmindia.com/wp-content/themes/big-fm/assets/images/favicon.png",
+   "tags": "",
    "bitrate": 128,
    "codec": "MP3",
-   "language": "english",
-   "votes": 312,
-   "homepage": "http://www.yourclassical.org/",
-   "url": "http://relax.stream.publicradio.org/relax.mp3",
-   "url_resolved": "http://relax.stream.publicradio.org/relax.mp3",
-   "clickcount": 756,
-   "clicktrend": 15
+   "language": "hindi,kashmiri,urdu",
+   "votes": 108,
+   "homepage": "https://bigfmindia.com/",
+   "url": "https://stream.zeno.fm/dbstwo3dvhhtv",
+   "url_resolved": "https://stream.zeno.fm/dbstwo3dvhhtv",
+   "clickcount": 1439,
+   "clicktrend": 10
   },
   {
    "stationuuid": "19621204-3051-48ea-ba58-1de4e02d034f",
@@ -406,8 +406,8 @@
    "homepage": "https://www.bbc.co.uk/sounds/play/live:bbc_radio_fourfm",
    "url": "http://as-hls-ww-live.akamaized.net/pool_55057080/live/ww/bbc_radio_fourfm/bbc_radio_fourfm.isml/bbc_radio_fourfm-audio=320000.norewind.m3u8",
    "url_resolved": "http://as-hls-ww-live.akamaized.net/pool_55057080/live/ww/bbc_radio_fourfm/bbc_radio_fourfm.isml/bbc_radio_fourfm-audio=320000.norewind.m3u8",
-   "clickcount": 604,
-   "clicktrend": 13
+   "clickcount": 605,
+   "clicktrend": 10
   }
  ]
 }
