@@ -216,6 +216,11 @@ html[data-theme="dark"] .chip{color:#a7b2cf}
 .hrow{min-width:0}.hnav{min-width:0}.hnav .btn{white-space:nowrap}
 @media(max-width:560px){.hrow{gap:5px;padding:10px}.hnav{gap:5px}.hnav .btn{padding:0 9px;font-size:12px}#langBtn{padding:0 9px}.logo{font-size:16px;gap:6px}.logo img{max-width:84px}}
 /* REDESIGN 2027-01-02 */ .art{border-radius:20px!important} .art .thumb{height:170px!important} main{max-width:1200px!important}
+
+/* AR-MOBILE-FIX 2027-01-02 */
+html[dir="rtl"] .hero h1{line-height:1.5;padding:8px 0 4px}
+.logo{direction:ltr;unicode-bidi:isolate;flex:none}
+@media(max-width:620px){.hrow{padding:8px 10px;gap:6px;flex-wrap:nowrap;overflow:hidden}.logo{font-size:18px;gap:7px}.logo img{width:32px;height:32px}.ibtn{width:34px;height:34px;flex:none}.ibtn img{width:20px;height:20px}#langBtn{height:34px;padding:0 10px;font-size:12.5px;flex:none;white-space:nowrap}.btn{height:34px;padding:0 10px;font-size:12.5px;flex:none}}
 </style>
 <script>
 (function(){
@@ -242,7 +247,7 @@ setTimeout(function(){d.classList.remove('preAr');},1500);}
 
 <header>
   <div class="hrow">
-    <a class="logo" id="brand" href="./"><span class="logo-dot"></span>Live<span>Radio</span></a>
+    <a class="logo" id="brand" dir="ltr" href="./"><span class="logo-dot"></span>Live<span>Radio</span></a>
     <div class="spacer"></div>
     <nav class="hnav">
       <a class="btn" href="./" data-en="Home" data-ar="الرئيسية">Home</a>

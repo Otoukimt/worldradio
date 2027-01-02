@@ -916,6 +916,11 @@ footer{background:var(--footG);margin-top:56px}
 .pcap{background:none;border:none;box-shadow:none;margin:0 auto 12px;padding:2px 10px}
 .pcap .t{font-size:15px}
 .sotdCard{border-radius:20px}
+
+/* AR-MOBILE-FIX 2027-01-02 */
+html[dir="rtl"] .hero h1{line-height:1.5;padding:8px 0 4px}
+.logo{direction:ltr;unicode-bidi:isolate;flex:none}
+@media(max-width:620px){.hrow{padding:8px 10px;gap:6px;flex-wrap:nowrap;overflow:hidden}.logo{font-size:18px;gap:7px}.logo img{width:32px;height:32px}.ibtn{width:34px;height:34px;flex:none}.ibtn img{width:20px;height:20px}#langBtn{height:34px;padding:0 10px;font-size:12.5px;flex:none;white-space:nowrap}.btn{height:34px;padding:0 10px;font-size:12.5px;flex:none}}
 </style>
 <script type="application/ld+json">
 {
@@ -972,7 +977,7 @@ setTimeout(function(){d.classList.remove('preAr');},1500);}
 
 <header>
   <div class="hrow">
-    <div class="logo" id="homeBtn"><img src="icons/logo.webp" alt="" width="38" height="38">LiveRadio</div>
+    <div class="logo" id="homeBtn" dir="ltr"><img src="icons/logo.webp" alt="" width="38" height="38">LiveRadio</div>
     <nav class="hnav"><a href="./countries.html" data-i="navCountries">Countries</a><a href="./genres/pop.html" data-i="navGenres">Genres</a><a href="./articles.html" data-i="allArts2">Articles</a><a href="./about.html" data-i="about">About</a></nav>
     <div class="spacer"></div>
     <a class="btn pgnav" id="navHome" href="./">Home</a>
