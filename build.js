@@ -251,6 +251,7 @@ function injectArticles(root) {
     const lite = arts.map(a => {
       if (!a || typeof a !== 'object') return a;
       const d = Object.assign({}, a);
+      if (typeof d.thumb === 'string') d.thumb = d.thumb.replace('https://worldliveradio.com/assets/', 'https://pub-642805d929cc4751b7d20a9c9b1fb013.r2.dev/').replace('../assets/', 'https://pub-642805d929cc4751b7d20a9c9b1fb013.r2.dev/');
       delete d.kw;
       if (d.desc && typeof d.desc === 'object') {
         const nd = {};
@@ -293,6 +294,7 @@ function injectArticles(root) {
         (!out.includes('../broadcasters.html') ? '    <a href="../broadcasters.html" data-en="For broadcasters" data-ar="للمذيعين">For broadcasters</a>\n' : '');
       out = out.replace(/(<footer>[\s\S]*?<\/nav>)/, m => m.replace('</nav>', () => extra + '  </nav>'));
     }
+    out = out.split('../assets/').join('https://pub-642805d929cc4751b7d20a9c9b1fb013.r2.dev/').split('https://worldliveradio.com/assets/').join('https://pub-642805d929cc4751b7d20a9c9b1fb013.r2.dev/');
     /* أزرار المشاركة، زر محطات الدولة، الكلمات المفتاحية، والصورة كاملة */
     if (!out.includes('/art.js"') && out.includes('</body>'))
       out = out.replace('</body>', () => '<script src="/art.js" defer></script>\n</body>');
