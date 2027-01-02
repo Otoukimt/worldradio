@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T06:12:44.638Z",
+ "updated": "2027-01-02T06:22:58.048Z",
  "stations": [
   {
    "stationuuid": "d1a54d2e-623e-4970-ab11-35f7b56c5ec3",
@@ -15,8 +15,8 @@
    "homepage": "https://walmradio.com/classic",
    "url": "https://icecast.walmradio.com:8443/classic",
    "url_resolved": "https://icecast.walmradio.com:8443/classic",
-   "clickcount": 2197,
-   "clicktrend": 1927
+   "clickcount": 2207,
+   "clicktrend": 1919
   },
   {
    "stationuuid": "77ff4907-dc68-4d3b-8d98-89b3e32a66dd",
@@ -32,7 +32,7 @@
    "homepage": "https://live.radyositesihazir.com/8032/stream",
    "url": "https://live.radyositesihazir.com/8032/stream",
    "url_resolved": "https://live.radyositesihazir.com/8032/stream",
-   "clickcount": 817,
+   "clickcount": 819,
    "clicktrend": 202
   },
   {
@@ -49,8 +49,8 @@
    "homepage": "http://101smoothjazz.com/",
    "url": "http://www.101smoothjazz.com/101-smoothjazz.m3u",
    "url_resolved": "http://jking.cdnstream1.com/b22139_128mp3",
-   "clickcount": 3752,
-   "clicktrend": 186
+   "clickcount": 3758,
+   "clicktrend": 172
   },
   {
    "stationuuid": "598c4d0e-6b06-43fb-bff4-717c591213a9",
@@ -66,8 +66,8 @@
    "homepage": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service",
    "url": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service",
    "url_resolved": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service",
-   "clickcount": 1720,
-   "clicktrend": 162
+   "clickcount": 1722,
+   "clicktrend": 161
   },
   {
    "stationuuid": "1ca0c477-cdb5-4e7e-a6b2-db854e6b311d",
@@ -83,8 +83,8 @@
    "homepage": "https://www.damarturkfm.com/",
    "url": "https://live.radyositesihazir.com:10997/stream?type=http&nocache=99881",
    "url_resolved": "https://live.radyositesihazir.com:10997/stream?type=http&nocache=99881",
-   "clickcount": 2261,
-   "clicktrend": 138
+   "clickcount": 2263,
+   "clicktrend": 142
   },
   {
    "stationuuid": "794cc597-df09-49e6-959c-2dfe1ffa98ff",
@@ -100,25 +100,8 @@
    "homepage": "https://www.powerapp.com.tr/powerfm/",
    "url": "https://live.powerapp.com.tr/powerfmadver/mpeg/icecast.audio",
    "url_resolved": "https://live.powerapp.com.tr/powerfmadver/mpeg/icecast.audio",
-   "clickcount": 1369,
-   "clicktrend": 130
-  },
-  {
-   "stationuuid": "960969eb-0601-11e8-ae97-52543be04c81",
-   "name": "Virgin Radio Türkiye",
-   "country": "Türkiye",
-   "countrycode": "TR",
-   "favicon": "https://i.karnavalcdn.com/media/site_media/icons/android-icon-192x192.png",
-   "tags": "pop rock",
-   "bitrate": 64,
-   "codec": "MP3",
-   "language": "turkish",
-   "votes": 132,
-   "homepage": "http://www.virginradioturkiye.com/",
-   "url": "http://provisioning.streamtheworld.com/pls/VIRGIN_RADIO.pls",
-   "url_resolved": "http://25703.live.streamtheworld.com/VIRGIN_RADIO_SC",
-   "clickcount": 942,
-   "clicktrend": 117
+   "clickcount": 1374,
+   "clicktrend": 134
   },
   {
    "stationuuid": "a413a04d-46b8-4a67-9690-a042fb95fb3d",
@@ -134,8 +117,25 @@
    "homepage": "https://superfm.com.tr/",
    "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/SUPER_FM_SC",
    "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/SUPER_FM_SC",
-   "clickcount": 663,
-   "clicktrend": 116
+   "clickcount": 666,
+   "clicktrend": 118
+  },
+  {
+   "stationuuid": "960969eb-0601-11e8-ae97-52543be04c81",
+   "name": "Virgin Radio Türkiye",
+   "country": "Türkiye",
+   "countrycode": "TR",
+   "favicon": "https://i.karnavalcdn.com/media/site_media/icons/android-icon-192x192.png",
+   "tags": "pop rock",
+   "bitrate": 64,
+   "codec": "MP3",
+   "language": "turkish",
+   "votes": 132,
+   "homepage": "http://www.virginradioturkiye.com/",
+   "url": "http://provisioning.streamtheworld.com/pls/VIRGIN_RADIO.pls",
+   "url_resolved": "http://25703.live.streamtheworld.com/VIRGIN_RADIO_SC",
+   "clickcount": 943,
+   "clicktrend": 105
   },
   {
    "stationuuid": "960c37c6-0601-11e8-ae97-52543be04c81",
@@ -151,8 +151,8 @@
    "homepage": "http://www.cadena100.es/",
    "url": "http://cadena100-streamers-mp3.flumotion.com/cope/cadena100.mp3",
    "url_resolved": "http://cadena100-streamers-mp3.flumotion.com/cope/cadena100.mp3",
-   "clickcount": 966,
-   "clicktrend": 99
+   "clickcount": 967,
+   "clicktrend": 98
   },
   {
    "stationuuid": "2b01f54c-3e79-4bda-b1f5-eb7563f81362",
@@ -168,8 +168,8 @@
    "homepage": "https://pulselinks.pro/pulse-1027fm-official-hub",
    "url": "https://a10.asurahosting.com:7100/radio.mp3",
    "url_resolved": "https://a10.asurahosting.com:7100/radio.mp3",
-   "clickcount": 2164,
-   "clicktrend": 88
+   "clickcount": 2171,
+   "clicktrend": 87
   },
   {
    "stationuuid": "33128b7d-e1b9-46e3-be4d-8515b186a9a2",
@@ -185,8 +185,8 @@
    "homepage": "https://radyohome.com/radyolar/90lar",
    "url": "http://37.247.98.8/stream/166/",
    "url_resolved": "http://37.247.98.8/stream/166/",
-   "clickcount": 989,
-   "clicktrend": 80
+   "clickcount": 990,
+   "clicktrend": 81
   },
   {
    "stationuuid": "8e63e8b6-4e70-4bc0-9f5d-07e8477a4480",
@@ -202,8 +202,8 @@
    "homepage": "http://n12.radiojar.com/8s5u5tpdtwzuv?listening-from-radio-garden=1620219571863&rj-tok=AAABeTyl2zYARSWbLVnrEOlqGw&rj-ttl=5",
    "url": "http://n12.radiojar.com/8s5u5tpdtwzuv?listening-from-radio-garden=1620219571863&rj-tok=AAABeTyl2zYARSWbLVnrEOlqGw&rj-ttl=5",
    "url_resolved": "http://n12.radiojar.com/8s5u5tpdtwzuv?listening-from-radio-garden=1620219571863&rj-tok=AAABeTyl2zYARSWbLVnrEOlqGw&rj-ttl=5",
-   "clickcount": 785,
-   "clicktrend": 76
+   "clickcount": 788,
+   "clicktrend": 73
   },
   {
    "stationuuid": "835070cd-bf45-4e48-88a4-e9f9a0d7dd9e",
@@ -219,8 +219,8 @@
    "homepage": "http://www.cnr.cn/",
    "url": "https://lhttp.qtfm.cn/live/15318317/64k.mp3",
    "url_resolved": "https://lhttp.qtfm.cn/live/15318317/64k.mp3",
-   "clickcount": 656,
-   "clicktrend": 63
+   "clickcount": 660,
+   "clicktrend": 68
   },
   {
    "stationuuid": "82c18698-9cf7-4bf3-a737-998a47b02407",
@@ -236,42 +236,8 @@
    "homepage": "https://karnaval.com/virginradiodinle",
    "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/VIRGIN_RADIO_ITUNES.mp3",
    "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/VIRGIN_RADIO_ITUNES.mp3",
-   "clickcount": 557,
-   "clicktrend": 48
-  },
-  {
-   "stationuuid": "984551df-e095-4ace-aa81-d86580f12749",
-   "name": "CCTV-13 新闻（伴音）",
-   "country": "China",
-   "countrycode": "CN",
-   "favicon": "",
-   "tags": "",
-   "bitrate": 0,
-   "codec": "AAC",
-   "language": "chinese",
-   "votes": 73,
-   "homepage": "https://superradio.cc/",
-   "url": "https://piccpndali.v.myalicdn.com/audio/cctv13_2.m3u8",
-   "url_resolved": "https://piccpndali.v.myalicdn.com/audio/cctv13_2.m3u8",
-   "clickcount": 1135,
-   "clicktrend": 47
-  },
-  {
-   "stationuuid": "96185693-0601-11e8-ae97-52543be04c81",
-   "name": "Rai Radio 1",
-   "country": "Italy",
-   "countrycode": "IT",
-   "favicon": "https://www.rai.it/cropgd/560x292/dl/img/2019/01/07/1280x720_1546854278675_conferenza%20radio1.jpg",
-   "tags": "news,public radio,rai",
-   "bitrate": 256,
-   "codec": "MP3",
-   "language": "italian",
-   "votes": 152,
-   "homepage": "http://www.radio1.rai.it/",
-   "url": "http://icestreaming.rai.it/1.mp3",
-   "url_resolved": "http://icestreaming.rai.it/1.mp3",
-   "clickcount": 642,
-   "clicktrend": 46
+   "clickcount": 558,
+   "clicktrend": 49
   },
   {
    "stationuuid": "3bf95cf7-69fd-4ae6-b30a-d833ab3ae77c",
@@ -287,25 +253,42 @@
    "homepage": "https://bigfmindia.com/",
    "url": "https://stream.zeno.fm/dbstwo3dvhhtv",
    "url_resolved": "https://stream.zeno.fm/dbstwo3dvhhtv",
-   "clickcount": 1445,
+   "clickcount": 1450,
+   "clicktrend": 47
+  },
+  {
+   "stationuuid": "984551df-e095-4ace-aa81-d86580f12749",
+   "name": "CCTV-13 新闻（伴音）",
+   "country": "China",
+   "countrycode": "CN",
+   "favicon": "",
+   "tags": "",
+   "bitrate": 0,
+   "codec": "AAC",
+   "language": "chinese",
+   "votes": 73,
+   "homepage": "https://superradio.cc/",
+   "url": "https://piccpndali.v.myalicdn.com/audio/cctv13_2.m3u8",
+   "url_resolved": "https://piccpndali.v.myalicdn.com/audio/cctv13_2.m3u8",
+   "clickcount": 1142,
    "clicktrend": 45
   },
   {
-   "stationuuid": "37acc36e-e070-4225-9d9f-d3c3610470fd",
-   "name": "Iran International (HTTPS stream)",
-   "country": "Islamic Republic Of Iran",
-   "countrycode": "IR",
-   "favicon": "https://www.iranintl.com/favicon.ico",
-   "tags": "",
-   "bitrate": 0,
+   "stationuuid": "96185693-0601-11e8-ae97-52543be04c81",
+   "name": "Rai Radio 1",
+   "country": "Italy",
+   "countrycode": "IT",
+   "favicon": "https://www.rai.it/cropgd/560x292/dl/img/2019/01/07/1280x720_1546854278675_conferenza%20radio1.jpg",
+   "tags": "news,public radio,rai",
+   "bitrate": 256,
    "codec": "MP3",
-   "language": "persian",
-   "votes": 1643,
-   "homepage": "https://www.iranintl.com/",
-   "url": "https://stream.radiojar.com/iintl_c",
-   "url_resolved": "https://stream.radiojar.com/iintl_c",
-   "clickcount": 1075,
-   "clicktrend": 44
+   "language": "italian",
+   "votes": 152,
+   "homepage": "http://www.radio1.rai.it/",
+   "url": "http://icestreaming.rai.it/1.mp3",
+   "url_resolved": "http://icestreaming.rai.it/1.mp3",
+   "clickcount": 644,
+   "clicktrend": 43
   },
   {
    "stationuuid": "a09db942-832d-4932-8c05-494e17dc37e0",
@@ -321,42 +304,25 @@
    "homepage": "http://www.cnr.cn/",
    "url": "https://ngcdn001.cnr.cn/live/yyzs/index.m3u8",
    "url_resolved": "https://ngcdn001.cnr.cn/live/yyzs/index.m3u8",
-   "clickcount": 630,
-   "clicktrend": 37
+   "clickcount": 636,
+   "clicktrend": 42
   },
   {
-   "stationuuid": "cf14b5ee-f03e-4468-8ce1-379f171fd8c4",
-   "name": "# 70s 80s 90s RdMix Network",
-   "country": "Canada",
-   "countrycode": "CA",
-   "favicon": "",
-   "tags": "1970s,1980s,1990s,2000s,charts,classic hits,classic rock,dance,entretenimiento,high quality audio,hits,local news,local radio,misc,news,oldies,ontario,pop,pop rock,public radio,rock,talk,top 100,top 40,top hits,toronto,webradio",
-   "bitrate": 192,
-   "codec": "MP3",
-   "language": "english",
-   "votes": 218,
-   "homepage": "https://radiodimensionemix.torontocast.stream/",
-   "url": "https://cast1.torontocast.com:1830/stream",
-   "url_resolved": "https://cast1.torontocast.com:1830/stream",
-   "clickcount": 669,
-   "clicktrend": 34
-  },
-  {
-   "stationuuid": "7dd71b85-139b-4362-81b1-4206133a517c",
-   "name": "Hindi Gold Radio",
-   "country": "India",
-   "countrycode": "IN",
-   "favicon": "https://onlineradiohub.com/wp-content/uploads/2023/07/hindi-gold-radio.jpg",
+   "stationuuid": "37acc36e-e070-4225-9d9f-d3c3610470fd",
+   "name": "Iran International (HTTPS stream)",
+   "country": "Islamic Republic Of Iran",
+   "countrycode": "IR",
+   "favicon": "https://www.iranintl.com/favicon.ico",
    "tags": "",
-   "bitrate": 128,
+   "bitrate": 0,
    "codec": "MP3",
-   "language": "hindi",
-   "votes": 186,
-   "homepage": "",
-   "url": "https://azuracast.vibesounds.in:8010/radio.mp3",
-   "url_resolved": "https://azuracast.vibesounds.in:8010/radio.mp3",
-   "clickcount": 2332,
-   "clicktrend": 32
+   "language": "persian",
+   "votes": 1643,
+   "homepage": "https://www.iranintl.com/",
+   "url": "https://stream.radiojar.com/iintl_c",
+   "url_resolved": "https://stream.radiojar.com/iintl_c",
+   "clickcount": 1076,
+   "clicktrend": 38
   },
   {
    "stationuuid": "2a372113-4b74-41aa-a1e8-3dcb5d66de61",
@@ -372,8 +338,42 @@
    "homepage": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK_SC?/",
    "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK_SC?/",
    "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK_SC?/",
-   "clickcount": 1712,
-   "clicktrend": 28
+   "clickcount": 1716,
+   "clicktrend": 33
+  },
+  {
+   "stationuuid": "cf14b5ee-f03e-4468-8ce1-379f171fd8c4",
+   "name": "# 70s 80s 90s RdMix Network",
+   "country": "Canada",
+   "countrycode": "CA",
+   "favicon": "",
+   "tags": "1970s,1980s,1990s,2000s,charts,classic hits,classic rock,dance,entretenimiento,high quality audio,hits,local news,local radio,misc,news,oldies,ontario,pop,pop rock,public radio,rock,talk,top 100,top 40,top hits,toronto,webradio",
+   "bitrate": 192,
+   "codec": "MP3",
+   "language": "english",
+   "votes": 218,
+   "homepage": "https://radiodimensionemix.torontocast.stream/",
+   "url": "https://cast1.torontocast.com:1830/stream",
+   "url_resolved": "https://cast1.torontocast.com:1830/stream",
+   "clickcount": 672,
+   "clicktrend": 32
+  },
+  {
+   "stationuuid": "7dd71b85-139b-4362-81b1-4206133a517c",
+   "name": "Hindi Gold Radio",
+   "country": "India",
+   "countrycode": "IN",
+   "favicon": "https://onlineradiohub.com/wp-content/uploads/2023/07/hindi-gold-radio.jpg",
+   "tags": "",
+   "bitrate": 128,
+   "codec": "MP3",
+   "language": "hindi",
+   "votes": 187,
+   "homepage": "",
+   "url": "https://azuracast.vibesounds.in:8010/radio.mp3",
+   "url_resolved": "https://azuracast.vibesounds.in:8010/radio.mp3",
+   "clickcount": 2342,
+   "clicktrend": 31
   },
   {
    "stationuuid": "19621204-3051-48ea-ba58-1de4e02d034f",
@@ -389,8 +389,8 @@
    "homepage": "https://www.bbc.co.uk/sounds/play/live:bbc_radio_fourfm",
    "url": "http://as-hls-ww-live.akamaized.net/pool_55057080/live/ww/bbc_radio_fourfm/bbc_radio_fourfm.isml/bbc_radio_fourfm-audio=320000.norewind.m3u8",
    "url_resolved": "http://as-hls-ww-live.akamaized.net/pool_55057080/live/ww/bbc_radio_fourfm/bbc_radio_fourfm.isml/bbc_radio_fourfm-audio=320000.norewind.m3u8",
-   "clickcount": 618,
-   "clicktrend": 24
+   "clickcount": 619,
+   "clicktrend": 28
   },
   {
    "stationuuid": "f3bc042d-938c-4e63-97c9-9e4ce8ed20b4",
@@ -406,8 +406,8 @@
    "homepage": "https://www.bcc.com.tw/",
    "url": "https://n03.rcs.revma.com/78fm9wyy2tzuv",
    "url_resolved": "https://n03.rcs.revma.com/78fm9wyy2tzuv",
-   "clickcount": 551,
-   "clicktrend": 23
+   "clickcount": 556,
+   "clicktrend": 28
   }
  ]
 }
