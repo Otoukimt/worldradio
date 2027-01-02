@@ -825,6 +825,97 @@ html[data-theme="dark"] .when.fresh,html[data-theme="dark"] .dt.fresh,html[data-
 /* محطة تُسمع على موقعها الرسمي */
 .st .xoff{font-size:10.5px;font-weight:700;color:#087064;background:rgba(8,112,100,.1);border-radius:999px;padding:2px 8px;margin-top:4px;display:inline-block}
 html[data-theme="dark"] .st .xoff{color:#5eead4;background:rgba(94,234,212,.12)}
+
+/* ===== REDESIGN 2027-01-02: real layout, not just colour ===== */
+:root{--card:#fff;--card2:#f3efe6;--line:#e7e1d5;--headG:rgba(247,245,240,.88);--footG:#f3efe6;--cardG:#fff;--ringG:#f3efe6;--pbg:#fff;--heroG:none}
+html[data-theme="dark"]{--card:#141b31;--card2:#1c2542;--line:#263154;--headG:rgba(11,16,32,.88);--footG:#0d1326;--cardG:#141b31;--ringG:#1c2542;--pbg:#1c2542;--heroG:none}
+body{background:var(--bg);background-image:none}
+header{background:var(--headG);backdrop-filter:blur(14px)}
+.hrow{max-width:1200px;padding:10px 20px;gap:10px}
+.logo{font-size:21px;gap:10px}.logo img{width:38px;height:38px;border-radius:11px;object-fit:cover}
+.logo span{color:inherit}.logo-dot{display:none}
+.hnav{display:none;gap:22px;margin-inline-start:18px;font-weight:600;font-size:15px;color:var(--mut)}
+.hnav a:hover{color:var(--acc)}
+@media(min-width:900px){.hnav{display:flex}}
+.btn{height:38px;padding:0 14px;font-size:13.5px;background:var(--card);box-shadow:none}
+.ibtn{width:38px;height:38px}.ibtn img{width:22px;height:22px;display:block}
+#langBtn{height:38px;padding:0 13px;font-size:13.5px}
+.herowrap{background:none;border-bottom:none}
+.hero{padding:56px 20px 8px;max-width:1200px}
+.eyebrow{color:var(--acc);font-weight:800;letter-spacing:.14em;font-size:12px;text-transform:uppercase;margin-bottom:14px}
+.hero h1{font-size:clamp(38px,7vw,64px);line-height:1.05;letter-spacing:-.5px;max-width:820px;margin:0 auto 16px}
+.hero h1 em{color:var(--acc);background:none;-webkit-text-fill-color:var(--acc)}
+.hero p{font-size:17px;max-width:640px}
+.gs{max-width:680px;margin:30px auto 0;display:flex;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:5px;box-shadow:0 14px 34px -18px var(--shadow)}
+.gs input{border:none;background:none;box-shadow:none;border-radius:999px;padding:10px 14px 10px 44px;font-size:16px}
+html[dir="rtl"] .gs input{padding:10px 44px 10px 14px}
+.gs .ic{left:17px}html[dir="rtl"] .gs .ic{left:auto;right:17px}
+.gsBtn{flex:none;background:var(--acc);color:#1a1405;border:none;border-radius:999px;padding:0 20px;font:inherit;font-weight:800;font-size:14.5px;cursor:pointer;height:42px}
+html[data-theme="dark"] .gsBtn{color:#1a1405}
+.trust{display:flex;gap:12px 28px;justify-content:center;flex-wrap:wrap;color:var(--mut);font-size:14px;margin:24px auto 6px}
+.trust b{color:var(--txt)}
+.tabs{max-width:1200px;justify-content:center;gap:6px;margin:26px auto 0;padding:0 20px}
+.tab{flex:none;padding:7px 16px;border-radius:999px;font-size:13.5px;box-shadow:none;background:var(--card)}
+.tab.on{background:var(--acc);border-color:var(--acc);color:#1a1405}
+.sec{max-width:1200px;margin:34px auto 0;padding:0 20px;background:none;border:none;box-shadow:none;border-radius:0}
+@media(max-width:620px){.sec{margin:28px 0 0;padding:0 16px}.hero{padding:38px 16px 4px}}
+.sechead{margin-bottom:16px}.sec h2{font-size:26px;letter-spacing:-.3px}
+.more{font-size:14px}
+.grid6,.grid{display:grid;gap:14px;grid-template-columns:1fr;min-height:0}
+@media(min-width:640px){.grid6,.grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1000px){.grid6,.grid{grid-template-columns:repeat(3,1fr)}}
+.row{gap:14px;min-height:0;padding:4px 2px}
+.row .st{flex:0 0 300px}
+.st{flex-direction:row;align-items:center;gap:14px;text-align:start;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px;transition:.2s;width:100%}
+.st:hover{transform:translateY(-3px);border-color:var(--acc)}
+.st .ring{width:56px;height:56px;border-radius:16px;padding:0;flex:none;box-shadow:none;background:var(--card2)}
+.st:hover .ring,.st.playing .ring{background:var(--card2);transform:none;box-shadow:none}
+.ring img,.ring .fb{border-radius:16px}
+.st .nm{font-size:16px;font-weight:700;text-align:start;max-width:none;height:auto;-webkit-line-clamp:1;flex:1;min-width:0}
+.st .cn{font-size:13px;height:auto}
+.st::after{content:"";width:44px;height:44px;flex:none;border-radius:50%;background:url(icons/play.webp) center/cover no-repeat}
+.st.playing::after{background-image:url(icons/pause.webp)}
+.st .fav{top:-7px;inset-inline-end:-7px}
+.st .info{top:-7px;inset-inline-start:-7px}
+.st .moreb{display:none!important}
+.flags{display:grid;gap:14px;grid-template-columns:1fr;min-height:0}
+@media(min-width:640px){.flags{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1000px){.flags{grid-template-columns:repeat(3,1fr)}}
+.fl{flex-direction:row;align-items:center;gap:14px;text-align:start;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:14px 16px;transition:.2s}
+.fl:hover{transform:translateY(-3px);border-color:var(--acc)}
+.fl .cir{width:52px;height:52px;border-radius:16px;font-size:28px;flex:none;box-shadow:none}
+.fl:hover .cir{transform:none}
+.fl .fname{font-size:16px;text-align:start;max-width:none;height:auto;-webkit-line-clamp:1;flex:1}
+.fl .fnum{font-size:13px}
+.csearch input,.searchbox input{border-radius:999px;padding:11px 18px;box-shadow:none}
+.bigbtn{width:auto;margin:20px auto 0;padding:11px 22px;border-radius:999px;font-size:14.5px;background:var(--acc);color:#1a1405;box-shadow:none}
+.chip{padding:7px 14px;font-size:13.5px;box-shadow:none;background:var(--card)}
+.chip.on{background:var(--acc);color:#1a1405}
+.gchip{padding:7px 14px;font-size:13.5px;background:var(--card)}
+.arts{gap:16px}
+.art{border-radius:20px;box-shadow:none;background:var(--card)}
+.art .thumb{height:170px}
+.art h3{font-size:18px;line-height:1.35}
+footer{background:var(--footG);margin-top:56px}
+#page{max-width:720px}
+#page.wide{max-width:1200px}
+#page h1{background:none;-webkit-text-fill-color:var(--txt);color:var(--txt);font-size:clamp(30px,5vw,44px)}
+#page .hero{height:auto;border-radius:20px;background:none}
+#page .sec{background:none;border:none;box-shadow:none;padding:0}
+#page .grid{grid-template-columns:1fr}
+@media(min-width:640px){#page .grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1000px){#page .grid{grid-template-columns:repeat(3,1fr)}}
+#page .playbig,#page .cta,#page .playbtn{background:var(--acc);color:#1a1405;border-radius:999px;padding:13px 28px;width:auto}
+#page .sthead img,#page .sthead .fb,#page .lgwrap,#page .lgwrap img,#page .lgwrap .fb{width:110px;height:110px;border-radius:28px}
+.player{max-width:1168px;width:calc(100% - 24px);border-radius:22px;background:var(--pbg);border:1px solid var(--line);box-shadow:0 24px 60px -20px rgba(0,0,0,.45)}
+.pmain{grid-template-columns:auto 1fr auto;padding:12px 16px 4px}
+#pArt{width:50px;height:50px;border-radius:14px}
+.pbtn{width:52px;height:52px;background:none;box-shadow:none;padding:0}
+.pbtn img{width:52px;height:52px;display:block}
+.nav{width:38px;height:38px}.nav img{width:24px;height:24px;display:block}
+.pcap{background:none;border:none;box-shadow:none;margin:0 auto 12px;padding:2px 10px}
+.pcap .t{font-size:15px}
+.sotdCard{border-radius:20px}
 </style>
 <script type="application/ld+json">
 {
@@ -881,11 +972,12 @@ setTimeout(function(){d.classList.remove('preAr');},1500);}
 
 <header>
   <div class="hrow">
-    <div class="logo" id="homeBtn"><span class="logo-dot"></span>Live<span>Radio</span></div>
+    <div class="logo" id="homeBtn"><img src="icons/logo.webp" alt="" width="38" height="38">LiveRadio</div>
+    <nav class="hnav"><a href="./countries.html" data-i="navCountries">Countries</a><a href="./genres/pop.html" data-i="navGenres">Genres</a><a href="./articles.html" data-i="allArts2">Articles</a><a href="./about.html" data-i="about">About</a></nav>
     <div class="spacer"></div>
     <a class="btn pgnav" id="navHome" href="./">Home</a>
     <a class="btn pgnav" id="navArts" href="./articles.html">Articles</a>
-    <button class="btn ibtn" id="themeBtn" title="Theme">&#9789;</button>
+    <button class="btn ibtn" id="themeBtn" title="Theme"><img src="icons/moon.webp" alt="" width="22" height="22"></button>
     <button class="btn ibtn" id="randBtn" title="Random">&#127922;</button>
     <button class="btn ibtn" id="setBtn" title="Settings">&#9881;</button>
     <button class="btn" id="langBtn">Arabic</button>
@@ -897,13 +989,16 @@ setTimeout(function(){d.classList.remove('preAr');},1500);}
 
 <main id="home">
   <div class="herowrap"><section class="hero">
+    <div class="eyebrow" data-i="eyebrow">Radio · News · The world live</div>
     <h1 data-i="h1">Listen to the world, <em>live</em>.</h1>
     <p data-i="sub">Hundreds of free radio stations from every country. Pick a station, keep browsing — the music never stops.</p>
     <div class="gs" role="search">
       <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2a8 8 0 0 1 6.3 12.9l5.4 5.4-1.4 1.4-5.4-5.4A8 8 0 1 1 10 2zm0 2a6 6 0 1 0 0 12 6 6 0 0 0 0-12z"/></svg>
       <input id="gq" type="search" autocomplete="off" enterkeyhint="search" aria-label="Search" placeholder="Search a station, country or article">
+      <button class="gsBtn" id="gBtn" data-i="searchBtn">Search</button>
       <div class="gsRes" id="gRes" role="region" aria-live="polite" aria-label="Search results"></div>
     </div>
+    <div class="trust"><span><b>205</b> <span data-i="trustC">countries</span></span><span><b>6,000+</b> <span data-i="trustS">stations</span></span><span data-i="trustF">Free · No account</span></div>
   </section></div>
 
   <div class="tabs">
@@ -1102,9 +1197,9 @@ setTimeout(function(){d.classList.remove('preAr');},1500);}
   <div class="pmain">
     <div id="pArt" class="pfb">&#9834;</div>
     <div class="pctl">
-    <button class="nav" id="pPrev" aria-label="Previous"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h2v12H6zm3.5 6 8.5 6V6z"/></svg></button>
-    <button class="pbtn" id="pBtn" aria-label="Play"><svg id="pIcon" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
-    <button class="nav" id="pNext" aria-label="Next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18l8.5-6L6 6zM16 6h2v12h-2z"/></svg></button>
+    <button class="nav" id="pPrev" aria-label="Previous"><img src="icons/prev.webp" alt="" width="24" height="24"></button>
+    <button class="pbtn" id="pBtn" aria-label="Play"><img id="pIconImg" src="icons/play.webp" alt="" width="52" height="52"></button>
+    <button class="nav" id="pNext" aria-label="Next"><img src="icons/next.webp" alt="" width="24" height="24"></button>
     </div>
     <div class="pend">
     <button class="nav pround" id="pMore" aria-label="More controls" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.4 15.4 12 10.8l4.6 4.6L18 14l-6-6-6 6z"/></svg></button>
@@ -1221,8 +1316,8 @@ YE:'اليمن',ZM:'زامبيا',ZW:'زيمبابوي',
 RE:'ريونيون',SR:'سورينام',GP:'غوادلوب',MQ:'مارتينيك',UM:'جزر الولايات المتحدة الصغيرة النائية',CW:'كوراساو',TT:'ترينيداد وتوباغو',MO:'ماكاو',AW:'أروبا',FJ:'فيجي',XK:'كوسوفو',BB:'باربادوس',GY:'غيانا',MC:'موناكو',GD:'غرينادا',DM:'دومينيكا',VA:'الفاتيكان',FO:'جزر فارو',LC:'سانت لوسيا',AS:'ساموا الأمريكية',BQ:'بونير',BM:'برمودا',GU:'غوام',KY:'جزر كايمان',VC:'سانت فنسنت والغرينادين',BS:'جزر البهاما',AQ:'القارة القطبية الجنوبية',LR:'ليبيريا',VI:'جزر العذراء الأمريكية',NC:'كاليدونيا الجديدة',GI:'جبل طارق',PF:'بولينيزيا الفرنسية',SC:'سيشل',GL:'غرينلاند',BZ:'بليز',IM:'جزيرة مان',AG:'أنتيغوا وباربودا',ER:'إريتريا',LI:'ليختنشتاين',AI:'أنغويلا',SM:'سان مارينو',MV:'المالديف',GF:'غويانا الفرنسية',FK:'جزر فوكلاند',LS:'ليسوتو',VU:'فانواتو',KN:'سانت كيتس ونيفيس',TO:'تونغا',SL:'سيراليون',YT:'مايوت',VG:'جزر العذراء البريطانية',BN:'بروناي'};
 
 var I={
- en:{h1:'Listen to the world, <em>live</em>.',
-  sub:'Hundreds of free radio stations from every country. Pick a station, keep browsing — the music never stops.',
+ en:{eyebrow:'Radio · News · The world live',searchBtn:'Search',trustC:'countries',trustS:'stations',trustF:'Free · No account',navCountries:'Countries',navGenres:'Genres',h1:'Listen to the world, <em>live</em>.',
+  sub:'Thousands of checked radio stations from 205 countries, plus the stories behind them — free, no account, in six languages.',
   langBtn:'Arabic',
   tAll:'Browse',tFav:'&#9829; Favourites',tArts:'&#128214; Articles',
   near:'Stations from {c}',worldTop:'Most popular worldwide',official:'Official site',dskT:'The app is showing the desktop layout',dskS:'“Desktop site” is turned on for worldliveradio.com in Chrome, and the installed app follows the same setting. To fix it: open worldliveradio.com in Chrome, tap ⋮, and untick “Desktop site”. The app returns to the phone layout.',dskOk:'Got it',pgTitle:'LiveRadio — Free Online Radio Stations Worldwide',sotd:'Station of the day',sotdWhy:'One of the most played stations on LiveRadio this month — #{n}.',sotdWhy2:'One of the most listened radio stations online today.',sotdPlay:'Listen now',recent:'Recently played',because:'Because you listened to {n}',weekTop:'Most listened this week',browseGenres:'Browse by genre',featured:'Featured stations',
@@ -1260,8 +1355,8 @@ var I={
   showAll:'Discover {n} more stations \u2192',
   gNews:'News &amp; talk',gMusic:'Music',gRelig:'Religious',gSport:'Sport',
   gCulture:'Culture',gOther:'Other',gAll:'All'},
- ar:{h1:'استمع إلى العالم، <em>مباشرةً</em>.',
-  sub:'مئات المحطات الإذاعية المجانية من كل دول العالم. اختر محطة وتابع التصفح — الصوت لا يتوقف.',
+ ar:{eyebrow:'راديو · أخبار · العالم مباشرة',searchBtn:'بحث',trustC:'دولة',trustS:'محطة',trustF:'مجاني · بلا حساب',navCountries:'الدول',navGenres:'الأنواع',h1:'استمع إلى العالم، <em>مباشرةً</em>.',
+  sub:'آلاف المحطات الإذاعية الموثقة من 205 دول، مع القصص وراءها — مجاناً، بلا حساب، وبست لغات.',
   langBtn:'الإنجليزية',
   tAll:'تصفّح',tFav:'&#9829; المفضلة',tArts:'&#128214; المقالات',
   near:'محطات من {c}',worldTop:'الأكثر استماعاً حول العالم',official:'الموقع الرسمي',dskT:'التطبيق يظهر بتصميم الحاسوب',dskS:'«إصدار سطح المكتب» مفعّل لموقع worldliveradio.com في Chrome، والتطبيق المثبّت يتبع الإعداد نفسه. للإصلاح: افتح الموقع في Chrome، ثم ⋮، وأزل العلامة عن «إصدار سطح المكتب»، فيعود التطبيق إلى تصميم الهاتف.',dskOk:'فهمت',pgTitle:'LiveRadio — محطات إذاعية مجانية مباشرة من كل العالم',sotd:'محطة اليوم',sotdWhy:'من أكثر المحطات تشغيلاً على LiveRadio هذا الشهر — المرتبة {n}.',sotdWhy2:'من أكثر الإذاعات استماعاً عبر الإنترنت اليوم.',sotdPlay:'استمع الآن',recent:'استمعت مؤخراً',because:'لأنك استمعت إلى {n}',weekTop:'الأكثر استماعاً هذا الأسبوع',browseGenres:'تصفّح حسب النوع',featured:'محطات مختارة',
@@ -1334,7 +1429,7 @@ var CFG=null,posts=[],stats=null;
 
 function applyTheme(){
   document.documentElement.setAttribute('data-theme',theme);
-  $('themeBtn').innerHTML=theme==='dark'?'&#9728;':'&#9789;';
+  $('themeBtn').innerHTML='<img src="icons/'+(theme==='dark'?'sun':'moon')+'.webp" alt="" width="22" height="22">';
   var m=document.querySelector('meta[name=theme-color]');
   if(m)m.setAttribute('content',theme==='dark'?'#0e1526':'#eef2fa');
   LS.set('lr_theme',theme);
@@ -2307,10 +2402,10 @@ $('iReport').onclick=function(){
   this.classList.add('done');this.textContent=T('reportThanks');
 };
 /* ---------- player ---------- */
-var audio=$('audio'),player=$('player'),pName=$('pName'),pMeta=$('pMeta'),pIcon=$('pIcon'),bars=$('bars');
+var audio=$('audio'),player=$('player'),pName=$('pName'),pMeta=$('pMeta'),pIcon=$('pIconImg'),bars=$('bars');
 var current=null,queue=[],qi=-1,sleepT=null,sleepMin=0,tickT=null,retries=0,retryT=null,MAXR=3;
 var PLAY='M8 5v14l11-7z',PAUSE='M6 5h4v14H6zM14 5h4v14h-4z',WAIT='M12 4V2A10 10 0 0 0 2 12h2a8 8 0 0 1 8-8z';
-function setIcon(d){pIcon.querySelector('path').setAttribute('d',d);}
+var pIconState='play';function setIcon(d){pIconState=(d===PAUSE?'pause':(d===WAIT?'wait':'play'));pIcon.src='icons/'+(pIconState==='pause'?'pause':'play')+'.webp';pIcon.style.opacity=pIconState==='wait'?.55:1;}
 function markPlaying(){
   var els=document.querySelectorAll('.st');
   for(var i=0;i<els.length;i++)
@@ -3337,7 +3432,7 @@ function state(){
   var playing=!!current&&!audio.paused;
   fs.classList.toggle('playing',playing);
   $('fsAirT').textContent=playing?t('air'):t('off');
-  var waiting=$('pIcon').querySelector('path').getAttribute('d')===WAIT&&!!current;
+  var waiting=pIconState==='wait'&&!!current;
   $('fsIcon').setAttribute('d',waiting?WAIT:(playing?PAUSE:PLAY));
   $('fsPlay').classList.toggle('wait',waiting);
   $('fsPlay').setAttribute('aria-label',playing?t('pause'):t('play'));
@@ -3803,5 +3898,13 @@ Promise.race([loadBlock(),new Promise(function(r){setTimeout(r,2500);})]).then(f
 <script src="/art.js" defer></script>
 <script src="/social.js" defer></script>
 <script src="/ticker.js" defer></script>
+<script>
+(function(){var b=document.getElementById('gBtn'),q=document.getElementById('gq');
+if(b&&q)b.onclick=function(){q.focus();q.dispatchEvent(new Event('input',{bubbles:true}));};
+var a=document.getElementById('audio'),im=document.getElementById('pIconImg');
+if(a&&im){var sync=function(){im.src=a.paused?'icons/play.webp':'icons/pause.webp';};
+a.addEventListener('play',sync);a.addEventListener('pause',sync);sync();}
+})();
+</script>
 </body>
 </html>
